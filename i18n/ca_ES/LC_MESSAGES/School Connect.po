@@ -19,7 +19,7 @@ msgstr ""
 msgid "A punctuation mark or space"
 msgstr "Un signe de puntuació o un espai"
 
-#: lib/screens/about_screen.dart:244
+#: lib/screens/about_screen.dart:261
 msgid ""
 "A sign-in token, kept in the device's secure storage (iOS Keychain or "
 "Android Keystore)"
@@ -27,7 +27,7 @@ msgstr ""
 "Un testimoni d'inici de sessió, desat a l'emmagatzematge segur del "
 "dispositiu (iOS Keychain o Android Keystore)"
 
-#: lib/screens/about_screen.dart:140 lib/screens/dashboard_screen.dart:914
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:914
 #: lib/screens/parent_dashboard_screen.dart:247
 msgid "About & Privacy"
 msgstr "Informació i privadesa"
@@ -91,6 +91,10 @@ msgstr[1] "S'han acabat les {count} classes d'avui"
 #: lib/screens/user_password_screen.dart:101
 msgid "An uppercase and a lowercase letter"
 msgstr "Una lletra majúscula i una de minúscula"
+
+#: lib/screens/about_screen.dart:179
+msgid "App version"
+msgstr "Versió de l'aplicació"
 
 #: lib/screens/dashboard_screen.dart:916
 msgid "App version, connected school and your data"
@@ -175,7 +179,7 @@ msgstr "Per classe"
 msgid "By student"
 msgstr "Per alumne"
 
-#: lib/screens/about_screen.dart:288
+#: lib/screens/about_screen.dart:305
 msgid ""
 "Camera and photos: only when you choose to attach a photo to a Data Updater "
 "request. The app asks first, and you can say no."
@@ -203,6 +207,10 @@ msgstr "Cancel·la la nova afecció"
 msgid "Cap"
 msgstr "Cap."
 
+#: lib/screens/about_screen.dart:128
+msgid "Check for an app update"
+msgstr "Comproveu si hi ha una actualització de l'aplicació"
+
 #: lib/screens/data_personal_edit_screen.dart:434
 msgid "Chinese or other character-based name"
 msgstr "Nom en xinès o en una altra escriptura ideogràfica"
@@ -227,7 +235,7 @@ msgstr "Primer trieu com a mínim un alumne"
 msgid "Choose one of your Form Groups"
 msgstr "Trieu un dels vostres grups classe"
 
-#: lib/screens/student_attendance_screen.dart:207
+#: lib/screens/student_attendance_screen.dart:208
 msgid "Class Absences"
 msgstr "Absències a classe"
 
@@ -248,7 +256,7 @@ msgstr "Classe ara: {class}"
 msgid "Classes I teach"
 msgstr "Classes que imparteixo"
 
-#: lib/screens/about_screen.dart:104
+#: lib/screens/about_screen.dart:117
 msgid "Click Update next to School Connect in System Admin > Manage Modules."
 msgstr ""
 "Feu clic a «Actualitza» al costat de School Connect a Administrador del "
@@ -287,7 +295,7 @@ msgstr "Adreces de correu separades per comes"
 msgid "Confirm Password *"
 msgstr "Confirmeu la contrasenya *"
 
-#: lib/screens/about_screen.dart:170
+#: lib/screens/about_screen.dart:192
 msgid "Connected school"
 msgstr "Centre connectat"
 
@@ -304,7 +312,7 @@ msgstr "Contacte"
 msgid "Contact {number} — not on record"
 msgstr "Contacte {number} — sense dades"
 
-#: lib/screens/about_screen.dart:269
+#: lib/screens/about_screen.dart:286
 msgid ""
 "Content in lessons: videos or images a teacher adds (for example YouTube) "
 "load from those sites when you open them"
@@ -351,7 +359,7 @@ msgstr "No s'han pogut carregar els grups classe"
 msgid "Could not load activities"
 msgstr "No s'han pogut carregar les activitats"
 
-#: lib/screens/student_attendance_screen.dart:67
+#: lib/screens/student_attendance_screen.dart:68
 msgid "Could not load attendance"
 msgstr "No s'ha pogut carregar l'assistència"
 
@@ -692,7 +700,7 @@ msgstr "Suprimeix el dia especial"
 msgid "Delete User"
 msgstr "Suprimeix l'usuari"
 
-#: lib/screens/about_screen.dart:197
+#: lib/screens/about_screen.dart:214
 msgid "Developed by High Point Education"
 msgstr "Desenvolupat per High Point Education"
 
@@ -785,7 +793,7 @@ msgstr "Passarel·la de pagament"
 msgid "Gender *"
 msgstr "Gènere *"
 
-#: lib/screens/about_screen.dart:340
+#: lib/screens/about_screen.dart:357
 msgid ""
 "Gibbon™ is a trademark of Gibbon Education Ltd. (Hong Kong), used with "
 "permission."
@@ -793,7 +801,7 @@ msgstr ""
 "Gibbon™ és una marca comercial de Gibbon Education Ltd. (Hong Kong), "
 "utilitzada amb permís."
 
-#: lib/screens/about_screen.dart:266
+#: lib/screens/about_screen.dart:283
 msgid "Google Sign-In, only if your school uses it and you choose it"
 msgstr ""
 "Inici de sessió amb Google, només si el vostre centre el fa servir i el "
@@ -831,9 +839,9 @@ msgstr ""
 "En vermell: marcats com a «Actiu» però fora de l'interval de dates d'inici i"
 " final."
 
-#: lib/screens/homework_calendar_screen.dart:388
-#: lib/screens/homework_calendar_screen.dart:476
-#: lib/screens/student_attendance_screen.dart:454
+#: lib/screens/homework_calendar_screen.dart:389
+#: lib/screens/homework_calendar_screen.dart:477
+#: lib/screens/student_attendance_screen.dart:457
 msgid "Holiday"
 msgstr "Festiu"
 
@@ -843,7 +851,7 @@ msgstr "Calendari de deures"
 
 #: lib/screens/homework_calendar_screen.dart:202
 #: lib/screens/homework_calendar_screen.dart:203
-#: lib/screens/homework_calendar_screen.dart:381
+#: lib/screens/homework_calendar_screen.dart:382
 msgid "Homework due"
 msgstr "Lliurament de deures"
 
@@ -878,7 +886,7 @@ msgstr ""
 "al servidor del centre."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:103
+#: lib/screens/about_screen.dart:116
 msgid "Installed version is {version}."
 msgstr "La versió instal·lada és {version}."
 
@@ -935,7 +943,7 @@ msgstr "Baixa"
 msgid "Lesson planning is coming soon"
 msgstr "La planificació de lliçons arribarà aviat"
 
-#: lib/screens/about_screen.dart:274
+#: lib/screens/about_screen.dart:291
 msgid "Licence check"
 msgstr "Comprovació de llicència"
 
@@ -958,7 +966,7 @@ msgstr "Visible des del {date}"
 msgid "Log Behaviour"
 msgstr "Registra comportament"
 
-#: lib/screens/about_screen.dart:191
+#: lib/screens/about_screen.dart:208
 msgid "Logged in as"
 msgstr "Sessió iniciada com"
 
@@ -986,6 +994,14 @@ msgstr "Marca com a llegit"
 #: lib/screens/master_timetable_screen.dart:116
 msgid "Master Timetable"
 msgstr "Horari general"
+
+#: lib/screens/about_screen.dart:110 lib/screens/about_screen.dart:123
+msgid "Module update needed"
+msgstr "Cal actualitzar el mòdul"
+
+#: lib/screens/about_screen.dart:115
+msgid "Module update not finished"
+msgstr "L'actualització del mòdul no s'ha completat"
 
 #: lib/screens/data_staff_edit_screen.dart:198
 msgid "Must be unique if set"
@@ -1028,7 +1044,7 @@ msgstr "No hi ha activitats"
 msgid "No adults linked"
 msgstr "No hi ha adults vinculats"
 
-#: lib/screens/about_screen.dart:257
+#: lib/screens/about_screen.dart:274
 msgid ""
 "No advertising, no analytics, no tracking, no crash reporting and no push-"
 "notification services. The app never sells or shares your data."
@@ -1082,8 +1098,8 @@ msgstr "No hi ha columnes en aquest trimestre."
 msgid "No courses found"
 msgstr "No s'ha trobat cap matèria"
 
-#: lib/screens/homework_calendar_screen.dart:339
-#: lib/screens/student_attendance_screen.dart:399
+#: lib/screens/homework_calendar_screen.dart:340
+#: lib/screens/student_attendance_screen.dart:402
 msgid "No data for this term"
 msgstr "No hi ha dades per a aquest trimestre"
 
@@ -1153,7 +1169,7 @@ msgstr "No s'ha trobat cap persona"
 msgid "No phone on record"
 msgstr "No hi ha cap telèfon"
 
-#: lib/screens/student_attendance_screen.dart:518
+#: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "Sense registre"
 
@@ -1272,7 +1288,7 @@ msgstr "Ara"
 msgid "Official Name *"
 msgstr "Nom oficial complet *"
 
-#: lib/screens/about_screen.dart:278
+#: lib/screens/about_screen.dart:295
 msgid ""
 "Once a day, your school's server tells High Point only its own web address, "
 "to confirm the school's subscription. No personal information is sent."
@@ -1314,7 +1330,7 @@ msgstr "Altres llistes només per a administradors"
 msgid "Other classes"
 msgstr "Altres classes"
 
-#: lib/screens/about_screen.dart:262
+#: lib/screens/about_screen.dart:279
 msgid "Other services you may see"
 msgstr "Altres serveis que podeu veure"
 
@@ -1363,7 +1379,7 @@ msgstr "Suprimeix definitivament"
 msgid "Permanently delete \"{name}\" and all of its classes?"
 msgstr "Voleu suprimir definitivament «{name}» i totes les seves classes?"
 
-#: lib/screens/about_screen.dart:284
+#: lib/screens/about_screen.dart:301
 msgid "Permissions"
 msgstr "Permisos"
 
@@ -1416,7 +1432,7 @@ msgstr ""
 "Reviseu les actualitzacions necessàries a continuació. Encara que no hagi "
 "canviat res, enviar-les confirma que les vostres dades són correctes."
 
-#: lib/screens/about_screen.dart:327
+#: lib/screens/about_screen.dart:344
 msgid "Powered by Gibbon"
 msgstr "Funciona amb Gibbon"
 
@@ -1440,7 +1456,7 @@ msgstr "Titulat"
 msgid "Quick Access"
 msgstr "Accés ràpid"
 
-#: lib/screens/about_screen.dart:307
+#: lib/screens/about_screen.dart:324
 msgid "Read the full privacy policy"
 msgstr "Llegiu la política de privadesa completa"
 
@@ -1506,7 +1522,7 @@ msgstr "Voleu treure {name} d’aquesta classe?"
 msgid "Remove {name} from this family?"
 msgstr "Voleu treure {name} d’aquesta família?"
 
-#: lib/screens/about_screen.dart:246
+#: lib/screens/about_screen.dart:263
 msgid "Report-card PDFs, only while you view or share them"
 msgstr "Butlletins en PDF, només mentre els visualitzeu o compartiu"
 
@@ -1533,7 +1549,7 @@ msgid_plural "Saved for {count}, but failed for: {names}"
 msgstr[0] "S'ha desat per a {count} persona, però ha fallat per a: {names}"
 msgstr[1] "S'ha desat per a {count} persones, però ha fallat per a: {names}"
 
-#: lib/screens/about_screen.dart:332
+#: lib/screens/about_screen.dart:349
 msgid ""
 "School Connect is a third-party application that is compatible with Gibbon, "
 "the free and open-source school management platform. It is not an official "
@@ -1545,11 +1561,11 @@ msgstr ""
 "és una versió oficial de la Gibbon Foundation ni hi està afiliada ni "
 "avalada."
 
-#: lib/screens/about_screen.dart:178
+#: lib/screens/about_screen.dart:200
 msgid "School Connect module on the school server"
 msgstr "Mòdul School Connect al servidor del centre"
 
-#: lib/screens/about_screen.dart:225
+#: lib/screens/about_screen.dart:242
 msgid ""
 "School Connect shows information from your school's own Gibbon system: "
 "timetables, attendance, grades, homework, reports, messages and your "
@@ -1624,7 +1640,7 @@ msgstr "Cerca alumnes..."
 msgid "Select Student"
 msgstr "Selecciona un alumne"
 
-#: lib/screens/student_attendance_screen.dart:211
+#: lib/screens/student_attendance_screen.dart:212
 msgid "Sessions marked Out this year"
 msgstr "Sessions marcades com a absència aquest curs"
 
@@ -1636,7 +1652,7 @@ msgstr "Establert per endavant"
 msgid "Share"
 msgstr "Comparteix"
 
-#: lib/screens/about_screen.dart:248
+#: lib/screens/about_screen.dart:265
 msgid ""
 "Signing out removes the sign-in token, your username and any downloaded "
 "report cards. Uninstalling the app removes everything else."
@@ -1791,7 +1807,7 @@ msgstr ""
 "També s'esborraran totes les dades de matrícula i d'horari d'aquestes "
 "classes. No es pot desfer."
 
-#: lib/screens/about_screen.dart:185
+#: (retired: older app versions)
 msgid "This app is built for module"
 msgstr "Aquesta aplicació està feta per al mòdul"
 
@@ -1914,6 +1930,10 @@ msgstr ""
 msgid "Unused"
 msgstr "Sense ús"
 
+#: lib/screens/about_screen.dart:129
+msgid "Update School Connect from the App Store or Google Play."
+msgstr "Actualitzeu School Connect des de l'App Store o Google Play."
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:108
 msgid "Update the School Connect module to {version} for all features."
@@ -1957,7 +1977,7 @@ msgstr "Aquest nom d'usuari ja existeix"
 msgid "Username available"
 msgstr "Nom d'usuari disponible"
 
-#: lib/screens/about_screen.dart:267
+#: lib/screens/about_screen.dart:284
 msgid ""
 "Video lessons: virtual classes use your school's chosen video service (by "
 "default the public Jitsi Meet service)"
@@ -2032,11 +2052,11 @@ msgstr "Aula virtual"
 msgid "Welcome, {name}!"
 msgstr "Benvingut/da, {name}!"
 
-#: lib/screens/about_screen.dart:253
+#: lib/screens/about_screen.dart:270
 msgid "What the app does not do"
 msgstr "Què no fa l'aplicació"
 
-#: lib/screens/about_screen.dart:240
+#: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "Què desa l'aplicació en aquest dispositiu"
 
@@ -2096,11 +2116,11 @@ msgstr ""
 msgid "Your data is up to date."
 msgstr "Les vostres dades estan al dia."
 
-#: lib/screens/about_screen.dart:219
+#: lib/screens/about_screen.dart:236
 msgid "Your data stays with your school"
 msgstr "Les vostres dades es queden al vostre centre"
 
-#: lib/screens/about_screen.dart:245
+#: lib/screens/about_screen.dart:262
 msgid ""
 "Your last username and the last three school addresses you used, so you "
 "don't have to retype them"
@@ -2108,12 +2128,12 @@ msgstr ""
 "El vostre últim nom d'usuari i les tres últimes adreces de centre que heu "
 "fet servir, perquè no les hàgiu de tornar a escriure"
 
-#: lib/screens/about_screen.dart:293
+#: lib/screens/about_screen.dart:310
 msgid "Your rights and questions"
 msgstr "Els vostres drets i preguntes"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:298
+#: lib/screens/about_screen.dart:315
 msgid ""
 "Your school is responsible for your personal data in Gibbon. To see, correct"
 " or delete it, contact your school's data protection officer. For questions "
@@ -2133,7 +2153,7 @@ msgstr "La vostra sessió canviarà a {name} ({role})."
 msgid "a previous year"
 msgstr "un curs anterior"
 
-#: lib/screens/about_screen.dart:154
+#: lib/screens/about_screen.dart:176
 msgid "an app for Gibbon™"
 msgstr "una aplicació per a Gibbon™"
 
@@ -2153,7 +2173,7 @@ msgid "until {time}"
 msgstr "fins a les {time}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:246
+#: lib/screens/student_attendance_screen.dart:247
 msgid "{absent} absent of {total} sessions recorded"
 msgstr "{absent} absències de {total} sessions registrades"
 
@@ -2165,7 +2185,7 @@ msgstr[0] "{count} absent"
 msgstr[1] "{count} absents"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:462
+#: lib/screens/homework_calendar_screen.dart:463
 msgid "{count} assess."
 msgid_plural "{count} assess."
 msgstr[0] "{count} aval."
@@ -2202,16 +2222,16 @@ msgstr[0] "{count} classe avui"
 msgstr[1] "{count} classes avui"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:362
-#: lib/screens/student_attendance_screen.dart:365
-#: lib/screens/student_attendance_screen.dart:369
+#: lib/screens/student_attendance_screen.dart:363
+#: lib/screens/student_attendance_screen.dart:366
+#: lib/screens/student_attendance_screen.dart:370
 msgid "{count} day"
 msgid_plural "{count} days"
 msgstr[0] "{count} dia"
 msgstr[1] "{count} dies"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:460
+#: lib/screens/homework_calendar_screen.dart:461
 msgid "{count} due"
 msgid_plural "{count} due"
 msgstr[0] "{count} per lliurar"
@@ -2239,7 +2259,7 @@ msgstr[0] "{count} família"
 msgstr[1] "{count} famílies"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:464
+#: lib/screens/homework_calendar_screen.dart:465
 msgid "{count} item"
 msgid_plural "{count} items"
 msgstr[0] "{count} element"
@@ -2280,14 +2300,14 @@ msgid "{count} of {total} students saved"
 msgstr "{count} de {total} alumnes desats"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:379
+#: lib/screens/student_attendance_screen.dart:380
 msgid "{count} school day in term"
 msgid_plural "{count} school days in term"
 msgstr[0] "{count} dia lectiu al trimestre"
 msgstr[1] "{count} dies lectius al trimestre"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:378
+#: lib/screens/student_attendance_screen.dart:379
 msgid "{count} school day in the school year"
 msgid_plural "{count} school days in the school year"
 msgstr[0] "{count} dia lectiu al curs escolar"

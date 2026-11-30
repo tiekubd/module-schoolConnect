@@ -696,7 +696,12 @@ T = {'A punctuation mark or space': "'n Leesteken of spasie",
  'Only Administrators see By Class and By Form Group in View Daily Attendance. Permissions on the website are not changed.': 'Slegs administrateurs sien "Per klas" en "Per registerklas" in "Kyk na '
                                                                                                                              'daaglikse bywoning". Toestemmings op die webwerf verander nie.',
  "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": '"Per klas" en "Per registerklas" in "Kyk na daaglikse bywoning" volg elke rol '
-                                                                                                                      'se bywoningstoestemmings, soos op die webwerf.'}
+                                                                                                                      'se bywoningstoestemmings, soos op die webwerf.',
+ 'App version': 'Toepweergawe',
+ 'Check for an app update': "Kyk of daar 'n toepopdatering is",
+ 'Module update needed': 'Module-opdatering nodig',
+ 'Module update not finished': 'Module-opdatering nie voltooi nie',
+ 'Update School Connect from the App Store or Google Play.': 'Dateer School Connect op via die App Store of Google Play.'}
 
 P = {'All {count} class done for today': ('Vandag se klas is klaar', 'Al {count} klasse vir vandag is klaar'),
  'At least {count} character': ('Minstens {count} karakter', 'Minstens {count} karakters'),

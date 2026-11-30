@@ -709,7 +709,12 @@ T = {'A punctuation mark or space': 'Un segno di punteggiatura o uno spazio',
                                                                                                                              '«Visualizza la Frequenza Giornaliera». Le autorizzazioni sul sito non '
                                                                                                                              'cambiano.',
  "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": '«Per Classe» e «Per Gruppo Classe» in «Visualizza la Frequenza Giornaliera» '
-                                                                                                                      'seguono le autorizzazioni sulla frequenza di ogni ruolo, come sul sito.'}
+                                                                                                                      'seguono le autorizzazioni sulla frequenza di ogni ruolo, come sul sito.',
+ 'App version': "Versione dell'app",
+ 'Check for an app update': "Verifica se c'è un aggiornamento dell'app",
+ 'Module update needed': 'Aggiornamento del modulo necessario',
+ 'Module update not finished': 'Aggiornamento del modulo non completato',
+ 'Update School Connect from the App Store or Google Play.': "Aggiorna School Connect dall'App Store o da Google Play."}
 
 P = {'At least {count} character': ('Almeno {count} carattere', 'Almeno {count} caratteri'),
  'Behaviour records saved for {count} student!': ('Nota di comportamento salvata per {count} studente!', 'Note di comportamento salvate per {count} studenti!'),

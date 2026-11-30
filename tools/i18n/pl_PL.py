@@ -693,7 +693,12 @@ T = {'A punctuation mark or space': 'Znak interpunkcyjny lub spacja',
  'Only Administrators see By Class and By Form Group in View Daily Attendance. Permissions on the website are not changed.': 'Tylko administratorzy widzą „Według zajęć” i „Według klasy” w „Zobacz '
                                                                                                                              'codzienne uczestnictwo”. Uprawnienia w serwisie się nie zmieniają.',
  "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": '„Według zajęć” i „Według klasy” w „Zobacz codzienne uczestnictwo” są zgodne z '
-                                                                                                                      'uprawnieniami do obecności każdej roli, tak jak w serwisie.'}
+                                                                                                                      'uprawnieniami do obecności każdej roli, tak jak w serwisie.',
+ 'App version': 'Wersja aplikacji',
+ 'Check for an app update': 'Sprawdź, czy jest aktualizacja aplikacji',
+ 'Module update needed': 'Wymagana aktualizacja modułu',
+ 'Module update not finished': 'Aktualizacja modułu nie została dokończona',
+ 'Update School Connect from the App Store or Google Play.': 'Zaktualizuj School Connect w App Store lub Google Play.'}
 
 P = {'All {count} class done for today': ('Zakończono dzisiejszą lekcję',
                                       'Zakończono wszystkie dzisiejsze lekcje ({count})',

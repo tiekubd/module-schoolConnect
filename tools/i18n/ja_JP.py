@@ -479,7 +479,12 @@ T = {'A punctuation mark or space': '句読点またはスペース',
  'Other Registers': 'その他の出欠',
  'Other Registers for Administrators only': 'その他の出欠を管理者のみに表示',
  'Only Administrators see By Class and By Form Group in View Daily Attendance. Permissions on the website are not changed.': '「デイリーアテンダンスを見る」の「クラス別」と「ホームルーム別」は管理者だけに表示されます。ウェブサイトの権限は変わりません。',
- "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": '「デイリーアテンダンスを見る」の「クラス別」と「ホームルーム別」は、ウェブサイトと同じく各ロールの出欠の権限に従います。'}
+ "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": '「デイリーアテンダンスを見る」の「クラス別」と「ホームルーム別」は、ウェブサイトと同じく各ロールの出欠の権限に従います。',
+ 'App version': 'アプリのバージョン',
+ 'Check for an app update': 'アプリの更新を確認してください',
+ 'Module update needed': 'モジュールの更新が必要です',
+ 'Module update not finished': 'モジュールの更新が完了していません',
+ 'Update School Connect from the App Store or Google Play.': 'App Store または Google Play で School Connect を更新してください。'}
 
 P = {'At least {count} character': ('{count}文字以上',),
  'Behaviour records saved for {count} student!': ('{count}人の生徒の行動記録を保存しました！',),

@@ -19,7 +19,7 @@ msgstr ""
 msgid "A punctuation mark or space"
 msgstr "เครื่องหมายวรรคตอนหรือช่องว่าง"
 
-#: lib/screens/about_screen.dart:244
+#: lib/screens/about_screen.dart:261
 msgid ""
 "A sign-in token, kept in the device's secure storage (iOS Keychain or "
 "Android Keystore)"
@@ -27,7 +27,7 @@ msgstr ""
 "โทเค็นการเข้าสู่ระบบ ซึ่งเก็บไว้ในพื้นที่จัดเก็บที่ปลอดภัยของอุปกรณ์ (iOS "
 "Keychain หรือ Android Keystore)"
 
-#: lib/screens/about_screen.dart:140 lib/screens/dashboard_screen.dart:914
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:914
 #: lib/screens/parent_dashboard_screen.dart:247
 msgid "About & Privacy"
 msgstr "เกี่ยวกับแอปและความเป็นส่วนตัว"
@@ -90,6 +90,10 @@ msgstr[0] "วันนี้เรียนครบทั้ง {count} คา
 #: lib/screens/user_password_screen.dart:101
 msgid "An uppercase and a lowercase letter"
 msgstr "ตัวพิมพ์ใหญ่และตัวพิมพ์เล็ก"
+
+#: lib/screens/about_screen.dart:179
+msgid "App version"
+msgstr "เวอร์ชันแอป"
 
 #: lib/screens/dashboard_screen.dart:916
 msgid "App version, connected school and your data"
@@ -172,7 +176,7 @@ msgstr "ตามกลุ่มเรียน"
 msgid "By student"
 msgstr "ตามนักเรียน"
 
-#: lib/screens/about_screen.dart:288
+#: lib/screens/about_screen.dart:305
 msgid ""
 "Camera and photos: only when you choose to attach a photo to a Data Updater "
 "request. The app asks first, and you can say no."
@@ -200,6 +204,10 @@ msgstr "ยกเลิกโรคประจำตัวที่เพิ่
 msgid "Cap"
 msgstr "ความจุ"
 
+#: lib/screens/about_screen.dart:128
+msgid "Check for an app update"
+msgstr "ตรวจสอบการอัปเดตแอป"
+
 #: lib/screens/data_personal_edit_screen.dart:434
 msgid "Chinese or other character-based name"
 msgstr "ชื่อภาษาจีนหรือชื่อที่เขียนด้วยอักษรภาพอื่น"
@@ -224,7 +232,7 @@ msgstr "เลือกนักเรียนอย่างน้อยหน
 msgid "Choose one of your Form Groups"
 msgstr "เลือกห้องประจำชั้นของคุณ"
 
-#: lib/screens/student_attendance_screen.dart:207
+#: lib/screens/student_attendance_screen.dart:208
 msgid "Class Absences"
 msgstr "การขาดเรียนรายคาบ"
 
@@ -245,7 +253,7 @@ msgstr "ตอนนี้: {class}"
 msgid "Classes I teach"
 msgstr "กลุ่มเรียนที่ฉันสอน"
 
-#: lib/screens/about_screen.dart:104
+#: lib/screens/about_screen.dart:117
 msgid "Click Update next to School Connect in System Admin > Manage Modules."
 msgstr "กด \"อัปเดต\" ข้าง School Connect ใน ตั้งค่าระบบ > จัดการโมดูล"
 
@@ -280,7 +288,7 @@ msgstr "อีเมลหลายรายการ คั่นด้วย�
 msgid "Confirm Password *"
 msgstr "ยืนยันรหัสผ่าน *"
 
-#: lib/screens/about_screen.dart:170
+#: lib/screens/about_screen.dart:192
 msgid "Connected school"
 msgstr "โรงเรียนที่เชื่อมต่อ"
 
@@ -297,7 +305,7 @@ msgstr "ข้อมูลติดต่อ"
 msgid "Contact {number} — not on record"
 msgstr "ผู้ติดต่อ {number} — ไม่มีข้อมูล"
 
-#: lib/screens/about_screen.dart:269
+#: lib/screens/about_screen.dart:286
 msgid ""
 "Content in lessons: videos or images a teacher adds (for example YouTube) "
 "load from those sites when you open them"
@@ -344,7 +352,7 @@ msgstr "โหลดห้องประจำชั้นไม่สำเร
 msgid "Could not load activities"
 msgstr "โหลดกิจกรรมไม่สำเร็จ"
 
-#: lib/screens/student_attendance_screen.dart:67
+#: lib/screens/student_attendance_screen.dart:68
 msgid "Could not load attendance"
 msgstr "โหลดข้อมูลการมาเรียนไม่สำเร็จ"
 
@@ -683,7 +691,7 @@ msgstr "ลบวันพิเศษ"
 msgid "Delete User"
 msgstr "ลบผู้ใช้"
 
-#: lib/screens/about_screen.dart:197
+#: lib/screens/about_screen.dart:214
 msgid "Developed by High Point Education"
 msgstr "พัฒนาโดย High Point Education"
 
@@ -776,7 +784,7 @@ msgstr "ผู้ให้บริการชำระเงิน"
 msgid "Gender *"
 msgstr "เพศ *"
 
-#: lib/screens/about_screen.dart:340
+#: lib/screens/about_screen.dart:357
 msgid ""
 "Gibbon™ is a trademark of Gibbon Education Ltd. (Hong Kong), used with "
 "permission."
@@ -784,7 +792,7 @@ msgstr ""
 "Gibbon™ เป็นเครื่องหมายการค้าของ Gibbon Education Ltd. (ฮ่องกง) "
 "ใช้โดยได้รับอนุญาต"
 
-#: lib/screens/about_screen.dart:266
+#: lib/screens/about_screen.dart:283
 msgid "Google Sign-In, only if your school uses it and you choose it"
 msgstr "การเข้าสู่ระบบด้วย Google เฉพาะเมื่อโรงเรียนของคุณใช้และคุณเลือกใช้"
 
@@ -815,9 +823,9 @@ msgid ""
 "Highlighted in red: marked 'Full' but outside their start/end date range."
 msgstr "ไฮไลต์สีแดง: มีสถานะ \"ปกติ\" แต่อยู่นอกช่วงวันที่เริ่มต้น/สิ้นสุด"
 
-#: lib/screens/homework_calendar_screen.dart:388
-#: lib/screens/homework_calendar_screen.dart:476
-#: lib/screens/student_attendance_screen.dart:454
+#: lib/screens/homework_calendar_screen.dart:389
+#: lib/screens/homework_calendar_screen.dart:477
+#: lib/screens/student_attendance_screen.dart:457
 msgid "Holiday"
 msgstr "วันหยุด"
 
@@ -827,7 +835,7 @@ msgstr "ปฏิทินการบ้าน"
 
 #: lib/screens/homework_calendar_screen.dart:202
 #: lib/screens/homework_calendar_screen.dart:203
-#: lib/screens/homework_calendar_screen.dart:381
+#: lib/screens/homework_calendar_screen.dart:382
 msgid "Homework due"
 msgstr "กำหนดส่งการบ้าน"
 
@@ -863,7 +871,7 @@ msgstr ""
 "ขึ้นไปบนเซิร์ฟเวอร์ของโรงเรียน"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:103
+#: lib/screens/about_screen.dart:116
 msgid "Installed version is {version}."
 msgstr "เวอร์ชันที่ติดตั้งคือ {version}"
 
@@ -919,7 +927,7 @@ msgstr "ลาออก"
 msgid "Lesson planning is coming soon"
 msgstr "การวางแผนการสอนจะมาเร็วๆ นี้"
 
-#: lib/screens/about_screen.dart:274
+#: lib/screens/about_screen.dart:291
 msgid "Licence check"
 msgstr "การตรวจสอบใบอนุญาต"
 
@@ -942,7 +950,7 @@ msgstr "แสดงตั้งแต่ {date}"
 msgid "Log Behaviour"
 msgstr "บันทึกพฤติกรรม"
 
-#: lib/screens/about_screen.dart:191
+#: lib/screens/about_screen.dart:208
 msgid "Logged in as"
 msgstr "เข้าสู่ระบบในชื่อ"
 
@@ -970,6 +978,14 @@ msgstr "ทำเครื่องหมายว่าอ่านแล้ว
 #: lib/screens/master_timetable_screen.dart:116
 msgid "Master Timetable"
 msgstr "ตารางเรียนรวม"
+
+#: lib/screens/about_screen.dart:110 lib/screens/about_screen.dart:123
+msgid "Module update needed"
+msgstr "ต้องอัปเดตโมดูล"
+
+#: lib/screens/about_screen.dart:115
+msgid "Module update not finished"
+msgstr "การอัปเดตโมดูลยังไม่เสร็จสมบูรณ์"
 
 #: lib/screens/data_staff_edit_screen.dart:198
 msgid "Must be unique if set"
@@ -1012,7 +1028,7 @@ msgstr "ไม่มีกิจกรรม"
 msgid "No adults linked"
 msgstr "ไม่มีผู้ใหญ่ที่เชื่อมโยง"
 
-#: lib/screens/about_screen.dart:257
+#: lib/screens/about_screen.dart:274
 msgid ""
 "No advertising, no analytics, no tracking, no crash reporting and no push-"
 "notification services. The app never sells or shares your data."
@@ -1066,8 +1082,8 @@ msgstr "ไม่มีคอลัมน์ในภาคเรียนนี
 msgid "No courses found"
 msgstr "ไม่พบรายวิชา"
 
-#: lib/screens/homework_calendar_screen.dart:339
-#: lib/screens/student_attendance_screen.dart:399
+#: lib/screens/homework_calendar_screen.dart:340
+#: lib/screens/student_attendance_screen.dart:402
 msgid "No data for this term"
 msgstr "ไม่มีข้อมูลในภาคเรียนนี้"
 
@@ -1137,7 +1153,7 @@ msgstr "ไม่พบบุคคล"
 msgid "No phone on record"
 msgstr "ไม่มีหมายเลขโทรศัพท์"
 
-#: lib/screens/student_attendance_screen.dart:518
+#: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "ไม่มีข้อมูล"
 
@@ -1254,7 +1270,7 @@ msgstr "ขณะนี้"
 msgid "Official Name *"
 msgstr "ชื่อ-นามสกุลอย่างเป็นทางการ *"
 
-#: lib/screens/about_screen.dart:278
+#: lib/screens/about_screen.dart:295
 msgid ""
 "Once a day, your school's server tells High Point only its own web address, "
 "to confirm the school's subscription. No personal information is sent."
@@ -1295,7 +1311,7 @@ msgstr "การเช็คชื่ออื่นๆ เฉพาะผู�
 msgid "Other classes"
 msgstr "กลุ่มเรียนอื่น"
 
-#: lib/screens/about_screen.dart:262
+#: lib/screens/about_screen.dart:279
 msgid "Other services you may see"
 msgstr "บริการอื่นที่คุณอาจพบ"
 
@@ -1340,7 +1356,7 @@ msgstr "ลบถาวร"
 msgid "Permanently delete \"{name}\" and all of its classes?"
 msgstr "ลบ \"{name}\" และกลุ่มเรียนทั้งหมดอย่างถาวรหรือไม่?"
 
-#: lib/screens/about_screen.dart:284
+#: lib/screens/about_screen.dart:301
 msgid "Permissions"
 msgstr "สิทธิ์การใช้งาน"
 
@@ -1393,7 +1409,7 @@ msgstr ""
 "กรุณาตรวจสอบรายการที่ต้องอัปเดตด้านล่าง แม้ไม่มีอะไรเปลี่ยนแปลง "
 "การส่งข้อมูลก็เป็นการยืนยันว่าข้อมูลของคุณถูกต้อง"
 
-#: lib/screens/about_screen.dart:327
+#: lib/screens/about_screen.dart:344
 msgid "Powered by Gibbon"
 msgstr "ขับเคลื่อนโดย Gibbon"
 
@@ -1417,7 +1433,7 @@ msgstr "ผ่านการรับรอง"
 msgid "Quick Access"
 msgstr "เข้าถึงด่วน"
 
-#: lib/screens/about_screen.dart:307
+#: lib/screens/about_screen.dart:324
 msgid "Read the full privacy policy"
 msgstr "อ่านนโยบายความเป็นส่วนตัวฉบับเต็ม"
 
@@ -1483,7 +1499,7 @@ msgstr "นำ {name} ออกจากกลุ่มเรียนนี้�
 msgid "Remove {name} from this family?"
 msgstr "นำ {name} ออกจากครอบครัวนี้หรือไม่?"
 
-#: lib/screens/about_screen.dart:246
+#: lib/screens/about_screen.dart:263
 msgid "Report-card PDFs, only while you view or share them"
 msgstr "ไฟล์ PDF รายงานผลการเรียน เฉพาะขณะที่คุณดูหรือแชร์"
 
@@ -1509,7 +1525,7 @@ msgid "Saved for {count}, but failed for: {names}"
 msgid_plural "Saved for {count}, but failed for: {names}"
 msgstr[0] "บันทึกสำเร็จ {count} คน แต่ไม่สำเร็จสำหรับ: {names}"
 
-#: lib/screens/about_screen.dart:332
+#: lib/screens/about_screen.dart:349
 msgid ""
 "School Connect is a third-party application that is compatible with Gibbon, "
 "the free and open-source school management platform. It is not an official "
@@ -1521,11 +1537,11 @@ msgstr ""
 "แอปนี้ไม่ใช่ผลงานอย่างเป็นทางการของ Gibbon Foundation "
 "และไม่ได้มีส่วนเกี่ยวข้องหรือได้รับการรับรองจาก Gibbon Foundation"
 
-#: lib/screens/about_screen.dart:178
+#: lib/screens/about_screen.dart:200
 msgid "School Connect module on the school server"
 msgstr "โมดูล School Connect บนเซิร์ฟเวอร์ของโรงเรียน"
 
-#: lib/screens/about_screen.dart:225
+#: lib/screens/about_screen.dart:242
 msgid ""
 "School Connect shows information from your school's own Gibbon system: "
 "timetables, attendance, grades, homework, reports, messages and your "
@@ -1600,7 +1616,7 @@ msgstr "ค้นหานักเรียน..."
 msgid "Select Student"
 msgstr "เลือกนักเรียน"
 
-#: lib/screens/student_attendance_screen.dart:211
+#: lib/screens/student_attendance_screen.dart:212
 msgid "Sessions marked Out this year"
 msgstr "คาบที่ถูกบันทึกว่าขาดในปีนี้"
 
@@ -1612,7 +1628,7 @@ msgstr "บันทึกไว้ล่วงหน้า"
 msgid "Share"
 msgstr "แชร์"
 
-#: lib/screens/about_screen.dart:248
+#: lib/screens/about_screen.dart:265
 msgid ""
 "Signing out removes the sign-in token, your username and any downloaded "
 "report cards. Uninstalling the app removes everything else."
@@ -1759,7 +1775,7 @@ msgstr ""
 "การดำเนินการนี้จะลบข้อมูลการลงทะเบียนและตารางเรียนทั้งหมดของกลุ่มเรียนเหล่านั้นด้วย"
 " และไม่สามารถย้อนกลับได้"
 
-#: lib/screens/about_screen.dart:185
+#: (retired: older app versions)
 msgid "This app is built for module"
 msgstr "แอปนี้สร้างมาสำหรับโมดูล"
 
@@ -1871,6 +1887,10 @@ msgstr "ยังไม่ได้ให้คะแนน: นักเรี�
 msgid "Unused"
 msgstr "ไม่ได้ใช้"
 
+#: lib/screens/about_screen.dart:129
+msgid "Update School Connect from the App Store or Google Play."
+msgstr "อัปเดต School Connect จาก App Store หรือ Google Play"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:108
 msgid "Update the School Connect module to {version} for all features."
@@ -1912,7 +1932,7 @@ msgstr "ชื่อผู้ใช้นี้มีผู้ใช้แล้
 msgid "Username available"
 msgstr "ใช้ชื่อผู้ใช้นี้ได้"
 
-#: lib/screens/about_screen.dart:267
+#: lib/screens/about_screen.dart:284
 msgid ""
 "Video lessons: virtual classes use your school's chosen video service (by "
 "default the public Jitsi Meet service)"
@@ -1987,11 +2007,11 @@ msgstr "ห้องเรียนออนไลน์"
 msgid "Welcome, {name}!"
 msgstr "ยินดีต้อนรับ {name}!"
 
-#: lib/screens/about_screen.dart:253
+#: lib/screens/about_screen.dart:270
 msgid "What the app does not do"
 msgstr "สิ่งที่แอปไม่ทำ"
 
-#: lib/screens/about_screen.dart:240
+#: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "สิ่งที่แอปเก็บไว้ในอุปกรณ์นี้"
 
@@ -2048,11 +2068,11 @@ msgstr "คุณส่งคำขอแล้ว และกำลังร�
 msgid "Your data is up to date."
 msgstr "ข้อมูลของคุณเป็นปัจจุบันแล้ว"
 
-#: lib/screens/about_screen.dart:219
+#: lib/screens/about_screen.dart:236
 msgid "Your data stays with your school"
 msgstr "ข้อมูลของคุณอยู่กับโรงเรียนของคุณ"
 
-#: lib/screens/about_screen.dart:245
+#: lib/screens/about_screen.dart:262
 msgid ""
 "Your last username and the last three school addresses you used, so you "
 "don't have to retype them"
@@ -2060,12 +2080,12 @@ msgstr ""
 "ชื่อผู้ใช้ล่าสุดและที่อยู่โรงเรียน 3 แห่งล่าสุดที่คุณใช้ "
 "เพื่อไม่ต้องพิมพ์ใหม่"
 
-#: lib/screens/about_screen.dart:293
+#: lib/screens/about_screen.dart:310
 msgid "Your rights and questions"
 msgstr "สิทธิ์ของคุณและข้อสงสัย"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:298
+#: lib/screens/about_screen.dart:315
 msgid ""
 "Your school is responsible for your personal data in Gibbon. To see, correct"
 " or delete it, contact your school's data protection officer. For questions "
@@ -2084,7 +2104,7 @@ msgstr "เซสชันของคุณจะเปลี่ยนเป็
 msgid "a previous year"
 msgstr "ปีก่อนหน้า"
 
-#: lib/screens/about_screen.dart:154
+#: lib/screens/about_screen.dart:176
 msgid "an app for Gibbon™"
 msgstr "แอปสำหรับ Gibbon™"
 
@@ -2104,7 +2124,7 @@ msgid "until {time}"
 msgstr "ถึง {time}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:246
+#: lib/screens/student_attendance_screen.dart:247
 msgid "{absent} absent of {total} sessions recorded"
 msgstr "ขาด {absent} จาก {total} คาบที่บันทึก"
 
@@ -2115,7 +2135,7 @@ msgid_plural "{count} absent"
 msgstr[0] "ขาด {count} คน"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:462
+#: lib/screens/homework_calendar_screen.dart:463
 msgid "{count} assess."
 msgid_plural "{count} assess."
 msgstr[0] "{count} การประเมิน"
@@ -2147,15 +2167,15 @@ msgid_plural "{count} classes today"
 msgstr[0] "วันนี้มี {count} คาบ"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:362
-#: lib/screens/student_attendance_screen.dart:365
-#: lib/screens/student_attendance_screen.dart:369
+#: lib/screens/student_attendance_screen.dart:363
+#: lib/screens/student_attendance_screen.dart:366
+#: lib/screens/student_attendance_screen.dart:370
 msgid "{count} day"
 msgid_plural "{count} days"
 msgstr[0] "{count} วัน"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:460
+#: lib/screens/homework_calendar_screen.dart:461
 msgid "{count} due"
 msgid_plural "{count} due"
 msgstr[0] "ครบกำหนด {count} รายการ"
@@ -2179,7 +2199,7 @@ msgid_plural "{count} families"
 msgstr[0] "{count} ครอบครัว"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:464
+#: lib/screens/homework_calendar_screen.dart:465
 msgid "{count} item"
 msgid_plural "{count} items"
 msgstr[0] "{count} รายการ"
@@ -2216,13 +2236,13 @@ msgid "{count} of {total} students saved"
 msgstr "บันทึกแล้ว {count} จาก {total} คน"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:379
+#: lib/screens/student_attendance_screen.dart:380
 msgid "{count} school day in term"
 msgid_plural "{count} school days in term"
 msgstr[0] "{count} วันเรียนในภาคเรียน"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:378
+#: lib/screens/student_attendance_screen.dart:379
 msgid "{count} school day in the school year"
 msgid_plural "{count} school days in the school year"
 msgstr[0] "{count} วันเรียนในปีการศึกษา"

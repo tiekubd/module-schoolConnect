@@ -723,7 +723,12 @@ T = {'A punctuation mark or space': 'Un signe de ponctuation ou une espace',
                                                                                                                              'Voir la fiche de présences journalières ». Les autorisations du site ne '
                                                                                                                              'changent pas.',
  "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": '« Par cours » et « Par classe » dans « Voir la fiche de présences journalières '
-                                                                                                                      '» suivent les autorisations de présence de chaque rôle, comme sur le site.'}
+                                                                                                                      '» suivent les autorisations de présence de chaque rôle, comme sur le site.',
+ 'App version': 'Version de l’application',
+ 'Check for an app update': 'Vérifiez s’il existe une mise à jour de l’application',
+ 'Module update needed': 'Mise à jour du module nécessaire',
+ 'Module update not finished': 'Mise à jour du module non terminée',
+ 'Update School Connect from the App Store or Google Play.': 'Mettez à jour School Connect depuis l’App Store ou Google Play.'}
 
 P = {'At least {count} character': ('Au moins {count} caractère', 'Au moins {count} caractères'),
  'Behaviour records saved for {count} student!': ('Fiche de comportement enregistrée pour {count} élève\xa0!', 'Fiches de comportement enregistrées pour {count} élèves\xa0!'),

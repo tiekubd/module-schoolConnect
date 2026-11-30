@@ -19,7 +19,7 @@ msgstr ""
 msgid "A punctuation mark or space"
 msgstr "סימן פיסוק או רווח"
 
-#: lib/screens/about_screen.dart:244
+#: lib/screens/about_screen.dart:261
 msgid ""
 "A sign-in token, kept in the device's secure storage (iOS Keychain or "
 "Android Keystore)"
@@ -27,7 +27,7 @@ msgstr ""
 "אסימון התחברות, השמור באחסון המאובטח של המכשיר (iOS Keychain או Android "
 "Keystore)"
 
-#: lib/screens/about_screen.dart:140 lib/screens/dashboard_screen.dart:914
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:914
 #: lib/screens/parent_dashboard_screen.dart:247
 msgid "About & Privacy"
 msgstr "אודות ופרטיות"
@@ -91,6 +91,10 @@ msgstr[1] "כל {count} השיעורים של היום הסתיימו"
 #: lib/screens/user_password_screen.dart:101
 msgid "An uppercase and a lowercase letter"
 msgstr "אות גדולה ואות קטנה"
+
+#: lib/screens/about_screen.dart:179
+msgid "App version"
+msgstr "גרסת האפליקציה"
 
 #: lib/screens/dashboard_screen.dart:916
 msgid "App version, connected school and your data"
@@ -175,7 +179,7 @@ msgstr "לפי קבוצת לימוד"
 msgid "By student"
 msgstr "לפי תלמיד"
 
-#: lib/screens/about_screen.dart:288
+#: lib/screens/about_screen.dart:305
 msgid ""
 "Camera and photos: only when you choose to attach a photo to a Data Updater "
 "request. The app asks first, and you can say no."
@@ -203,6 +207,10 @@ msgstr "ביטול מצב רפואי חדש"
 msgid "Cap"
 msgstr "קיבולת"
 
+#: lib/screens/about_screen.dart:128
+msgid "Check for an app update"
+msgstr "יש לבדוק אם קיים עדכון לאפליקציה"
+
 #: lib/screens/data_personal_edit_screen.dart:434
 msgid "Chinese or other character-based name"
 msgstr "שם בסינית או בכתב סימנים אחר"
@@ -227,7 +235,7 @@ msgstr "יש לבחור קודם לפחות תלמיד אחד"
 msgid "Choose one of your Form Groups"
 msgstr "בחירת אחת מכיתות האם שלך"
 
-#: lib/screens/student_attendance_screen.dart:207
+#: lib/screens/student_attendance_screen.dart:208
 msgid "Class Absences"
 msgstr "היעדרויות משיעורים"
 
@@ -248,7 +256,7 @@ msgstr "עכשיו: {class}"
 msgid "Classes I teach"
 msgstr "קבוצות לימוד שאני מלמד/ת"
 
-#: lib/screens/about_screen.dart:104
+#: lib/screens/about_screen.dart:117
 msgid "Click Update next to School Connect in System Admin > Manage Modules."
 msgstr "יש ללחוץ על \"עדכון\" ליד School Connect בניהול מערכת > ניהול מודולים."
 
@@ -283,7 +291,7 @@ msgstr "כתובות דוא\"ל מופרדות בפסיקים"
 msgid "Confirm Password *"
 msgstr "אימות סיסמה *"
 
-#: lib/screens/about_screen.dart:170
+#: lib/screens/about_screen.dart:192
 msgid "Connected school"
 msgstr "בית ספר מחובר"
 
@@ -300,7 +308,7 @@ msgstr "פרטי קשר"
 msgid "Contact {number} — not on record"
 msgstr "איש קשר {number} — אין פרטים"
 
-#: lib/screens/about_screen.dart:269
+#: lib/screens/about_screen.dart:286
 msgid ""
 "Content in lessons: videos or images a teacher adds (for example YouTube) "
 "load from those sites when you open them"
@@ -347,7 +355,7 @@ msgstr "לא ניתן לטעון את כיתות האם"
 msgid "Could not load activities"
 msgstr "לא ניתן לטעון את הפעילויות"
 
-#: lib/screens/student_attendance_screen.dart:67
+#: lib/screens/student_attendance_screen.dart:68
 msgid "Could not load attendance"
 msgstr "לא ניתן לטעון את הנוכחות"
 
@@ -688,7 +696,7 @@ msgstr "מחיקת יום מיוחד"
 msgid "Delete User"
 msgstr "מחיקת משתמש"
 
-#: lib/screens/about_screen.dart:197
+#: lib/screens/about_screen.dart:214
 msgid "Developed by High Point Education"
 msgstr "פותח על ידי High Point Education"
 
@@ -781,14 +789,14 @@ msgstr "ספק תשלומים"
 msgid "Gender *"
 msgstr "מגדר *"
 
-#: lib/screens/about_screen.dart:340
+#: lib/screens/about_screen.dart:357
 msgid ""
 "Gibbon™ is a trademark of Gibbon Education Ltd. (Hong Kong), used with "
 "permission."
 msgstr ""
 "Gibbon™ הוא סימן מסחרי של Gibbon Education Ltd. (הונג קונג), בשימוש באישור."
 
-#: lib/screens/about_screen.dart:266
+#: lib/screens/about_screen.dart:283
 msgid "Google Sign-In, only if your school uses it and you choose it"
 msgstr "התחברות עם Google, רק אם בית הספר שלך משתמש בה ובחרת בה"
 
@@ -819,9 +827,9 @@ msgid ""
 "Highlighted in red: marked 'Full' but outside their start/end date range."
 msgstr "מסומן באדום: מוגדר \"פעיל\" אך מחוץ לטווח תאריכי ההתחלה והסיום."
 
-#: lib/screens/homework_calendar_screen.dart:388
-#: lib/screens/homework_calendar_screen.dart:476
-#: lib/screens/student_attendance_screen.dart:454
+#: lib/screens/homework_calendar_screen.dart:389
+#: lib/screens/homework_calendar_screen.dart:477
+#: lib/screens/student_attendance_screen.dart:457
 msgid "Holiday"
 msgstr "חופשה"
 
@@ -831,7 +839,7 @@ msgstr "לוח שיעורי בית"
 
 #: lib/screens/homework_calendar_screen.dart:202
 #: lib/screens/homework_calendar_screen.dart:203
-#: lib/screens/homework_calendar_screen.dart:381
+#: lib/screens/homework_calendar_screen.dart:382
 msgid "Homework due"
 msgstr "מועד הגשת שיעורי בית"
 
@@ -865,7 +873,7 @@ msgstr ""
 "ומעלה בשרת בית הספר."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:103
+#: lib/screens/about_screen.dart:116
 msgid "Installed version is {version}."
 msgstr "הגרסה המותקנת היא {version}."
 
@@ -921,7 +929,7 @@ msgstr "עזב/ה"
 msgid "Lesson planning is coming soon"
 msgstr "תכנון שיעורים יגיע בקרוב"
 
-#: lib/screens/about_screen.dart:274
+#: lib/screens/about_screen.dart:291
 msgid "Licence check"
 msgstr "בדיקת רישיון"
 
@@ -944,7 +952,7 @@ msgstr "גלוי מאז {date}"
 msgid "Log Behaviour"
 msgstr "רישום התנהגות"
 
-#: lib/screens/about_screen.dart:191
+#: lib/screens/about_screen.dart:208
 msgid "Logged in as"
 msgstr "מחובר בתור"
 
@@ -972,6 +980,14 @@ msgstr "סימון כנקרא"
 #: lib/screens/master_timetable_screen.dart:116
 msgid "Master Timetable"
 msgstr "מערכת שעות כללית"
+
+#: lib/screens/about_screen.dart:110 lib/screens/about_screen.dart:123
+msgid "Module update needed"
+msgstr "נדרש עדכון למודול"
+
+#: lib/screens/about_screen.dart:115
+msgid "Module update not finished"
+msgstr "עדכון המודול לא הושלם"
 
 #: lib/screens/data_staff_edit_screen.dart:198
 msgid "Must be unique if set"
@@ -1014,7 +1030,7 @@ msgstr "אין פעילויות"
 msgid "No adults linked"
 msgstr "אין מבוגרים מקושרים"
 
-#: lib/screens/about_screen.dart:257
+#: lib/screens/about_screen.dart:274
 msgid ""
 "No advertising, no analytics, no tracking, no crash reporting and no push-"
 "notification services. The app never sells or shares your data."
@@ -1068,8 +1084,8 @@ msgstr "אין עמודות במחצית זו."
 msgid "No courses found"
 msgstr "לא נמצאו מקצועות"
 
-#: lib/screens/homework_calendar_screen.dart:339
-#: lib/screens/student_attendance_screen.dart:399
+#: lib/screens/homework_calendar_screen.dart:340
+#: lib/screens/student_attendance_screen.dart:402
 msgid "No data for this term"
 msgstr "אין נתונים למחצית זו"
 
@@ -1139,7 +1155,7 @@ msgstr "לא נמצאו אנשים"
 msgid "No phone on record"
 msgstr "אין מספר טלפון"
 
-#: lib/screens/student_attendance_screen.dart:518
+#: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "אין רשומה"
 
@@ -1256,7 +1272,7 @@ msgstr "עכשיו"
 msgid "Official Name *"
 msgstr "שם רשמי מלא *"
 
-#: lib/screens/about_screen.dart:278
+#: lib/screens/about_screen.dart:295
 msgid ""
 "Once a day, your school's server tells High Point only its own web address, "
 "to confirm the school's subscription. No personal information is sent."
@@ -1296,7 +1312,7 @@ msgstr "רשימות נוכחות אחרות למנהלי מערכת בלבד"
 msgid "Other classes"
 msgstr "קבוצות לימוד אחרות"
 
-#: lib/screens/about_screen.dart:262
+#: lib/screens/about_screen.dart:279
 msgid "Other services you may see"
 msgstr "שירותים נוספים שעשויים להופיע"
 
@@ -1341,7 +1357,7 @@ msgstr "מחיקה לצמיתות"
 msgid "Permanently delete \"{name}\" and all of its classes?"
 msgstr "למחוק לצמיתות את \"{name}\" ואת כל קבוצות הלימוד שלו?"
 
-#: lib/screens/about_screen.dart:284
+#: lib/screens/about_screen.dart:301
 msgid "Permissions"
 msgstr "הרשאות"
 
@@ -1392,7 +1408,7 @@ msgstr ""
 "נא להקדיש רגע לעיון בעדכונים הנדרשים שלהלן. גם אם דבר לא השתנה, השליחה מאשרת"
 " שהנתונים שלך נכונים."
 
-#: lib/screens/about_screen.dart:327
+#: lib/screens/about_screen.dart:344
 msgid "Powered by Gibbon"
 msgstr "מבוסס על Gibbon"
 
@@ -1416,7 +1432,7 @@ msgstr "מוסמך"
 msgid "Quick Access"
 msgstr "גישה מהירה"
 
-#: lib/screens/about_screen.dart:307
+#: lib/screens/about_screen.dart:324
 msgid "Read the full privacy policy"
 msgstr "קריאת מדיניות הפרטיות המלאה"
 
@@ -1482,7 +1498,7 @@ msgstr "להסיר את {name} מקבוצת לימוד זו?"
 msgid "Remove {name} from this family?"
 msgstr "להסיר את {name} ממשפחה זו?"
 
-#: lib/screens/about_screen.dart:246
+#: lib/screens/about_screen.dart:263
 msgid "Report-card PDFs, only while you view or share them"
 msgstr "תעודות בקובצי PDF, רק בזמן הצפייה או השיתוף"
 
@@ -1509,7 +1525,7 @@ msgid_plural "Saved for {count}, but failed for: {names}"
 msgstr[0] "נשמר לאדם אחד, אך נכשל עבור: {names}"
 msgstr[1] "נשמר ל-{count}, אך נכשל עבור: {names}"
 
-#: lib/screens/about_screen.dart:332
+#: lib/screens/about_screen.dart:349
 msgid ""
 "School Connect is a third-party application that is compatible with Gibbon, "
 "the free and open-source school management platform. It is not an official "
@@ -1520,11 +1536,11 @@ msgstr ""
 "בקוד פתוח לניהול בתי ספר. היא אינה גרסה רשמית של Gibbon Foundation, ואינה "
 "קשורה אליה או מאושרת על ידה."
 
-#: lib/screens/about_screen.dart:178
+#: lib/screens/about_screen.dart:200
 msgid "School Connect module on the school server"
 msgstr "מודול School Connect בשרת בית הספר"
 
-#: lib/screens/about_screen.dart:225
+#: lib/screens/about_screen.dart:242
 msgid ""
 "School Connect shows information from your school's own Gibbon system: "
 "timetables, attendance, grades, homework, reports, messages and your "
@@ -1598,7 +1614,7 @@ msgstr "חיפוש תלמידים..."
 msgid "Select Student"
 msgstr "בחירת תלמיד"
 
-#: lib/screens/student_attendance_screen.dart:211
+#: lib/screens/student_attendance_screen.dart:212
 msgid "Sessions marked Out this year"
 msgstr "שיעורים שסומנו השנה כהיעדרות"
 
@@ -1610,7 +1626,7 @@ msgstr "נקבע מראש"
 msgid "Share"
 msgstr "שיתוף"
 
-#: lib/screens/about_screen.dart:248
+#: lib/screens/about_screen.dart:265
 msgid ""
 "Signing out removes the sign-in token, your username and any downloaded "
 "report cards. Uninstalling the app removes everything else."
@@ -1754,7 +1770,7 @@ msgstr ""
 "פעולה זו מסירה גם את כל נתוני הרישום ומערכת השעות של קבוצות לימוד אלה. לא "
 "ניתן לבטל אותה."
 
-#: lib/screens/about_screen.dart:185
+#: (retired: older app versions)
 msgid "This app is built for module"
 msgstr "האפליקציה מותאמת למודול"
 
@@ -1869,6 +1885,10 @@ msgstr ""
 msgid "Unused"
 msgstr "לא בשימוש"
 
+#: lib/screens/about_screen.dart:129
+msgid "Update School Connect from the App Store or Google Play."
+msgstr "יש לעדכן את School Connect מ-App Store או מ-Google Play."
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:108
 msgid "Update the School Connect module to {version} for all features."
@@ -1911,7 +1931,7 @@ msgstr "שם המשתמש כבר תפוס"
 msgid "Username available"
 msgstr "שם המשתמש פנוי"
 
-#: lib/screens/about_screen.dart:267
+#: lib/screens/about_screen.dart:284
 msgid ""
 "Video lessons: virtual classes use your school's chosen video service (by "
 "default the public Jitsi Meet service)"
@@ -1986,11 +2006,11 @@ msgstr "כיתה מקוונת"
 msgid "Welcome, {name}!"
 msgstr "שלום, {name}!"
 
-#: lib/screens/about_screen.dart:253
+#: lib/screens/about_screen.dart:270
 msgid "What the app does not do"
 msgstr "מה האפליקציה לא עושה"
 
-#: lib/screens/about_screen.dart:240
+#: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "מה האפליקציה שומרת במכשיר זה"
 
@@ -2047,11 +2067,11 @@ msgstr ""
 msgid "Your data is up to date."
 msgstr "הנתונים שלך מעודכנים."
 
-#: lib/screens/about_screen.dart:219
+#: lib/screens/about_screen.dart:236
 msgid "Your data stays with your school"
 msgstr "הנתונים שלך נשארים בבית הספר"
 
-#: lib/screens/about_screen.dart:245
+#: lib/screens/about_screen.dart:262
 msgid ""
 "Your last username and the last three school addresses you used, so you "
 "don't have to retype them"
@@ -2059,12 +2079,12 @@ msgstr ""
 "שם המשתמש האחרון ושלוש כתובות בתי הספר האחרונות שבהן השתמשת, כדי שלא יהיה "
 "צורך להקליד אותן שוב"
 
-#: lib/screens/about_screen.dart:293
+#: lib/screens/about_screen.dart:310
 msgid "Your rights and questions"
 msgstr "הזכויות שלך ושאלות"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:298
+#: lib/screens/about_screen.dart:315
 msgid ""
 "Your school is responsible for your personal data in Gibbon. To see, correct"
 " or delete it, contact your school's data protection officer. For questions "
@@ -2082,7 +2102,7 @@ msgstr "ההפעלה שלך תועבר אל {name} ({role})."
 msgid "a previous year"
 msgstr "שנה קודמת"
 
-#: lib/screens/about_screen.dart:154
+#: lib/screens/about_screen.dart:176
 msgid "an app for Gibbon™"
 msgstr "אפליקציה ל-Gibbon™"
 
@@ -2102,7 +2122,7 @@ msgid "until {time}"
 msgstr "עד {time}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:246
+#: lib/screens/student_attendance_screen.dart:247
 msgid "{absent} absent of {total} sessions recorded"
 msgstr "{absent} היעדרויות מתוך {total} שיעורים שנרשמו"
 
@@ -2114,7 +2134,7 @@ msgstr[0] "{count} נעדר"
 msgstr[1] "{count} נעדרים"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:462
+#: lib/screens/homework_calendar_screen.dart:463
 msgid "{count} assess."
 msgid_plural "{count} assess."
 msgstr[0] "{count} הערכה"
@@ -2151,16 +2171,16 @@ msgstr[0] "שיעור אחד היום"
 msgstr[1] "{count} שיעורים היום"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:362
-#: lib/screens/student_attendance_screen.dart:365
-#: lib/screens/student_attendance_screen.dart:369
+#: lib/screens/student_attendance_screen.dart:363
+#: lib/screens/student_attendance_screen.dart:366
+#: lib/screens/student_attendance_screen.dart:370
 msgid "{count} day"
 msgid_plural "{count} days"
 msgstr[0] "יום אחד"
 msgstr[1] "{count} ימים"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:460
+#: lib/screens/homework_calendar_screen.dart:461
 msgid "{count} due"
 msgid_plural "{count} due"
 msgstr[0] "{count} להגשה"
@@ -2188,7 +2208,7 @@ msgstr[0] "משפחה אחת"
 msgstr[1] "{count} משפחות"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:464
+#: lib/screens/homework_calendar_screen.dart:465
 msgid "{count} item"
 msgid_plural "{count} items"
 msgstr[0] "פריט אחד"
@@ -2229,14 +2249,14 @@ msgid "{count} of {total} students saved"
 msgstr "נשמרו {count} מתוך {total} תלמידים"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:379
+#: lib/screens/student_attendance_screen.dart:380
 msgid "{count} school day in term"
 msgid_plural "{count} school days in term"
 msgstr[0] "יום לימודים אחד במחצית"
 msgstr[1] "{count} ימי לימודים במחצית"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:378
+#: lib/screens/student_attendance_screen.dart:379
 msgid "{count} school day in the school year"
 msgid_plural "{count} school days in the school year"
 msgstr[0] "יום לימודים אחד בשנת הלימודים"

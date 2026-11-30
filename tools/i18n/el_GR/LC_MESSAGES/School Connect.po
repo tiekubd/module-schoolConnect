@@ -19,7 +19,7 @@ msgstr ""
 msgid "A punctuation mark or space"
 msgstr "Ένα σημείο στίξης ή κενό"
 
-#: lib/screens/about_screen.dart:244
+#: lib/screens/about_screen.dart:261
 msgid ""
 "A sign-in token, kept in the device's secure storage (iOS Keychain or "
 "Android Keystore)"
@@ -27,7 +27,7 @@ msgstr ""
 "Ένα διακριτικό σύνδεσης, που φυλάσσεται στον ασφαλή χώρο αποθήκευσης της "
 "συσκευής (iOS Keychain ή Android Keystore)"
 
-#: lib/screens/about_screen.dart:140 lib/screens/dashboard_screen.dart:914
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:914
 #: lib/screens/parent_dashboard_screen.dart:247
 msgid "About & Privacy"
 msgstr "Σχετικά & απόρρητο"
@@ -91,6 +91,10 @@ msgstr[1] "Και τα {count} σημερινά μαθήματα ολοκληρ�
 #: lib/screens/user_password_screen.dart:101
 msgid "An uppercase and a lowercase letter"
 msgstr "Ένα κεφαλαίο και ένα πεζό γράμμα"
+
+#: lib/screens/about_screen.dart:179
+msgid "App version"
+msgstr "Έκδοση εφαρμογής"
 
 #: lib/screens/dashboard_screen.dart:916
 msgid "App version, connected school and your data"
@@ -176,7 +180,7 @@ msgstr "Ανά ομάδα μαθήματος"
 msgid "By student"
 msgstr "Ανά μαθητή"
 
-#: lib/screens/about_screen.dart:288
+#: lib/screens/about_screen.dart:305
 msgid ""
 "Camera and photos: only when you choose to attach a photo to a Data Updater "
 "request. The app asks first, and you can say no."
@@ -205,6 +209,10 @@ msgstr "Ακύρωση νέας πάθησης"
 msgid "Cap"
 msgstr "Χωρητ."
 
+#: lib/screens/about_screen.dart:128
+msgid "Check for an app update"
+msgstr "Ελέγξτε για ενημέρωση της εφαρμογής"
+
 #: lib/screens/data_personal_edit_screen.dart:434
 msgid "Chinese or other character-based name"
 msgstr "Όνομα με κινεζικά ή άλλα ιδεογράμματα"
@@ -229,7 +237,7 @@ msgstr "Επιλέξτε πρώτα τουλάχιστον έναν μαθητή
 msgid "Choose one of your Form Groups"
 msgstr "Επιλέξτε ένα από τα τμήματά σας"
 
-#: lib/screens/student_attendance_screen.dart:207
+#: lib/screens/student_attendance_screen.dart:208
 msgid "Class Absences"
 msgstr "Απουσίες από μαθήματα"
 
@@ -250,7 +258,7 @@ msgstr "Τώρα: {class}"
 msgid "Classes I teach"
 msgstr "Ομάδες μαθημάτων που διδάσκω"
 
-#: lib/screens/about_screen.dart:104
+#: lib/screens/about_screen.dart:117
 msgid "Click Update next to School Connect in System Admin > Manage Modules."
 msgstr ""
 "Πατήστε «Ενημέρωση» δίπλα στο School Connect στο μενού Διαχειριστής "
@@ -290,7 +298,7 @@ msgstr "Διευθύνσεις email χωρισμένες με κόμμα"
 msgid "Confirm Password *"
 msgstr "Επιβεβαίωση κωδικού *"
 
-#: lib/screens/about_screen.dart:170
+#: lib/screens/about_screen.dart:192
 msgid "Connected school"
 msgstr "Συνδεδεμένο σχολείο"
 
@@ -307,7 +315,7 @@ msgstr "Στοιχεία επικοινωνίας"
 msgid "Contact {number} — not on record"
 msgstr "Επαφή {number} — δεν υπάρχουν στοιχεία"
 
-#: lib/screens/about_screen.dart:269
+#: lib/screens/about_screen.dart:286
 msgid ""
 "Content in lessons: videos or images a teacher adds (for example YouTube) "
 "load from those sites when you open them"
@@ -355,7 +363,7 @@ msgstr "Δεν ήταν δυνατή η φόρτωση των τμημάτων"
 msgid "Could not load activities"
 msgstr "Δεν ήταν δυνατή η φόρτωση των δραστηριοτήτων"
 
-#: lib/screens/student_attendance_screen.dart:67
+#: lib/screens/student_attendance_screen.dart:68
 msgid "Could not load attendance"
 msgstr "Δεν ήταν δυνατή η φόρτωση των παρουσιών"
 
@@ -696,7 +704,7 @@ msgstr "Διαγραφή ειδικής ημέρας"
 msgid "Delete User"
 msgstr "Διαγραφή χρήστη"
 
-#: lib/screens/about_screen.dart:197
+#: lib/screens/about_screen.dart:214
 msgid "Developed by High Point Education"
 msgstr "Ανάπτυξη: High Point Education"
 
@@ -789,7 +797,7 @@ msgstr "Πάροχος πληρωμών"
 msgid "Gender *"
 msgstr "Φύλο *"
 
-#: lib/screens/about_screen.dart:340
+#: lib/screens/about_screen.dart:357
 msgid ""
 "Gibbon™ is a trademark of Gibbon Education Ltd. (Hong Kong), used with "
 "permission."
@@ -797,7 +805,7 @@ msgstr ""
 "Το Gibbon™ είναι εμπορικό σήμα της Gibbon Education Ltd. (Χονγκ Κονγκ) και "
 "χρησιμοποιείται με άδεια."
 
-#: lib/screens/about_screen.dart:266
+#: lib/screens/about_screen.dart:283
 msgid "Google Sign-In, only if your school uses it and you choose it"
 msgstr ""
 "Σύνδεση με Google, μόνο αν το χρησιμοποιεί το σχολείο σας και την επιλέξετε"
@@ -833,9 +841,9 @@ msgstr ""
 "Με κόκκινο: σημειωμένοι ως «Ενεργοί» αλλά εκτός του διαστήματος ημερομηνιών "
 "έναρξης/λήξης."
 
-#: lib/screens/homework_calendar_screen.dart:388
-#: lib/screens/homework_calendar_screen.dart:476
-#: lib/screens/student_attendance_screen.dart:454
+#: lib/screens/homework_calendar_screen.dart:389
+#: lib/screens/homework_calendar_screen.dart:477
+#: lib/screens/student_attendance_screen.dart:457
 msgid "Holiday"
 msgstr "Αργία"
 
@@ -845,7 +853,7 @@ msgstr "Ημερολόγιο εργασιών"
 
 #: lib/screens/homework_calendar_screen.dart:202
 #: lib/screens/homework_calendar_screen.dart:203
-#: lib/screens/homework_calendar_screen.dart:381
+#: lib/screens/homework_calendar_screen.dart:382
 msgid "Homework due"
 msgstr "Προθεσμία εργασίας"
 
@@ -881,7 +889,7 @@ msgstr ""
 "ή νεότερης στον διακομιστή του σχολείου."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:103
+#: lib/screens/about_screen.dart:116
 msgid "Installed version is {version}."
 msgstr "Η εγκατεστημένη έκδοση είναι {version}."
 
@@ -939,7 +947,7 @@ msgstr "Αποχώρησε"
 msgid "Lesson planning is coming soon"
 msgstr "Ο προγραμματισμός μαθημάτων έρχεται σύντομα"
 
-#: lib/screens/about_screen.dart:274
+#: lib/screens/about_screen.dart:291
 msgid "Licence check"
 msgstr "Έλεγχος άδειας"
 
@@ -962,7 +970,7 @@ msgstr "Ορατό από {date}"
 msgid "Log Behaviour"
 msgstr "Καταγραφή συμπεριφοράς"
 
-#: lib/screens/about_screen.dart:191
+#: lib/screens/about_screen.dart:208
 msgid "Logged in as"
 msgstr "Συνδεδεμένος ως"
 
@@ -990,6 +998,14 @@ msgstr "Σήμανση ως αναγνωσμένο"
 #: lib/screens/master_timetable_screen.dart:116
 msgid "Master Timetable"
 msgstr "Γενικό πρόγραμμα"
+
+#: lib/screens/about_screen.dart:110 lib/screens/about_screen.dart:123
+msgid "Module update needed"
+msgstr "Απαιτείται ενημέρωση της λειτουργίας"
+
+#: lib/screens/about_screen.dart:115
+msgid "Module update not finished"
+msgstr "Η ενημέρωση της λειτουργίας δεν ολοκληρώθηκε"
 
 #: lib/screens/data_staff_edit_screen.dart:198
 msgid "Must be unique if set"
@@ -1032,7 +1048,7 @@ msgstr "Δεν υπάρχουν δραστηριότητες"
 msgid "No adults linked"
 msgstr "Δεν υπάρχουν συνδεδεμένοι ενήλικες"
 
-#: lib/screens/about_screen.dart:257
+#: lib/screens/about_screen.dart:274
 msgid ""
 "No advertising, no analytics, no tracking, no crash reporting and no push-"
 "notification services. The app never sells or shares your data."
@@ -1087,8 +1103,8 @@ msgstr "Δεν υπάρχουν στήλες σε αυτή την περίοδο
 msgid "No courses found"
 msgstr "Δεν βρέθηκαν μαθήματα"
 
-#: lib/screens/homework_calendar_screen.dart:339
-#: lib/screens/student_attendance_screen.dart:399
+#: lib/screens/homework_calendar_screen.dart:340
+#: lib/screens/student_attendance_screen.dart:402
 msgid "No data for this term"
 msgstr "Δεν υπάρχουν δεδομένα για αυτή την περίοδο"
 
@@ -1158,7 +1174,7 @@ msgstr "Δεν βρέθηκαν άτομα"
 msgid "No phone on record"
 msgstr "Δεν υπάρχει τηλέφωνο"
 
-#: lib/screens/student_attendance_screen.dart:518
+#: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "Δεν υπάρχει εγγραφή"
 
@@ -1279,7 +1295,7 @@ msgstr "Τώρα"
 msgid "Official Name *"
 msgstr "Επίσημο ονοματεπώνυμο *"
 
-#: lib/screens/about_screen.dart:278
+#: lib/screens/about_screen.dart:295
 msgid ""
 "Once a day, your school's server tells High Point only its own web address, "
 "to confirm the school's subscription. No personal information is sent."
@@ -1324,7 +1340,7 @@ msgstr "Άλλα παρουσιολόγια μόνο για διαχειριστ
 msgid "Other classes"
 msgstr "Άλλες ομάδες μαθημάτων"
 
-#: lib/screens/about_screen.dart:262
+#: lib/screens/about_screen.dart:279
 msgid "Other services you may see"
 msgstr "Άλλες υπηρεσίες που μπορεί να δείτε"
 
@@ -1373,7 +1389,7 @@ msgstr "Οριστική διαγραφή"
 msgid "Permanently delete \"{name}\" and all of its classes?"
 msgstr "Οριστική διαγραφή του «{name}» και όλων των ομάδων του;"
 
-#: lib/screens/about_screen.dart:284
+#: lib/screens/about_screen.dart:301
 msgid "Permissions"
 msgstr "Δικαιώματα"
 
@@ -1426,7 +1442,7 @@ msgstr ""
 "Ελέγξτε τις απαιτούμενες ενημερώσεις παρακάτω. Ακόμη κι αν δεν έχει αλλάξει "
 "τίποτα, η υποβολή επιβεβαιώνει ότι τα στοιχεία σας είναι σωστά."
 
-#: lib/screens/about_screen.dart:327
+#: lib/screens/about_screen.dart:344
 msgid "Powered by Gibbon"
 msgstr "Με την υποστήριξη του Gibbon"
 
@@ -1451,7 +1467,7 @@ msgstr "Πιστοποιημένος"
 msgid "Quick Access"
 msgstr "Γρήγορη πρόσβαση"
 
-#: lib/screens/about_screen.dart:307
+#: lib/screens/about_screen.dart:324
 msgid "Read the full privacy policy"
 msgstr "Διαβάστε την πλήρη πολιτική απορρήτου"
 
@@ -1517,7 +1533,7 @@ msgstr "Αφαίρεση του/της {name} από αυτή την ομάδα 
 msgid "Remove {name} from this family?"
 msgstr "Αφαίρεση του/της {name} από αυτή την οικογένεια;"
 
-#: lib/screens/about_screen.dart:246
+#: lib/screens/about_screen.dart:263
 msgid "Report-card PDFs, only while you view or share them"
 msgstr "Έλεγχοι προόδου σε PDF, μόνο όσο τους βλέπετε ή τους κοινοποιείτε"
 
@@ -1544,7 +1560,7 @@ msgid_plural "Saved for {count}, but failed for: {names}"
 msgstr[0] "Αποθηκεύτηκε για {count} άτομο, απέτυχε για: {names}"
 msgstr[1] "Αποθηκεύτηκε για {count} άτομα, απέτυχε για: {names}"
 
-#: lib/screens/about_screen.dart:332
+#: lib/screens/about_screen.dart:349
 msgid ""
 "School Connect is a third-party application that is compatible with Gibbon, "
 "the free and open-source school management platform. It is not an official "
@@ -1556,11 +1572,11 @@ msgstr ""
 "έκδοση του Gibbon Foundation και δεν σχετίζεται με αυτό ούτε υποστηρίζεται "
 "από αυτό."
 
-#: lib/screens/about_screen.dart:178
+#: lib/screens/about_screen.dart:200
 msgid "School Connect module on the school server"
 msgstr "Λειτουργία School Connect στον διακομιστή του σχολείου"
 
-#: lib/screens/about_screen.dart:225
+#: lib/screens/about_screen.dart:242
 msgid ""
 "School Connect shows information from your school's own Gibbon system: "
 "timetables, attendance, grades, homework, reports, messages and your "
@@ -1636,7 +1652,7 @@ msgstr "Αναζήτηση μαθητών..."
 msgid "Select Student"
 msgstr "Επιλογή μαθητή"
 
-#: lib/screens/student_attendance_screen.dart:211
+#: lib/screens/student_attendance_screen.dart:212
 msgid "Sessions marked Out this year"
 msgstr "Ώρες που σημειώθηκαν φέτος ως απουσία"
 
@@ -1648,7 +1664,7 @@ msgstr "Ορίστηκε εκ των προτέρων"
 msgid "Share"
 msgstr "Κοινοποίηση"
 
-#: lib/screens/about_screen.dart:248
+#: lib/screens/about_screen.dart:265
 msgid ""
 "Signing out removes the sign-in token, your username and any downloaded "
 "report cards. Uninstalling the app removes everything else."
@@ -1800,7 +1816,7 @@ msgstr ""
 "Αφαιρούνται επίσης όλα τα δεδομένα εγγραφών και προγράμματος αυτών των "
 "ομάδων μαθημάτων. Η ενέργεια δεν αναιρείται."
 
-#: lib/screens/about_screen.dart:185
+#: (retired: older app versions)
 msgid "This app is built for module"
 msgstr "Η εφαρμογή είναι φτιαγμένη για τη λειτουργία"
 
@@ -1922,6 +1938,10 @@ msgstr ""
 msgid "Unused"
 msgstr "Αχρησιμοποίητη"
 
+#: lib/screens/about_screen.dart:129
+msgid "Update School Connect from the App Store or Google Play."
+msgstr "Ενημερώστε το School Connect από το App Store ή το Google Play."
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:108
 msgid "Update the School Connect module to {version} for all features."
@@ -1966,7 +1986,7 @@ msgstr "Το όνομα χρήστη χρησιμοποιείται ήδη"
 msgid "Username available"
 msgstr "Το όνομα χρήστη είναι διαθέσιμο"
 
-#: lib/screens/about_screen.dart:267
+#: lib/screens/about_screen.dart:284
 msgid ""
 "Video lessons: virtual classes use your school's chosen video service (by "
 "default the public Jitsi Meet service)"
@@ -2041,11 +2061,11 @@ msgstr "Εικονική τάξη"
 msgid "Welcome, {name}!"
 msgstr "Καλώς ήρθατε, {name}!"
 
-#: lib/screens/about_screen.dart:253
+#: lib/screens/about_screen.dart:270
 msgid "What the app does not do"
 msgstr "Τι δεν κάνει η εφαρμογή"
 
-#: lib/screens/about_screen.dart:240
+#: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "Τι κρατά η εφαρμογή σε αυτή τη συσκευή"
 
@@ -2107,11 +2127,11 @@ msgstr ""
 msgid "Your data is up to date."
 msgstr "Τα στοιχεία σας είναι ενημερωμένα."
 
-#: lib/screens/about_screen.dart:219
+#: lib/screens/about_screen.dart:236
 msgid "Your data stays with your school"
 msgstr "Τα δεδομένα σας μένουν στο σχολείο σας"
 
-#: lib/screens/about_screen.dart:245
+#: lib/screens/about_screen.dart:262
 msgid ""
 "Your last username and the last three school addresses you used, so you "
 "don't have to retype them"
@@ -2119,12 +2139,12 @@ msgstr ""
 "Το τελευταίο όνομα χρήστη σας και οι τρεις τελευταίες διευθύνσεις σχολείων "
 "που χρησιμοποιήσατε, για να μην τις πληκτρολογείτε ξανά"
 
-#: lib/screens/about_screen.dart:293
+#: lib/screens/about_screen.dart:310
 msgid "Your rights and questions"
 msgstr "Τα δικαιώματά σας και ερωτήσεις"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:298
+#: lib/screens/about_screen.dart:315
 msgid ""
 "Your school is responsible for your personal data in Gibbon. To see, correct"
 " or delete it, contact your school's data protection officer. For questions "
@@ -2144,7 +2164,7 @@ msgstr "Η συνεδρία σας θα αλλάξει σε {name} ({role})."
 msgid "a previous year"
 msgstr "προηγούμενο έτος"
 
-#: lib/screens/about_screen.dart:154
+#: lib/screens/about_screen.dart:176
 msgid "an app for Gibbon™"
 msgstr "μια εφαρμογή για το Gibbon™"
 
@@ -2164,7 +2184,7 @@ msgid "until {time}"
 msgstr "έως {time}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:246
+#: lib/screens/student_attendance_screen.dart:247
 msgid "{absent} absent of {total} sessions recorded"
 msgstr "{absent} απουσίες σε {total} καταγεγραμμένες ώρες"
 
@@ -2176,7 +2196,7 @@ msgstr[0] "{count} απών"
 msgstr[1] "{count} απόντες"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:462
+#: lib/screens/homework_calendar_screen.dart:463
 msgid "{count} assess."
 msgid_plural "{count} assess."
 msgstr[0] "{count} αξιολ."
@@ -2213,16 +2233,16 @@ msgstr[0] "{count} μάθημα σήμερα"
 msgstr[1] "{count} μαθήματα σήμερα"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:362
-#: lib/screens/student_attendance_screen.dart:365
-#: lib/screens/student_attendance_screen.dart:369
+#: lib/screens/student_attendance_screen.dart:363
+#: lib/screens/student_attendance_screen.dart:366
+#: lib/screens/student_attendance_screen.dart:370
 msgid "{count} day"
 msgid_plural "{count} days"
 msgstr[0] "{count} ημέρα"
 msgstr[1] "{count} ημέρες"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:460
+#: lib/screens/homework_calendar_screen.dart:461
 msgid "{count} due"
 msgid_plural "{count} due"
 msgstr[0] "{count} προς παράδοση"
@@ -2250,7 +2270,7 @@ msgstr[0] "{count} οικογένεια"
 msgstr[1] "{count} οικογένειες"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:464
+#: lib/screens/homework_calendar_screen.dart:465
 msgid "{count} item"
 msgid_plural "{count} items"
 msgstr[0] "{count} στοιχείο"
@@ -2291,14 +2311,14 @@ msgid "{count} of {total} students saved"
 msgstr "{count} από {total} μαθητές αποθηκεύτηκαν"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:379
+#: lib/screens/student_attendance_screen.dart:380
 msgid "{count} school day in term"
 msgid_plural "{count} school days in term"
 msgstr[0] "{count} σχολική ημέρα στην περίοδο"
 msgstr[1] "{count} σχολικές ημέρες στην περίοδο"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:378
+#: lib/screens/student_attendance_screen.dart:379
 msgid "{count} school day in the school year"
 msgid_plural "{count} school days in the school year"
 msgstr[0] "{count} σχολική ημέρα στο σχολικό έτος"

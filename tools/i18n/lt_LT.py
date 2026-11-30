@@ -666,7 +666,12 @@ T = {'A punctuation mark or space': 'Skyrybos ženklas arba tarpas',
  'Only Administrators see By Class and By Form Group in View Daily Attendance. Permissions on the website are not changed.': 'Tik administratoriai mato „Pagal grupę“ ir „Pagal klasę“ skiltyje '
                                                                                                                              '„Peržiūrėti dienos lankomumą“. Leidimai svetainėje nesikeičia.',
  "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": '„Pagal grupę“ ir „Pagal klasę“ skiltyje „Peržiūrėti dienos lankomumą“ atitinka '
-                                                                                                                      'kiekvieno vaidmens lankomumo leidimus, kaip svetainėje.'}
+                                                                                                                      'kiekvieno vaidmens lankomumo leidimus, kaip svetainėje.',
+ 'App version': 'Programėlės versija',
+ 'Check for an app update': 'Patikrinkite, ar yra programėlės atnaujinimas',
+ 'Module update needed': 'Reikia atnaujinti modulį',
+ 'Module update not finished': 'Modulio atnaujinimas nebaigtas',
+ 'Update School Connect from the App Store or Google Play.': 'Atnaujinkite School Connect per App Store arba Google Play.'}
 
 P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})'),
  'At least {count} character': ('Bent {count} simbolis', 'Bent {count} simboliai', 'Bent {count} simbolių'),

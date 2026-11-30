@@ -19,13 +19,13 @@ msgstr ""
 msgid "A punctuation mark or space"
 msgstr "句読点またはスペース"
 
-#: lib/screens/about_screen.dart:244
+#: lib/screens/about_screen.dart:261
 msgid ""
 "A sign-in token, kept in the device's secure storage (iOS Keychain or "
 "Android Keystore)"
 msgstr "デバイスの安全な保存領域（iOS のキーチェーンまたは Android Keystore）に保存されるサインイン用トークン"
 
-#: lib/screens/about_screen.dart:140 lib/screens/dashboard_screen.dart:914
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:914
 #: lib/screens/parent_dashboard_screen.dart:247
 msgid "About & Privacy"
 msgstr "このアプリについて・プライバシー"
@@ -88,6 +88,10 @@ msgstr[0] "本日の授業 {count}コマすべて完了"
 #: lib/screens/user_password_screen.dart:101
 msgid "An uppercase and a lowercase letter"
 msgstr "大文字と小文字を各1文字"
+
+#: lib/screens/about_screen.dart:179
+msgid "App version"
+msgstr "アプリのバージョン"
 
 #: lib/screens/dashboard_screen.dart:916
 msgid "App version, connected school and your data"
@@ -166,7 +170,7 @@ msgstr "クラス別"
 msgid "By student"
 msgstr "生徒別"
 
-#: lib/screens/about_screen.dart:288
+#: lib/screens/about_screen.dart:305
 msgid ""
 "Camera and photos: only when you choose to attach a photo to a Data Updater "
 "request. The app asks first, and you can say no."
@@ -192,6 +196,10 @@ msgstr "新しい疾患の追加を取り消す"
 msgid "Cap"
 msgstr "定員"
 
+#: lib/screens/about_screen.dart:128
+msgid "Check for an app update"
+msgstr "アプリの更新を確認してください"
+
 #: lib/screens/data_personal_edit_screen.dart:434
 msgid "Chinese or other character-based name"
 msgstr "漢字などの文字による名前"
@@ -216,7 +224,7 @@ msgstr "まず生徒を1人以上選択してください"
 msgid "Choose one of your Form Groups"
 msgstr "担当ホームルームを選択"
 
-#: lib/screens/student_attendance_screen.dart:207
+#: lib/screens/student_attendance_screen.dart:208
 msgid "Class Absences"
 msgstr "クラスの欠席"
 
@@ -237,7 +245,7 @@ msgstr "現在の授業：{class}"
 msgid "Classes I teach"
 msgstr "担当しているクラス"
 
-#: lib/screens/about_screen.dart:104
+#: lib/screens/about_screen.dart:117
 msgid "Click Update next to School Connect in System Admin > Manage Modules."
 msgstr "システム管理 > モジュール管理 で、School Connect の横にある「更新」をクリックしてください。"
 
@@ -270,7 +278,7 @@ msgstr "メールアドレスをカンマ区切りで入力"
 msgid "Confirm Password *"
 msgstr "パスワード（確認） *"
 
-#: lib/screens/about_screen.dart:170
+#: lib/screens/about_screen.dart:192
 msgid "Connected school"
 msgstr "接続先の学校"
 
@@ -287,7 +295,7 @@ msgstr "連絡先"
 msgid "Contact {number} — not on record"
 msgstr "連絡先 {number} — 未登録"
 
-#: lib/screens/about_screen.dart:269
+#: lib/screens/about_screen.dart:286
 msgid ""
 "Content in lessons: videos or images a teacher adds (for example YouTube) "
 "load from those sites when you open them"
@@ -332,7 +340,7 @@ msgstr "ホームルームを読み込めませんでした"
 msgid "Could not load activities"
 msgstr "活動を読み込めませんでした"
 
-#: lib/screens/student_attendance_screen.dart:67
+#: lib/screens/student_attendance_screen.dart:68
 msgid "Could not load attendance"
 msgstr "出欠を読み込めませんでした"
 
@@ -671,7 +679,7 @@ msgstr "特別日を削除"
 msgid "Delete User"
 msgstr "ユーザーを削除"
 
-#: lib/screens/about_screen.dart:197
+#: lib/screens/about_screen.dart:214
 msgid "Developed by High Point Education"
 msgstr "開発：High Point Education"
 
@@ -764,13 +772,13 @@ msgstr "決済代行"
 msgid "Gender *"
 msgstr "性別 *"
 
-#: lib/screens/about_screen.dart:340
+#: lib/screens/about_screen.dart:357
 msgid ""
 "Gibbon™ is a trademark of Gibbon Education Ltd. (Hong Kong), used with "
 "permission."
 msgstr "Gibbon™ は Gibbon Education Ltd.（香港）の商標であり、許可を得て使用しています。"
 
-#: lib/screens/about_screen.dart:266
+#: lib/screens/about_screen.dart:283
 msgid "Google Sign-In, only if your school uses it and you choose it"
 msgstr "Google でのサインイン（学校が採用し、あなたが選んだ場合のみ）"
 
@@ -801,9 +809,9 @@ msgid ""
 "Highlighted in red: marked 'Full' but outside their start/end date range."
 msgstr "赤色：'Full' と設定されているが、開始日／終了日の範囲外。"
 
-#: lib/screens/homework_calendar_screen.dart:388
-#: lib/screens/homework_calendar_screen.dart:476
-#: lib/screens/student_attendance_screen.dart:454
+#: lib/screens/homework_calendar_screen.dart:389
+#: lib/screens/homework_calendar_screen.dart:477
+#: lib/screens/student_attendance_screen.dart:457
 msgid "Holiday"
 msgstr "休日"
 
@@ -813,7 +821,7 @@ msgstr "宿題カレンダー"
 
 #: lib/screens/homework_calendar_screen.dart:202
 #: lib/screens/homework_calendar_screen.dart:203
-#: lib/screens/homework_calendar_screen.dart:381
+#: lib/screens/homework_calendar_screen.dart:382
 msgid "Homework due"
 msgstr "提出予定の宿題"
 
@@ -844,7 +852,7 @@ msgid ""
 msgstr "ユーザーとしてのログインには、学校のサーバーに School Connect モジュール 1.16.09 以降が必要です。"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:103
+#: lib/screens/about_screen.dart:116
 msgid "Installed version is {version}."
 msgstr "インストール済みのバージョンは {version} です。"
 
@@ -898,7 +906,7 @@ msgstr "退籍"
 msgid "Lesson planning is coming soon"
 msgstr "授業計画は近日対応予定です"
 
-#: lib/screens/about_screen.dart:274
+#: lib/screens/about_screen.dart:291
 msgid "Licence check"
 msgstr "ライセンス確認"
 
@@ -921,7 +929,7 @@ msgstr "{date}から公開中"
 msgid "Log Behaviour"
 msgstr "行動を記録"
 
-#: lib/screens/about_screen.dart:191
+#: lib/screens/about_screen.dart:208
 msgid "Logged in as"
 msgstr "ログイン中のユーザー"
 
@@ -949,6 +957,14 @@ msgstr "既読にする"
 #: lib/screens/master_timetable_screen.dart:116
 msgid "Master Timetable"
 msgstr "全体時間割"
+
+#: lib/screens/about_screen.dart:110 lib/screens/about_screen.dart:123
+msgid "Module update needed"
+msgstr "モジュールの更新が必要です"
+
+#: lib/screens/about_screen.dart:115
+msgid "Module update not finished"
+msgstr "モジュールの更新が完了していません"
 
 #: lib/screens/data_staff_edit_screen.dart:198
 msgid "Must be unique if set"
@@ -991,7 +1007,7 @@ msgstr "記録された活動はありません"
 msgid "No adults linked"
 msgstr "紐づく保護者等はいません"
 
-#: lib/screens/about_screen.dart:257
+#: lib/screens/about_screen.dart:274
 msgid ""
 "No advertising, no analytics, no tracking, no crash reporting and no push-"
 "notification services. The app never sells or shares your data."
@@ -1044,8 +1060,8 @@ msgstr "この学期には列がありません。"
 msgid "No courses found"
 msgstr "科目が見つかりません"
 
-#: lib/screens/homework_calendar_screen.dart:339
-#: lib/screens/student_attendance_screen.dart:399
+#: lib/screens/homework_calendar_screen.dart:340
+#: lib/screens/student_attendance_screen.dart:402
 msgid "No data for this term"
 msgstr "この学期のデータはありません"
 
@@ -1115,7 +1131,7 @@ msgstr "人物が見つかりません"
 msgid "No phone on record"
 msgstr "登録されている電話番号はありません"
 
-#: lib/screens/student_attendance_screen.dart:518
+#: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "記録なし"
 
@@ -1228,7 +1244,7 @@ msgstr "現在"
 msgid "Official Name *"
 msgstr "正式な氏名 *"
 
-#: lib/screens/about_screen.dart:278
+#: lib/screens/about_screen.dart:295
 msgid ""
 "Once a day, your school's server tells High Point only its own web address, "
 "to confirm the school's subscription. No personal information is sent."
@@ -1265,7 +1281,7 @@ msgstr "その他の出欠を管理者のみに表示"
 msgid "Other classes"
 msgstr "その他のクラス"
 
-#: lib/screens/about_screen.dart:262
+#: lib/screens/about_screen.dart:279
 msgid "Other services you may see"
 msgstr "その他に表示されることがあるサービス"
 
@@ -1310,7 +1326,7 @@ msgstr "完全に削除"
 msgid "Permanently delete \"{name}\" and all of its classes?"
 msgstr "「{name}」とそのすべてのクラスを完全に削除しますか？"
 
-#: lib/screens/about_screen.dart:284
+#: lib/screens/about_screen.dart:301
 msgid "Permissions"
 msgstr "権限"
 
@@ -1359,7 +1375,7 @@ msgid ""
 "has changed, submitting confirms your data is correct."
 msgstr "以下の更新依頼をご確認ください。変更がない場合でも、送信するとデータが正しいことの確認になります。"
 
-#: lib/screens/about_screen.dart:327
+#: lib/screens/about_screen.dart:344
 msgid "Powered by Gibbon"
 msgstr "Gibbon を使用"
 
@@ -1383,7 +1399,7 @@ msgstr "有資格"
 msgid "Quick Access"
 msgstr "クイックアクセス"
 
-#: lib/screens/about_screen.dart:307
+#: lib/screens/about_screen.dart:324
 msgid "Read the full privacy policy"
 msgstr "プライバシーポリシー全文を読む"
 
@@ -1449,7 +1465,7 @@ msgstr "{name} をこのクラスから外しますか？"
 msgid "Remove {name} from this family?"
 msgstr "{name} をこの家族から外しますか？"
 
-#: lib/screens/about_screen.dart:246
+#: lib/screens/about_screen.dart:263
 msgid "Report-card PDFs, only while you view or share them"
 msgstr "通知表の PDF（表示または共有している間のみ）"
 
@@ -1475,7 +1491,7 @@ msgid "Saved for {count}, but failed for: {names}"
 msgid_plural "Saved for {count}, but failed for: {names}"
 msgstr[0] "{count}人分を保存しましたが、保存できなかった生徒：{names}"
 
-#: lib/screens/about_screen.dart:332
+#: lib/screens/about_screen.dart:349
 msgid ""
 "School Connect is a third-party application that is compatible with Gibbon, "
 "the free and open-source school management platform. It is not an official "
@@ -1485,11 +1501,11 @@ msgstr ""
 "School Connect は、無料のオープンソース学校管理プラットフォーム Gibbon に対応したサードパーティ製アプリです。Gibbon "
 "Foundation の公式リリースではなく、Gibbon Foundation とは提携しておらず、その承認も受けていません。"
 
-#: lib/screens/about_screen.dart:178
+#: lib/screens/about_screen.dart:200
 msgid "School Connect module on the school server"
 msgstr "学校のサーバーの School Connect モジュール"
 
-#: lib/screens/about_screen.dart:225
+#: lib/screens/about_screen.dart:242
 msgid ""
 "School Connect shows information from your school's own Gibbon system: "
 "timetables, attendance, grades, homework, reports, messages and your "
@@ -1560,7 +1576,7 @@ msgstr "生徒を検索…"
 msgid "Select Student"
 msgstr "生徒を選択"
 
-#: lib/screens/student_attendance_screen.dart:211
+#: lib/screens/student_attendance_screen.dart:212
 msgid "Sessions marked Out this year"
 msgstr "今年度「外出」と記録された授業"
 
@@ -1572,7 +1588,7 @@ msgstr "事前に登録済み"
 msgid "Share"
 msgstr "共有"
 
-#: lib/screens/about_screen.dart:248
+#: lib/screens/about_screen.dart:265
 msgid ""
 "Signing out removes the sign-in token, your username and any downloaded "
 "report cards. Uninstalling the app removes everything else."
@@ -1713,7 +1729,7 @@ msgid ""
 "cannot be undone."
 msgstr "これらのクラスの登録と時間割のデータもすべて削除されます。元に戻すことはできません。"
 
-#: lib/screens/about_screen.dart:185
+#: (retired: older app versions)
 msgid "This app is built for module"
 msgstr "このアプリの対応モジュール"
 
@@ -1821,6 +1837,10 @@ msgstr "未評価：生徒にはまだ表示されません。保護者には非
 msgid "Unused"
 msgstr "未使用"
 
+#: lib/screens/about_screen.dart:129
+msgid "Update School Connect from the App Store or Google Play."
+msgstr "App Store または Google Play で School Connect を更新してください。"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:108
 msgid "Update the School Connect module to {version} for all features."
@@ -1862,7 +1882,7 @@ msgstr "このユーザー名は既に使われています"
 msgid "Username available"
 msgstr "このユーザー名は使用できます"
 
-#: lib/screens/about_screen.dart:267
+#: lib/screens/about_screen.dart:284
 msgid ""
 "Video lessons: virtual classes use your school's chosen video service (by "
 "default the public Jitsi Meet service)"
@@ -1935,11 +1955,11 @@ msgstr "オンライン教室"
 msgid "Welcome, {name}!"
 msgstr "ようこそ、{name} さん！"
 
-#: lib/screens/about_screen.dart:253
+#: lib/screens/about_screen.dart:270
 msgid "What the app does not do"
 msgstr "アプリが行わないこと"
 
-#: lib/screens/about_screen.dart:240
+#: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "アプリがこのデバイスに保存するもの"
 
@@ -1990,22 +2010,22 @@ msgstr "申請は送信済みで、管理者の確認待ちです。以下で変
 msgid "Your data is up to date."
 msgstr "データは最新です。"
 
-#: lib/screens/about_screen.dart:219
+#: lib/screens/about_screen.dart:236
 msgid "Your data stays with your school"
 msgstr "あなたのデータは学校にとどまります"
 
-#: lib/screens/about_screen.dart:245
+#: lib/screens/about_screen.dart:262
 msgid ""
 "Your last username and the last three school addresses you used, so you "
 "don't have to retype them"
 msgstr "再入力の手間を省くため、最後に使ったユーザー名と直近3件の学校アドレス"
 
-#: lib/screens/about_screen.dart:293
+#: lib/screens/about_screen.dart:310
 msgid "Your rights and questions"
 msgstr "あなたの権利とお問い合わせ"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:298
+#: lib/screens/about_screen.dart:315
 msgid ""
 "Your school is responsible for your personal data in Gibbon. To see, correct"
 " or delete it, contact your school's data protection officer. For questions "
@@ -2024,7 +2044,7 @@ msgstr "セッションを {name}（{role}）に切り替えます。"
 msgid "a previous year"
 msgstr "過去の年度"
 
-#: lib/screens/about_screen.dart:154
+#: lib/screens/about_screen.dart:176
 msgid "an app for Gibbon™"
 msgstr "Gibbon™ 用アプリ"
 
@@ -2044,7 +2064,7 @@ msgid "until {time}"
 msgstr "{time} まで"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:246
+#: lib/screens/student_attendance_screen.dart:247
 msgid "{absent} absent of {total} sessions recorded"
 msgstr "記録された {total} 回中 {absent} 回欠席"
 
@@ -2055,7 +2075,7 @@ msgid_plural "{count} absent"
 msgstr[0] "欠席 {count}人"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:462
+#: lib/screens/homework_calendar_screen.dart:463
 msgid "{count} assess."
 msgid_plural "{count} assess."
 msgstr[0] "評価{count}"
@@ -2087,15 +2107,15 @@ msgid_plural "{count} classes today"
 msgstr[0] "本日の授業 {count}コマ"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:362
-#: lib/screens/student_attendance_screen.dart:365
-#: lib/screens/student_attendance_screen.dart:369
+#: lib/screens/student_attendance_screen.dart:363
+#: lib/screens/student_attendance_screen.dart:366
+#: lib/screens/student_attendance_screen.dart:370
 msgid "{count} day"
 msgid_plural "{count} days"
 msgstr[0] "{count}日"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:460
+#: lib/screens/homework_calendar_screen.dart:461
 msgid "{count} due"
 msgid_plural "{count} due"
 msgstr[0] "期限 {count}件"
@@ -2119,7 +2139,7 @@ msgid_plural "{count} families"
 msgstr[0] "{count}家族"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:464
+#: lib/screens/homework_calendar_screen.dart:465
 msgid "{count} item"
 msgid_plural "{count} items"
 msgstr[0] "{count}件"
@@ -2156,13 +2176,13 @@ msgid "{count} of {total} students saved"
 msgstr "{total}人中{count}人を保存"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:379
+#: lib/screens/student_attendance_screen.dart:380
 msgid "{count} school day in term"
 msgid_plural "{count} school days in term"
 msgstr[0] "学期中の登校日 {count}日"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:378
+#: lib/screens/student_attendance_screen.dart:379
 msgid "{count} school day in the school year"
 msgid_plural "{count} school days in the school year"
 msgstr[0] "年度中の登校日 {count}日"

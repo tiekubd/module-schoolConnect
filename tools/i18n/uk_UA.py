@@ -681,7 +681,12 @@ T = {'A punctuation mark or space': 'Розділовий знак або про
  'Only Administrators see By Class and By Form Group in View Daily Attendance. Permissions on the website are not changed.': 'Лише адміністратори бачать «За заняттями» та «За класом» у «Переглянути '
                                                                                                                              'щоденне відвідування». Дозволи на сайті не змінюються.',
  "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": '«За заняттями» та «За класом» у «Переглянути щоденне відвідування» відповідають '
-                                                                                                                      'дозволам на відвідування кожної ролі, як на сайті.'}
+                                                                                                                      'дозволам на відвідування кожної ролі, як на сайті.',
+ 'App version': 'Версія застосунку',
+ 'Check for an app update': 'Перевірте наявність оновлення застосунку',
+ 'Module update needed': 'Потрібно оновити модуль',
+ 'Module update not finished': 'Оновлення модуля не завершено',
+ 'Update School Connect from the App Store or Google Play.': 'Оновіть School Connect з App Store або Google Play.'}
 
 P = {'All {count} class done for today': ('Усі уроки на сьогодні завершено ({count})',
                                       'Усі уроки на сьогодні завершено ({count})',

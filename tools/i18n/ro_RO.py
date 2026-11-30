@@ -709,7 +709,12 @@ T = {'A punctuation mark or space': 'Un semn de punctuație sau un spațiu',
                                                                                                                              'prezență zilnică”. Permisiunile de pe site nu se schimbă.',
  "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": '„După grupă” și „După clasă” în „Vizualizare prezență zilnică” urmează '
                                                                                                                       'permisiunile de prezență ale fiecărui rol, ca pe site.',
- 'Attendance By Class': 'Prezență după grupă'}
+ 'Attendance By Class': 'Prezență după grupă',
+ 'App version': 'Versiunea aplicației',
+ 'Check for an app update': 'Verificați dacă există o actualizare a aplicației',
+ 'Module update needed': 'Este necesară actualizarea modulului',
+ 'Module update not finished': 'Actualizarea modulului nu este finalizată',
+ 'Update School Connect from the App Store or Google Play.': 'Actualizați School Connect din App Store sau Google Play.'}
 
 P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cele {count} ore de azi s-au încheiat', 'Toate cele {count} de ore de azi s-au încheiat'),
  'At least {count} character': ('Cel puțin {count} caracter', 'Cel puțin {count} caractere', 'Cel puțin {count} de caractere'),

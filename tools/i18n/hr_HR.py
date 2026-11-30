@@ -697,7 +697,12 @@ T = {'A punctuation mark or space': 'Interpunkcijski znak ili razmak',
  'Only Administrators see By Class and By Form Group in View Daily Attendance. Permissions on the website are not changed.': 'Samo administratori vide „Po grupi” i „Po razrednom odjelu” u „Pregled '
                                                                                                                              'dnevnih prisutnosti”. Dopuštenja na web-stranici se ne mijenjaju.',
  "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": '„Po grupi” i „Po razrednom odjelu” u „Pregled dnevnih prisutnosti” prate '
-                                                                                                                      'dopuštenja za prisutnost svake uloge, kao na web-stranici.'}
+                                                                                                                      'dopuštenja za prisutnost svake uloge, kao na web-stranici.',
+ 'App version': 'Inačica aplikacije',
+ 'Check for an app update': 'Provjerite ima li ažuriranja aplikacije',
+ 'Module update needed': 'Potrebno je ažurirati modul',
+ 'Module update not finished': 'Ažuriranje modula nije dovršeno',
+ 'Update School Connect from the App Store or Google Play.': 'Ažurirajte School Connect putem App Storea ili Google Playa.'}
 
 P = {'All {count} class done for today': ('Današnja nastava je završena ({count} sat)', 'Današnja nastava je završena ({count} sata)', 'Današnja nastava je završena ({count} sati)'),
  'At least {count} character': ('Barem {count} znak', 'Barem {count} znaka', 'Barem {count} znakova'),

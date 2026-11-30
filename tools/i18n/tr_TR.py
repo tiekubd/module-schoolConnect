@@ -649,7 +649,12 @@ T = {'A punctuation mark or space': 'Bir noktalama işareti veya boşluk',
                                                                                                                              'seçeneklerini yalnızca yöneticiler görür. Web sitesindeki izinler '
                                                                                                                              'değişmez.',
  "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": '"Günlük Yoklama Görüntüleme" içindeki "Sınıfa Göre" ve "Şubeye Göre", web '
-                                                                                                                      'sitesinde olduğu gibi her rolün yoklama izinlerine uyar.'}
+                                                                                                                      'sitesinde olduğu gibi her rolün yoklama izinlerine uyar.',
+ 'App version': 'Uygulama sürümü',
+ 'Check for an app update': 'Uygulama güncellemesi olup olmadığını kontrol edin',
+ 'Module update needed': 'Modül güncellemesi gerekli',
+ 'Module update not finished': 'Modül güncellemesi tamamlanmadı',
+ 'Update School Connect from the App Store or Google Play.': "School Connect'i App Store'dan veya Google Play'den güncelleyin."}
 
 P = {'At least {count} character': ('En az {count} karakter', 'En az {count} karakter'),
  'Behaviour records saved for {count} student!': ('{count} öğrenci için davranış kaydı kaydedildi!', '{count} öğrenci için davranış kayıtları kaydedildi!'),

@@ -658,7 +658,12 @@ T = {'A punctuation mark or space': 'علامة ترقيم أو مسافة',
  'Only Administrators see By Class and By Form Group in View Daily Attendance. Permissions on the website are not changed.': 'يرى مسؤولو النظام فقط «حسب الشعبة» و«حسب الصف الدراسي» في «عرض الحضور '
                                                                                                                              'اليومي». لا تتغير الأذونات على الموقع.',
  "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": 'يتبع «حسب الشعبة» و«حسب الصف الدراسي» في «عرض الحضور اليومي» أذونات الحضور لكل '
-                                                                                                                      'دور، كما على الموقع.'}
+                                                                                                                      'دور، كما على الموقع.',
+ 'App version': 'إصدار التطبيق',
+ 'Check for an app update': 'تحقق من وجود تحديث للتطبيق',
+ 'Module update needed': 'يلزم تحديث الوحدة',
+ 'Module update not finished': 'لم يكتمل تحديث الوحدة',
+ 'Update School Connect from the App Store or Google Play.': 'حدّث School Connect من App Store أو Google Play.'}
 
 P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف واحد على الأقل', 'حرفان على الأقل', '{count} أحرف على الأقل', '{count} حرفًا على الأقل', '{count} حرف على الأقل'),
  'Behaviour records saved for {count} student!': ('تم حفظ سجلات السلوك لـ {count} طالب!',

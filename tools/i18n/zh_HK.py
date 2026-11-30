@@ -486,7 +486,12 @@ T = {'A punctuation mark or space': '一個標點符號或空格',
  'Other Registers for Administrators only': '其他點名只限管理員',
  'Only Administrators see By Class and By Form Group in View Daily Attendance. Permissions on the website are not changed.': '只有管理員能在「查看每日出席」中看到「按科目班」和「按班別」。網站上的權限不變。',
  "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": '「查看每日出席」中的「按科目班」和「按班別」與網站一樣，按各角色的出席權限顯示。',
- 'Attendance By Class': '按科目班點名'}
+ 'Attendance By Class': '按科目班點名',
+ 'App version': '應用程式版本',
+ 'Check for an app update': '請檢查應用程式更新',
+ 'Module update needed': '需要更新模組',
+ 'Module update not finished': '模組更新未完成',
+ 'Update School Connect from the App Store or Google Play.': '請透過 App Store 或 Google Play 更新 School Connect。'}
 
 P = {'All {count} class done for today': ('今天全部 {count} 節已完成',),
  'At least {count} character': ('最少 {count} 個字元',),

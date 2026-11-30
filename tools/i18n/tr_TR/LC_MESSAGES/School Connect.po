@@ -19,7 +19,7 @@ msgstr ""
 msgid "A punctuation mark or space"
 msgstr "Bir noktalama işareti veya boşluk"
 
-#: lib/screens/about_screen.dart:244
+#: lib/screens/about_screen.dart:261
 msgid ""
 "A sign-in token, kept in the device's secure storage (iOS Keychain or "
 "Android Keystore)"
@@ -27,7 +27,7 @@ msgstr ""
 "Cihazın güvenli depolama alanında (iOS Anahtar Zinciri veya Android "
 "Keystore) saklanan bir oturum anahtarı"
 
-#: lib/screens/about_screen.dart:140 lib/screens/dashboard_screen.dart:914
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:914
 #: lib/screens/parent_dashboard_screen.dart:247
 msgid "About & Privacy"
 msgstr "Hakkında ve Gizlilik"
@@ -91,6 +91,10 @@ msgstr[1] "Bugünkü {count} dersin tamamı bitti"
 #: lib/screens/user_password_screen.dart:101
 msgid "An uppercase and a lowercase letter"
 msgstr "Bir büyük ve bir küçük harf"
+
+#: lib/screens/about_screen.dart:179
+msgid "App version"
+msgstr "Uygulama sürümü"
 
 #: lib/screens/dashboard_screen.dart:916
 msgid "App version, connected school and your data"
@@ -175,7 +179,7 @@ msgstr "Sınıfa göre"
 msgid "By student"
 msgstr "Öğrenciye göre"
 
-#: lib/screens/about_screen.dart:288
+#: lib/screens/about_screen.dart:305
 msgid ""
 "Camera and photos: only when you choose to attach a photo to a Data Updater "
 "request. The app asks first, and you can say no."
@@ -203,6 +207,10 @@ msgstr "Yeni durumu iptal et"
 msgid "Cap"
 msgstr "Kap."
 
+#: lib/screens/about_screen.dart:128
+msgid "Check for an app update"
+msgstr "Uygulama güncellemesi olup olmadığını kontrol edin"
+
 #: lib/screens/data_personal_edit_screen.dart:434
 msgid "Chinese or other character-based name"
 msgstr "Çince veya başka bir karakter tabanlı yazıdaki ad"
@@ -227,7 +235,7 @@ msgstr "Önce en az bir öğrenci seçin"
 msgid "Choose one of your Form Groups"
 msgstr "Şubelerinizden birini seçin"
 
-#: lib/screens/student_attendance_screen.dart:207
+#: lib/screens/student_attendance_screen.dart:208
 msgid "Class Absences"
 msgstr "Sınıf Devamsızlıkları"
 
@@ -248,7 +256,7 @@ msgstr "Şu anki ders: {class}"
 msgid "Classes I teach"
 msgstr "Ders verdiğim sınıflar"
 
-#: lib/screens/about_screen.dart:104
+#: lib/screens/about_screen.dart:117
 msgid "Click Update next to School Connect in System Admin > Manage Modules."
 msgstr ""
 "Sistem Yönetimi > Modülleri Yönet bölümünde School Connect yanındaki "
@@ -287,7 +295,7 @@ msgstr "Virgülle ayrılmış e-posta adresleri listesi"
 msgid "Confirm Password *"
 msgstr "Şifreyi Onayla *"
 
-#: lib/screens/about_screen.dart:170
+#: lib/screens/about_screen.dart:192
 msgid "Connected school"
 msgstr "Bağlı okul"
 
@@ -304,7 +312,7 @@ msgstr "İletişim Bilgileri"
 msgid "Contact {number} — not on record"
 msgstr "İletişim kişisi {number} — kayıtlı değil"
 
-#: lib/screens/about_screen.dart:269
+#: lib/screens/about_screen.dart:286
 msgid ""
 "Content in lessons: videos or images a teacher adds (for example YouTube) "
 "load from those sites when you open them"
@@ -351,7 +359,7 @@ msgstr "Şubeler yüklenemedi"
 msgid "Could not load activities"
 msgstr "Etkinlikler yüklenemedi"
 
-#: lib/screens/student_attendance_screen.dart:67
+#: lib/screens/student_attendance_screen.dart:68
 msgid "Could not load attendance"
 msgstr "Yoklama yüklenemedi"
 
@@ -692,7 +700,7 @@ msgstr "Özel Günü Sil"
 msgid "Delete User"
 msgstr "Kullanıcıyı Sil"
 
-#: lib/screens/about_screen.dart:197
+#: lib/screens/about_screen.dart:214
 msgid "Developed by High Point Education"
 msgstr "High Point Education tarafından geliştirildi"
 
@@ -785,7 +793,7 @@ msgstr "Ödeme Sağlayıcısı"
 msgid "Gender *"
 msgstr "Cinsiyet *"
 
-#: lib/screens/about_screen.dart:340
+#: lib/screens/about_screen.dart:357
 msgid ""
 "Gibbon™ is a trademark of Gibbon Education Ltd. (Hong Kong), used with "
 "permission."
@@ -793,7 +801,7 @@ msgstr ""
 "Gibbon™, Gibbon Education Ltd. (Hong Kong) şirketinin ticari markasıdır ve "
 "izinle kullanılmaktadır."
 
-#: lib/screens/about_screen.dart:266
+#: lib/screens/about_screen.dart:283
 msgid "Google Sign-In, only if your school uses it and you choose it"
 msgstr ""
 "Google ile oturum açma, yalnızca okulunuz kullanıyorsa ve siz seçerseniz"
@@ -828,9 +836,9 @@ msgstr ""
 "Kırmızıyla işaretli: 'Full' olarak işaretlenmiş ancak başlangıç/bitiş "
 "tarihleri dışında."
 
-#: lib/screens/homework_calendar_screen.dart:388
-#: lib/screens/homework_calendar_screen.dart:476
-#: lib/screens/student_attendance_screen.dart:454
+#: lib/screens/homework_calendar_screen.dart:389
+#: lib/screens/homework_calendar_screen.dart:477
+#: lib/screens/student_attendance_screen.dart:457
 msgid "Holiday"
 msgstr "Tatil"
 
@@ -840,7 +848,7 @@ msgstr "Ödev Takvimi"
 
 #: lib/screens/homework_calendar_screen.dart:202
 #: lib/screens/homework_calendar_screen.dart:203
-#: lib/screens/homework_calendar_screen.dart:381
+#: lib/screens/homework_calendar_screen.dart:382
 msgid "Homework due"
 msgstr "Teslim edilecek ödevler"
 
@@ -875,7 +883,7 @@ msgstr ""
 "veya üstü gerekir."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:103
+#: lib/screens/about_screen.dart:116
 msgid "Installed version is {version}."
 msgstr "Yüklü sürüm: {version}."
 
@@ -931,7 +939,7 @@ msgstr "Ayrıldı"
 msgid "Lesson planning is coming soon"
 msgstr "Ders planlama yakında geliyor"
 
-#: lib/screens/about_screen.dart:274
+#: lib/screens/about_screen.dart:291
 msgid "Licence check"
 msgstr "Lisans kontrolü"
 
@@ -954,7 +962,7 @@ msgstr "{date} tarihinden beri görünür"
 msgid "Log Behaviour"
 msgstr "Davranış Kaydet"
 
-#: lib/screens/about_screen.dart:191
+#: lib/screens/about_screen.dart:208
 msgid "Logged in as"
 msgstr "Oturum açan"
 
@@ -982,6 +990,14 @@ msgstr "Okundu işaretle"
 #: lib/screens/master_timetable_screen.dart:116
 msgid "Master Timetable"
 msgstr "Genel Ders Programı"
+
+#: lib/screens/about_screen.dart:110 lib/screens/about_screen.dart:123
+msgid "Module update needed"
+msgstr "Modül güncellemesi gerekli"
+
+#: lib/screens/about_screen.dart:115
+msgid "Module update not finished"
+msgstr "Modül güncellemesi tamamlanmadı"
 
 #: lib/screens/data_staff_edit_screen.dart:198
 msgid "Must be unique if set"
@@ -1024,7 +1040,7 @@ msgstr "Kayıtlı etkinlik yok"
 msgid "No adults linked"
 msgstr "Bağlı yetişkin yok"
 
-#: lib/screens/about_screen.dart:257
+#: lib/screens/about_screen.dart:274
 msgid ""
 "No advertising, no analytics, no tracking, no crash reporting and no push-"
 "notification services. The app never sells or shares your data."
@@ -1078,8 +1094,8 @@ msgstr "Bu dönemde sütun yok."
 msgid "No courses found"
 msgstr "Ders bulunamadı"
 
-#: lib/screens/homework_calendar_screen.dart:339
-#: lib/screens/student_attendance_screen.dart:399
+#: lib/screens/homework_calendar_screen.dart:340
+#: lib/screens/student_attendance_screen.dart:402
 msgid "No data for this term"
 msgstr "Bu dönem için veri yok"
 
@@ -1149,7 +1165,7 @@ msgstr "Kişi bulunamadı"
 msgid "No phone on record"
 msgstr "Kayıtlı telefon yok"
 
-#: lib/screens/student_attendance_screen.dart:518
+#: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "Kayıt yok"
 
@@ -1268,7 +1284,7 @@ msgstr "Şimdi"
 msgid "Official Name *"
 msgstr "Resmî Ad *"
 
-#: lib/screens/about_screen.dart:278
+#: lib/screens/about_screen.dart:295
 msgid ""
 "Once a day, your school's server tells High Point only its own web address, "
 "to confirm the school's subscription. No personal information is sent."
@@ -1310,7 +1326,7 @@ msgstr "Diğer yoklamalar yalnızca yöneticiler için"
 msgid "Other classes"
 msgstr "Diğer sınıflar"
 
-#: lib/screens/about_screen.dart:262
+#: lib/screens/about_screen.dart:279
 msgid "Other services you may see"
 msgstr "Görebileceğiniz diğer hizmetler"
 
@@ -1358,7 +1374,7 @@ msgstr "Kalıcı olarak sil"
 msgid "Permanently delete \"{name}\" and all of its classes?"
 msgstr "\"{name}\" ve tüm sınıfları kalıcı olarak silinsin mi?"
 
-#: lib/screens/about_screen.dart:284
+#: lib/screens/about_screen.dart:301
 msgid "Permissions"
 msgstr "İzinler"
 
@@ -1411,7 +1427,7 @@ msgstr ""
 "Lütfen aşağıda istenen güncellemeleri gözden geçirin. Hiçbir şey değişmemiş "
 "olsa bile göndermek verilerinizin doğru olduğunu onaylar."
 
-#: lib/screens/about_screen.dart:327
+#: lib/screens/about_screen.dart:344
 msgid "Powered by Gibbon"
 msgstr "Gibbon altyapısıyla"
 
@@ -1435,7 +1451,7 @@ msgstr "Yeterli"
 msgid "Quick Access"
 msgstr "Hızlı Erişim"
 
-#: lib/screens/about_screen.dart:307
+#: lib/screens/about_screen.dart:324
 msgid "Read the full privacy policy"
 msgstr "Gizlilik politikasının tamamını okuyun"
 
@@ -1501,7 +1517,7 @@ msgstr "{name} bu sınıftan kaldırılsın mı?"
 msgid "Remove {name} from this family?"
 msgstr "{name} bu aileden kaldırılsın mı?"
 
-#: lib/screens/about_screen.dart:246
+#: lib/screens/about_screen.dart:263
 msgid "Report-card PDFs, only while you view or share them"
 msgstr "Karne PDF'leri, yalnızca görüntülerken veya paylaşırken"
 
@@ -1528,7 +1544,7 @@ msgid_plural "Saved for {count}, but failed for: {names}"
 msgstr[0] "{count} kişi için kaydedildi, ancak şunlar için başarısız: {names}"
 msgstr[1] "{count} kişi için kaydedildi, ancak şunlar için başarısız: {names}"
 
-#: lib/screens/about_screen.dart:332
+#: lib/screens/about_screen.dart:349
 msgid ""
 "School Connect is a third-party application that is compatible with Gibbon, "
 "the free and open-source school management platform. It is not an official "
@@ -1540,11 +1556,11 @@ msgstr ""
 "değildir; Gibbon Foundation ile bağlantılı değildir ve onun tarafından "
 "onaylanmamıştır."
 
-#: lib/screens/about_screen.dart:178
+#: lib/screens/about_screen.dart:200
 msgid "School Connect module on the school server"
 msgstr "Okul sunucusundaki School Connect modülü"
 
-#: lib/screens/about_screen.dart:225
+#: lib/screens/about_screen.dart:242
 msgid ""
 "School Connect shows information from your school's own Gibbon system: "
 "timetables, attendance, grades, homework, reports, messages and your "
@@ -1619,7 +1635,7 @@ msgstr "Öğrenci ara…"
 msgid "Select Student"
 msgstr "Öğrenci Seç"
 
-#: lib/screens/student_attendance_screen.dart:211
+#: lib/screens/student_attendance_screen.dart:212
 msgid "Sessions marked Out this year"
 msgstr "Bu yıl Dışarıda olarak işaretlenen dersler"
 
@@ -1631,7 +1647,7 @@ msgstr "Önceden girildi"
 msgid "Share"
 msgstr "Paylaş"
 
-#: lib/screens/about_screen.dart:248
+#: lib/screens/about_screen.dart:265
 msgid ""
 "Signing out removes the sign-in token, your username and any downloaded "
 "report cards. Uninstalling the app removes everything else."
@@ -1782,7 +1798,7 @@ msgstr ""
 "Bu işlem o sınıfların tüm kayıt ve ders programı verilerini de siler. Geri "
 "alınamaz."
 
-#: lib/screens/about_screen.dart:185
+#: (retired: older app versions)
 msgid "This app is built for module"
 msgstr "Bu uygulama şu modül için hazırlandı"
 
@@ -1901,6 +1917,10 @@ msgstr ""
 msgid "Unused"
 msgstr "Kullanılmıyor"
 
+#: lib/screens/about_screen.dart:129
+msgid "Update School Connect from the App Store or Google Play."
+msgstr "School Connect'i App Store'dan veya Google Play'den güncelleyin."
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:108
 msgid "Update the School Connect module to {version} for all features."
@@ -1943,7 +1963,7 @@ msgstr "Kullanıcı adı zaten alınmış"
 msgid "Username available"
 msgstr "Kullanıcı adı kullanılabilir"
 
-#: lib/screens/about_screen.dart:267
+#: lib/screens/about_screen.dart:284
 msgid ""
 "Video lessons: virtual classes use your school's chosen video service (by "
 "default the public Jitsi Meet service)"
@@ -2018,11 +2038,11 @@ msgstr "Sanal Sınıf"
 msgid "Welcome, {name}!"
 msgstr "Hoş geldiniz, {name}!"
 
-#: lib/screens/about_screen.dart:253
+#: lib/screens/about_screen.dart:270
 msgid "What the app does not do"
 msgstr "Uygulamanın yapmadıkları"
 
-#: lib/screens/about_screen.dart:240
+#: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "Uygulamanın bu cihazda sakladıkları"
 
@@ -2082,11 +2102,11 @@ msgstr ""
 msgid "Your data is up to date."
 msgstr "Verileriniz güncel."
 
-#: lib/screens/about_screen.dart:219
+#: lib/screens/about_screen.dart:236
 msgid "Your data stays with your school"
 msgstr "Verileriniz okulunuzda kalır"
 
-#: lib/screens/about_screen.dart:245
+#: lib/screens/about_screen.dart:262
 msgid ""
 "Your last username and the last three school addresses you used, so you "
 "don't have to retype them"
@@ -2094,12 +2114,12 @@ msgstr ""
 "Tekrar yazmanız gerekmesin diye son kullanıcı adınız ve kullandığınız son üç"
 " okul adresi"
 
-#: lib/screens/about_screen.dart:293
+#: lib/screens/about_screen.dart:310
 msgid "Your rights and questions"
 msgstr "Haklarınız ve sorularınız"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:298
+#: lib/screens/about_screen.dart:315
 msgid ""
 "Your school is responsible for your personal data in Gibbon. To see, correct"
 " or delete it, contact your school's data protection officer. For questions "
@@ -2118,7 +2138,7 @@ msgstr "Oturumunuz {name} ({role}) olarak değiştirilecek."
 msgid "a previous year"
 msgstr "önceki bir yıl"
 
-#: lib/screens/about_screen.dart:154
+#: lib/screens/about_screen.dart:176
 msgid "an app for Gibbon™"
 msgstr "Gibbon™ için bir uygulama"
 
@@ -2138,7 +2158,7 @@ msgid "until {time}"
 msgstr "{time} saatine kadar"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:246
+#: lib/screens/student_attendance_screen.dart:247
 msgid "{absent} absent of {total} sessions recorded"
 msgstr "Kaydedilen {total} dersin {absent} tanesinde devamsız"
 
@@ -2150,7 +2170,7 @@ msgstr[0] "{count} devamsız"
 msgstr[1] "{count} devamsız"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:462
+#: lib/screens/homework_calendar_screen.dart:463
 msgid "{count} assess."
 msgid_plural "{count} assess."
 msgstr[0] "{count} değ."
@@ -2187,16 +2207,16 @@ msgstr[0] "Bugün {count} ders"
 msgstr[1] "Bugün {count} ders"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:362
-#: lib/screens/student_attendance_screen.dart:365
-#: lib/screens/student_attendance_screen.dart:369
+#: lib/screens/student_attendance_screen.dart:363
+#: lib/screens/student_attendance_screen.dart:366
+#: lib/screens/student_attendance_screen.dart:370
 msgid "{count} day"
 msgid_plural "{count} days"
 msgstr[0] "{count} gün"
 msgstr[1] "{count} gün"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:460
+#: lib/screens/homework_calendar_screen.dart:461
 msgid "{count} due"
 msgid_plural "{count} due"
 msgstr[0] "{count} teslim"
@@ -2224,7 +2244,7 @@ msgstr[0] "{count} aile"
 msgstr[1] "{count} aile"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:464
+#: lib/screens/homework_calendar_screen.dart:465
 msgid "{count} item"
 msgid_plural "{count} items"
 msgstr[0] "{count} öğe"
@@ -2265,14 +2285,14 @@ msgid "{count} of {total} students saved"
 msgstr "{total} öğrenciden {count} tanesi kaydedildi"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:379
+#: lib/screens/student_attendance_screen.dart:380
 msgid "{count} school day in term"
 msgid_plural "{count} school days in term"
 msgstr[0] "Dönemde {count} okul günü"
 msgstr[1] "Dönemde {count} okul günü"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:378
+#: lib/screens/student_attendance_screen.dart:379
 msgid "{count} school day in the school year"
 msgid_plural "{count} school days in the school year"
 msgstr[0] "Eğitim öğretim yılında {count} okul günü"

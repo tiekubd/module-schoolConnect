@@ -19,7 +19,7 @@ msgstr ""
 msgid "A punctuation mark or space"
 msgstr "'n Leesteken of spasie"
 
-#: lib/screens/about_screen.dart:244
+#: lib/screens/about_screen.dart:261
 msgid ""
 "A sign-in token, kept in the device's secure storage (iOS Keychain or "
 "Android Keystore)"
@@ -27,7 +27,7 @@ msgstr ""
 "'n Aanmeldtoken, gestoor in die toestel se veilige berging (iOS Keychain of "
 "Android Keystore)"
 
-#: lib/screens/about_screen.dart:140 lib/screens/dashboard_screen.dart:914
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:914
 #: lib/screens/parent_dashboard_screen.dart:247
 msgid "About & Privacy"
 msgstr "Oor en privaatheid"
@@ -91,6 +91,10 @@ msgstr[1] "Al {count} klasse vir vandag is klaar"
 #: lib/screens/user_password_screen.dart:101
 msgid "An uppercase and a lowercase letter"
 msgstr "'n Hoofletter en 'n kleinletter"
+
+#: lib/screens/about_screen.dart:179
+msgid "App version"
+msgstr "Toepweergawe"
 
 #: lib/screens/dashboard_screen.dart:916
 msgid "App version, connected school and your data"
@@ -175,7 +179,7 @@ msgstr "Per klas"
 msgid "By student"
 msgstr "Per leerder"
 
-#: lib/screens/about_screen.dart:288
+#: lib/screens/about_screen.dart:305
 msgid ""
 "Camera and photos: only when you choose to attach a photo to a Data Updater "
 "request. The app asks first, and you can say no."
@@ -204,6 +208,10 @@ msgstr "Kanselleer nuwe toestand"
 msgid "Cap"
 msgstr "Kap."
 
+#: lib/screens/about_screen.dart:128
+msgid "Check for an app update"
+msgstr "Kyk of daar 'n toepopdatering is"
+
 #: lib/screens/data_personal_edit_screen.dart:434
 msgid "Chinese or other character-based name"
 msgstr "Naam in Chinees of ander karakterskrif"
@@ -228,7 +236,7 @@ msgstr "Kies eers minstens een leerder"
 msgid "Choose one of your Form Groups"
 msgstr "Kies een van jou registerklasse"
 
-#: lib/screens/student_attendance_screen.dart:207
+#: lib/screens/student_attendance_screen.dart:208
 msgid "Class Absences"
 msgstr "Klasafwesighede"
 
@@ -249,7 +257,7 @@ msgstr "Klas nou: {class}"
 msgid "Classes I teach"
 msgstr "Klasse wat ek gee"
 
-#: lib/screens/about_screen.dart:104
+#: lib/screens/about_screen.dart:117
 msgid "Click Update next to School Connect in System Admin > Manage Modules."
 msgstr ""
 "Klik op Opdateer langs School Connect in Stelselbeheerder > Bestuur modules."
@@ -287,7 +295,7 @@ msgstr "E-posadresse, geskei deur kommas"
 msgid "Confirm Password *"
 msgstr "Bevestig wagwoord *"
 
-#: lib/screens/about_screen.dart:170
+#: lib/screens/about_screen.dart:192
 msgid "Connected school"
 msgstr "Gekoppelde skool"
 
@@ -304,7 +312,7 @@ msgstr "Kontakbesonderhede"
 msgid "Contact {number} — not on record"
 msgstr "Kontak {number} — geen besonderhede nie"
 
-#: lib/screens/about_screen.dart:269
+#: lib/screens/about_screen.dart:286
 msgid ""
 "Content in lessons: videos or images a teacher adds (for example YouTube) "
 "load from those sites when you open them"
@@ -351,7 +359,7 @@ msgstr "Kon nie registerklasse laai nie"
 msgid "Could not load activities"
 msgstr "Kon nie aktiwiteite laai nie"
 
-#: lib/screens/student_attendance_screen.dart:67
+#: lib/screens/student_attendance_screen.dart:68
 msgid "Could not load attendance"
 msgstr "Kon nie bywoning laai nie"
 
@@ -692,7 +700,7 @@ msgstr "Vee spesiale dag uit"
 msgid "Delete User"
 msgstr "Vee gebruiker uit"
 
-#: lib/screens/about_screen.dart:197
+#: lib/screens/about_screen.dart:214
 msgid "Developed by High Point Education"
 msgstr "Ontwikkel deur High Point Education"
 
@@ -785,7 +793,7 @@ msgstr "Betaaldiens"
 msgid "Gender *"
 msgstr "Geslag *"
 
-#: lib/screens/about_screen.dart:340
+#: lib/screens/about_screen.dart:357
 msgid ""
 "Gibbon™ is a trademark of Gibbon Education Ltd. (Hong Kong), used with "
 "permission."
@@ -793,7 +801,7 @@ msgstr ""
 "Gibbon™ is 'n handelsmerk van Gibbon Education Ltd. (Hongkong), gebruik met "
 "toestemming."
 
-#: lib/screens/about_screen.dart:266
+#: lib/screens/about_screen.dart:283
 msgid "Google Sign-In, only if your school uses it and you choose it"
 msgstr "Aanmelding met Google, slegs as jou skool dit gebruik en jy dit kies"
 
@@ -825,9 +833,9 @@ msgid ""
 "Highlighted in red: marked 'Full' but outside their start/end date range."
 msgstr "In rooi: gemerk as “Aktief” maar buite hul begin-/einddatums."
 
-#: lib/screens/homework_calendar_screen.dart:388
-#: lib/screens/homework_calendar_screen.dart:476
-#: lib/screens/student_attendance_screen.dart:454
+#: lib/screens/homework_calendar_screen.dart:389
+#: lib/screens/homework_calendar_screen.dart:477
+#: lib/screens/student_attendance_screen.dart:457
 msgid "Holiday"
 msgstr "Vakansiedag"
 
@@ -837,7 +845,7 @@ msgstr "Huiswerkkalender"
 
 #: lib/screens/homework_calendar_screen.dart:202
 #: lib/screens/homework_calendar_screen.dart:203
-#: lib/screens/homework_calendar_screen.dart:381
+#: lib/screens/homework_calendar_screen.dart:382
 msgid "Homework due"
 msgstr "Huiswerk in te dien"
 
@@ -872,7 +880,7 @@ msgstr ""
 "die skool se bediener."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:103
+#: lib/screens/about_screen.dart:116
 msgid "Installed version is {version}."
 msgstr "Die geïnstalleerde weergawe is {version}."
 
@@ -928,7 +936,7 @@ msgstr "Vertrek"
 msgid "Lesson planning is coming soon"
 msgstr "Lesbeplanning kom binnekort"
 
-#: lib/screens/about_screen.dart:274
+#: lib/screens/about_screen.dart:291
 msgid "Licence check"
 msgstr "Lisensiekontrole"
 
@@ -951,7 +959,7 @@ msgstr "Sigbaar sedert {date}"
 msgid "Log Behaviour"
 msgstr "Teken gedrag aan"
 
-#: lib/screens/about_screen.dart:191
+#: lib/screens/about_screen.dart:208
 msgid "Logged in as"
 msgstr "Aangemeld as"
 
@@ -979,6 +987,14 @@ msgstr "Merk as gelees"
 #: lib/screens/master_timetable_screen.dart:116
 msgid "Master Timetable"
 msgstr "Hoofrooster"
+
+#: lib/screens/about_screen.dart:110 lib/screens/about_screen.dart:123
+msgid "Module update needed"
+msgstr "Module-opdatering nodig"
+
+#: lib/screens/about_screen.dart:115
+msgid "Module update not finished"
+msgstr "Module-opdatering nie voltooi nie"
 
 #: lib/screens/data_staff_edit_screen.dart:198
 msgid "Must be unique if set"
@@ -1021,7 +1037,7 @@ msgstr "Geen aktiwiteite nie"
 msgid "No adults linked"
 msgstr "Geen gekoppelde volwassenes nie"
 
-#: lib/screens/about_screen.dart:257
+#: lib/screens/about_screen.dart:274
 msgid ""
 "No advertising, no analytics, no tracking, no crash reporting and no push-"
 "notification services. The app never sells or shares your data."
@@ -1076,8 +1092,8 @@ msgstr "Geen kolomme in hierdie kwartaal nie."
 msgid "No courses found"
 msgstr "Geen vakke gevind nie"
 
-#: lib/screens/homework_calendar_screen.dart:339
-#: lib/screens/student_attendance_screen.dart:399
+#: lib/screens/homework_calendar_screen.dart:340
+#: lib/screens/student_attendance_screen.dart:402
 msgid "No data for this term"
 msgstr "Geen data vir hierdie kwartaal nie"
 
@@ -1147,7 +1163,7 @@ msgstr "Geen mense gevind nie"
 msgid "No phone on record"
 msgstr "Geen telefoonnommer nie"
 
-#: lib/screens/student_attendance_screen.dart:518
+#: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "Geen rekord nie"
 
@@ -1267,7 +1283,7 @@ msgstr "Nou"
 msgid "Official Name *"
 msgstr "Volle amptelike naam *"
 
-#: lib/screens/about_screen.dart:278
+#: lib/screens/about_screen.dart:295
 msgid ""
 "Once a day, your school's server tells High Point only its own web address, "
 "to confirm the school's subscription. No personal information is sent."
@@ -1311,7 +1327,7 @@ msgstr "Ander registers slegs vir administrateurs"
 msgid "Other classes"
 msgstr "Ander klasse"
 
-#: lib/screens/about_screen.dart:262
+#: lib/screens/about_screen.dart:279
 msgid "Other services you may see"
 msgstr "Ander dienste wat jy dalk sien"
 
@@ -1357,7 +1373,7 @@ msgstr "Vee permanent uit"
 msgid "Permanently delete \"{name}\" and all of its classes?"
 msgstr "Vee “{name}” en al sy klasse permanent uit?"
 
-#: lib/screens/about_screen.dart:284
+#: lib/screens/about_screen.dart:301
 msgid "Permissions"
 msgstr "Toestemmings"
 
@@ -1410,7 +1426,7 @@ msgstr ""
 "Gaan asseblief die vereiste opdaterings hieronder na. Selfs as niks verander"
 " het nie, bevestig indiening dat jou data korrek is."
 
-#: lib/screens/about_screen.dart:327
+#: lib/screens/about_screen.dart:344
 msgid "Powered by Gibbon"
 msgstr "Aangedryf deur Gibbon"
 
@@ -1434,7 +1450,7 @@ msgstr "Gekwalifiseer"
 msgid "Quick Access"
 msgstr "Vinnige toegang"
 
-#: lib/screens/about_screen.dart:307
+#: lib/screens/about_screen.dart:324
 msgid "Read the full privacy policy"
 msgstr "Lees die volledige privaatheidsbeleid"
 
@@ -1500,7 +1516,7 @@ msgstr "Verwyder {name} uit hierdie klas?"
 msgid "Remove {name} from this family?"
 msgstr "Verwyder {name} uit hierdie gesin?"
 
-#: lib/screens/about_screen.dart:246
+#: lib/screens/about_screen.dart:263
 msgid "Report-card PDFs, only while you view or share them"
 msgstr "Rapporte as PDF, slegs terwyl jy dit bekyk of deel"
 
@@ -1527,7 +1543,7 @@ msgid_plural "Saved for {count}, but failed for: {names}"
 msgstr[0] "Gestoor vir {count} persoon, maar misluk vir: {names}"
 msgstr[1] "Gestoor vir {count} mense, maar misluk vir: {names}"
 
-#: lib/screens/about_screen.dart:332
+#: lib/screens/about_screen.dart:349
 msgid ""
 "School Connect is a third-party application that is compatible with Gibbon, "
 "the free and open-source school management platform. It is not an official "
@@ -1539,11 +1555,11 @@ msgstr ""
 "Gibbon Foundation nie, en is nie daaraan verbonde of deur hom onderskryf "
 "nie."
 
-#: lib/screens/about_screen.dart:178
+#: lib/screens/about_screen.dart:200
 msgid "School Connect module on the school server"
 msgstr "School Connect-module op die skool se bediener"
 
-#: lib/screens/about_screen.dart:225
+#: lib/screens/about_screen.dart:242
 msgid ""
 "School Connect shows information from your school's own Gibbon system: "
 "timetables, attendance, grades, homework, reports, messages and your "
@@ -1618,7 +1634,7 @@ msgstr "Soek leerders..."
 msgid "Select Student"
 msgstr "Kies leerder"
 
-#: lib/screens/student_attendance_screen.dart:211
+#: lib/screens/student_attendance_screen.dart:212
 msgid "Sessions marked Out this year"
 msgstr "Periodes vanjaar as afwesig gemerk"
 
@@ -1630,7 +1646,7 @@ msgstr "Vooraf ingestel"
 msgid "Share"
 msgstr "Deel"
 
-#: lib/screens/about_screen.dart:248
+#: lib/screens/about_screen.dart:265
 msgid ""
 "Signing out removes the sign-in token, your username and any downloaded "
 "report cards. Uninstalling the app removes everything else."
@@ -1777,7 +1793,7 @@ msgstr ""
 "Dit verwyder ook alle inskrywings- en roosterdata vir daardie klasse. Dit "
 "kan nie ontdoen word nie."
 
-#: lib/screens/about_screen.dart:185
+#: (retired: older app versions)
 msgid "This app is built for module"
 msgstr "Hierdie toep is gemaak vir module"
 
@@ -1895,6 +1911,10 @@ msgstr ""
 msgid "Unused"
 msgstr "Ongebruik"
 
+#: lib/screens/about_screen.dart:129
+msgid "Update School Connect from the App Store or Google Play."
+msgstr "Dateer School Connect op via die App Store of Google Play."
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:108
 msgid "Update the School Connect module to {version} for all features."
@@ -1936,7 +1956,7 @@ msgstr "Gebruikersnaam is reeds geneem"
 msgid "Username available"
 msgstr "Gebruikersnaam is beskikbaar"
 
-#: lib/screens/about_screen.dart:267
+#: lib/screens/about_screen.dart:284
 msgid ""
 "Video lessons: virtual classes use your school's chosen video service (by "
 "default the public Jitsi Meet service)"
@@ -2011,11 +2031,11 @@ msgstr "Aanlynklaskamer"
 msgid "Welcome, {name}!"
 msgstr "Welkom, {name}!"
 
-#: lib/screens/about_screen.dart:253
+#: lib/screens/about_screen.dart:270
 msgid "What the app does not do"
 msgstr "Wat die toepassing nie doen nie"
 
-#: lib/screens/about_screen.dart:240
+#: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "Wat die toepassing op hierdie toestel bewaar"
 
@@ -2075,11 +2095,11 @@ msgstr ""
 msgid "Your data is up to date."
 msgstr "Jou data is op datum."
 
-#: lib/screens/about_screen.dart:219
+#: lib/screens/about_screen.dart:236
 msgid "Your data stays with your school"
 msgstr "Jou data bly by jou skool"
 
-#: lib/screens/about_screen.dart:245
+#: lib/screens/about_screen.dart:262
 msgid ""
 "Your last username and the last three school addresses you used, so you "
 "don't have to retype them"
@@ -2087,12 +2107,12 @@ msgstr ""
 "Jou laaste gebruikersnaam en die laaste drie skooladresse wat jy gebruik "
 "het, sodat jy dit nie weer hoef in te tik nie"
 
-#: lib/screens/about_screen.dart:293
+#: lib/screens/about_screen.dart:310
 msgid "Your rights and questions"
 msgstr "Jou regte en vrae"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:298
+#: lib/screens/about_screen.dart:315
 msgid ""
 "Your school is responsible for your personal data in Gibbon. To see, correct"
 " or delete it, contact your school's data protection officer. For questions "
@@ -2111,7 +2131,7 @@ msgstr "Jou sessie sal oorgeskakel word na {name} ({role})."
 msgid "a previous year"
 msgstr "'n vorige jaar"
 
-#: lib/screens/about_screen.dart:154
+#: lib/screens/about_screen.dart:176
 msgid "an app for Gibbon™"
 msgstr "'n toepassing vir Gibbon™"
 
@@ -2131,7 +2151,7 @@ msgid "until {time}"
 msgstr "tot {time}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:246
+#: lib/screens/student_attendance_screen.dart:247
 msgid "{absent} absent of {total} sessions recorded"
 msgstr "{absent} afwesig uit {total} aangetekende periodes"
 
@@ -2143,7 +2163,7 @@ msgstr[0] "{count} afwesig"
 msgstr[1] "{count} afwesig"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:462
+#: lib/screens/homework_calendar_screen.dart:463
 msgid "{count} assess."
 msgid_plural "{count} assess."
 msgstr[0] "{count} assess."
@@ -2180,16 +2200,16 @@ msgstr[0] "{count} klas vandag"
 msgstr[1] "{count} klasse vandag"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:362
-#: lib/screens/student_attendance_screen.dart:365
-#: lib/screens/student_attendance_screen.dart:369
+#: lib/screens/student_attendance_screen.dart:363
+#: lib/screens/student_attendance_screen.dart:366
+#: lib/screens/student_attendance_screen.dart:370
 msgid "{count} day"
 msgid_plural "{count} days"
 msgstr[0] "{count} dag"
 msgstr[1] "{count} dae"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:460
+#: lib/screens/homework_calendar_screen.dart:461
 msgid "{count} due"
 msgid_plural "{count} due"
 msgstr[0] "{count} in te dien"
@@ -2217,7 +2237,7 @@ msgstr[0] "{count} gesin"
 msgstr[1] "{count} gesinne"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:464
+#: lib/screens/homework_calendar_screen.dart:465
 msgid "{count} item"
 msgid_plural "{count} items"
 msgstr[0] "{count} item"
@@ -2258,14 +2278,14 @@ msgid "{count} of {total} students saved"
 msgstr "{count} van {total} leerders gestoor"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:379
+#: lib/screens/student_attendance_screen.dart:380
 msgid "{count} school day in term"
 msgid_plural "{count} school days in term"
 msgstr[0] "{count} skooldag in die kwartaal"
 msgstr[1] "{count} skooldae in die kwartaal"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:378
+#: lib/screens/student_attendance_screen.dart:379
 msgid "{count} school day in the school year"
 msgid_plural "{count} school days in the school year"
 msgstr[0] "{count} skooldag in die skooljaar"

@@ -19,13 +19,13 @@ msgstr ""
 msgid "A punctuation mark or space"
 msgstr "一個標點符號或空格"
 
-#: lib/screens/about_screen.dart:244
+#: lib/screens/about_screen.dart:261
 msgid ""
 "A sign-in token, kept in the device's secure storage (iOS Keychain or "
 "Android Keystore)"
 msgstr "登入憑證，儲存在裝置的安全儲存區（iOS 鑰匙圈或 Android Keystore）"
 
-#: lib/screens/about_screen.dart:140 lib/screens/dashboard_screen.dart:914
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:914
 #: lib/screens/parent_dashboard_screen.dart:247
 msgid "About & Privacy"
 msgstr "關於及私隱"
@@ -88,6 +88,10 @@ msgstr[0] "今天全部 {count} 節已完成"
 #: lib/screens/user_password_screen.dart:101
 msgid "An uppercase and a lowercase letter"
 msgstr "一個大寫字母及一個小寫字母"
+
+#: lib/screens/about_screen.dart:179
+msgid "App version"
+msgstr "應用程式版本"
 
 #: lib/screens/dashboard_screen.dart:916
 msgid "App version, connected school and your data"
@@ -170,7 +174,7 @@ msgstr "按科目班"
 msgid "By student"
 msgstr "按學生"
 
-#: lib/screens/about_screen.dart:288
+#: lib/screens/about_screen.dart:305
 msgid ""
 "Camera and photos: only when you choose to attach a photo to a Data Updater "
 "request. The app asks first, and you can say no."
@@ -196,6 +200,10 @@ msgstr "取消新病況"
 msgid "Cap"
 msgstr "容量"
 
+#: lib/screens/about_screen.dart:128
+msgid "Check for an app update"
+msgstr "請檢查應用程式更新"
+
 #: lib/screens/data_personal_edit_screen.dart:434
 msgid "Chinese or other character-based name"
 msgstr "中文或其他文字的姓名"
@@ -220,7 +228,7 @@ msgstr "請先選擇最少一名學生"
 msgid "Choose one of your Form Groups"
 msgstr "選擇你的其中一個班別"
 
-#: lib/screens/student_attendance_screen.dart:207
+#: lib/screens/student_attendance_screen.dart:208
 msgid "Class Absences"
 msgstr "課堂缺席"
 
@@ -241,7 +249,7 @@ msgstr "現正上課：{class}"
 msgid "Classes I teach"
 msgstr "我任教的科目班"
 
-#: lib/screens/about_screen.dart:104
+#: lib/screens/about_screen.dart:117
 msgid "Click Update next to School Connect in System Admin > Manage Modules."
 msgstr "請在「系統管理 > 管理模組」中，按 School Connect 旁的「更新」。"
 
@@ -274,7 +282,7 @@ msgstr "以逗號分隔的電郵地址"
 msgid "Confirm Password *"
 msgstr "確認密碼 *"
 
-#: lib/screens/about_screen.dart:170
+#: lib/screens/about_screen.dart:192
 msgid "Connected school"
 msgstr "已連接的學校"
 
@@ -291,7 +299,7 @@ msgstr "聯絡資料"
 msgid "Contact {number} — not on record"
 msgstr "聯絡人 {number} — 未有紀錄"
 
-#: lib/screens/about_screen.dart:269
+#: lib/screens/about_screen.dart:286
 msgid ""
 "Content in lessons: videos or images a teacher adds (for example YouTube) "
 "load from those sites when you open them"
@@ -336,7 +344,7 @@ msgstr "無法載入班別"
 msgid "Could not load activities"
 msgstr "無法載入活動"
 
-#: lib/screens/student_attendance_screen.dart:67
+#: lib/screens/student_attendance_screen.dart:68
 msgid "Could not load attendance"
 msgstr "無法載入出席紀錄"
 
@@ -675,7 +683,7 @@ msgstr "刪除特別日子"
 msgid "Delete User"
 msgstr "刪除用戶"
 
-#: lib/screens/about_screen.dart:197
+#: lib/screens/about_screen.dart:214
 msgid "Developed by High Point Education"
 msgstr "由 High Point Education 開發"
 
@@ -768,13 +776,13 @@ msgstr "付款閘道"
 msgid "Gender *"
 msgstr "性別 *"
 
-#: lib/screens/about_screen.dart:340
+#: lib/screens/about_screen.dart:357
 msgid ""
 "Gibbon™ is a trademark of Gibbon Education Ltd. (Hong Kong), used with "
 "permission."
 msgstr "Gibbon™ 是 Gibbon Education Ltd.（香港）的商標，經許可使用。"
 
-#: lib/screens/about_screen.dart:266
+#: lib/screens/about_screen.dart:283
 msgid "Google Sign-In, only if your school uses it and you choose it"
 msgstr "Google 登入，只限學校有使用而你亦選擇使用時"
 
@@ -805,9 +813,9 @@ msgid ""
 "Highlighted in red: marked 'Full' but outside their start/end date range."
 msgstr "紅色標示：已標記為 'Full'，但不在開始／結束日期範圍內。"
 
-#: lib/screens/homework_calendar_screen.dart:388
-#: lib/screens/homework_calendar_screen.dart:476
-#: lib/screens/student_attendance_screen.dart:454
+#: lib/screens/homework_calendar_screen.dart:389
+#: lib/screens/homework_calendar_screen.dart:477
+#: lib/screens/student_attendance_screen.dart:457
 msgid "Holiday"
 msgstr "假期"
 
@@ -817,7 +825,7 @@ msgstr "家庭作業日曆"
 
 #: lib/screens/homework_calendar_screen.dart:202
 #: lib/screens/homework_calendar_screen.dart:203
-#: lib/screens/homework_calendar_screen.dart:381
+#: lib/screens/homework_calendar_screen.dart:382
 msgid "Homework due"
 msgstr "家庭作業限期"
 
@@ -851,7 +859,7 @@ msgid "In"
 msgstr "出席"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:103
+#: lib/screens/about_screen.dart:116
 msgid "Installed version is {version}."
 msgstr "已安裝版本為 {version}。"
 
@@ -905,7 +913,7 @@ msgstr "離校"
 msgid "Lesson planning is coming soon"
 msgstr "課堂計劃功能即將推出"
 
-#: lib/screens/about_screen.dart:274
+#: lib/screens/about_screen.dart:291
 msgid "Licence check"
 msgstr "授權檢查"
 
@@ -928,7 +936,7 @@ msgstr "自{date}起可見"
 msgid "Log Behaviour"
 msgstr "記錄行為"
 
-#: lib/screens/about_screen.dart:191
+#: lib/screens/about_screen.dart:208
 msgid "Logged in as"
 msgstr "登入身分"
 
@@ -956,6 +964,14 @@ msgstr "標示為已讀"
 #: lib/screens/master_timetable_screen.dart:116
 msgid "Master Timetable"
 msgstr "總時間表"
+
+#: lib/screens/about_screen.dart:110 lib/screens/about_screen.dart:123
+msgid "Module update needed"
+msgstr "需要更新模組"
+
+#: lib/screens/about_screen.dart:115
+msgid "Module update not finished"
+msgstr "模組更新未完成"
 
 #: lib/screens/data_staff_edit_screen.dart:198
 msgid "Must be unique if set"
@@ -998,7 +1014,7 @@ msgstr "沒有活動紀錄"
 msgid "No adults linked"
 msgstr "沒有相連的成人"
 
-#: lib/screens/about_screen.dart:257
+#: lib/screens/about_screen.dart:274
 msgid ""
 "No advertising, no analytics, no tracking, no crash reporting and no push-"
 "notification services. The app never sells or shares your data."
@@ -1050,8 +1066,8 @@ msgstr "本學期沒有欄目。"
 msgid "No courses found"
 msgstr "找不到課程"
 
-#: lib/screens/homework_calendar_screen.dart:339
-#: lib/screens/student_attendance_screen.dart:399
+#: lib/screens/homework_calendar_screen.dart:340
+#: lib/screens/student_attendance_screen.dart:402
 msgid "No data for this term"
 msgstr "本學期沒有資料"
 
@@ -1121,7 +1137,7 @@ msgstr "找不到人員"
 msgid "No phone on record"
 msgstr "沒有電話紀錄"
 
-#: lib/screens/student_attendance_screen.dart:518
+#: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "沒有紀錄"
 
@@ -1234,7 +1250,7 @@ msgstr "現在"
 msgid "Official Name *"
 msgstr "正式名稱 *"
 
-#: lib/screens/about_screen.dart:278
+#: lib/screens/about_screen.dart:295
 msgid ""
 "Once a day, your school's server tells High Point only its own web address, "
 "to confirm the school's subscription. No personal information is sent."
@@ -1270,7 +1286,7 @@ msgstr "其他點名只限管理員"
 msgid "Other classes"
 msgstr "其他科目班"
 
-#: lib/screens/about_screen.dart:262
+#: lib/screens/about_screen.dart:279
 msgid "Other services you may see"
 msgstr "你可能看到的其他服務"
 
@@ -1319,7 +1335,7 @@ msgstr "永久刪除"
 msgid "Permanently delete \"{name}\" and all of its classes?"
 msgstr "永久刪除「{name}」及其所有科目班？"
 
-#: lib/screens/about_screen.dart:284
+#: lib/screens/about_screen.dart:301
 msgid "Permissions"
 msgstr "權限"
 
@@ -1368,7 +1384,7 @@ msgid ""
 "has changed, submitting confirms your data is correct."
 msgstr "請花一點時間檢查以下需要更新的項目。即使沒有任何改變，提交亦代表你確認資料正確。"
 
-#: lib/screens/about_screen.dart:327
+#: lib/screens/about_screen.dart:344
 msgid "Powered by Gibbon"
 msgstr "由 Gibbon 驅動"
 
@@ -1392,7 +1408,7 @@ msgstr "合資格"
 msgid "Quick Access"
 msgstr "快捷功能"
 
-#: lib/screens/about_screen.dart:307
+#: lib/screens/about_screen.dart:324
 msgid "Read the full privacy policy"
 msgstr "閱讀完整私隱政策"
 
@@ -1462,7 +1478,7 @@ msgstr "將 {name} 從此科目班移除？"
 msgid "Remove {name} from this family?"
 msgstr "將 {name} 從此家庭移除？"
 
-#: lib/screens/about_screen.dart:246
+#: lib/screens/about_screen.dart:263
 msgid "Report-card PDFs, only while you view or share them"
 msgstr "成績報告 PDF，只限在你查看或分享期間"
 
@@ -1488,7 +1504,7 @@ msgid "Saved for {count}, but failed for: {names}"
 msgid_plural "Saved for {count}, but failed for: {names}"
 msgstr[0] "已為 {count} 名學生儲存，以下學生失敗：{names}"
 
-#: lib/screens/about_screen.dart:332
+#: lib/screens/about_screen.dart:349
 msgid ""
 "School Connect is a third-party application that is compatible with Gibbon, "
 "the free and open-source school management platform. It is not an official "
@@ -1498,11 +1514,11 @@ msgstr ""
 "School Connect 是與 Gibbon（免費開源的學校管理平台）相容的第三方應用程式。它並非 Gibbon Foundation "
 "的官方版本，與 Gibbon Foundation 沒有關連，亦未獲其認可。"
 
-#: lib/screens/about_screen.dart:178
+#: lib/screens/about_screen.dart:200
 msgid "School Connect module on the school server"
 msgstr "學校伺服器上的 School Connect 模組"
 
-#: lib/screens/about_screen.dart:225
+#: lib/screens/about_screen.dart:242
 msgid ""
 "School Connect shows information from your school's own Gibbon system: "
 "timetables, attendance, grades, homework, reports, messages and your "
@@ -1572,7 +1588,7 @@ msgstr "搜尋學生…"
 msgid "Select Student"
 msgstr "選擇學生"
 
-#: lib/screens/student_attendance_screen.dart:211
+#: lib/screens/student_attendance_screen.dart:212
 msgid "Sessions marked Out this year"
 msgstr "本年標示為缺席的節數"
 
@@ -1584,7 +1600,7 @@ msgstr "已預先登記"
 msgid "Share"
 msgstr "分享"
 
-#: lib/screens/about_screen.dart:248
+#: lib/screens/about_screen.dart:265
 msgid ""
 "Signing out removes the sign-in token, your username and any downloaded "
 "report cards. Uninstalling the app removes everything else."
@@ -1724,7 +1740,7 @@ msgid ""
 "cannot be undone."
 msgstr "這亦會刪除這些科目班的所有報名及時間表資料。此操作無法復原。"
 
-#: lib/screens/about_screen.dart:185
+#: (retired: older app versions)
 msgid "This app is built for module"
 msgstr "本應用程式適用的模組版本"
 
@@ -1838,6 +1854,10 @@ msgstr "未評分：學生尚未能查看這些成績。對家長隱藏。"
 msgid "Unused"
 msgstr "未使用"
 
+#: lib/screens/about_screen.dart:129
+msgid "Update School Connect from the App Store or Google Play."
+msgstr "請透過 App Store 或 Google Play 更新 School Connect。"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:108
 msgid "Update the School Connect module to {version} for all features."
@@ -1879,7 +1899,7 @@ msgstr "用戶名稱已被使用"
 msgid "Username available"
 msgstr "用戶名稱可以使用"
 
-#: lib/screens/about_screen.dart:267
+#: lib/screens/about_screen.dart:284
 msgid ""
 "Video lessons: virtual classes use your school's chosen video service (by "
 "default the public Jitsi Meet service)"
@@ -1956,11 +1976,11 @@ msgstr "網上課室"
 msgid "Welcome, {name}!"
 msgstr "歡迎，{name}！"
 
-#: lib/screens/about_screen.dart:253
+#: lib/screens/about_screen.dart:270
 msgid "What the app does not do"
 msgstr "App 不會做的事"
 
-#: lib/screens/about_screen.dart:240
+#: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "App 在此裝置上儲存的資料"
 
@@ -2010,22 +2030,22 @@ msgstr "你已提交申請，正等待管理員審批。你仍可在下方修改
 msgid "Your data is up to date."
 msgstr "你的資料已是最新。"
 
-#: lib/screens/about_screen.dart:219
+#: lib/screens/about_screen.dart:236
 msgid "Your data stays with your school"
 msgstr "你的資料留在學校"
 
-#: lib/screens/about_screen.dart:245
+#: lib/screens/about_screen.dart:262
 msgid ""
 "Your last username and the last three school addresses you used, so you "
 "don't have to retype them"
 msgstr "你最後使用的用戶名稱及最近三個學校網址，讓你不必再次輸入"
 
-#: lib/screens/about_screen.dart:293
+#: lib/screens/about_screen.dart:310
 msgid "Your rights and questions"
 msgstr "你的權利及查詢"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:298
+#: lib/screens/about_screen.dart:315
 msgid ""
 "Your school is responsible for your personal data in Gibbon. To see, correct"
 " or delete it, contact your school's data protection officer. For questions "
@@ -2042,7 +2062,7 @@ msgstr "你的工作階段將切換至 {name}（{role}）。"
 msgid "a previous year"
 msgstr "過往學年"
 
-#: lib/screens/about_screen.dart:154
+#: lib/screens/about_screen.dart:176
 msgid "an app for Gibbon™"
 msgstr "Gibbon™ 的 App"
 
@@ -2062,7 +2082,7 @@ msgid "until {time}"
 msgstr "至 {time}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:246
+#: lib/screens/student_attendance_screen.dart:247
 msgid "{absent} absent of {total} sessions recorded"
 msgstr "已記錄 {total} 節中缺席 {absent} 節"
 
@@ -2073,7 +2093,7 @@ msgid_plural "{count} absent"
 msgstr[0] "{count} 人缺席"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:462
+#: lib/screens/homework_calendar_screen.dart:463
 msgid "{count} assess."
 msgid_plural "{count} assess."
 msgstr[0] "{count} 項評估"
@@ -2105,15 +2125,15 @@ msgid_plural "{count} classes today"
 msgstr[0] "今天 {count} 節"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:362
-#: lib/screens/student_attendance_screen.dart:365
-#: lib/screens/student_attendance_screen.dart:369
+#: lib/screens/student_attendance_screen.dart:363
+#: lib/screens/student_attendance_screen.dart:366
+#: lib/screens/student_attendance_screen.dart:370
 msgid "{count} day"
 msgid_plural "{count} days"
 msgstr[0] "{count} 天"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:460
+#: lib/screens/homework_calendar_screen.dart:461
 msgid "{count} due"
 msgid_plural "{count} due"
 msgstr[0] "{count} 項到期"
@@ -2137,7 +2157,7 @@ msgid_plural "{count} families"
 msgstr[0] "{count} 個家庭"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:464
+#: lib/screens/homework_calendar_screen.dart:465
 msgid "{count} item"
 msgid_plural "{count} items"
 msgstr[0] "{count} 項"
@@ -2174,13 +2194,13 @@ msgid "{count} of {total} students saved"
 msgstr "已儲存 {count}/{total} 名學生"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:379
+#: lib/screens/student_attendance_screen.dart:380
 msgid "{count} school day in term"
 msgid_plural "{count} school days in term"
 msgstr[0] "本學期 {count} 個上課日"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:378
+#: lib/screens/student_attendance_screen.dart:379
 msgid "{count} school day in the school year"
 msgid_plural "{count} school days in the school year"
 msgstr[0] "本學年 {count} 個上課日"

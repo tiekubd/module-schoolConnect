@@ -19,7 +19,7 @@ msgstr ""
 msgid "A punctuation mark or space"
 msgstr "Një shenjë pikësimi ose hapësirë"
 
-#: lib/screens/about_screen.dart:244
+#: lib/screens/about_screen.dart:261
 msgid ""
 "A sign-in token, kept in the device's secure storage (iOS Keychain or "
 "Android Keystore)"
@@ -27,7 +27,7 @@ msgstr ""
 "Një token hyrjeje, i ruajtur në hapësirën e sigurt të pajisjes (iOS Keychain"
 " ose Android Keystore)"
 
-#: lib/screens/about_screen.dart:140 lib/screens/dashboard_screen.dart:914
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:914
 #: lib/screens/parent_dashboard_screen.dart:247
 msgid "About & Privacy"
 msgstr "Rreth aplikacionit dhe privatësia"
@@ -91,6 +91,10 @@ msgstr[1] "Të {count} orët e sotme përfunduan"
 #: lib/screens/user_password_screen.dart:101
 msgid "An uppercase and a lowercase letter"
 msgstr "Një shkronjë e madhe dhe një e vogël"
+
+#: lib/screens/about_screen.dart:179
+msgid "App version"
+msgstr "Versioni i aplikacionit"
 
 #: lib/screens/dashboard_screen.dart:916
 msgid "App version, connected school and your data"
@@ -175,7 +179,7 @@ msgstr "Sipas grupit"
 msgid "By student"
 msgstr "Sipas nxënësit"
 
-#: lib/screens/about_screen.dart:288
+#: lib/screens/about_screen.dart:305
 msgid ""
 "Camera and photos: only when you choose to attach a photo to a Data Updater "
 "request. The app asks first, and you can say no."
@@ -204,6 +208,10 @@ msgstr "Anulo gjendjen e re shëndetësore"
 msgid "Cap"
 msgstr "Kap."
 
+#: lib/screens/about_screen.dart:128
+msgid "Check for an app update"
+msgstr "Kontrolloni për përditësim të aplikacionit"
+
 #: lib/screens/data_personal_edit_screen.dart:434
 msgid "Chinese or other character-based name"
 msgstr "Emri me shkronja kineze ose ideograme të tjera"
@@ -228,7 +236,7 @@ msgstr "Fillimisht zgjidhni të paktën një nxënës"
 msgid "Choose one of your Form Groups"
 msgstr "Zgjidhni një nga klasat tuaja"
 
-#: lib/screens/student_attendance_screen.dart:207
+#: lib/screens/student_attendance_screen.dart:208
 msgid "Class Absences"
 msgstr "Mungesat në orë"
 
@@ -249,7 +257,7 @@ msgstr "Tani: {class}"
 msgid "Classes I teach"
 msgstr "Grupet ku jap mësim"
 
-#: lib/screens/about_screen.dart:104
+#: lib/screens/about_screen.dart:117
 msgid "Click Update next to School Connect in System Admin > Manage Modules."
 msgstr ""
 "Klikoni \"Përditëso\" pranë School Connect te Admin i Sistemit > Menaxho "
@@ -288,7 +296,7 @@ msgstr "Adresa email të ndara me presje"
 msgid "Confirm Password *"
 msgstr "Konfirmo fjalëkalimin *"
 
-#: lib/screens/about_screen.dart:170
+#: lib/screens/about_screen.dart:192
 msgid "Connected school"
 msgstr "Shkolla e lidhur"
 
@@ -305,7 +313,7 @@ msgstr "Kontaktet"
 msgid "Contact {number} — not on record"
 msgstr "Kontakti {number} — nuk ka të dhëna"
 
-#: lib/screens/about_screen.dart:269
+#: lib/screens/about_screen.dart:286
 msgid ""
 "Content in lessons: videos or images a teacher adds (for example YouTube) "
 "load from those sites when you open them"
@@ -352,7 +360,7 @@ msgstr "Klasat nuk u ngarkuan dot"
 msgid "Could not load activities"
 msgstr "Aktivitetet nuk u ngarkuan dot"
 
-#: lib/screens/student_attendance_screen.dart:67
+#: lib/screens/student_attendance_screen.dart:68
 msgid "Could not load attendance"
 msgstr "Frekuentimi nuk u ngarkua dot"
 
@@ -693,7 +701,7 @@ msgstr "Fshi ditën e veçantë"
 msgid "Delete User"
 msgstr "Fshi përdoruesin"
 
-#: lib/screens/about_screen.dart:197
+#: lib/screens/about_screen.dart:214
 msgid "Developed by High Point Education"
 msgstr "Zhvilluar nga High Point Education"
 
@@ -787,7 +795,7 @@ msgstr "Shërbimi i pagesave"
 msgid "Gender *"
 msgstr "Gjinia *"
 
-#: lib/screens/about_screen.dart:340
+#: lib/screens/about_screen.dart:357
 msgid ""
 "Gibbon™ is a trademark of Gibbon Education Ltd. (Hong Kong), used with "
 "permission."
@@ -795,7 +803,7 @@ msgstr ""
 "Gibbon™ është markë tregtare e Gibbon Education Ltd. (Hong Kong), e përdorur"
 " me leje."
 
-#: lib/screens/about_screen.dart:266
+#: lib/screens/about_screen.dart:283
 msgid "Google Sign-In, only if your school uses it and you choose it"
 msgstr "Hyrja me Google, vetëm nëse shkolla juaj e përdor dhe ju e zgjidhni"
 
@@ -831,9 +839,9 @@ msgstr ""
 "Me të kuqe: me gjendje \"Aktiv\", por jashtë periudhës së datës së "
 "fillimit/mbarimit."
 
-#: lib/screens/homework_calendar_screen.dart:388
-#: lib/screens/homework_calendar_screen.dart:476
-#: lib/screens/student_attendance_screen.dart:454
+#: lib/screens/homework_calendar_screen.dart:389
+#: lib/screens/homework_calendar_screen.dart:477
+#: lib/screens/student_attendance_screen.dart:457
 msgid "Holiday"
 msgstr "Pushim"
 
@@ -843,7 +851,7 @@ msgstr "Kalendari i detyrave"
 
 #: lib/screens/homework_calendar_screen.dart:202
 #: lib/screens/homework_calendar_screen.dart:203
-#: lib/screens/homework_calendar_screen.dart:381
+#: lib/screens/homework_calendar_screen.dart:382
 msgid "Homework due"
 msgstr "Afati i detyrave të shtëpisë"
 
@@ -878,7 +886,7 @@ msgstr ""
 "të ri në serverin e shkollës."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:103
+#: lib/screens/about_screen.dart:116
 msgid "Installed version is {version}."
 msgstr "Versioni i instaluar është {version}."
 
@@ -934,7 +942,7 @@ msgstr "Larguar"
 msgid "Lesson planning is coming soon"
 msgstr "Planifikimi i mësimit vjen së shpejti"
 
-#: lib/screens/about_screen.dart:274
+#: lib/screens/about_screen.dart:291
 msgid "Licence check"
 msgstr "Kontrolli i licencës"
 
@@ -957,7 +965,7 @@ msgstr "E dukshme që nga {date}"
 msgid "Log Behaviour"
 msgstr "Shëno sjelljen"
 
-#: lib/screens/about_screen.dart:191
+#: lib/screens/about_screen.dart:208
 msgid "Logged in as"
 msgstr "Hyrë si"
 
@@ -985,6 +993,14 @@ msgstr "Shëno si të lexuar"
 #: lib/screens/master_timetable_screen.dart:116
 msgid "Master Timetable"
 msgstr "Orari i përgjithshëm"
+
+#: lib/screens/about_screen.dart:110 lib/screens/about_screen.dart:123
+msgid "Module update needed"
+msgstr "Duhet përditësuar moduli"
+
+#: lib/screens/about_screen.dart:115
+msgid "Module update not finished"
+msgstr "Përditësimi i modulit nuk ka përfunduar"
 
 #: lib/screens/data_staff_edit_screen.dart:198
 msgid "Must be unique if set"
@@ -1027,7 +1043,7 @@ msgstr "Nuk ka aktivitete"
 msgid "No adults linked"
 msgstr "Nuk ka të rritur të lidhur"
 
-#: lib/screens/about_screen.dart:257
+#: lib/screens/about_screen.dart:274
 msgid ""
 "No advertising, no analytics, no tracking, no crash reporting and no push-"
 "notification services. The app never sells or shares your data."
@@ -1082,8 +1098,8 @@ msgstr "Nuk ka kolona në këtë semestër."
 msgid "No courses found"
 msgstr "Nuk u gjetën lëndë"
 
-#: lib/screens/homework_calendar_screen.dart:339
-#: lib/screens/student_attendance_screen.dart:399
+#: lib/screens/homework_calendar_screen.dart:340
+#: lib/screens/student_attendance_screen.dart:402
 msgid "No data for this term"
 msgstr "Nuk ka të dhëna për këtë semestër"
 
@@ -1153,7 +1169,7 @@ msgstr "Nuk u gjetën persona"
 msgid "No phone on record"
 msgstr "Nuk ka numër telefoni"
 
-#: lib/screens/student_attendance_screen.dart:518
+#: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "Nuk ka të dhëna"
 
@@ -1273,7 +1289,7 @@ msgstr "Tani"
 msgid "Official Name *"
 msgstr "Emri zyrtar i plotë *"
 
-#: lib/screens/about_screen.dart:278
+#: lib/screens/about_screen.dart:295
 msgid ""
 "Once a day, your school's server tells High Point only its own web address, "
 "to confirm the school's subscription. No personal information is sent."
@@ -1315,7 +1331,7 @@ msgstr "Regjistra të tjerë vetëm për administratorët"
 msgid "Other classes"
 msgstr "Grupe të tjera"
 
-#: lib/screens/about_screen.dart:262
+#: lib/screens/about_screen.dart:279
 msgid "Other services you may see"
 msgstr "Shërbime të tjera që mund të shihni"
 
@@ -1363,7 +1379,7 @@ msgstr "Fshi përgjithmonë"
 msgid "Permanently delete \"{name}\" and all of its classes?"
 msgstr "Të fshihet përgjithmonë \"{name}\" bashkë me të gjitha grupet e saj?"
 
-#: lib/screens/about_screen.dart:284
+#: lib/screens/about_screen.dart:301
 msgid "Permissions"
 msgstr "Lejet"
 
@@ -1416,7 +1432,7 @@ msgstr ""
 "Ju lutemi rishikoni përditësimet e nevojshme më poshtë. Edhe nëse asgjë nuk "
 "ka ndryshuar, dërgimi konfirmon që të dhënat tuaja janë të sakta."
 
-#: lib/screens/about_screen.dart:327
+#: lib/screens/about_screen.dart:344
 msgid "Powered by Gibbon"
 msgstr "Mundësuar nga Gibbon"
 
@@ -1441,7 +1457,7 @@ msgstr "I kualifikuar"
 msgid "Quick Access"
 msgstr "Qasje e shpejtë"
 
-#: lib/screens/about_screen.dart:307
+#: lib/screens/about_screen.dart:324
 msgid "Read the full privacy policy"
 msgstr "Lexoni politikën e plotë të privatësisë"
 
@@ -1507,7 +1523,7 @@ msgstr "Të hiqet {name} nga ky grup?"
 msgid "Remove {name} from this family?"
 msgstr "Të hiqet {name} nga kjo familje?"
 
-#: lib/screens/about_screen.dart:246
+#: lib/screens/about_screen.dart:263
 msgid "Report-card PDFs, only while you view or share them"
 msgstr "Dëftesat në PDF, vetëm ndërsa i shikoni ose i ndani"
 
@@ -1534,7 +1550,7 @@ msgid_plural "Saved for {count}, but failed for: {names}"
 msgstr[0] "U ruajt për {count} person, por dështoi për: {names}"
 msgstr[1] "U ruajt për {count} persona, por dështoi për: {names}"
 
-#: lib/screens/about_screen.dart:332
+#: lib/screens/about_screen.dart:349
 msgid ""
 "School Connect is a third-party application that is compatible with Gibbon, "
 "the free and open-source school management platform. It is not an official "
@@ -1546,11 +1562,11 @@ msgstr ""
 " botim zyrtar i Gibbon Foundation dhe nuk është i lidhur me të apo i "
 "miratuar prej saj."
 
-#: lib/screens/about_screen.dart:178
+#: lib/screens/about_screen.dart:200
 msgid "School Connect module on the school server"
 msgstr "Moduli School Connect në serverin e shkollës"
 
-#: lib/screens/about_screen.dart:225
+#: lib/screens/about_screen.dart:242
 msgid ""
 "School Connect shows information from your school's own Gibbon system: "
 "timetables, attendance, grades, homework, reports, messages and your "
@@ -1626,7 +1642,7 @@ msgstr "Kërko nxënës..."
 msgid "Select Student"
 msgstr "Zgjidh nxënësin"
 
-#: lib/screens/student_attendance_screen.dart:211
+#: lib/screens/student_attendance_screen.dart:212
 msgid "Sessions marked Out this year"
 msgstr "Orët e shënuara si mungesë këtë vit"
 
@@ -1638,7 +1654,7 @@ msgstr "Vendosur paraprakisht"
 msgid "Share"
 msgstr "Ndaj"
 
-#: lib/screens/about_screen.dart:248
+#: lib/screens/about_screen.dart:265
 msgid ""
 "Signing out removes the sign-in token, your username and any downloaded "
 "report cards. Uninstalling the app removes everything else."
@@ -1787,7 +1803,7 @@ msgstr ""
 "Kjo heq gjithashtu të gjitha të dhënat e regjistrimit dhe të orarit për këto"
 " grupe. Nuk mund të zhbëhet."
 
-#: lib/screens/about_screen.dart:185
+#: (retired: older app versions)
 msgid "This app is built for module"
 msgstr "Ky aplikacion është bërë për modulin"
 
@@ -1918,6 +1934,10 @@ msgstr ""
 msgid "Unused"
 msgstr "E papërdorur"
 
+#: lib/screens/about_screen.dart:129
+msgid "Update School Connect from the App Store or Google Play."
+msgstr "Përditësoni School Connect nga App Store ose Google Play."
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:108
 msgid "Update the School Connect module to {version} for all features."
@@ -1961,7 +1981,7 @@ msgstr "Ky emër përdoruesi është i zënë"
 msgid "Username available"
 msgstr "Emri i përdoruesit është i lirë"
 
-#: lib/screens/about_screen.dart:267
+#: lib/screens/about_screen.dart:284
 msgid ""
 "Video lessons: virtual classes use your school's chosen video service (by "
 "default the public Jitsi Meet service)"
@@ -2036,11 +2056,11 @@ msgstr "Klasa virtuale"
 msgid "Welcome, {name}!"
 msgstr "Mirë se vini, {name}!"
 
-#: lib/screens/about_screen.dart:253
+#: lib/screens/about_screen.dart:270
 msgid "What the app does not do"
 msgstr "Çfarë nuk bën aplikacioni"
 
-#: lib/screens/about_screen.dart:240
+#: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "Çfarë ruan aplikacioni në këtë pajisje"
 
@@ -2101,11 +2121,11 @@ msgstr ""
 msgid "Your data is up to date."
 msgstr "Të dhënat tuaja janë të përditësuara."
 
-#: lib/screens/about_screen.dart:219
+#: lib/screens/about_screen.dart:236
 msgid "Your data stays with your school"
 msgstr "Të dhënat tuaja mbeten në shkollën tuaj"
 
-#: lib/screens/about_screen.dart:245
+#: lib/screens/about_screen.dart:262
 msgid ""
 "Your last username and the last three school addresses you used, so you "
 "don't have to retype them"
@@ -2113,12 +2133,12 @@ msgstr ""
 "Emri juaj i fundit i përdoruesit dhe tri adresat e fundit të shkollave që "
 "keni përdorur, që të mos i shkruani përsëri"
 
-#: lib/screens/about_screen.dart:293
+#: lib/screens/about_screen.dart:310
 msgid "Your rights and questions"
 msgstr "Të drejtat tuaja dhe pyetjet"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:298
+#: lib/screens/about_screen.dart:315
 msgid ""
 "Your school is responsible for your personal data in Gibbon. To see, correct"
 " or delete it, contact your school's data protection officer. For questions "
@@ -2137,7 +2157,7 @@ msgstr "Seanca juaj do të kalojë te {name} ({role})."
 msgid "a previous year"
 msgstr "një vit i mëparshëm"
 
-#: lib/screens/about_screen.dart:154
+#: lib/screens/about_screen.dart:176
 msgid "an app for Gibbon™"
 msgstr "një aplikacion për Gibbon™"
 
@@ -2157,7 +2177,7 @@ msgid "until {time}"
 msgstr "deri në {time}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:246
+#: lib/screens/student_attendance_screen.dart:247
 msgid "{absent} absent of {total} sessions recorded"
 msgstr "{absent} mungesa nga {total} orë të regjistruara"
 
@@ -2169,7 +2189,7 @@ msgstr[0] "{count} mungon"
 msgstr[1] "{count} mungojnë"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:462
+#: lib/screens/homework_calendar_screen.dart:463
 msgid "{count} assess."
 msgid_plural "{count} assess."
 msgstr[0] "{count} vlerës."
@@ -2206,16 +2226,16 @@ msgstr[0] "{count} orë sot"
 msgstr[1] "{count} orë sot"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:362
-#: lib/screens/student_attendance_screen.dart:365
-#: lib/screens/student_attendance_screen.dart:369
+#: lib/screens/student_attendance_screen.dart:363
+#: lib/screens/student_attendance_screen.dart:366
+#: lib/screens/student_attendance_screen.dart:370
 msgid "{count} day"
 msgid_plural "{count} days"
 msgstr[0] "{count} ditë"
 msgstr[1] "{count} ditë"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:460
+#: lib/screens/homework_calendar_screen.dart:461
 msgid "{count} due"
 msgid_plural "{count} due"
 msgstr[0] "{count} me afat"
@@ -2243,7 +2263,7 @@ msgstr[0] "{count} familje"
 msgstr[1] "{count} familje"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:464
+#: lib/screens/homework_calendar_screen.dart:465
 msgid "{count} item"
 msgid_plural "{count} items"
 msgstr[0] "{count} element"
@@ -2284,14 +2304,14 @@ msgid "{count} of {total} students saved"
 msgstr "{count} nga {total} nxënës të ruajtur"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:379
+#: lib/screens/student_attendance_screen.dart:380
 msgid "{count} school day in term"
 msgid_plural "{count} school days in term"
 msgstr[0] "{count} ditë mësimi në semestër"
 msgstr[1] "{count} ditë mësimi në semestër"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:378
+#: lib/screens/student_attendance_screen.dart:379
 msgid "{count} school day in the school year"
 msgid_plural "{count} school days in the school year"
 msgstr[0] "{count} ditë mësimi në vitin shkollor"

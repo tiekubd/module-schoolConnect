@@ -756,7 +756,12 @@ T = {'A punctuation mark or space': 'Một dấu câu hoặc khoảng trắng',
  'Only Administrators see By Class and By Form Group in View Daily Attendance. Permissions on the website are not changed.': 'Chỉ quản trị viên mới thấy "Theo lớp học" và "Theo lớp chủ nhiệm" trong '
                                                                                                                              '"Xem Người Tham Gia Hàng Ngày". Quyền trên trang web không thay đổi.',
  "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": '"Theo lớp học" và "Theo lớp chủ nhiệm" trong "Xem Người Tham Gia Hàng Ngày" '
-                                                                                                                      'tuân theo quyền điểm danh của từng vai trò, như trên trang web.'}
+                                                                                                                      'tuân theo quyền điểm danh của từng vai trò, như trên trang web.',
+ 'App version': 'Phiên bản ứng dụng',
+ 'Check for an app update': 'Hãy kiểm tra bản cập nhật ứng dụng',
+ 'Module update needed': 'Cần cập nhật module',
+ 'Module update not finished': 'Chưa hoàn tất cập nhật module',
+ 'Update School Connect from the App Store or Google Play.': 'Hãy cập nhật School Connect từ App Store hoặc Google Play.'}
 
 P = {'All {count} class done for today': ('Đã xong cả {count} tiết học hôm nay',),
  'At least {count} character': ('Ít nhất {count} ký tự',),

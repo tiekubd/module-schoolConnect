@@ -707,7 +707,12 @@ T = {'A punctuation mark or space': 'Un signo de puntuación o un espacio',
  'Only Administrators see By Class and By Form Group in View Daily Attendance. Permissions on the website are not changed.': 'Solo los administradores ven «Por Clase» y «Por curso» en «Ver '
                                                                                                                              'Asistencia Diaria». Los permisos de la web no cambian.',
  "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": '«Por Clase» y «Por curso» en «Ver Asistencia Diaria» siguen los permisos de '
-                                                                                                                      'asistencia de cada rol, como en la web.'}
+                                                                                                                      'asistencia de cada rol, como en la web.',
+ 'App version': 'Versión de la aplicación',
+ 'Check for an app update': 'Busque una actualización de la aplicación',
+ 'Module update needed': 'Se necesita actualizar el módulo',
+ 'Module update not finished': 'La actualización del módulo no ha terminado',
+ 'Update School Connect from the App Store or Google Play.': 'Actualice School Connect desde la App Store o Google Play.'}
 
 P = {'At least {count} character': ('Al menos {count} carácter', 'Al menos {count} caracteres'),
  'Behaviour records saved for {count} student!': ('¡Registro de comportamiento guardado para {count} estudiante!', '¡Registros de comportamiento guardados para {count} estudiantes!'),

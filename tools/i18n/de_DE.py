@@ -700,7 +700,12 @@ T = {'A punctuation mark or space': 'Ein Satzzeichen oder ein Leerzeichen',
                                                                                                                              'ändern sich nicht.',
  "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": '„Nach Lerngruppe“ und „Nach Klasse“ unter „Tägliche Anwesenheit anzeigen“ '
                                                                                                                       'richten sich nach den Anwesenheitsberechtigungen jeder Rolle, wie auf der '
-                                                                                                                      'Website.'}
+                                                                                                                      'Website.',
+ 'App version': 'App-Version',
+ 'Check for an app update': 'Nach App-Update suchen',
+ 'Module update needed': 'Modul-Update erforderlich',
+ 'Module update not finished': 'Modul-Update nicht abgeschlossen',
+ 'Update School Connect from the App Store or Google Play.': 'Aktualisieren Sie School Connect im App Store oder bei Google Play.'}
 
 P = {'At least {count} character': ('Mindestens {count} Zeichen', 'Mindestens {count} Zeichen'),
  'Behaviour records saved for {count} student!': ('Verhaltenseintrag für {count} Schüler/in gespeichert!', 'Verhaltenseinträge für {count} Schüler/innen gespeichert!'),

@@ -730,7 +730,12 @@ T = {'A punctuation mark or space': 'Një shenjë pikësimi ose hapësirë',
  'Only Administrators see By Class and By Form Group in View Daily Attendance. Permissions on the website are not changed.': 'Vetëm administratorët shohin "Sipas grupit" dhe "Sipas klasës" te "Shiko '
                                                                                                                              'frekuentimin ditor". Lejet në faqen e internetit nuk ndryshojnë.',
  "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": '"Sipas grupit" dhe "Sipas klasës" te "Shiko frekuentimin ditor" ndjekin lejet e '
-                                                                                                                      'frekuentimit të çdo roli, si në faqen e internetit.'}
+                                                                                                                      'frekuentimit të çdo roli, si në faqen e internetit.',
+ 'App version': 'Versioni i aplikacionit',
+ 'Check for an app update': 'Kontrolloni për përditësim të aplikacionit',
+ 'Module update needed': 'Duhet përditësuar moduli',
+ 'Module update not finished': 'Përditësimi i modulit nuk ka përfunduar',
+ 'Update School Connect from the App Store or Google Play.': 'Përditësoni School Connect nga App Store ose Google Play.'}
 
 P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count} orët e sotme përfunduan'),
  'At least {count} character': ('Të paktën {count} karakter', 'Të paktën {count} karaktere'),

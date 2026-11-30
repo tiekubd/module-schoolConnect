@@ -19,7 +19,7 @@ msgstr ""
 msgid "A punctuation mark or space"
 msgstr "Un semn de punctuație sau un spațiu"
 
-#: lib/screens/about_screen.dart:244
+#: lib/screens/about_screen.dart:261
 msgid ""
 "A sign-in token, kept in the device's secure storage (iOS Keychain or "
 "Android Keystore)"
@@ -27,7 +27,7 @@ msgstr ""
 "Un token de autentificare, păstrat în spațiul de stocare securizat al "
 "dispozitivului (iOS Keychain sau Android Keystore)"
 
-#: lib/screens/about_screen.dart:140 lib/screens/dashboard_screen.dart:914
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:914
 #: lib/screens/parent_dashboard_screen.dart:247
 msgid "About & Privacy"
 msgstr "Despre aplicație și confidențialitate"
@@ -92,6 +92,10 @@ msgstr[2] "Toate cele {count} de ore de azi s-au încheiat"
 #: lib/screens/user_password_screen.dart:101
 msgid "An uppercase and a lowercase letter"
 msgstr "O literă mare și una mică"
+
+#: lib/screens/about_screen.dart:179
+msgid "App version"
+msgstr "Versiunea aplicației"
 
 #: lib/screens/dashboard_screen.dart:916
 msgid "App version, connected school and your data"
@@ -182,7 +186,7 @@ msgstr "După grupă"
 msgid "By student"
 msgstr "După elev"
 
-#: lib/screens/about_screen.dart:288
+#: lib/screens/about_screen.dart:305
 msgid ""
 "Camera and photos: only when you choose to attach a photo to a Data Updater "
 "request. The app asks first, and you can say no."
@@ -211,6 +215,10 @@ msgstr "Renunță la afecțiunea nouă"
 msgid "Cap"
 msgstr "Cap."
 
+#: lib/screens/about_screen.dart:128
+msgid "Check for an app update"
+msgstr "Verificați dacă există o actualizare a aplicației"
+
 #: lib/screens/data_personal_edit_screen.dart:434
 msgid "Chinese or other character-based name"
 msgstr "Nume în caractere chinezești sau alt sistem de scriere"
@@ -235,7 +243,7 @@ msgstr "Alegeți mai întâi cel puțin un elev"
 msgid "Choose one of your Form Groups"
 msgstr "Alegeți una dintre clasele dvs."
 
-#: lib/screens/student_attendance_screen.dart:207
+#: lib/screens/student_attendance_screen.dart:208
 msgid "Class Absences"
 msgstr "Absențe la ore"
 
@@ -256,7 +264,7 @@ msgstr "Acum: {class}"
 msgid "Classes I teach"
 msgstr "Grupe la care predau"
 
-#: lib/screens/about_screen.dart:104
+#: lib/screens/about_screen.dart:117
 msgid "Click Update next to School Connect in System Admin > Manage Modules."
 msgstr ""
 "Faceți clic pe \"Actualizare\" lângă School Connect în Administrare sistem >"
@@ -295,7 +303,7 @@ msgstr "Adrese de e-mail separate prin virgulă"
 msgid "Confirm Password *"
 msgstr "Confirmă parola *"
 
-#: lib/screens/about_screen.dart:170
+#: lib/screens/about_screen.dart:192
 msgid "Connected school"
 msgstr "Școala conectată"
 
@@ -312,7 +320,7 @@ msgstr "Date de contact"
 msgid "Contact {number} — not on record"
 msgstr "Contactul {number} — neînregistrat"
 
-#: lib/screens/about_screen.dart:269
+#: lib/screens/about_screen.dart:286
 msgid ""
 "Content in lessons: videos or images a teacher adds (for example YouTube) "
 "load from those sites when you open them"
@@ -359,7 +367,7 @@ msgstr "Nu s-au putut încărca clasele"
 msgid "Could not load activities"
 msgstr "Nu s-au putut încărca activitățile"
 
-#: lib/screens/student_attendance_screen.dart:67
+#: lib/screens/student_attendance_screen.dart:68
 msgid "Could not load attendance"
 msgstr "Nu s-a putut încărca prezența"
 
@@ -702,7 +710,7 @@ msgstr "Șterge ziua specială"
 msgid "Delete User"
 msgstr "Șterge utilizatorul"
 
-#: lib/screens/about_screen.dart:197
+#: lib/screens/about_screen.dart:214
 msgid "Developed by High Point Education"
 msgstr "Dezvoltat de High Point Education"
 
@@ -797,7 +805,7 @@ msgstr "Serviciu de plată"
 msgid "Gender *"
 msgstr "Sex *"
 
-#: lib/screens/about_screen.dart:340
+#: lib/screens/about_screen.dart:357
 msgid ""
 "Gibbon™ is a trademark of Gibbon Education Ltd. (Hong Kong), used with "
 "permission."
@@ -805,7 +813,7 @@ msgstr ""
 "Gibbon™ este o marcă înregistrată a Gibbon Education Ltd. (Hong Kong), "
 "folosită cu permisiune."
 
-#: lib/screens/about_screen.dart:266
+#: lib/screens/about_screen.dart:283
 msgid "Google Sign-In, only if your school uses it and you choose it"
 msgstr "Autentificarea cu Google, doar dacă școala o folosește și o alegeți"
 
@@ -838,9 +846,9 @@ msgstr ""
 "Evidențiat cu roșu: marcat 'Activ', dar în afara intervalului dintre data de"
 " început și cea de sfârșit."
 
-#: lib/screens/homework_calendar_screen.dart:388
-#: lib/screens/homework_calendar_screen.dart:476
-#: lib/screens/student_attendance_screen.dart:454
+#: lib/screens/homework_calendar_screen.dart:389
+#: lib/screens/homework_calendar_screen.dart:477
+#: lib/screens/student_attendance_screen.dart:457
 msgid "Holiday"
 msgstr "Vacanță"
 
@@ -850,7 +858,7 @@ msgstr "Calendarul temelor"
 
 #: lib/screens/homework_calendar_screen.dart:202
 #: lib/screens/homework_calendar_screen.dart:203
-#: lib/screens/homework_calendar_screen.dart:381
+#: lib/screens/homework_calendar_screen.dart:382
 msgid "Homework due"
 msgstr "Termene pentru teme"
 
@@ -889,7 +897,7 @@ msgid "In"
 msgstr "Prezenți"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:103
+#: lib/screens/about_screen.dart:116
 msgid "Installed version is {version}."
 msgstr "Versiunea instalată este {version}."
 
@@ -946,7 +954,7 @@ msgstr "Plecat"
 msgid "Lesson planning is coming soon"
 msgstr "Planificarea lecțiilor va fi disponibilă în curând"
 
-#: lib/screens/about_screen.dart:274
+#: lib/screens/about_screen.dart:291
 msgid "Licence check"
 msgstr "Verificarea licenței"
 
@@ -969,7 +977,7 @@ msgstr "Vizibil din {date}"
 msgid "Log Behaviour"
 msgstr "Notează comportamentul"
 
-#: lib/screens/about_screen.dart:191
+#: lib/screens/about_screen.dart:208
 msgid "Logged in as"
 msgstr "Conectat ca"
 
@@ -997,6 +1005,14 @@ msgstr "Marchează ca citit"
 #: lib/screens/master_timetable_screen.dart:116
 msgid "Master Timetable"
 msgstr "Orar general"
+
+#: lib/screens/about_screen.dart:110 lib/screens/about_screen.dart:123
+msgid "Module update needed"
+msgstr "Este necesară actualizarea modulului"
+
+#: lib/screens/about_screen.dart:115
+msgid "Module update not finished"
+msgstr "Actualizarea modulului nu este finalizată"
 
 #: lib/screens/data_staff_edit_screen.dart:198
 msgid "Must be unique if set"
@@ -1039,7 +1055,7 @@ msgstr "Nu există activități înregistrate"
 msgid "No adults linked"
 msgstr "Niciun adult asociat"
 
-#: lib/screens/about_screen.dart:257
+#: lib/screens/about_screen.dart:274
 msgid ""
 "No advertising, no analytics, no tracking, no crash reporting and no push-"
 "notification services. The app never sells or shares your data."
@@ -1094,8 +1110,8 @@ msgstr "Nu există coloane în acest semestru."
 msgid "No courses found"
 msgstr "Nu s-au găsit materii"
 
-#: lib/screens/homework_calendar_screen.dart:339
-#: lib/screens/student_attendance_screen.dart:399
+#: lib/screens/homework_calendar_screen.dart:340
+#: lib/screens/student_attendance_screen.dart:402
 msgid "No data for this term"
 msgstr "Nu există date pentru acest semestru"
 
@@ -1165,7 +1181,7 @@ msgstr "Nu s-au găsit persoane"
 msgid "No phone on record"
 msgstr "Niciun telefon înregistrat"
 
-#: lib/screens/student_attendance_screen.dart:518
+#: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "Nicio înregistrare"
 
@@ -1284,7 +1300,7 @@ msgstr "Acum"
 msgid "Official Name *"
 msgstr "Nume oficial *"
 
-#: lib/screens/about_screen.dart:278
+#: lib/screens/about_screen.dart:295
 msgid ""
 "Once a day, your school's server tells High Point only its own web address, "
 "to confirm the school's subscription. No personal information is sent."
@@ -1325,7 +1341,7 @@ msgstr "Alte cataloage doar pentru administratori"
 msgid "Other classes"
 msgstr "Alte grupe"
 
-#: lib/screens/about_screen.dart:262
+#: lib/screens/about_screen.dart:279
 msgid "Other services you may see"
 msgstr "Alte servicii pe care le puteți vedea"
 
@@ -1375,7 +1391,7 @@ msgstr "Șterge definitiv"
 msgid "Permanently delete \"{name}\" and all of its classes?"
 msgstr "Ștergeți definitiv \"{name}\" și toate grupele sale?"
 
-#: lib/screens/about_screen.dart:284
+#: lib/screens/about_screen.dart:301
 msgid "Permissions"
 msgstr "Permisiuni"
 
@@ -1428,7 +1444,7 @@ msgstr ""
 "Vă rugăm să verificați actualizările necesare de mai jos. Chiar dacă nu s-a "
 "schimbat nimic, prin trimitere confirmați că datele dvs. sunt corecte."
 
-#: lib/screens/about_screen.dart:327
+#: lib/screens/about_screen.dart:344
 msgid "Powered by Gibbon"
 msgstr "Funcționează cu Gibbon"
 
@@ -1454,7 +1470,7 @@ msgstr "Calificat"
 msgid "Quick Access"
 msgstr "Acces rapid"
 
-#: lib/screens/about_screen.dart:307
+#: lib/screens/about_screen.dart:324
 msgid "Read the full privacy policy"
 msgstr "Citiți politica de confidențialitate completă"
 
@@ -1524,7 +1540,7 @@ msgstr "Eliminați pe {name} din această grupă?"
 msgid "Remove {name} from this family?"
 msgstr "Eliminați pe {name} din această familie?"
 
-#: lib/screens/about_screen.dart:246
+#: lib/screens/about_screen.dart:263
 msgid "Report-card PDFs, only while you view or share them"
 msgstr ""
 "Situațiile școlare în format PDF, doar cât timp le vizualizați sau le "
@@ -1554,7 +1570,7 @@ msgstr[0] "Salvat pentru {count} persoană, dar nu a reușit pentru: {names}"
 msgstr[1] "Salvat pentru {count} persoane, dar nu a reușit pentru: {names}"
 msgstr[2] "Salvat pentru {count} de persoane, dar nu a reușit pentru: {names}"
 
-#: lib/screens/about_screen.dart:332
+#: lib/screens/about_screen.dart:349
 msgid ""
 "School Connect is a third-party application that is compatible with Gibbon, "
 "the free and open-source school management platform. It is not an official "
@@ -1566,11 +1582,11 @@ msgstr ""
 " a Gibbon Foundation și nu este afiliată cu Gibbon Foundation sau aprobată "
 "de aceasta."
 
-#: lib/screens/about_screen.dart:178
+#: lib/screens/about_screen.dart:200
 msgid "School Connect module on the school server"
 msgstr "Modulul School Connect de pe serverul școlii"
 
-#: lib/screens/about_screen.dart:225
+#: lib/screens/about_screen.dart:242
 msgid ""
 "School Connect shows information from your school's own Gibbon system: "
 "timetables, attendance, grades, homework, reports, messages and your "
@@ -1645,7 +1661,7 @@ msgstr "Caută elevi..."
 msgid "Select Student"
 msgstr "Selectează elevul"
 
-#: lib/screens/student_attendance_screen.dart:211
+#: lib/screens/student_attendance_screen.dart:212
 msgid "Sessions marked Out this year"
 msgstr "Ore marcate ca absență în acest an"
 
@@ -1657,7 +1673,7 @@ msgstr "Introdus în avans"
 msgid "Share"
 msgstr "Partajează"
 
-#: lib/screens/about_screen.dart:248
+#: lib/screens/about_screen.dart:265
 msgid ""
 "Signing out removes the sign-in token, your username and any downloaded "
 "report cards. Uninstalling the app removes everything else."
@@ -1804,7 +1820,7 @@ msgstr ""
 "Se șterg și toate datele de înscriere și de orar pentru acele grupe. "
 "Acțiunea nu poate fi anulată."
 
-#: lib/screens/about_screen.dart:185
+#: (retired: older app versions)
 msgid "This app is built for module"
 msgstr "Această aplicație este făcută pentru modulul"
 
@@ -1932,6 +1948,10 @@ msgstr "Nenotat: elevii nu văd încă aceste note. Ascunse pentru părinți."
 msgid "Unused"
 msgstr "Nefolosit"
 
+#: lib/screens/about_screen.dart:129
+msgid "Update School Connect from the App Store or Google Play."
+msgstr "Actualizați School Connect din App Store sau Google Play."
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:108
 msgid "Update the School Connect module to {version} for all features."
@@ -1975,7 +1995,7 @@ msgstr "Numele de utilizator este deja folosit"
 msgid "Username available"
 msgstr "Numele de utilizator este disponibil"
 
-#: lib/screens/about_screen.dart:267
+#: lib/screens/about_screen.dart:284
 msgid ""
 "Video lessons: virtual classes use your school's chosen video service (by "
 "default the public Jitsi Meet service)"
@@ -2054,11 +2074,11 @@ msgstr "Clasă virtuală"
 msgid "Welcome, {name}!"
 msgstr "Bun venit, {name}!"
 
-#: lib/screens/about_screen.dart:253
+#: lib/screens/about_screen.dart:270
 msgid "What the app does not do"
 msgstr "Ce nu face aplicația"
 
-#: lib/screens/about_screen.dart:240
+#: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "Ce păstrează aplicația pe acest dispozitiv"
 
@@ -2118,11 +2138,11 @@ msgstr ""
 msgid "Your data is up to date."
 msgstr "Datele dvs. sunt actualizate."
 
-#: lib/screens/about_screen.dart:219
+#: lib/screens/about_screen.dart:236
 msgid "Your data stays with your school"
 msgstr "Datele dvs. rămân la școală"
 
-#: lib/screens/about_screen.dart:245
+#: lib/screens/about_screen.dart:262
 msgid ""
 "Your last username and the last three school addresses you used, so you "
 "don't have to retype them"
@@ -2130,12 +2150,12 @@ msgstr ""
 "Ultimul nume de utilizator și ultimele trei adrese de școală folosite, ca să"
 " nu fie nevoie să le introduceți din nou"
 
-#: lib/screens/about_screen.dart:293
+#: lib/screens/about_screen.dart:310
 msgid "Your rights and questions"
 msgstr "Drepturile și întrebările dvs."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:298
+#: lib/screens/about_screen.dart:315
 msgid ""
 "Your school is responsible for your personal data in Gibbon. To see, correct"
 " or delete it, contact your school's data protection officer. For questions "
@@ -2154,7 +2174,7 @@ msgstr "Sesiunea dvs. va fi comutată pe {name} ({role})."
 msgid "a previous year"
 msgstr "un an anterior"
 
-#: lib/screens/about_screen.dart:154
+#: lib/screens/about_screen.dart:176
 msgid "an app for Gibbon™"
 msgstr "o aplicație pentru Gibbon™"
 
@@ -2174,7 +2194,7 @@ msgid "until {time}"
 msgstr "până la {time}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:246
+#: lib/screens/student_attendance_screen.dart:247
 msgid "{absent} absent of {total} sessions recorded"
 msgstr "{absent} absențe din {total} ore înregistrate"
 
@@ -2187,7 +2207,7 @@ msgstr[1] "{count} absenți"
 msgstr[2] "{count} de absenți"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:462
+#: lib/screens/homework_calendar_screen.dart:463
 msgid "{count} assess."
 msgid_plural "{count} assess."
 msgstr[0] "{count} eval."
@@ -2229,9 +2249,9 @@ msgstr[1] "{count} ore azi"
 msgstr[2] "{count} de ore azi"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:362
-#: lib/screens/student_attendance_screen.dart:365
-#: lib/screens/student_attendance_screen.dart:369
+#: lib/screens/student_attendance_screen.dart:363
+#: lib/screens/student_attendance_screen.dart:366
+#: lib/screens/student_attendance_screen.dart:370
 msgid "{count} day"
 msgid_plural "{count} days"
 msgstr[0] "{count} zi"
@@ -2239,7 +2259,7 @@ msgstr[1] "{count} zile"
 msgstr[2] "{count} de zile"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:460
+#: lib/screens/homework_calendar_screen.dart:461
 msgid "{count} due"
 msgid_plural "{count} due"
 msgstr[0] "{count} cu termen"
@@ -2271,7 +2291,7 @@ msgstr[1] "{count} familii"
 msgstr[2] "{count} de familii"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:464
+#: lib/screens/homework_calendar_screen.dart:465
 msgid "{count} item"
 msgid_plural "{count} items"
 msgstr[0] "{count} element"
@@ -2316,7 +2336,7 @@ msgid "{count} of {total} students saved"
 msgstr "Elevi salvați: {count} din {total}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:379
+#: lib/screens/student_attendance_screen.dart:380
 msgid "{count} school day in term"
 msgid_plural "{count} school days in term"
 msgstr[0] "{count} zi de școală în semestru"
@@ -2324,7 +2344,7 @@ msgstr[1] "{count} zile de școală în semestru"
 msgstr[2] "{count} de zile de școală în semestru"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:378
+#: lib/screens/student_attendance_screen.dart:379
 msgid "{count} school day in the school year"
 msgid_plural "{count} school days in the school year"
 msgstr[0] "{count} zi de școală în anul școlar"

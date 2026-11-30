@@ -723,7 +723,12 @@ T = {'A punctuation mark or space': 'Ένα σημείο στίξης ή κεν�
                                                                                                                              'στην «Προβολή καθημερινών παρουσιών». Τα δικαιώματα στον ιστότοπο δεν '
                                                                                                                              'αλλάζουν.',
  "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": 'Τα «Ανά ομάδα μαθήματος» και «Ανά τμήμα» στην «Προβολή καθημερινών παρουσιών» '
-                                                                                                                      'ακολουθούν τα δικαιώματα παρουσιών κάθε ρόλου, όπως στον ιστότοπο.'}
+                                                                                                                      'ακολουθούν τα δικαιώματα παρουσιών κάθε ρόλου, όπως στον ιστότοπο.',
+ 'App version': 'Έκδοση εφαρμογής',
+ 'Check for an app update': 'Ελέγξτε για ενημέρωση της εφαρμογής',
+ 'Module update needed': 'Απαιτείται ενημέρωση της λειτουργίας',
+ 'Module update not finished': 'Η ενημέρωση της λειτουργίας δεν ολοκληρώθηκε',
+ 'Update School Connect from the App Store or Google Play.': 'Ενημερώστε το School Connect από το App Store ή το Google Play.'}
 
 P = {'All {count} class done for today': ('Το σημερινό μάθημα ολοκληρώθηκε', 'Και τα {count} σημερινά μαθήματα ολοκληρώθηκαν'),
  'At least {count} character': ('Τουλάχιστον {count} χαρακτήρας', 'Τουλάχιστον {count} χαρακτήρες'),

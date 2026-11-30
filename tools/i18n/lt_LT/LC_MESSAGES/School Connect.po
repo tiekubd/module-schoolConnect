@@ -19,7 +19,7 @@ msgstr ""
 msgid "A punctuation mark or space"
 msgstr "Skyrybos ženklas arba tarpas"
 
-#: lib/screens/about_screen.dart:244
+#: lib/screens/about_screen.dart:261
 msgid ""
 "A sign-in token, kept in the device's secure storage (iOS Keychain or "
 "Android Keystore)"
@@ -27,7 +27,7 @@ msgstr ""
 "Prisijungimo raktas, laikomas saugioje įrenginio saugykloje (iOS Keychain "
 "arba Android Keystore)"
 
-#: lib/screens/about_screen.dart:140 lib/screens/dashboard_screen.dart:914
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:914
 #: lib/screens/parent_dashboard_screen.dart:247
 msgid "About & Privacy"
 msgstr "Apie programėlę ir privatumas"
@@ -92,6 +92,10 @@ msgstr[2] "Visos šiandienos pamokos baigtos ({count})"
 #: lib/screens/user_password_screen.dart:101
 msgid "An uppercase and a lowercase letter"
 msgstr "Didžioji ir mažoji raidė"
+
+#: lib/screens/about_screen.dart:179
+msgid "App version"
+msgstr "Programėlės versija"
 
 #: lib/screens/dashboard_screen.dart:916
 msgid "App version, connected school and your data"
@@ -178,7 +182,7 @@ msgstr "Pagal grupę"
 msgid "By student"
 msgstr "Pagal mokinį"
 
-#: lib/screens/about_screen.dart:288
+#: lib/screens/about_screen.dart:305
 msgid ""
 "Camera and photos: only when you choose to attach a photo to a Data Updater "
 "request. The app asks first, and you can say no."
@@ -206,6 +210,10 @@ msgstr "Atšaukti naują sveikatos sutrikimą"
 msgid "Cap"
 msgstr "Talp."
 
+#: lib/screens/about_screen.dart:128
+msgid "Check for an app update"
+msgstr "Patikrinkite, ar yra programėlės atnaujinimas"
+
 #: lib/screens/data_personal_edit_screen.dart:434
 msgid "Chinese or other character-based name"
 msgstr "Vardas kinų ar kitais hieroglifais"
@@ -230,7 +238,7 @@ msgstr "Pirmiausia pasirinkite bent vieną mokinį"
 msgid "Choose one of your Form Groups"
 msgstr "Pasirinkite vieną iš savo klasių"
 
-#: lib/screens/student_attendance_screen.dart:207
+#: lib/screens/student_attendance_screen.dart:208
 msgid "Class Absences"
 msgstr "Praleistos pamokos"
 
@@ -251,7 +259,7 @@ msgstr "Dabar: {class}"
 msgid "Classes I teach"
 msgstr "Grupės, kurias mokau"
 
-#: lib/screens/about_screen.dart:104
+#: lib/screens/about_screen.dart:117
 msgid "Click Update next to School Connect in System Admin > Manage Modules."
 msgstr ""
 "Spustelėkite „Atnaujinti“ šalia School Connect, skiltyje Sistemos "
@@ -291,7 +299,7 @@ msgstr "El. pašto adresai, atskirti kableliais"
 msgid "Confirm Password *"
 msgstr "Pakartokite slaptažodį *"
 
-#: lib/screens/about_screen.dart:170
+#: lib/screens/about_screen.dart:192
 msgid "Connected school"
 msgstr "Prijungta mokykla"
 
@@ -308,7 +316,7 @@ msgstr "Kontaktai"
 msgid "Contact {number} — not on record"
 msgstr "Kontaktas {number} — duomenų nėra"
 
-#: lib/screens/about_screen.dart:269
+#: lib/screens/about_screen.dart:286
 msgid ""
 "Content in lessons: videos or images a teacher adds (for example YouTube) "
 "load from those sites when you open them"
@@ -355,7 +363,7 @@ msgstr "Nepavyko įkelti klasių"
 msgid "Could not load activities"
 msgstr "Nepavyko įkelti būrelių"
 
-#: lib/screens/student_attendance_screen.dart:67
+#: lib/screens/student_attendance_screen.dart:68
 msgid "Could not load attendance"
 msgstr "Nepavyko įkelti lankomumo"
 
@@ -698,7 +706,7 @@ msgstr "Ištrinti ypatingą dieną"
 msgid "Delete User"
 msgstr "Ištrinti naudotoją"
 
-#: lib/screens/about_screen.dart:197
+#: lib/screens/about_screen.dart:214
 msgid "Developed by High Point Education"
 msgstr "Sukūrė High Point Education"
 
@@ -792,7 +800,7 @@ msgstr "Mokėjimų paslauga"
 msgid "Gender *"
 msgstr "Lytis *"
 
-#: lib/screens/about_screen.dart:340
+#: lib/screens/about_screen.dart:357
 msgid ""
 "Gibbon™ is a trademark of Gibbon Education Ltd. (Hong Kong), used with "
 "permission."
@@ -800,7 +808,7 @@ msgstr ""
 "Gibbon™ yra Gibbon Education Ltd. (Honkongas) prekių ženklas, naudojamas "
 "gavus leidimą."
 
-#: lib/screens/about_screen.dart:266
+#: lib/screens/about_screen.dart:283
 msgid "Google Sign-In, only if your school uses it and you choose it"
 msgstr ""
 "Prisijungimas per Google, tik jei Jūsų mokykla jį naudoja ir Jūs jį "
@@ -834,9 +842,9 @@ msgid ""
 msgstr ""
 "Raudonai pažymėti: būsena „Aktyvus“, bet už pradžios ir pabaigos datų ribų."
 
-#: lib/screens/homework_calendar_screen.dart:388
-#: lib/screens/homework_calendar_screen.dart:476
-#: lib/screens/student_attendance_screen.dart:454
+#: lib/screens/homework_calendar_screen.dart:389
+#: lib/screens/homework_calendar_screen.dart:477
+#: lib/screens/student_attendance_screen.dart:457
 msgid "Holiday"
 msgstr "Šventinė diena"
 
@@ -846,7 +854,7 @@ msgstr "Namų darbų kalendorius"
 
 #: lib/screens/homework_calendar_screen.dart:202
 #: lib/screens/homework_calendar_screen.dart:203
-#: lib/screens/homework_calendar_screen.dart:381
+#: lib/screens/homework_calendar_screen.dart:382
 msgid "Homework due"
 msgstr "Namų darbų terminas"
 
@@ -881,7 +889,7 @@ msgstr ""
 "Connect modulio 1.16.09 ar naujesnės versijos."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:103
+#: lib/screens/about_screen.dart:116
 msgid "Installed version is {version}."
 msgstr "Įdiegta versija: {version}."
 
@@ -939,7 +947,7 @@ msgstr "Išėjęs"
 msgid "Lesson planning is coming soon"
 msgstr "Pamokų planavimas netrukus"
 
-#: lib/screens/about_screen.dart:274
+#: lib/screens/about_screen.dart:291
 msgid "Licence check"
 msgstr "Licencijos patikra"
 
@@ -962,7 +970,7 @@ msgstr "Matoma nuo {date}"
 msgid "Log Behaviour"
 msgstr "Įrašyti elgesį"
 
-#: lib/screens/about_screen.dart:191
+#: lib/screens/about_screen.dart:208
 msgid "Logged in as"
 msgstr "Prisijungta kaip"
 
@@ -990,6 +998,14 @@ msgstr "Pažymėti kaip perskaitytą"
 #: lib/screens/master_timetable_screen.dart:116
 msgid "Master Timetable"
 msgstr "Bendras tvarkaraštis"
+
+#: lib/screens/about_screen.dart:110 lib/screens/about_screen.dart:123
+msgid "Module update needed"
+msgstr "Reikia atnaujinti modulį"
+
+#: lib/screens/about_screen.dart:115
+msgid "Module update not finished"
+msgstr "Modulio atnaujinimas nebaigtas"
 
 #: lib/screens/data_staff_edit_screen.dart:198
 msgid "Must be unique if set"
@@ -1032,7 +1048,7 @@ msgstr "Būrelių nėra"
 msgid "No adults linked"
 msgstr "Susietų suaugusiųjų nėra"
 
-#: lib/screens/about_screen.dart:257
+#: lib/screens/about_screen.dart:274
 msgid ""
 "No advertising, no analytics, no tracking, no crash reporting and no push-"
 "notification services. The app never sells or shares your data."
@@ -1086,8 +1102,8 @@ msgstr "Šiame pusmetyje stulpelių nėra."
 msgid "No courses found"
 msgstr "Dalykų nerasta"
 
-#: lib/screens/homework_calendar_screen.dart:339
-#: lib/screens/student_attendance_screen.dart:399
+#: lib/screens/homework_calendar_screen.dart:340
+#: lib/screens/student_attendance_screen.dart:402
 msgid "No data for this term"
 msgstr "Šio pusmečio duomenų nėra"
 
@@ -1157,7 +1173,7 @@ msgstr "Asmenų nerasta"
 msgid "No phone on record"
 msgstr "Telefono numerio nėra"
 
-#: lib/screens/student_attendance_screen.dart:518
+#: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "Įrašo nėra"
 
@@ -1276,7 +1292,7 @@ msgstr "Dabar"
 msgid "Official Name *"
 msgstr "Oficialus vardas ir pavardė *"
 
-#: lib/screens/about_screen.dart:278
+#: lib/screens/about_screen.dart:295
 msgid ""
 "Once a day, your school's server tells High Point only its own web address, "
 "to confirm the school's subscription. No personal information is sent."
@@ -1319,7 +1335,7 @@ msgstr "Kiti žiniaraščiai tik administratoriams"
 msgid "Other classes"
 msgstr "Kitos grupės"
 
-#: lib/screens/about_screen.dart:262
+#: lib/screens/about_screen.dart:279
 msgid "Other services you may see"
 msgstr "Kitos paslaugos, kurias galite matyti"
 
@@ -1364,7 +1380,7 @@ msgstr "Ištrinti visam laikui"
 msgid "Permanently delete \"{name}\" and all of its classes?"
 msgstr "Visam laikui ištrinti „{name}“ ir visas jo grupes?"
 
-#: lib/screens/about_screen.dart:284
+#: lib/screens/about_screen.dart:301
 msgid "Permissions"
 msgstr "Leidimai"
 
@@ -1417,7 +1433,7 @@ msgstr ""
 "Peržiūrėkite toliau nurodytus reikalingus atnaujinimus. Net jei niekas "
 "nepasikeitė, pateikdami patvirtinate, kad Jūsų duomenys teisingi."
 
-#: lib/screens/about_screen.dart:327
+#: lib/screens/about_screen.dart:344
 msgid "Powered by Gibbon"
 msgstr "Veikia su Gibbon"
 
@@ -1441,7 +1457,7 @@ msgstr "Kvalifikuotas"
 msgid "Quick Access"
 msgstr "Greita prieiga"
 
-#: lib/screens/about_screen.dart:307
+#: lib/screens/about_screen.dart:324
 msgid "Read the full privacy policy"
 msgstr "Skaityti visą privatumo politiką"
 
@@ -1507,7 +1523,7 @@ msgstr "Pašalinti {name} iš šios grupės?"
 msgid "Remove {name} from this family?"
 msgstr "Pašalinti {name} iš šios šeimos?"
 
-#: lib/screens/about_screen.dart:246
+#: lib/screens/about_screen.dart:263
 msgid "Report-card PDFs, only while you view or share them"
 msgstr "Pažangos ataskaitos PDF formatu, tik kol jas peržiūrite ar bendrinate"
 
@@ -1535,7 +1551,7 @@ msgstr[0] "Išsaugota {count} asmeniui, nepavyko: {names}"
 msgstr[1] "Išsaugota {count} asmenims, nepavyko: {names}"
 msgstr[2] "Išsaugota {count} asmenų, nepavyko: {names}"
 
-#: lib/screens/about_screen.dart:332
+#: lib/screens/about_screen.dart:349
 msgid ""
 "School Connect is a third-party application that is compatible with Gibbon, "
 "the free and open-source school management platform. It is not an official "
@@ -1547,11 +1563,11 @@ msgstr ""
 "Foundation leidinys, ji nėra susijusi su Gibbon Foundation ir jos nėra "
 "patvirtinta."
 
-#: lib/screens/about_screen.dart:178
+#: lib/screens/about_screen.dart:200
 msgid "School Connect module on the school server"
 msgstr "School Connect modulis mokyklos serveryje"
 
-#: lib/screens/about_screen.dart:225
+#: lib/screens/about_screen.dart:242
 msgid ""
 "School Connect shows information from your school's own Gibbon system: "
 "timetables, attendance, grades, homework, reports, messages and your "
@@ -1626,7 +1642,7 @@ msgstr "Ieškoti mokinių..."
 msgid "Select Student"
 msgstr "Pasirinkti mokinį"
 
-#: lib/screens/student_attendance_screen.dart:211
+#: lib/screens/student_attendance_screen.dart:212
 msgid "Sessions marked Out this year"
 msgstr "Šiais metais praleistos pamokos"
 
@@ -1638,7 +1654,7 @@ msgstr "Nustatyta iš anksto"
 msgid "Share"
 msgstr "Bendrinti"
 
-#: lib/screens/about_screen.dart:248
+#: lib/screens/about_screen.dart:265
 msgid ""
 "Signing out removes the sign-in token, your username and any downloaded "
 "report cards. Uninstalling the app removes everything else."
@@ -1785,7 +1801,7 @@ msgstr ""
 "Taip pat bus pašalinti visi šių grupių registracijos ir tvarkaraščio "
 "duomenys. To atšaukti negalima."
 
-#: lib/screens/about_screen.dart:185
+#: (retired: older app versions)
 msgid "This app is built for module"
 msgstr "Ši programėlė sukurta moduliui"
 
@@ -1903,6 +1919,10 @@ msgstr "Neįvertinta: mokiniai šių pažymių dar nemato. Paslėpta nuo tėvų.
 msgid "Unused"
 msgstr "Nenaudojama"
 
+#: lib/screens/about_screen.dart:129
+msgid "Update School Connect from the App Store or Google Play."
+msgstr "Atnaujinkite School Connect per App Store arba Google Play."
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:108
 msgid "Update the School Connect module to {version} for all features."
@@ -1946,7 +1966,7 @@ msgstr "Šis prisijungimo vardas jau užimtas"
 msgid "Username available"
 msgstr "Prisijungimo vardas laisvas"
 
-#: lib/screens/about_screen.dart:267
+#: lib/screens/about_screen.dart:284
 msgid ""
 "Video lessons: virtual classes use your school's chosen video service (by "
 "default the public Jitsi Meet service)"
@@ -2021,11 +2041,11 @@ msgstr "Virtuali klasė"
 msgid "Welcome, {name}!"
 msgstr "Sveiki, {name}!"
 
-#: lib/screens/about_screen.dart:253
+#: lib/screens/about_screen.dart:270
 msgid "What the app does not do"
 msgstr "Ko programėlė nedaro"
 
-#: lib/screens/about_screen.dart:240
+#: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "Ką programėlė saugo šiame įrenginyje"
 
@@ -2085,11 +2105,11 @@ msgstr ""
 msgid "Your data is up to date."
 msgstr "Jūsų duomenys atnaujinti."
 
-#: lib/screens/about_screen.dart:219
+#: lib/screens/about_screen.dart:236
 msgid "Your data stays with your school"
 msgstr "Jūsų duomenys lieka Jūsų mokykloje"
 
-#: lib/screens/about_screen.dart:245
+#: lib/screens/about_screen.dart:262
 msgid ""
 "Your last username and the last three school addresses you used, so you "
 "don't have to retype them"
@@ -2097,12 +2117,12 @@ msgstr ""
 "Paskutinis Jūsų prisijungimo vardas ir trys paskutiniai naudoti mokyklų "
 "adresai, kad nereikėtų jų įvesti iš naujo"
 
-#: lib/screens/about_screen.dart:293
+#: lib/screens/about_screen.dart:310
 msgid "Your rights and questions"
 msgstr "Jūsų teisės ir klausimai"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/about_screen.dart:298
+#: lib/screens/about_screen.dart:315
 msgid ""
 "Your school is responsible for your personal data in Gibbon. To see, correct"
 " or delete it, contact your school's data protection officer. For questions "
@@ -2121,7 +2141,7 @@ msgstr "Jūsų sesija bus perjungta į {name} ({role})."
 msgid "a previous year"
 msgstr "ankstesni metai"
 
-#: lib/screens/about_screen.dart:154
+#: lib/screens/about_screen.dart:176
 msgid "an app for Gibbon™"
 msgstr "programėlė Gibbon™ sistemai"
 
@@ -2141,7 +2161,7 @@ msgid "until {time}"
 msgstr "iki {time}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:246
+#: lib/screens/student_attendance_screen.dart:247
 msgid "{absent} absent of {total} sessions recorded"
 msgstr "Praleista {absent} iš {total} pažymėtų pamokų"
 
@@ -2154,7 +2174,7 @@ msgstr[1] "{count} nedalyvauja"
 msgstr[2] "{count} nedalyvauja"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:462
+#: lib/screens/homework_calendar_screen.dart:463
 msgid "{count} assess."
 msgid_plural "{count} assess."
 msgstr[0] "{count} vert."
@@ -2196,9 +2216,9 @@ msgstr[1] "Šiandien {count} pamokos"
 msgstr[2] "Šiandien {count} pamokų"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:362
-#: lib/screens/student_attendance_screen.dart:365
-#: lib/screens/student_attendance_screen.dart:369
+#: lib/screens/student_attendance_screen.dart:363
+#: lib/screens/student_attendance_screen.dart:366
+#: lib/screens/student_attendance_screen.dart:370
 msgid "{count} day"
 msgid_plural "{count} days"
 msgstr[0] "{count} diena"
@@ -2206,7 +2226,7 @@ msgstr[1] "{count} dienos"
 msgstr[2] "{count} dienų"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:460
+#: lib/screens/homework_calendar_screen.dart:461
 msgid "{count} due"
 msgid_plural "{count} due"
 msgstr[0] "{count} su terminu"
@@ -2238,7 +2258,7 @@ msgstr[1] "{count} šeimos"
 msgstr[2] "{count} šeimų"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:464
+#: lib/screens/homework_calendar_screen.dart:465
 msgid "{count} item"
 msgid_plural "{count} items"
 msgstr[0] "{count} elementas"
@@ -2283,7 +2303,7 @@ msgid "{count} of {total} students saved"
 msgstr "Išsaugota mokinių: {count} iš {total}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:379
+#: lib/screens/student_attendance_screen.dart:380
 msgid "{count} school day in term"
 msgid_plural "{count} school days in term"
 msgstr[0] "{count} mokslo diena pusmetyje"
@@ -2291,7 +2311,7 @@ msgstr[1] "{count} mokslo dienos pusmetyje"
 msgstr[2] "{count} mokslo dienų pusmetyje"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:378
+#: lib/screens/student_attendance_screen.dart:379
 msgid "{count} school day in the school year"
 msgid_plural "{count} school days in the school year"
 msgstr[0] "{count} mokslo diena mokslo metuose"

@@ -754,7 +754,12 @@ T = {'A punctuation mark or space': 'کوئی رموزِ اوقاف کا نشا�
                                                                                                                              'منتظمین کو نظر آتے ہیں۔ ویب سائٹ پر اجازتیں تبدیل نہیں ہوتیں۔',
  "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": '"روزانہ حاضری دیکھیں" میں "کلاس کے لحاظ سے" اور "سیکشن کے لحاظ سے" ویب سائٹ کی '
                                                                                                                       'طرح ہر کردار کی حاضری کی اجازتوں کے مطابق ہوتے ہیں۔',
- 'Attendance By Class': 'کلاس کے لحاظ سے حاضری'}
+ 'Attendance By Class': 'کلاس کے لحاظ سے حاضری',
+ 'App version': 'ایپ کا ورژن',
+ 'Check for an app update': 'ایپ کی اپ ڈیٹ چیک کریں',
+ 'Module update needed': 'ماڈیول کو اپ ڈیٹ کرنا ضروری ہے',
+ 'Module update not finished': 'ماڈیول کی اپ ڈیٹ مکمل نہیں ہوئی',
+ 'Update School Connect from the App Store or Google Play.': 'School Connect کو App Store یا Google Play سے اپ ڈیٹ کریں۔'}
 
 P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل ہو گیا', 'آج کے تمام {count} پیریڈ مکمل ہو گئے'),
  'At least {count} character': ('کم از کم {count} حرف', 'کم از کم {count} حروف'),

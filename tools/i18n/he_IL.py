@@ -646,7 +646,12 @@ T = {'A punctuation mark or space': 'סימן פיסוק או רווח',
  'Only Administrators see By Class and By Form Group in View Daily Attendance. Permissions on the website are not changed.': 'רק מנהלי מערכת רואים את "לפי קבוצת לימוד" ו"לפי כיתת אם" ב"הצג נוכחות '
                                                                                                                              'יומית". ההרשאות באתר אינן משתנות.',
  "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": '"לפי קבוצת לימוד" ו"לפי כיתת אם" ב"הצג נוכחות יומית" פועלים לפי הרשאות הנוכחות '
-                                                                                                                      'של כל תפקיד, כמו באתר.'}
+                                                                                                                      'של כל תפקיד, כמו באתר.',
+ 'App version': 'גרסת האפליקציה',
+ 'Check for an app update': 'יש לבדוק אם קיים עדכון לאפליקציה',
+ 'Module update needed': 'נדרש עדכון למודול',
+ 'Module update not finished': 'עדכון המודול לא הושלם',
+ 'Update School Connect from the App Store or Google Play.': 'יש לעדכן את School Connect מ-App Store או מ-Google Play.'}
 
 P = {'All {count} class done for today': ('השיעור של היום הסתיים', 'כל {count} השיעורים של היום הסתיימו'),
  'At least {count} character': ('לפחות תו אחד', 'לפחות {count} תווים'),

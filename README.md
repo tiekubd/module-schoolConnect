@@ -20,10 +20,11 @@ Full details are in the [School Connect privacy policy](https://highpointedu.com
 
 ## Compatibility
 
-Keep the module up to date: each app release is built for a module version, listed below. An older module still works with a newer app, but features that need newer server code are hidden. In the app, **About & Privacy** shows the school's module version and the version the app is built for.
+Keep the module up to date: each app release is built for a module version, listed below. An older module still works with a newer app, but features that need newer server code are hidden. In the app, **About & Privacy** shows the school's module version and a Status line that says whether the module or the app needs updating.
 
 | App | Built for module |
 |---|---|
+| 1.16.24 | 1.16.24 |
 | 1.16.23 | 1.16.23 |
 | 1.16.22 | 1.16.21 |
 | 1.16.21 | 1.16.19 |
