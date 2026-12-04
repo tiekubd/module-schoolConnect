@@ -73,10 +73,26 @@ if (isActionAccessible($guid, $connection2, '/modules/School Connect/index.php')
     echo '<br><br><h3>' . __('About') . '</h3>';
     echo '<p>School Connect' . ($moduleVersion !== '' ? ' v' . htmlspecialchars($moduleVersion) : '')
         . ' — developed by <a href="https://highpointedu.com" target="_blank">High Point Education</a>.</p>';
-    // The app is installed from the App Store / Google Play, not from a web
-    // page. During the pilot both listings are invite-only (TestFlight and
-    // Play closed testing), so there is no public store link yet — swap in
-    // the two store links here at public launch.
-    echo '<p>Get the app: School Connect is available on the App Store and Google Play by invitation during the pilot. '
-        . 'Contact <a href="mailto:tieku@highpointedu.com">tieku@highpointedu.com</a> for access.</p>';
+    // Newer module available? license.php caches the licence server's last
+    // answer, which carries latestModuleVersion (module 1.16.25+).
+    try {
+        $latest = null;
+        $cache = $connection2->prepare('SELECT response FROM gibbonConnectLicenseCache WHERE schoolHost = ? LIMIT 1');
+        $cache->execute([strtolower(trim($_SERVER['HTTP_HOST'] ?? ''))]);
+        $cached = json_decode((string) $cache->fetchColumn(), true);
+        if (is_array($cached) && is_string($cached['latestModuleVersion'] ?? null)) {
+            $latest = $cached['latestModuleVersion'];
+        }
+        if ($latest !== null && $moduleVersion !== '' && version_compare($latest, $moduleVersion, '>')) {
+            echo '<div class="warning"><b>' . sprintf(__('School Connect %1$s is available.'), htmlspecialchars($latest)) . '</b> '
+                . sprintf(__('This server has %1$s.'), htmlspecialchars($moduleVersion)) . ' '
+                . '<a href="https://github.com/tiekubd/module-schoolConnect/releases/latest" target="_blank">' . __('Download the update') . '</a>, '
+                . __('copy the School Connect folder over the old one, then click Update in System Admin > Manage Modules.') . '</div>';
+        }
+    } catch (Throwable $e) {
+        // No cache table yet (no one has signed in to the app): nothing to show.
+    }
+    echo '<p>Get the app: <a href="https://apps.apple.com/app/id6801255384" target="_blank">App Store</a> (iPhone) · '
+        . '<a href="https://play.google.com/store/apps/details?id=com.highpointedu.gibbon_connect" target="_blank">Google Play</a> (Android). '
+        . 'Questions: <a href="mailto:tieku@highpointedu.com">tieku@highpointedu.com</a></p>';
 }

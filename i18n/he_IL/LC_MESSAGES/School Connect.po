@@ -159,7 +159,7 @@ msgstr "עיון בפרופילים של אנשי הצוות"
 msgid "By Class"
 msgstr "לפי קבוצת לימוד"
 
-#: lib/screens/admin_settings_screen.dart:180
+#: lib/screens/admin_settings_screen.dart:218
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -528,7 +528,7 @@ msgstr "לא ניתן לטעון את רשימת התלמידים"
 msgid "Could not load school years"
 msgstr "לא ניתן לטעון את שנות הלימודים"
 
-#: lib/screens/admin_settings_screen.dart:54
+#: lib/screens/admin_settings_screen.dart:60
 msgid "Could not load settings"
 msgstr "לא ניתן לטעון את ההגדרות"
 
@@ -609,9 +609,9 @@ msgstr "לא ניתן לשמור את הנוכחות"
 msgid "Could not save for: {names}"
 msgstr "לא ניתן לשמור עבור: {names}"
 
-#: lib/screens/admin_settings_screen.dart:113
-#: lib/screens/admin_settings_screen.dart:123
-#: lib/screens/admin_settings_screen.dart:81
+#: lib/screens/admin_settings_screen.dart:119
+#: lib/screens/admin_settings_screen.dart:129
+#: lib/screens/admin_settings_screen.dart:151
 msgid "Could not save setting"
 msgstr "לא ניתן לשמור את ההגדרה"
 
@@ -739,6 +739,14 @@ msgstr "שכבות שניתן לרשום אליהן"
 #: lib/screens/admin_screen.dart:79
 msgid "Enroll existing students into the active school year"
 msgstr "רישום תלמידים קיימים לשנת הלימודים הנוכחית"
+
+#: lib/screens/admin_settings_screen.dart:234
+msgid ""
+"Everyone who can manage modules in Gibbon gets a notification when a new "
+"School Connect module is released."
+msgstr ""
+"כל מי שיכול לנהל מודולים ב-Gibbon יקבל התראה כאשר יוצא מודול School Connect "
+"חדש."
 
 #: lib/screens/data_personal_edit_screen.dart:430
 msgid "Family name as shown in ID documents"
@@ -885,7 +893,7 @@ msgstr ""
 "זה מסתיים לאחר שעתיים. כדי לחזור מוקדם יותר, יש ללחוץ על \"חזרה לחשבון שלי\""
 " בראש המסך."
 
-#: lib/screens/admin_settings_screen.dart:160
+#: lib/screens/admin_settings_screen.dart:198
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -893,11 +901,11 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "הצטרפות לשיעור מקוון"
 
-#: lib/screens/admin_settings_screen.dart:164
+#: lib/screens/admin_settings_screen.dart:202
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr "הכפתור \"הצטרפות לשיעור מקוון\" מוסתר בכל מקום"
 
-#: lib/screens/admin_settings_screen.dart:163
+#: lib/screens/admin_settings_screen.dart:201
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr "הכפתור \"הצטרפות לשיעור מקוון\" מוצג במערכת השעות ובמתכנן השיעורים"
 
@@ -1143,6 +1151,10 @@ msgstr "לא נמצאו התאמות"
 msgid "No notifications"
 msgstr "אין התראות"
 
+#: lib/screens/admin_settings_screen.dart:235
+msgid "No notifications about new School Connect module versions."
+msgstr "ללא התראות על גרסאות חדשות של מודול School Connect."
+
 #: lib/screens/course_class_roster_screen.dart:112
 msgid "No participants yet"
 msgstr "עדיין אין משתתפים"
@@ -1262,6 +1274,10 @@ msgstr ""
 msgid "Nothing scheduled"
 msgstr "אין דבר מתוכנן"
 
+#: lib/screens/admin_settings_screen.dart:231
+msgid "Notify administrators about module updates"
+msgstr "הודעה למנהלי מערכת על עדכוני המודול"
+
 #: lib/screens/attendance_menu_screen.dart:164
 #: lib/screens/facility_timetable_screen.dart:393
 #: lib/screens/my_timetable_screen.dart:563
@@ -1280,7 +1296,7 @@ msgstr ""
 "פעם ביום, שרת בית הספר שלך מוסר ל-High Point רק את כתובת האתר שלו, כדי לאמת "
 "את המנוי של בית הספר. לא נשלח שום מידע אישי."
 
-#: lib/screens/admin_settings_screen.dart:179
+#: lib/screens/admin_settings_screen.dart:217
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1304,7 +1320,7 @@ msgstr "נפתח ב-"
 msgid "Other Registers"
 msgstr "רשימות נוכחות אחרות"
 
-#: lib/screens/admin_settings_screen.dart:176
+#: lib/screens/admin_settings_screen.dart:214
 msgid "Other Registers for Administrators only"
 msgstr "רשימות נוכחות אחרות למנהלי מערכת בלבד"
 
@@ -1895,6 +1911,10 @@ msgid "Update the School Connect module to {version} for all features."
 msgstr ""
 "יש לעדכן את מודול School Connect לגרסה {version} כדי ליהנות מכל התכונות."
 
+#: lib/screens/admin_settings_screen.dart:227
+msgid "Updates"
+msgstr "עדכונים"
+
 #: lib/screens/staff_edit_screen.dart:291
 msgid "Used to group staff in a staff directory."
 msgstr "משמש לקיבוץ אנשי צוות במדריך הצוות."
@@ -1997,7 +2017,7 @@ msgstr "צפייה בתעודות שלך"
 msgid "Viewing as {name}"
 msgstr "צפייה בתור {name}"
 
-#: lib/screens/admin_settings_screen.dart:154
+#: lib/screens/admin_settings_screen.dart:192
 msgid "Virtual Classroom"
 msgstr "כיתה מקוונת"
 

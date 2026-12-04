@@ -654,7 +654,12 @@ T = {'A punctuation mark or space': 'Bir noktalama işareti veya boşluk',
  'Check for an app update': 'Uygulama güncellemesi olup olmadığını kontrol edin',
  'Module update needed': 'Modül güncellemesi gerekli',
  'Module update not finished': 'Modül güncellemesi tamamlanmadı',
- 'Update School Connect from the App Store or Google Play.': "School Connect'i App Store'dan veya Google Play'den güncelleyin."}
+ 'Update School Connect from the App Store or Google Play.': "School Connect'i App Store'dan veya Google Play'den güncelleyin.",
+ 'Updates': 'Güncellemeler',
+ 'Notify administrators about module updates': 'Modül güncellemelerini yöneticilere bildir',
+ 'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': "Gibbon'da modülleri yönetebilen herkes, yeni bir School Connect modülü "
+                                                                                                                'yayımlandığında bildirim alır.',
+ 'No notifications about new School Connect module versions.': 'Yeni School Connect modülü sürümleri hakkında bildirim yok.'}
 
 P = {'At least {count} character': ('En az {count} karakter', 'En az {count} karakter'),
  'Behaviour records saved for {count} student!': ('{count} öğrenci için davranış kaydı kaydedildi!', '{count} öğrenci için davranış kayıtları kaydedildi!'),

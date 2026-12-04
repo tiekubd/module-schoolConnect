@@ -671,7 +671,12 @@ T = {'A punctuation mark or space': 'Skyrybos ženklas arba tarpas',
  'Check for an app update': 'Patikrinkite, ar yra programėlės atnaujinimas',
  'Module update needed': 'Reikia atnaujinti modulį',
  'Module update not finished': 'Modulio atnaujinimas nebaigtas',
- 'Update School Connect from the App Store or Google Play.': 'Atnaujinkite School Connect per App Store arba Google Play.'}
+ 'Update School Connect from the App Store or Google Play.': 'Atnaujinkite School Connect per App Store arba Google Play.',
+ 'Updates': 'Atnaujinimai',
+ 'Notify administrators about module updates': 'Pranešti administratoriams apie modulio atnaujinimus',
+ 'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Visi, galintys valdyti modulius Gibbon sistemoje, gauna pranešimą, kai išleidžiamas '
+                                                                                                                'naujas School Connect modulis.',
+ 'No notifications about new School Connect module versions.': 'Jokių pranešimų apie naujas School Connect modulio versijas.'}
 
 P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})'),
  'At least {count} character': ('Bent {count} simbolis', 'Bent {count} simboliai', 'Bent {count} simbolių'),

@@ -159,7 +159,7 @@ msgstr "Περιήγηση στα προφίλ του προσωπικού"
 msgid "By Class"
 msgstr "Ανά ομάδα μαθήματος"
 
-#: lib/screens/admin_settings_screen.dart:180
+#: lib/screens/admin_settings_screen.dart:218
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -536,7 +536,7 @@ msgstr "Δεν ήταν δυνατή η φόρτωση του καταλόγου
 msgid "Could not load school years"
 msgstr "Δεν ήταν δυνατή η φόρτωση των σχολικών ετών"
 
-#: lib/screens/admin_settings_screen.dart:54
+#: lib/screens/admin_settings_screen.dart:60
 msgid "Could not load settings"
 msgstr "Δεν ήταν δυνατή η φόρτωση των ρυθμίσεων"
 
@@ -617,9 +617,9 @@ msgstr "Δεν ήταν δυνατή η αποθήκευση των παρουσ
 msgid "Could not save for: {names}"
 msgstr "Δεν ήταν δυνατή η αποθήκευση για: {names}"
 
-#: lib/screens/admin_settings_screen.dart:113
-#: lib/screens/admin_settings_screen.dart:123
-#: lib/screens/admin_settings_screen.dart:81
+#: lib/screens/admin_settings_screen.dart:119
+#: lib/screens/admin_settings_screen.dart:129
+#: lib/screens/admin_settings_screen.dart:151
 msgid "Could not save setting"
 msgstr "Δεν ήταν δυνατή η αποθήκευση της ρύθμισης"
 
@@ -747,6 +747,14 @@ msgstr "Τάξεις για εγγραφή"
 #: lib/screens/admin_screen.dart:79
 msgid "Enroll existing students into the active school year"
 msgstr "Εγγραφή υπαρχόντων μαθητών στο τρέχον σχολικό έτος"
+
+#: lib/screens/admin_settings_screen.dart:234
+msgid ""
+"Everyone who can manage modules in Gibbon gets a notification when a new "
+"School Connect module is released."
+msgstr ""
+"Όσοι μπορούν να διαχειρίζονται λειτουργίες στο Gibbon λαμβάνουν ειδοποίηση "
+"όταν κυκλοφορεί νέα λειτουργία School Connect."
 
 #: lib/screens/data_personal_edit_screen.dart:430
 msgid "Family name as shown in ID documents"
@@ -901,7 +909,7 @@ msgstr ""
 "Λήγει μετά από 2 ώρες. Για να επιστρέψετε νωρίτερα, πατήστε «Επιστροφή στον "
 "λογαριασμό μου» στο πάνω μέρος της οθόνης."
 
-#: lib/screens/admin_settings_screen.dart:160
+#: lib/screens/admin_settings_screen.dart:198
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -909,11 +917,11 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "Συμμετοχή στην εικονική τάξη"
 
-#: lib/screens/admin_settings_screen.dart:164
+#: lib/screens/admin_settings_screen.dart:202
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr "Το κουμπί «Συμμετοχή στην εικονική τάξη» είναι κρυφό παντού"
 
-#: lib/screens/admin_settings_screen.dart:163
+#: lib/screens/admin_settings_screen.dart:201
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr ""
 "Το κουμπί «Συμμετοχή στην εικονική τάξη» εμφανίζεται στο πρόγραμμα και στον "
@@ -1162,6 +1170,10 @@ msgstr "Δεν βρέθηκαν αποτελέσματα"
 msgid "No notifications"
 msgstr "Δεν υπάρχουν ειδοποιήσεις"
 
+#: lib/screens/admin_settings_screen.dart:235
+msgid "No notifications about new School Connect module versions."
+msgstr "Χωρίς ειδοποιήσεις για νέες εκδόσεις της λειτουργίας School Connect."
+
 #: lib/screens/course_class_roster_screen.dart:112
 msgid "No participants yet"
 msgstr "Δεν υπάρχουν ακόμη συμμετέχοντες"
@@ -1285,6 +1297,10 @@ msgstr ""
 msgid "Nothing scheduled"
 msgstr "Τίποτα προγραμματισμένο"
 
+#: lib/screens/admin_settings_screen.dart:231
+msgid "Notify administrators about module updates"
+msgstr "Ειδοποίηση διαχειριστών για ενημερώσεις της λειτουργίας"
+
 #: lib/screens/attendance_menu_screen.dart:164
 #: lib/screens/facility_timetable_screen.dart:393
 #: lib/screens/my_timetable_screen.dart:563
@@ -1304,7 +1320,7 @@ msgstr ""
 "μόνο τη διεύθυνση του ιστότοπού του, για να επιβεβαιωθεί η συνδρομή του "
 "σχολείου. Δεν αποστέλλονται προσωπικά δεδομένα."
 
-#: lib/screens/admin_settings_screen.dart:179
+#: lib/screens/admin_settings_screen.dart:217
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1332,7 +1348,7 @@ msgstr "Ανοίγει στις"
 msgid "Other Registers"
 msgstr "Άλλα παρουσιολόγια"
 
-#: lib/screens/admin_settings_screen.dart:176
+#: lib/screens/admin_settings_screen.dart:214
 msgid "Other Registers for Administrators only"
 msgstr "Άλλα παρουσιολόγια μόνο για διαχειριστές"
 
@@ -1949,6 +1965,10 @@ msgstr ""
 "Ενημερώστε τη λειτουργία School Connect στην έκδοση {version} για όλες τις "
 "δυνατότητες."
 
+#: lib/screens/admin_settings_screen.dart:227
+msgid "Updates"
+msgstr "Ενημερώσεις"
+
 #: lib/screens/staff_edit_screen.dart:291
 msgid "Used to group staff in a staff directory."
 msgstr ""
@@ -2052,7 +2072,7 @@ msgstr "Δείτε τους ελέγχους προόδου σας"
 msgid "Viewing as {name}"
 msgstr "Προβολή ως {name}"
 
-#: lib/screens/admin_settings_screen.dart:154
+#: lib/screens/admin_settings_screen.dart:192
 msgid "Virtual Classroom"
 msgstr "Εικονική τάξη"
 

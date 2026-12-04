@@ -156,7 +156,7 @@ msgstr "Xem hồ sơ nhân viên"
 msgid "By Class"
 msgstr "Theo lớp học"
 
-#: lib/screens/admin_settings_screen.dart:180
+#: lib/screens/admin_settings_screen.dart:218
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -528,7 +528,7 @@ msgstr "Không thể tải danh sách lớp"
 msgid "Could not load school years"
 msgstr "Không thể tải các năm học"
 
-#: lib/screens/admin_settings_screen.dart:54
+#: lib/screens/admin_settings_screen.dart:60
 msgid "Could not load settings"
 msgstr "Không thể tải cài đặt"
 
@@ -609,9 +609,9 @@ msgstr "Không thể lưu điểm danh"
 msgid "Could not save for: {names}"
 msgstr "Không thể lưu cho: {names}"
 
-#: lib/screens/admin_settings_screen.dart:113
-#: lib/screens/admin_settings_screen.dart:123
-#: lib/screens/admin_settings_screen.dart:81
+#: lib/screens/admin_settings_screen.dart:119
+#: lib/screens/admin_settings_screen.dart:129
+#: lib/screens/admin_settings_screen.dart:151
 msgid "Could not save setting"
 msgstr "Không thể lưu cài đặt"
 
@@ -737,6 +737,14 @@ msgstr "Các khối có thể ghi danh"
 #: lib/screens/admin_screen.dart:79
 msgid "Enroll existing students into the active school year"
 msgstr "Ghi danh học sinh hiện có vào năm học hiện tại"
+
+#: lib/screens/admin_settings_screen.dart:234
+msgid ""
+"Everyone who can manage modules in Gibbon gets a notification when a new "
+"School Connect module is released."
+msgstr ""
+"Những người quản lý module trong Gibbon sẽ nhận thông báo khi có module "
+"School Connect mới."
 
 #: lib/screens/data_personal_edit_screen.dart:430
 msgid "Family name as shown in ID documents"
@@ -887,7 +895,7 @@ msgstr ""
 "Sẽ kết thúc sau 2 giờ. Để quay lại sớm hơn, hãy nhấn \"Quay về tài khoản của"
 " tôi\" ở đầu màn hình."
 
-#: lib/screens/admin_settings_screen.dart:160
+#: lib/screens/admin_settings_screen.dart:198
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -895,11 +903,11 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "Vào lớp học trực tuyến"
 
-#: lib/screens/admin_settings_screen.dart:164
+#: lib/screens/admin_settings_screen.dart:202
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr "Nút \"Vào lớp học trực tuyến\" bị ẩn ở mọi nơi"
 
-#: lib/screens/admin_settings_screen.dart:163
+#: lib/screens/admin_settings_screen.dart:201
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr ""
 "Nút \"Vào lớp học trực tuyến\" hiện trên thời khóa biểu và kế hoạch bài dạy"
@@ -1147,6 +1155,10 @@ msgstr "Không tìm thấy kết quả"
 msgid "No notifications"
 msgstr "Không có thông báo"
 
+#: lib/screens/admin_settings_screen.dart:235
+msgid "No notifications about new School Connect module versions."
+msgstr "Không thông báo về phiên bản module School Connect mới."
+
 #: lib/screens/course_class_roster_screen.dart:112
 msgid "No participants yet"
 msgstr "Chưa có người tham gia"
@@ -1268,6 +1280,10 @@ msgstr ""
 msgid "Nothing scheduled"
 msgstr "Không có lịch"
 
+#: lib/screens/admin_settings_screen.dart:231
+msgid "Notify administrators about module updates"
+msgstr "Thông báo cho quản trị viên về bản cập nhật module"
+
 #: lib/screens/attendance_menu_screen.dart:164
 #: lib/screens/facility_timetable_screen.dart:393
 #: lib/screens/my_timetable_screen.dart:563
@@ -1286,7 +1302,7 @@ msgstr ""
 "Mỗi ngày một lần, máy chủ của trường chỉ gửi cho High Point địa chỉ web của "
 "trường để xác nhận gói đăng ký. Không có thông tin cá nhân nào được gửi."
 
-#: lib/screens/admin_settings_screen.dart:179
+#: lib/screens/admin_settings_screen.dart:217
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1311,7 +1327,7 @@ msgstr "Mở lúc"
 msgid "Other Registers"
 msgstr "Sổ điểm danh khác"
 
-#: lib/screens/admin_settings_screen.dart:176
+#: lib/screens/admin_settings_screen.dart:214
 msgid "Other Registers for Administrators only"
 msgstr "Sổ điểm danh khác chỉ dành cho quản trị viên"
 
@@ -1909,6 +1925,10 @@ msgid "Update the School Connect module to {version} for all features."
 msgstr ""
 "Hãy cập nhật module School Connect lên {version} để dùng đầy đủ tính năng."
 
+#: lib/screens/admin_settings_screen.dart:227
+msgid "Updates"
+msgstr "Cập nhật"
+
 #: lib/screens/staff_edit_screen.dart:291
 msgid "Used to group staff in a staff directory."
 msgstr "Dùng để nhóm nhân viên trong danh bạ nhân viên."
@@ -2011,7 +2031,7 @@ msgstr "Xem phiếu báo điểm của bạn"
 msgid "Viewing as {name}"
 msgstr "Đang xem với tư cách {name}"
 
-#: lib/screens/admin_settings_screen.dart:154
+#: lib/screens/admin_settings_screen.dart:192
 msgid "Virtual Classroom"
 msgstr "Lớp học trực tuyến"
 

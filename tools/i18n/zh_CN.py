@@ -481,7 +481,11 @@ T = {'A punctuation mark or space': '一个标点符号或空格',
  'Check for an app update': '请检查应用更新',
  'Module update needed': '需要更新模块',
  'Module update not finished': '模块更新未完成',
- 'Update School Connect from the App Store or Google Play.': '请通过 App Store 或 Google Play 更新 School Connect。'}
+ 'Update School Connect from the App Store or Google Play.': '请通过 App Store 或 Google Play 更新 School Connect。',
+ 'Updates': '更新',
+ 'Notify administrators about module updates': '通知管理员模块更新',
+ 'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': '可在 Gibbon 中管理模块的用户会在新的 School Connect 模块发布时收到通知。',
+ 'No notifications about new School Connect module versions.': '不通知 School Connect 模块的新版本。'}
 
 P = {'All {count} class done for today': ('今天全部 {count} 节已完成',),
  'At least {count} character': ('至少 {count} 个字符',),

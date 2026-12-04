@@ -166,7 +166,7 @@ msgstr "Răsfoiți profilurile personalului"
 msgid "By Class"
 msgstr "După grupă"
 
-#: lib/screens/admin_settings_screen.dart:180
+#: lib/screens/admin_settings_screen.dart:218
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -540,7 +540,7 @@ msgstr "Nu s-a putut încărca lista"
 msgid "Could not load school years"
 msgstr "Nu s-au putut încărca anii școlari"
 
-#: lib/screens/admin_settings_screen.dart:54
+#: lib/screens/admin_settings_screen.dart:60
 msgid "Could not load settings"
 msgstr "Nu s-au putut încărca setările"
 
@@ -621,9 +621,9 @@ msgstr "Salvarea prezenței nu a reușit"
 msgid "Could not save for: {names}"
 msgstr "Salvarea nu a reușit pentru: {names}"
 
-#: lib/screens/admin_settings_screen.dart:113
-#: lib/screens/admin_settings_screen.dart:123
-#: lib/screens/admin_settings_screen.dart:81
+#: lib/screens/admin_settings_screen.dart:119
+#: lib/screens/admin_settings_screen.dart:129
+#: lib/screens/admin_settings_screen.dart:151
 msgid "Could not save setting"
 msgstr "Salvarea setării nu a reușit"
 
@@ -753,6 +753,14 @@ msgstr "Ani de studiu pentru înscriere"
 #: lib/screens/admin_screen.dart:79
 msgid "Enroll existing students into the active school year"
 msgstr "Înscrieți elevii existenți în anul școlar activ"
+
+#: lib/screens/admin_settings_screen.dart:234
+msgid ""
+"Everyone who can manage modules in Gibbon gets a notification when a new "
+"School Connect module is released."
+msgstr ""
+"Toți cei care pot gestiona module în Gibbon primesc o notificare când apare "
+"un nou modul School Connect."
 
 #: lib/screens/data_personal_edit_screen.dart:430
 msgid "Family name as shown in ID documents"
@@ -909,7 +917,7 @@ msgstr ""
 "Se încheie după 2 ore. Pentru a reveni mai devreme, folosiți \"Înapoi la "
 "contul meu\" din partea de sus a ecranului."
 
-#: lib/screens/admin_settings_screen.dart:160
+#: lib/screens/admin_settings_screen.dart:198
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -917,12 +925,12 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "Intră la ora online"
 
-#: lib/screens/admin_settings_screen.dart:164
+#: lib/screens/admin_settings_screen.dart:202
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr ""
 "\"Intră la ora online\" este ascuns peste tot unde ar apărea în mod normal"
 
-#: lib/screens/admin_settings_screen.dart:163
+#: lib/screens/admin_settings_screen.dart:201
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr "\"Intră la ora online\" apare în orar și în planificare"
 
@@ -1169,6 +1177,10 @@ msgstr "Nu s-a găsit nimic"
 msgid "No notifications"
 msgstr "Nicio notificare"
 
+#: lib/screens/admin_settings_screen.dart:235
+msgid "No notifications about new School Connect module versions."
+msgstr "Fără notificări despre versiunile noi ale modulului School Connect."
+
 #: lib/screens/course_class_roster_screen.dart:112
 msgid "No participants yet"
 msgstr "Încă nu există participanți"
@@ -1290,6 +1302,10 @@ msgstr ""
 msgid "Nothing scheduled"
 msgstr "Nimic programat"
 
+#: lib/screens/admin_settings_screen.dart:231
+msgid "Notify administrators about module updates"
+msgstr "Anunțați administratorii despre actualizările modulului"
+
 #: lib/screens/attendance_menu_screen.dart:164
 #: lib/screens/facility_timetable_screen.dart:393
 #: lib/screens/my_timetable_screen.dart:563
@@ -1308,7 +1324,7 @@ msgstr ""
 "O dată pe zi, serverul școlii comunică firmei High Point doar propria adresă"
 " web, pentru a confirma abonamentul școlii. Nu se trimit date personale."
 
-#: lib/screens/admin_settings_screen.dart:179
+#: lib/screens/admin_settings_screen.dart:217
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1333,7 +1349,7 @@ msgstr "Se deschide la"
 msgid "Other Registers"
 msgstr "Alte cataloage"
 
-#: lib/screens/admin_settings_screen.dart:176
+#: lib/screens/admin_settings_screen.dart:214
 msgid "Other Registers for Administrators only"
 msgstr "Alte cataloage doar pentru administratori"
 
@@ -1959,6 +1975,10 @@ msgstr ""
 "Actualizați modulul School Connect la versiunea {version} pentru toate "
 "funcțiile."
 
+#: lib/screens/admin_settings_screen.dart:227
+msgid "Updates"
+msgstr "Actualizări"
+
 #: lib/screens/staff_edit_screen.dart:291
 msgid "Used to group staff in a staff directory."
 msgstr "Folosit pentru gruparea personalului în lista personalului."
@@ -2065,7 +2085,7 @@ msgstr "Vizualizați-vă situațiile școlare"
 msgid "Viewing as {name}"
 msgstr "Vizualizare ca {name}"
 
-#: lib/screens/admin_settings_screen.dart:154
+#: lib/screens/admin_settings_screen.dart:192
 msgid "Virtual Classroom"
 msgstr "Clasă virtuală"
 

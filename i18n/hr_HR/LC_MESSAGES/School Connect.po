@@ -162,7 +162,7 @@ msgstr "Pregledajte profile osoblja"
 msgid "By Class"
 msgstr "Po grupi"
 
-#: lib/screens/admin_settings_screen.dart:180
+#: lib/screens/admin_settings_screen.dart:218
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -535,7 +535,7 @@ msgstr "Učitavanje popisa nije uspjelo"
 msgid "Could not load school years"
 msgstr "Učitavanje školskih godina nije uspjelo"
 
-#: lib/screens/admin_settings_screen.dart:54
+#: lib/screens/admin_settings_screen.dart:60
 msgid "Could not load settings"
 msgstr "Učitavanje postavki nije uspjelo"
 
@@ -616,9 +616,9 @@ msgstr "Spremanje prisutnosti nije uspjelo"
 msgid "Could not save for: {names}"
 msgstr "Spremanje nije uspjelo za: {names}"
 
-#: lib/screens/admin_settings_screen.dart:113
-#: lib/screens/admin_settings_screen.dart:123
-#: lib/screens/admin_settings_screen.dart:81
+#: lib/screens/admin_settings_screen.dart:119
+#: lib/screens/admin_settings_screen.dart:129
+#: lib/screens/admin_settings_screen.dart:151
 msgid "Could not save setting"
 msgstr "Spremanje postavke nije uspjelo"
 
@@ -748,6 +748,14 @@ msgstr "Razredi za upis"
 #: lib/screens/admin_screen.dart:79
 msgid "Enroll existing students into the active school year"
 msgstr "Upišite postojeće učenike u aktivnu školsku godinu"
+
+#: lib/screens/admin_settings_screen.dart:234
+msgid ""
+"Everyone who can manage modules in Gibbon gets a notification when a new "
+"School Connect module is released."
+msgstr ""
+"Svi koji mogu upravljati modulima u Gibbonu dobivaju obavijest kada izađe "
+"novi modul School Connect."
 
 #: lib/screens/data_personal_edit_screen.dart:430
 msgid "Family name as shown in ID documents"
@@ -900,7 +908,7 @@ msgstr ""
 "Završava nakon 2 sata. Za raniji povratak upotrijebite \"Povratak na moj "
 "račun\" pri vrhu zaslona."
 
-#: lib/screens/admin_settings_screen.dart:160
+#: lib/screens/admin_settings_screen.dart:198
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -908,13 +916,13 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "Pridruži se virtualnoj nastavi"
 
-#: lib/screens/admin_settings_screen.dart:164
+#: lib/screens/admin_settings_screen.dart:202
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr ""
 "\"Pridruži se virtualnoj nastavi\" skriveno je svugdje gdje bi se inače "
 "prikazivalo"
 
-#: lib/screens/admin_settings_screen.dart:163
+#: lib/screens/admin_settings_screen.dart:201
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr "\"Pridruži se virtualnoj nastavi\" prikazuje se u rasporedu i planeru"
 
@@ -1160,6 +1168,10 @@ msgstr "Nema rezultata"
 msgid "No notifications"
 msgstr "Nema obavijesti"
 
+#: lib/screens/admin_settings_screen.dart:235
+msgid "No notifications about new School Connect module versions."
+msgstr "Bez obavijesti o novim inačicama modula School Connect."
+
 #: lib/screens/course_class_roster_screen.dart:112
 msgid "No participants yet"
 msgstr "Još nema sudionika"
@@ -1281,6 +1293,10 @@ msgstr ""
 msgid "Nothing scheduled"
 msgstr "Ništa nije zakazano"
 
+#: lib/screens/admin_settings_screen.dart:231
+msgid "Notify administrators about module updates"
+msgstr "Obavijesti administratore o ažuriranjima modula"
+
 #: lib/screens/attendance_menu_screen.dart:164
 #: lib/screens/facility_timetable_screen.dart:393
 #: lib/screens/my_timetable_screen.dart:563
@@ -1299,7 +1315,7 @@ msgstr ""
 "Jednom dnevno poslužitelj vaše škole šalje tvrtki High Point samo svoju web-"
 "adresu kako bi potvrdio pretplatu škole. Ne šalju se nikakvi osobni podaci."
 
-#: lib/screens/admin_settings_screen.dart:179
+#: lib/screens/admin_settings_screen.dart:217
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1324,7 +1340,7 @@ msgstr "Otvara se u"
 msgid "Other Registers"
 msgstr "Ostale evidencije"
 
-#: lib/screens/admin_settings_screen.dart:176
+#: lib/screens/admin_settings_screen.dart:214
 msgid "Other Registers for Administrators only"
 msgstr "Ostale evidencije samo za administratore"
 
@@ -1932,6 +1948,10 @@ msgstr "Ažurirajte School Connect putem App Storea ili Google Playa."
 msgid "Update the School Connect module to {version} for all features."
 msgstr "Ažurirajte modul School Connect na inačicu {version} za sve značajke."
 
+#: lib/screens/admin_settings_screen.dart:227
+msgid "Updates"
+msgstr "Ažuriranja"
+
 #: lib/screens/staff_edit_screen.dart:291
 msgid "Used to group staff in a staff directory."
 msgstr "Koristi se za grupiranje djelatnika u imeniku osoblja."
@@ -2034,7 +2054,7 @@ msgstr "Pregledajte svoje izvještaje o uspjehu"
 msgid "Viewing as {name}"
 msgstr "Prikaz kao {name}"
 
-#: lib/screens/admin_settings_screen.dart:154
+#: lib/screens/admin_settings_screen.dart:192
 msgid "Virtual Classroom"
 msgstr "Virtualna učionica"
 

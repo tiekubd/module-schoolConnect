@@ -686,7 +686,12 @@ T = {'A punctuation mark or space': 'Розділовий знак або про
  'Check for an app update': 'Перевірте наявність оновлення застосунку',
  'Module update needed': 'Потрібно оновити модуль',
  'Module update not finished': 'Оновлення модуля не завершено',
- 'Update School Connect from the App Store or Google Play.': 'Оновіть School Connect з App Store або Google Play.'}
+ 'Update School Connect from the App Store or Google Play.': 'Оновіть School Connect з App Store або Google Play.',
+ 'Updates': 'Оновлення',
+ 'Notify administrators about module updates': 'Сповіщати адміністраторів про оновлення модуля',
+ 'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Усі, хто може керувати модулями в Gibbon, отримують сповіщення, коли виходить новий '
+                                                                                                                'модуль School Connect.',
+ 'No notifications about new School Connect module versions.': 'Без сповіщень про нові версії модуля School Connect.'}
 
 P = {'All {count} class done for today': ('Усі уроки на сьогодні завершено ({count})',
                                       'Усі уроки на сьогодні завершено ({count})',

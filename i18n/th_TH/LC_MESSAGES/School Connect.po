@@ -156,7 +156,7 @@ msgstr "ดูโปรไฟล์บุคลากร"
 msgid "By Class"
 msgstr "ตามกลุ่มเรียน"
 
-#: lib/screens/admin_settings_screen.dart:180
+#: lib/screens/admin_settings_screen.dart:218
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -525,7 +525,7 @@ msgstr "โหลดรายชื่อนักเรียนไม่สำ
 msgid "Could not load school years"
 msgstr "โหลดปีการศึกษาไม่สำเร็จ"
 
-#: lib/screens/admin_settings_screen.dart:54
+#: lib/screens/admin_settings_screen.dart:60
 msgid "Could not load settings"
 msgstr "โหลดการตั้งค่าไม่สำเร็จ"
 
@@ -606,9 +606,9 @@ msgstr "บันทึกการเช็คชื่อไม่สำเร
 msgid "Could not save for: {names}"
 msgstr "บันทึกไม่สำเร็จสำหรับ: {names}"
 
-#: lib/screens/admin_settings_screen.dart:113
-#: lib/screens/admin_settings_screen.dart:123
-#: lib/screens/admin_settings_screen.dart:81
+#: lib/screens/admin_settings_screen.dart:119
+#: lib/screens/admin_settings_screen.dart:129
+#: lib/screens/admin_settings_screen.dart:151
 msgid "Could not save setting"
 msgstr "บันทึกการตั้งค่าไม่สำเร็จ"
 
@@ -734,6 +734,14 @@ msgstr "ระดับชั้นที่ลงทะเบียนได้
 #: lib/screens/admin_screen.dart:79
 msgid "Enroll existing students into the active school year"
 msgstr "ลงทะเบียนนักเรียนเดิมเข้าปีการศึกษาปัจจุบัน"
+
+#: lib/screens/admin_settings_screen.dart:234
+msgid ""
+"Everyone who can manage modules in Gibbon gets a notification when a new "
+"School Connect module is released."
+msgstr ""
+"ผู้ที่จัดการโมดูลใน Gibbon ได้จะได้รับการแจ้งเตือนเมื่อมีโมดูล School "
+"Connect ใหม่"
 
 #: lib/screens/data_personal_edit_screen.dart:430
 msgid "Family name as shown in ID documents"
@@ -883,7 +891,7 @@ msgstr ""
 "จะสิ้นสุดหลังจาก 2 ชั่วโมง หากต้องการกลับเร็วกว่านั้น ให้กด "
 "\"กลับไปที่บัญชีของฉัน\" ที่ด้านบนของหน้าจอ"
 
-#: lib/screens/admin_settings_screen.dart:160
+#: lib/screens/admin_settings_screen.dart:198
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -891,11 +899,11 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "เข้าร่วมห้องเรียนออนไลน์"
 
-#: lib/screens/admin_settings_screen.dart:164
+#: lib/screens/admin_settings_screen.dart:202
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr "ซ่อนปุ่ม \"เข้าร่วมห้องเรียนออนไลน์\" ในทุกที่"
 
-#: lib/screens/admin_settings_screen.dart:163
+#: lib/screens/admin_settings_screen.dart:201
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr "แสดงปุ่ม \"เข้าร่วมห้องเรียนออนไลน์\" ในตารางเรียนและแผนการสอน"
 
@@ -1141,6 +1149,10 @@ msgstr "ไม่พบรายการที่ตรงกัน"
 msgid "No notifications"
 msgstr "ไม่มีการแจ้งเตือน"
 
+#: lib/screens/admin_settings_screen.dart:235
+msgid "No notifications about new School Connect module versions."
+msgstr "ไม่แจ้งเตือนเกี่ยวกับโมดูล School Connect เวอร์ชันใหม่"
+
 #: lib/screens/course_class_roster_screen.dart:112
 msgid "No participants yet"
 msgstr "ยังไม่มีผู้เข้าร่วม"
@@ -1260,6 +1272,10 @@ msgstr ""
 msgid "Nothing scheduled"
 msgstr "ไม่มีกำหนดการ"
 
+#: lib/screens/admin_settings_screen.dart:231
+msgid "Notify administrators about module updates"
+msgstr "แจ้งผู้ดูแลระบบเมื่อมีการอัปเดตโมดูล"
+
 #: lib/screens/attendance_menu_screen.dart:164
 #: lib/screens/facility_timetable_screen.dart:393
 #: lib/screens/my_timetable_screen.dart:563
@@ -1279,7 +1295,7 @@ msgstr ""
 "เพียงที่อยู่เว็บไซต์ของตนเพื่อยืนยันการสมัครใช้งานของโรงเรียน "
 "ไม่มีการส่งข้อมูลส่วนบุคคลใดๆ"
 
-#: lib/screens/admin_settings_screen.dart:179
+#: lib/screens/admin_settings_screen.dart:217
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1303,7 +1319,7 @@ msgstr "เปิดเวลา"
 msgid "Other Registers"
 msgstr "การเช็คชื่ออื่นๆ"
 
-#: lib/screens/admin_settings_screen.dart:176
+#: lib/screens/admin_settings_screen.dart:214
 msgid "Other Registers for Administrators only"
 msgstr "การเช็คชื่ออื่นๆ เฉพาะผู้ดูแลระบบ"
 
@@ -1896,6 +1912,10 @@ msgstr "อัปเดต School Connect จาก App Store หรือ Googl
 msgid "Update the School Connect module to {version} for all features."
 msgstr "อัปเดตโมดูล School Connect เป็นเวอร์ชัน {version} เพื่อใช้ทุกฟีเจอร์"
 
+#: lib/screens/admin_settings_screen.dart:227
+msgid "Updates"
+msgstr "การอัปเดต"
+
 #: lib/screens/staff_edit_screen.dart:291
 msgid "Used to group staff in a staff directory."
 msgstr "ใช้จัดกลุ่มบุคลากรในทำเนียบบุคลากร"
@@ -1998,7 +2018,7 @@ msgstr "ดูรายงานผลการเรียนของคุณ
 msgid "Viewing as {name}"
 msgstr "กำลังดูในฐานะ {name}"
 
-#: lib/screens/admin_settings_screen.dart:154
+#: lib/screens/admin_settings_screen.dart:192
 msgid "Virtual Classroom"
 msgstr "ห้องเรียนออนไลน์"
 

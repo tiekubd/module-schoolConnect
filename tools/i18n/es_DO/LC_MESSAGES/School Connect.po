@@ -159,7 +159,7 @@ msgstr "Ver perfiles del personal"
 msgid "By Class"
 msgstr "Por clase"
 
-#: lib/screens/admin_settings_screen.dart:180
+#: lib/screens/admin_settings_screen.dart:218
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -532,7 +532,7 @@ msgstr "No se pudo cargar la lista"
 msgid "Could not load school years"
 msgstr "No se pudieron cargar los años escolares"
 
-#: lib/screens/admin_settings_screen.dart:54
+#: lib/screens/admin_settings_screen.dart:60
 msgid "Could not load settings"
 msgstr "No se pudo cargar la configuración"
 
@@ -613,9 +613,9 @@ msgstr "No se pudo guardar la asistencia"
 msgid "Could not save for: {names}"
 msgstr "No se pudo guardar para: {names}"
 
-#: lib/screens/admin_settings_screen.dart:113
-#: lib/screens/admin_settings_screen.dart:123
-#: lib/screens/admin_settings_screen.dart:81
+#: lib/screens/admin_settings_screen.dart:119
+#: lib/screens/admin_settings_screen.dart:129
+#: lib/screens/admin_settings_screen.dart:151
 msgid "Could not save setting"
 msgstr "No se pudo guardar la configuración"
 
@@ -743,6 +743,14 @@ msgstr "Grados con matrícula abierta"
 #: lib/screens/admin_screen.dart:79
 msgid "Enroll existing students into the active school year"
 msgstr "Matricular estudiantes existentes en el año escolar activo"
+
+#: lib/screens/admin_settings_screen.dart:234
+msgid ""
+"Everyone who can manage modules in Gibbon gets a notification when a new "
+"School Connect module is released."
+msgstr ""
+"Quienes pueden gestionar módulos en Gibbon reciben una notificación cuando "
+"se publica un nuevo módulo de School Connect."
 
 #: lib/screens/data_personal_edit_screen.dart:430
 msgid "Family name as shown in ID documents"
@@ -897,7 +905,7 @@ msgstr ""
 "Termina después de 2 horas. Use «Volver a mi cuenta» en la parte superior de"
 " la pantalla para volver antes."
 
-#: lib/screens/admin_settings_screen.dart:160
+#: lib/screens/admin_settings_screen.dart:198
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -905,11 +913,11 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "Unirse a la clase virtual"
 
-#: lib/screens/admin_settings_screen.dart:164
+#: lib/screens/admin_settings_screen.dart:202
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr "«Unirse a la clase virtual» está oculto en todas partes"
 
-#: lib/screens/admin_settings_screen.dart:163
+#: lib/screens/admin_settings_screen.dart:201
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr "«Unirse a la clase virtual» aparece en el horario y el planificador"
 
@@ -1156,6 +1164,11 @@ msgstr "Sin resultados"
 msgid "No notifications"
 msgstr "No hay notificaciones"
 
+#: lib/screens/admin_settings_screen.dart:235
+msgid "No notifications about new School Connect module versions."
+msgstr ""
+"Sin notificaciones sobre nuevas versiones del módulo de School Connect."
+
 #: lib/screens/course_class_roster_screen.dart:112
 msgid "No participants yet"
 msgstr "Aún no hay participantes"
@@ -1279,6 +1292,10 @@ msgstr ""
 msgid "Nothing scheduled"
 msgstr "Nada programado"
 
+#: lib/screens/admin_settings_screen.dart:231
+msgid "Notify administrators about module updates"
+msgstr "Avisar a los administradores de las actualizaciones del módulo"
+
 #: lib/screens/attendance_menu_screen.dart:164
 #: lib/screens/facility_timetable_screen.dart:393
 #: lib/screens/my_timetable_screen.dart:563
@@ -1298,7 +1315,7 @@ msgstr ""
 "propia dirección web, para confirmar la suscripción de la escuela. No se "
 "envía ninguna información personal."
 
-#: lib/screens/admin_settings_screen.dart:179
+#: lib/screens/admin_settings_screen.dart:217
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1324,7 +1341,7 @@ msgstr "Abre a las"
 msgid "Other Registers"
 msgstr "Otros registros"
 
-#: lib/screens/admin_settings_screen.dart:176
+#: lib/screens/admin_settings_screen.dart:214
 msgid "Other Registers for Administrators only"
 msgstr "Otros registros solo para administradores"
 
@@ -1944,6 +1961,10 @@ msgstr ""
 "Actualice el módulo School Connect a la versión {version} para usar todas "
 "las funciones."
 
+#: lib/screens/admin_settings_screen.dart:227
+msgid "Updates"
+msgstr "Actualizaciones"
+
 #: lib/screens/staff_edit_screen.dart:291
 msgid "Used to group staff in a staff directory."
 msgstr "Se usa para agrupar al personal en el directorio del personal."
@@ -2046,7 +2067,7 @@ msgstr "Ver sus boletines"
 msgid "Viewing as {name}"
 msgstr "Viendo como {name}"
 
-#: lib/screens/admin_settings_screen.dart:154
+#: lib/screens/admin_settings_screen.dart:192
 msgid "Virtual Classroom"
 msgstr "Aula virtual"
 

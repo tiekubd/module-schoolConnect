@@ -698,7 +698,12 @@ T = {'A punctuation mark or space': 'Znak interpunkcyjny lub spacja',
  'Check for an app update': 'Sprawdź, czy jest aktualizacja aplikacji',
  'Module update needed': 'Wymagana aktualizacja modułu',
  'Module update not finished': 'Aktualizacja modułu nie została dokończona',
- 'Update School Connect from the App Store or Google Play.': 'Zaktualizuj School Connect w App Store lub Google Play.'}
+ 'Update School Connect from the App Store or Google Play.': 'Zaktualizuj School Connect w App Store lub Google Play.',
+ 'Updates': 'Aktualizacje',
+ 'Notify administrators about module updates': 'Powiadamiaj administratorów o aktualizacjach modułu',
+ 'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Każdy, kto może zarządzać modułami w Gibbonie, dostaje powiadomienie, gdy ukaże się '
+                                                                                                                'nowy moduł School Connect.',
+ 'No notifications about new School Connect module versions.': 'Brak powiadomień o nowych wersjach modułu School Connect.'}
 
 P = {'All {count} class done for today': ('Zakończono dzisiejszą lekcję',
                                       'Zakończono wszystkie dzisiejsze lekcje ({count})',

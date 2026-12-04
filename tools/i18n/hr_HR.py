@@ -702,7 +702,12 @@ T = {'A punctuation mark or space': 'Interpunkcijski znak ili razmak',
  'Check for an app update': 'Provjerite ima li ažuriranja aplikacije',
  'Module update needed': 'Potrebno je ažurirati modul',
  'Module update not finished': 'Ažuriranje modula nije dovršeno',
- 'Update School Connect from the App Store or Google Play.': 'Ažurirajte School Connect putem App Storea ili Google Playa.'}
+ 'Update School Connect from the App Store or Google Play.': 'Ažurirajte School Connect putem App Storea ili Google Playa.',
+ 'Updates': 'Ažuriranja',
+ 'Notify administrators about module updates': 'Obavijesti administratore o ažuriranjima modula',
+ 'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Svi koji mogu upravljati modulima u Gibbonu dobivaju obavijest kada izađe novi modul '
+                                                                                                                'School Connect.',
+ 'No notifications about new School Connect module versions.': 'Bez obavijesti o novim inačicama modula School Connect.'}
 
 P = {'All {count} class done for today': ('Današnja nastava je završena ({count} sat)', 'Današnja nastava je završena ({count} sata)', 'Današnja nastava je završena ({count} sati)'),
  'At least {count} character': ('Barem {count} znak', 'Barem {count} znaka', 'Barem {count} znakova'),

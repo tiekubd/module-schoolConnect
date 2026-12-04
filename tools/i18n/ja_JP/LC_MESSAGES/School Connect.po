@@ -152,7 +152,7 @@ msgstr "教職員のプロフィールを見る"
 msgid "By Class"
 msgstr "クラス別"
 
-#: lib/screens/admin_settings_screen.dart:180
+#: lib/screens/admin_settings_screen.dart:218
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -513,7 +513,7 @@ msgstr "名簿を読み込めませんでした"
 msgid "Could not load school years"
 msgstr "年度を読み込めませんでした"
 
-#: lib/screens/admin_settings_screen.dart:54
+#: lib/screens/admin_settings_screen.dart:60
 msgid "Could not load settings"
 msgstr "設定を読み込めませんでした"
 
@@ -594,9 +594,9 @@ msgstr "出欠を保存できませんでした"
 msgid "Could not save for: {names}"
 msgstr "保存できなかった生徒：{names}"
 
-#: lib/screens/admin_settings_screen.dart:113
-#: lib/screens/admin_settings_screen.dart:123
-#: lib/screens/admin_settings_screen.dart:81
+#: lib/screens/admin_settings_screen.dart:119
+#: lib/screens/admin_settings_screen.dart:129
+#: lib/screens/admin_settings_screen.dart:151
 msgid "Could not save setting"
 msgstr "設定を保存できませんでした"
 
@@ -722,6 +722,12 @@ msgstr "登録できる学年"
 #: lib/screens/admin_screen.dart:79
 msgid "Enroll existing students into the active school year"
 msgstr "既存の生徒を現在の年度に登録"
+
+#: lib/screens/admin_settings_screen.dart:234
+msgid ""
+"Everyone who can manage modules in Gibbon gets a notification when a new "
+"School Connect module is released."
+msgstr "Gibbon でモジュールを管理できるユーザーに、新しい School Connect モジュールの公開時に通知が届きます。"
 
 #: lib/screens/data_personal_edit_screen.dart:430
 msgid "Family name as shown in ID documents"
@@ -862,7 +868,7 @@ msgid ""
 "come back sooner."
 msgstr "2時間で終了します。早く戻るには、画面上部の「自分のアカウントに戻る」を使ってください。"
 
-#: lib/screens/admin_settings_screen.dart:160
+#: lib/screens/admin_settings_screen.dart:198
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -870,11 +876,11 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "オンライン授業に参加"
 
-#: lib/screens/admin_settings_screen.dart:164
+#: lib/screens/admin_settings_screen.dart:202
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr "「オンライン授業に参加」ボタンをすべての場所で非表示にします"
 
-#: lib/screens/admin_settings_screen.dart:163
+#: lib/screens/admin_settings_screen.dart:201
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr "「オンライン授業に参加」ボタンを時間割と授業計画に表示します"
 
@@ -1119,6 +1125,10 @@ msgstr "一致する結果はありません"
 msgid "No notifications"
 msgstr "通知はありません"
 
+#: lib/screens/admin_settings_screen.dart:235
+msgid "No notifications about new School Connect module versions."
+msgstr "School Connect モジュールの新しいバージョンについて通知しません。"
+
 #: lib/screens/course_class_roster_screen.dart:112
 msgid "No participants yet"
 msgstr "まだ参加者はいません"
@@ -1234,6 +1244,10 @@ msgstr "ここではまだ対応していません — ここで登録しても�
 msgid "Nothing scheduled"
 msgstr "予定はありません"
 
+#: lib/screens/admin_settings_screen.dart:231
+msgid "Notify administrators about module updates"
+msgstr "モジュールの更新を管理者に通知"
+
 #: lib/screens/attendance_menu_screen.dart:164
 #: lib/screens/facility_timetable_screen.dart:393
 #: lib/screens/my_timetable_screen.dart:563
@@ -1251,7 +1265,7 @@ msgid ""
 msgstr ""
 "学校の契約を確認するため、学校のサーバーは1日1回、自身のウェブアドレスのみを High Point に送ります。個人情報は送信されません。"
 
-#: lib/screens/admin_settings_screen.dart:179
+#: lib/screens/admin_settings_screen.dart:217
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1273,7 +1287,7 @@ msgstr "開始"
 msgid "Other Registers"
 msgstr "その他の出欠"
 
-#: lib/screens/admin_settings_screen.dart:176
+#: lib/screens/admin_settings_screen.dart:214
 msgid "Other Registers for Administrators only"
 msgstr "その他の出欠を管理者のみに表示"
 
@@ -1846,6 +1860,10 @@ msgstr "App Store または Google Play で School Connect を更新してくだ
 msgid "Update the School Connect module to {version} for all features."
 msgstr "すべての機能を使うには、School Connect モジュールを {version} に更新してください。"
 
+#: lib/screens/admin_settings_screen.dart:227
+msgid "Updates"
+msgstr "更新"
+
 #: lib/screens/staff_edit_screen.dart:291
 msgid "Used to group staff in a staff directory."
 msgstr "教職員名簿で教職員をグループ分けするために使います。"
@@ -1946,7 +1964,7 @@ msgstr "通知表を見る"
 msgid "Viewing as {name}"
 msgstr "{name} として表示中"
 
-#: lib/screens/admin_settings_screen.dart:154
+#: lib/screens/admin_settings_screen.dart:192
 msgid "Virtual Classroom"
 msgstr "オンライン教室"
 

@@ -159,7 +159,7 @@ msgstr "Personel profillerine göz atın"
 msgid "By Class"
 msgstr "Sınıfa Göre"
 
-#: lib/screens/admin_settings_screen.dart:180
+#: lib/screens/admin_settings_screen.dart:218
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -532,7 +532,7 @@ msgstr "Liste yüklenemedi"
 msgid "Could not load school years"
 msgstr "Eğitim öğretim yılları yüklenemedi"
 
-#: lib/screens/admin_settings_screen.dart:54
+#: lib/screens/admin_settings_screen.dart:60
 msgid "Could not load settings"
 msgstr "Ayarlar yüklenemedi"
 
@@ -613,9 +613,9 @@ msgstr "Yoklama kaydedilemedi"
 msgid "Could not save for: {names}"
 msgstr "Şunlar için kaydedilemedi: {names}"
 
-#: lib/screens/admin_settings_screen.dart:113
-#: lib/screens/admin_settings_screen.dart:123
-#: lib/screens/admin_settings_screen.dart:81
+#: lib/screens/admin_settings_screen.dart:119
+#: lib/screens/admin_settings_screen.dart:129
+#: lib/screens/admin_settings_screen.dart:151
 msgid "Could not save setting"
 msgstr "Ayar kaydedilemedi"
 
@@ -743,6 +743,14 @@ msgstr "Kayda Açık Sınıf Düzeyleri"
 #: lib/screens/admin_screen.dart:79
 msgid "Enroll existing students into the active school year"
 msgstr "Mevcut öğrencileri etkin eğitim öğretim yılına kaydedin"
+
+#: lib/screens/admin_settings_screen.dart:234
+msgid ""
+"Everyone who can manage modules in Gibbon gets a notification when a new "
+"School Connect module is released."
+msgstr ""
+"Gibbon'da modülleri yönetebilen herkes, yeni bir School Connect modülü "
+"yayımlandığında bildirim alır."
 
 #: lib/screens/data_personal_edit_screen.dart:430
 msgid "Family name as shown in ID documents"
@@ -895,7 +903,7 @@ msgstr ""
 "2 saat sonra sona erer. Daha önce dönmek için ekranın üstündeki Hesabıma dön"
 " düğmesini kullanın."
 
-#: lib/screens/admin_settings_screen.dart:160
+#: lib/screens/admin_settings_screen.dart:198
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -903,11 +911,11 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "Sanal Derse Katıl"
 
-#: lib/screens/admin_settings_screen.dart:164
+#: lib/screens/admin_settings_screen.dart:202
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr "Sanal Derse Katıl düğmesi normalde göründüğü her yerde gizlenir"
 
-#: lib/screens/admin_settings_screen.dart:163
+#: lib/screens/admin_settings_screen.dart:201
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr "Sanal Derse Katıl düğmesi ders programında ve planlayıcıda görünür"
 
@@ -1153,6 +1161,10 @@ msgstr "Sonuç bulunamadı"
 msgid "No notifications"
 msgstr "Bildirim yok"
 
+#: lib/screens/admin_settings_screen.dart:235
+msgid "No notifications about new School Connect module versions."
+msgstr "Yeni School Connect modülü sürümleri hakkında bildirim yok."
+
 #: lib/screens/course_class_roster_screen.dart:112
 msgid "No participants yet"
 msgstr "Henüz katılımcı yok"
@@ -1274,6 +1286,10 @@ msgstr ""
 msgid "Nothing scheduled"
 msgstr "Planlanmış bir şey yok"
 
+#: lib/screens/admin_settings_screen.dart:231
+msgid "Notify administrators about module updates"
+msgstr "Modül güncellemelerini yöneticilere bildir"
+
 #: lib/screens/attendance_menu_screen.dart:164
 #: lib/screens/facility_timetable_screen.dart:393
 #: lib/screens/my_timetable_screen.dart:563
@@ -1293,7 +1309,7 @@ msgstr ""
 "Point'e yalnızca kendi web adresini bildirir. Hiçbir kişisel bilgi "
 "gönderilmez."
 
-#: lib/screens/admin_settings_screen.dart:179
+#: lib/screens/admin_settings_screen.dart:217
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1318,7 +1334,7 @@ msgstr "Açılış"
 msgid "Other Registers"
 msgstr "Diğer yoklamalar"
 
-#: lib/screens/admin_settings_screen.dart:176
+#: lib/screens/admin_settings_screen.dart:214
 msgid "Other Registers for Administrators only"
 msgstr "Diğer yoklamalar yalnızca yöneticiler için"
 
@@ -1927,6 +1943,10 @@ msgid "Update the School Connect module to {version} for all features."
 msgstr ""
 "Tüm özellikler için School Connect modülünü {version} sürümüne güncelleyin."
 
+#: lib/screens/admin_settings_screen.dart:227
+msgid "Updates"
+msgstr "Güncellemeler"
+
 #: lib/screens/staff_edit_screen.dart:291
 msgid "Used to group staff in a staff directory."
 msgstr "Personel rehberinde personeli gruplamak için kullanılır."
@@ -2029,7 +2049,7 @@ msgstr "Karnelerinizi görüntüleyin"
 msgid "Viewing as {name}"
 msgstr "{name} olarak görüntüleniyor"
 
-#: lib/screens/admin_settings_screen.dart:154
+#: lib/screens/admin_settings_screen.dart:192
 msgid "Virtual Classroom"
 msgstr "Sanal Sınıf"
 

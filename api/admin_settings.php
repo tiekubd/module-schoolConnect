@@ -27,7 +27,10 @@ header('Content-Type: application/json');
 // otherRegistersAdminOnly (module 1.16.23+): 'Y' keeps View Daily
 // Attendance's Other Registers (By Class / By Form Group) to Administrators;
 // 'N' (default) follows each role's Attendance permissions.
-const SETTABLE_NAMES = ['virtualClassroomEnabled', 'otherRegistersAdminOnly'];
+// updateNotices (module 1.16.25): 'Y' (default) lets license.php notify
+// module administrators in Gibbon when a newer module is released; 'N'
+// turns those notices off.
+const SETTABLE_NAMES = ['virtualClassroomEnabled', 'otherRegistersAdminOnly', 'updateNotices'];
 
 try {
     $pdo = new PDO(
@@ -66,6 +69,7 @@ try {
         // for them.
         $settings['virtualClassroomEnabled'] = $settings['virtualClassroomEnabled'] ?? 'N';
         $settings['otherRegistersAdminOnly'] = $settings['otherRegistersAdminOnly'] ?? 'N';
+        $settings['updateNotices'] = $settings['updateNotices'] ?? 'Y';
 
         echo json_encode(['success' => true, 'settings' => $settings]);
         exit;

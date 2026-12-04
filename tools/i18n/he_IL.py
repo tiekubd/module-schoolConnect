@@ -651,7 +651,11 @@ T = {'A punctuation mark or space': 'סימן פיסוק או רווח',
  'Check for an app update': 'יש לבדוק אם קיים עדכון לאפליקציה',
  'Module update needed': 'נדרש עדכון למודול',
  'Module update not finished': 'עדכון המודול לא הושלם',
- 'Update School Connect from the App Store or Google Play.': 'יש לעדכן את School Connect מ-App Store או מ-Google Play.'}
+ 'Update School Connect from the App Store or Google Play.': 'יש לעדכן את School Connect מ-App Store או מ-Google Play.',
+ 'Updates': 'עדכונים',
+ 'Notify administrators about module updates': 'הודעה למנהלי מערכת על עדכוני המודול',
+ 'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'כל מי שיכול לנהל מודולים ב-Gibbon יקבל התראה כאשר יוצא מודול School Connect חדש.',
+ 'No notifications about new School Connect module versions.': 'ללא התראות על גרסאות חדשות של מודול School Connect.'}
 
 P = {'All {count} class done for today': ('השיעור של היום הסתיים', 'כל {count} השיעורים של היום הסתיימו'),
  'At least {count} character': ('לפחות תו אחד', 'לפחות {count} תווים'),

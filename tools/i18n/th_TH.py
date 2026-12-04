@@ -537,7 +537,11 @@ T = {'A punctuation mark or space': 'เครื่องหมายวรร�
  'Check for an app update': 'ตรวจสอบการอัปเดตแอป',
  'Module update needed': 'ต้องอัปเดตโมดูล',
  'Module update not finished': 'การอัปเดตโมดูลยังไม่เสร็จสมบูรณ์',
- 'Update School Connect from the App Store or Google Play.': 'อัปเดต School Connect จาก App Store หรือ Google Play'}
+ 'Update School Connect from the App Store or Google Play.': 'อัปเดต School Connect จาก App Store หรือ Google Play',
+ 'Updates': 'การอัปเดต',
+ 'Notify administrators about module updates': 'แจ้งผู้ดูแลระบบเมื่อมีการอัปเดตโมดูล',
+ 'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'ผู้ที่จัดการโมดูลใน Gibbon ได้จะได้รับการแจ้งเตือนเมื่อมีโมดูล School Connect ใหม่',
+ 'No notifications about new School Connect module versions.': 'ไม่แจ้งเตือนเกี่ยวกับโมดูล School Connect เวอร์ชันใหม่'}
 
 P = {'All {count} class done for today': ('วันนี้เรียนครบทั้ง {count} คาบแล้ว',),
  'At least {count} character': ('อย่างน้อย {count} ตัวอักษร',),

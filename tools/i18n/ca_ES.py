@@ -715,7 +715,12 @@ T = {'A punctuation mark or space': 'Un signe de puntuació o un espai',
  'Check for an app update': "Comproveu si hi ha una actualització de l'aplicació",
  'Module update needed': 'Cal actualitzar el mòdul',
  'Module update not finished': "L'actualització del mòdul no s'ha completat",
- 'Update School Connect from the App Store or Google Play.': "Actualitzeu School Connect des de l'App Store o Google Play."}
+ 'Update School Connect from the App Store or Google Play.': "Actualitzeu School Connect des de l'App Store o Google Play.",
+ 'Updates': 'Actualitzacions',
+ 'Notify administrators about module updates': 'Avisa els administradors de les actualitzacions del mòdul',
+ 'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Qui pot gestionar mòduls a Gibbon rep una notificació quan es publica un nou mòdul de '
+                                                                                                                'School Connect.',
+ 'No notifications about new School Connect module versions.': 'Sense notificacions sobre noves versions del mòdul de School Connect.'}
 
 P = {'All {count} class done for today': ("S'ha acabat la classe d'avui", "S'han acabat les {count} classes d'avui"),
  'At least {count} character': ('Com a mínim {count} caràcter', 'Com a mínim {count} caràcters'),

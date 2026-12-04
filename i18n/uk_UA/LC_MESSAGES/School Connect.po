@@ -165,7 +165,7 @@ msgstr "Переглядайте профілі працівників"
 msgid "By Class"
 msgstr "За заняттями"
 
-#: lib/screens/admin_settings_screen.dart:180
+#: lib/screens/admin_settings_screen.dart:218
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -538,7 +538,7 @@ msgstr "Не вдалося завантажити список учнів"
 msgid "Could not load school years"
 msgstr "Не вдалося завантажити навчальні роки"
 
-#: lib/screens/admin_settings_screen.dart:54
+#: lib/screens/admin_settings_screen.dart:60
 msgid "Could not load settings"
 msgstr "Не вдалося завантажити налаштування"
 
@@ -619,9 +619,9 @@ msgstr "Не вдалося зберегти відвідуваність"
 msgid "Could not save for: {names}"
 msgstr "Не вдалося зберегти для: {names}"
 
-#: lib/screens/admin_settings_screen.dart:113
-#: lib/screens/admin_settings_screen.dart:123
-#: lib/screens/admin_settings_screen.dart:81
+#: lib/screens/admin_settings_screen.dart:119
+#: lib/screens/admin_settings_screen.dart:129
+#: lib/screens/admin_settings_screen.dart:151
 msgid "Could not save setting"
 msgstr "Не вдалося зберегти налаштування"
 
@@ -753,6 +753,14 @@ msgstr "Паралелі для зарахування"
 #: lib/screens/admin_screen.dart:79
 msgid "Enroll existing students into the active school year"
 msgstr "Зарахуйте наявних учнів на поточний навчальний рік"
+
+#: lib/screens/admin_settings_screen.dart:234
+msgid ""
+"Everyone who can manage modules in Gibbon gets a notification when a new "
+"School Connect module is released."
+msgstr ""
+"Усі, хто може керувати модулями в Gibbon, отримують сповіщення, коли "
+"виходить новий модуль School Connect."
 
 #: lib/screens/data_personal_edit_screen.dart:430
 msgid "Family name as shown in ID documents"
@@ -904,7 +912,7 @@ msgstr ""
 "Сеанс завершиться через 2 години. Щоб повернутися раніше, натисніть "
 "«Повернутися до мого облікового запису» вгорі екрана."
 
-#: lib/screens/admin_settings_screen.dart:160
+#: lib/screens/admin_settings_screen.dart:198
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -912,11 +920,11 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "Приєднатися до онлайн-заняття"
 
-#: lib/screens/admin_settings_screen.dart:164
+#: lib/screens/admin_settings_screen.dart:202
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr "Кнопку «Приєднатися до онлайн-заняття» приховано всюди"
 
-#: lib/screens/admin_settings_screen.dart:163
+#: lib/screens/admin_settings_screen.dart:201
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr ""
 "Кнопка «Приєднатися до онлайн-заняття» показується в розкладі та "
@@ -1164,6 +1172,10 @@ msgstr "Збігів не знайдено"
 msgid "No notifications"
 msgstr "Сповіщень немає"
 
+#: lib/screens/admin_settings_screen.dart:235
+msgid "No notifications about new School Connect module versions."
+msgstr "Без сповіщень про нові версії модуля School Connect."
+
 #: lib/screens/course_class_roster_screen.dart:112
 msgid "No participants yet"
 msgstr "Ще немає учасників"
@@ -1285,6 +1297,10 @@ msgstr ""
 msgid "Nothing scheduled"
 msgstr "Нічого не заплановано"
 
+#: lib/screens/admin_settings_screen.dart:231
+msgid "Notify administrators about module updates"
+msgstr "Сповіщати адміністраторів про оновлення модуля"
+
 #: lib/screens/attendance_menu_screen.dart:164
 #: lib/screens/facility_timetable_screen.dart:393
 #: lib/screens/my_timetable_screen.dart:563
@@ -1303,7 +1319,7 @@ msgstr ""
 "Раз на день сервер вашої школи повідомляє High Point лише свою вебадресу, "
 "щоб підтвердити підписку школи. Жодні особисті дані не надсилаються."
 
-#: lib/screens/admin_settings_screen.dart:179
+#: lib/screens/admin_settings_screen.dart:217
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1327,7 +1343,7 @@ msgstr "Відкривається о"
 msgid "Other Registers"
 msgstr "Інші журнали"
 
-#: lib/screens/admin_settings_screen.dart:176
+#: lib/screens/admin_settings_screen.dart:214
 msgid "Other Registers for Administrators only"
 msgstr "Інші журнали лише для адміністраторів"
 
@@ -1928,6 +1944,10 @@ msgid "Update the School Connect module to {version} for all features."
 msgstr ""
 "Оновіть модуль School Connect до версії {version}, щоб мати всі функції."
 
+#: lib/screens/admin_settings_screen.dart:227
+msgid "Updates"
+msgstr "Оновлення"
+
 #: lib/screens/staff_edit_screen.dart:291
 msgid "Used to group staff in a staff directory."
 msgstr "Використовується для групування працівників у довіднику персоналу."
@@ -2030,7 +2050,7 @@ msgstr "Перегляньте свої звіти"
 msgid "Viewing as {name}"
 msgstr "Перегляд від імені {name}"
 
-#: lib/screens/admin_settings_screen.dart:154
+#: lib/screens/admin_settings_screen.dart:192
 msgid "Virtual Classroom"
 msgstr "Віртуальний клас"
 

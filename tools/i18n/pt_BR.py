@@ -708,7 +708,12 @@ T = {'A punctuation mark or space': 'Um sinal de pontuação ou um espaço',
  'Check for an app update': 'Verifique se há atualização do aplicativo',
  'Module update needed': 'Atualização do módulo necessária',
  'Module update not finished': 'Atualização do módulo não concluída',
- 'Update School Connect from the App Store or Google Play.': 'Atualize o School Connect pela App Store ou pelo Google Play.'}
+ 'Update School Connect from the App Store or Google Play.': 'Atualize o School Connect pela App Store ou pelo Google Play.',
+ 'Updates': 'Atualizações',
+ 'Notify administrators about module updates': 'Avisar os administradores sobre atualizações do módulo',
+ 'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Quem pode gerenciar módulos no Gibbon recebe uma notificação quando um novo módulo do '
+                                                                                                                'School Connect é lançado.',
+ 'No notifications about new School Connect module versions.': 'Sem notificações sobre novas versões do módulo do School Connect.'}
 
 P = {'At least {count} character': ('Pelo menos {count} caractere', 'Pelo menos {count} caracteres'),
  'Behaviour records saved for {count} student!': ('Registro de comportamento salvo para {count} aluno!', 'Registros de comportamento salvos para {count} alunos!'),

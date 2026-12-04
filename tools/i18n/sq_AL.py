@@ -735,7 +735,12 @@ T = {'A punctuation mark or space': 'Një shenjë pikësimi ose hapësirë',
  'Check for an app update': 'Kontrolloni për përditësim të aplikacionit',
  'Module update needed': 'Duhet përditësuar moduli',
  'Module update not finished': 'Përditësimi i modulit nuk ka përfunduar',
- 'Update School Connect from the App Store or Google Play.': 'Përditësoni School Connect nga App Store ose Google Play.'}
+ 'Update School Connect from the App Store or Google Play.': 'Përditësoni School Connect nga App Store ose Google Play.',
+ 'Updates': 'Përditësime',
+ 'Notify administrators about module updates': 'Njoftoni administratorët për përditësimet e modulit',
+ 'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Kushdo që mund të menaxhojë modulet në Gibbon merr një njoftim kur del një modul i ri '
+                                                                                                                'School Connect.',
+ 'No notifications about new School Connect module versions.': 'Pa njoftime për versione të reja të modulit School Connect.'}
 
 P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count} orët e sotme përfunduan'),
  'At least {count} character': ('Të paktën {count} karakter', 'Të paktën {count} karaktere'),

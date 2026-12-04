@@ -159,7 +159,7 @@ msgstr "Profielen van personeel bekijken"
 msgid "By Class"
 msgstr "Per lesgroep"
 
-#: lib/screens/admin_settings_screen.dart:180
+#: lib/screens/admin_settings_screen.dart:218
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -531,7 +531,7 @@ msgstr "Lijst laden mislukt"
 msgid "Could not load school years"
 msgstr "Schooljaren laden mislukt"
 
-#: lib/screens/admin_settings_screen.dart:54
+#: lib/screens/admin_settings_screen.dart:60
 msgid "Could not load settings"
 msgstr "Instellingen laden mislukt"
 
@@ -612,9 +612,9 @@ msgstr "Aanwezigheid opslaan mislukt"
 msgid "Could not save for: {names}"
 msgstr "Opslaan mislukt voor: {names}"
 
-#: lib/screens/admin_settings_screen.dart:113
-#: lib/screens/admin_settings_screen.dart:123
-#: lib/screens/admin_settings_screen.dart:81
+#: lib/screens/admin_settings_screen.dart:119
+#: lib/screens/admin_settings_screen.dart:129
+#: lib/screens/admin_settings_screen.dart:151
 msgid "Could not save setting"
 msgstr "Instelling opslaan mislukt"
 
@@ -742,6 +742,14 @@ msgstr "Leerjaren met open inschrijving"
 #: lib/screens/admin_screen.dart:79
 msgid "Enroll existing students into the active school year"
 msgstr "Bestaande leerlingen inschrijven in het actieve schooljaar"
+
+#: lib/screens/admin_settings_screen.dart:234
+msgid ""
+"Everyone who can manage modules in Gibbon gets a notification when a new "
+"School Connect module is released."
+msgstr ""
+"Iedereen die in Gibbon modules mag beheren, krijgt een melding als er een "
+"nieuwe School Connect-module uitkomt."
 
 #: lib/screens/data_personal_edit_screen.dart:430
 msgid "Family name as shown in ID documents"
@@ -896,7 +904,7 @@ msgstr ""
 "Dit stopt na 2 uur. Gebruik Terug naar mijn account bovenaan het scherm om "
 "eerder terug te gaan."
 
-#: lib/screens/admin_settings_screen.dart:160
+#: lib/screens/admin_settings_screen.dart:198
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -904,11 +912,11 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "Deelnemen aan virtuele les"
 
-#: lib/screens/admin_settings_screen.dart:164
+#: lib/screens/admin_settings_screen.dart:202
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr "De knop Deelnemen aan virtuele les is overal verborgen"
 
-#: lib/screens/admin_settings_screen.dart:163
+#: lib/screens/admin_settings_screen.dart:201
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr ""
 "De knop Deelnemen aan virtuele les staat in het lesrooster en de planner"
@@ -1155,6 +1163,10 @@ msgstr "Geen resultaten"
 msgid "No notifications"
 msgstr "Geen meldingen"
 
+#: lib/screens/admin_settings_screen.dart:235
+msgid "No notifications about new School Connect module versions."
+msgstr "Geen meldingen over nieuwe versies van de School Connect-module."
+
 #: lib/screens/course_class_roster_screen.dart:112
 msgid "No participants yet"
 msgstr "Nog geen deelnemers"
@@ -1278,6 +1290,10 @@ msgstr ""
 msgid "Nothing scheduled"
 msgstr "Niets gepland"
 
+#: lib/screens/admin_settings_screen.dart:231
+msgid "Notify administrators about module updates"
+msgstr "Beheerders informeren over module-updates"
+
 #: lib/screens/attendance_menu_screen.dart:164
 #: lib/screens/facility_timetable_screen.dart:393
 #: lib/screens/my_timetable_screen.dart:563
@@ -1297,7 +1313,7 @@ msgstr ""
 "naar High Point, om het abonnement van de school te bevestigen. Er worden "
 "geen persoonsgegevens verstuurd."
 
-#: lib/screens/admin_settings_screen.dart:179
+#: lib/screens/admin_settings_screen.dart:217
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1321,7 +1337,7 @@ msgstr "Opent om"
 msgid "Other Registers"
 msgstr "Andere registers"
 
-#: lib/screens/admin_settings_screen.dart:176
+#: lib/screens/admin_settings_screen.dart:214
 msgid "Other Registers for Administrators only"
 msgstr "Andere registers alleen voor beheerders"
 
@@ -1926,6 +1942,10 @@ msgstr "Werk School Connect bij via de App Store of Google Play."
 msgid "Update the School Connect module to {version} for all features."
 msgstr "Werk de School Connect-module bij naar {version} voor alle functies."
 
+#: lib/screens/admin_settings_screen.dart:227
+msgid "Updates"
+msgstr "Updates"
+
 #: lib/screens/staff_edit_screen.dart:291
 msgid "Used to group staff in a staff directory."
 msgstr "Gebruikt om personeel te groeperen in de personeelsgids."
@@ -2028,7 +2048,7 @@ msgstr "Je rapporten bekijken"
 msgid "Viewing as {name}"
 msgstr "Bekijken als {name}"
 
-#: lib/screens/admin_settings_screen.dart:154
+#: lib/screens/admin_settings_screen.dart:192
 msgid "Virtual Classroom"
 msgstr "Virtueel klaslokaal"
 

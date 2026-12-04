@@ -728,7 +728,12 @@ T = {'A punctuation mark or space': 'Ένα σημείο στίξης ή κεν�
  'Check for an app update': 'Ελέγξτε για ενημέρωση της εφαρμογής',
  'Module update needed': 'Απαιτείται ενημέρωση της λειτουργίας',
  'Module update not finished': 'Η ενημέρωση της λειτουργίας δεν ολοκληρώθηκε',
- 'Update School Connect from the App Store or Google Play.': 'Ενημερώστε το School Connect από το App Store ή το Google Play.'}
+ 'Update School Connect from the App Store or Google Play.': 'Ενημερώστε το School Connect από το App Store ή το Google Play.',
+ 'Updates': 'Ενημερώσεις',
+ 'Notify administrators about module updates': 'Ειδοποίηση διαχειριστών για ενημερώσεις της λειτουργίας',
+ 'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Όσοι μπορούν να διαχειρίζονται λειτουργίες στο Gibbon λαμβάνουν ειδοποίηση όταν '
+                                                                                                                'κυκλοφορεί νέα λειτουργία School Connect.',
+ 'No notifications about new School Connect module versions.': 'Χωρίς ειδοποιήσεις για νέες εκδόσεις της λειτουργίας School Connect.'}
 
 P = {'All {count} class done for today': ('Το σημερινό μάθημα ολοκληρώθηκε', 'Και τα {count} σημερινά μαθήματα ολοκληρώθηκαν'),
  'At least {count} character': ('Τουλάχιστον {count} χαρακτήρας', 'Τουλάχιστον {count} χαρακτήρες'),

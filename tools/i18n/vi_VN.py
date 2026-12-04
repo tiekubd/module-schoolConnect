@@ -761,7 +761,12 @@ T = {'A punctuation mark or space': 'Một dấu câu hoặc khoảng trắng',
  'Check for an app update': 'Hãy kiểm tra bản cập nhật ứng dụng',
  'Module update needed': 'Cần cập nhật module',
  'Module update not finished': 'Chưa hoàn tất cập nhật module',
- 'Update School Connect from the App Store or Google Play.': 'Hãy cập nhật School Connect từ App Store hoặc Google Play.'}
+ 'Update School Connect from the App Store or Google Play.': 'Hãy cập nhật School Connect từ App Store hoặc Google Play.',
+ 'Updates': 'Cập nhật',
+ 'Notify administrators about module updates': 'Thông báo cho quản trị viên về bản cập nhật module',
+ 'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Những người quản lý module trong Gibbon sẽ nhận thông báo khi có module School '
+                                                                                                                'Connect mới.',
+ 'No notifications about new School Connect module versions.': 'Không thông báo về phiên bản module School Connect mới.'}
 
 P = {'All {count} class done for today': ('Đã xong cả {count} tiết học hôm nay',),
  'At least {count} character': ('Ít nhất {count} ký tự',),

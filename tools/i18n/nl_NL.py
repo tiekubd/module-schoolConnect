@@ -717,7 +717,12 @@ T = {'A punctuation mark or space': 'Een leesteken of een spatie',
  'Check for an app update': 'Controleer op een app-update',
  'Module update needed': 'Module-update nodig',
  'Module update not finished': 'Module-update niet voltooid',
- 'Update School Connect from the App Store or Google Play.': 'Werk School Connect bij via de App Store of Google Play.'}
+ 'Update School Connect from the App Store or Google Play.': 'Werk School Connect bij via de App Store of Google Play.',
+ 'Updates': 'Updates',
+ 'Notify administrators about module updates': 'Beheerders informeren over module-updates',
+ 'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Iedereen die in Gibbon modules mag beheren, krijgt een melding als er een nieuwe '
+                                                                                                                'School Connect-module uitkomt.',
+ 'No notifications about new School Connect module versions.': 'Geen meldingen over nieuwe versies van de School Connect-module.'}
 
 P = {'At least {count} character': ('Minstens {count} teken', 'Minstens {count} tekens'),
  'Behaviour records saved for {count} student!': ('Gedragsnotitie opgeslagen voor {count} leerling!', 'Gedragsnotities opgeslagen voor {count} leerlingen!'),

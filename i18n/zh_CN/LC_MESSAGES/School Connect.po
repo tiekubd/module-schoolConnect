@@ -152,7 +152,7 @@ msgstr "浏览教职工档案"
 msgid "By Class"
 msgstr "按教学班"
 
-#: lib/screens/admin_settings_screen.dart:180
+#: lib/screens/admin_settings_screen.dart:218
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -513,7 +513,7 @@ msgstr "无法加载名单"
 msgid "Could not load school years"
 msgstr "无法加载学年"
 
-#: lib/screens/admin_settings_screen.dart:54
+#: lib/screens/admin_settings_screen.dart:60
 msgid "Could not load settings"
 msgstr "无法加载设置"
 
@@ -594,9 +594,9 @@ msgstr "无法保存考勤记录"
 msgid "Could not save for: {names}"
 msgstr "以下人员无法保存：{names}"
 
-#: lib/screens/admin_settings_screen.dart:113
-#: lib/screens/admin_settings_screen.dart:123
-#: lib/screens/admin_settings_screen.dart:81
+#: lib/screens/admin_settings_screen.dart:119
+#: lib/screens/admin_settings_screen.dart:129
+#: lib/screens/admin_settings_screen.dart:151
 msgid "Could not save setting"
 msgstr "无法保存设置"
 
@@ -722,6 +722,12 @@ msgstr "可注册的年级"
 #: lib/screens/admin_screen.dart:79
 msgid "Enroll existing students into the active school year"
 msgstr "为现有学生注册目前学年"
+
+#: lib/screens/admin_settings_screen.dart:234
+msgid ""
+"Everyone who can manage modules in Gibbon gets a notification when a new "
+"School Connect module is released."
+msgstr "可在 Gibbon 中管理模块的用户会在新的 School Connect 模块发布时收到通知。"
 
 #: lib/screens/data_personal_edit_screen.dart:430
 msgid "Family name as shown in ID documents"
@@ -861,7 +867,7 @@ msgid ""
 "come back sooner."
 msgstr "会在 2 小时后结束。如要提前返回，请点击屏幕顶部的“返回我的账户”。"
 
-#: lib/screens/admin_settings_screen.dart:160
+#: lib/screens/admin_settings_screen.dart:198
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -869,11 +875,11 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "加入在线课堂"
 
-#: lib/screens/admin_settings_screen.dart:164
+#: lib/screens/admin_settings_screen.dart:202
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr "“加入在线课堂”已在所有位置隐藏"
 
-#: lib/screens/admin_settings_screen.dart:163
+#: lib/screens/admin_settings_screen.dart:201
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr "“加入在线课堂”会在课程表和计划中显示"
 
@@ -1117,6 +1123,10 @@ msgstr "找不到相符结果"
 msgid "No notifications"
 msgstr "没有通知"
 
+#: lib/screens/admin_settings_screen.dart:235
+msgid "No notifications about new School Connect module versions."
+msgstr "不通知 School Connect 模块的新版本。"
+
 #: lib/screens/course_class_roster_screen.dart:112
 msgid "No participants yet"
 msgstr "暂没有参加者"
@@ -1232,6 +1242,10 @@ msgstr "此处尚未支持 — 在这里注册不会自动加入课程。如学�
 msgid "Nothing scheduled"
 msgstr "没有安排"
 
+#: lib/screens/admin_settings_screen.dart:231
+msgid "Notify administrators about module updates"
+msgstr "通知管理员模块更新"
+
 #: lib/screens/attendance_menu_screen.dart:164
 #: lib/screens/facility_timetable_screen.dart:393
 #: lib/screens/my_timetable_screen.dart:563
@@ -1248,7 +1262,7 @@ msgid ""
 "to confirm the school's subscription. No personal information is sent."
 msgstr "学校服务器每天一次只向 High Point 提供其网址，以确认学校的订阅。不会传送任何个人信息。"
 
-#: lib/screens/admin_settings_screen.dart:179
+#: lib/screens/admin_settings_screen.dart:217
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1270,7 +1284,7 @@ msgstr "开放时间"
 msgid "Other Registers"
 msgstr "其他考勤"
 
-#: lib/screens/admin_settings_screen.dart:176
+#: lib/screens/admin_settings_screen.dart:214
 msgid "Other Registers for Administrators only"
 msgstr "其他考勤仅限管理员"
 
@@ -1840,6 +1854,10 @@ msgstr "请通过 App Store 或 Google Play 更新 School Connect。"
 msgid "Update the School Connect module to {version} for all features."
 msgstr "请将 School Connect 模块更新到 {version}，以使用全部功能。"
 
+#: lib/screens/admin_settings_screen.dart:227
+msgid "Updates"
+msgstr "更新"
+
 #: lib/screens/staff_edit_screen.dart:291
 msgid "Used to group staff in a staff directory."
 msgstr "用于在教职工名录中将教职工分组。"
@@ -1940,7 +1958,7 @@ msgstr "查看您的成绩报告"
 msgid "Viewing as {name}"
 msgstr "正以 {name} 身份查看"
 
-#: lib/screens/admin_settings_screen.dart:154
+#: lib/screens/admin_settings_screen.dart:192
 msgid "Virtual Classroom"
 msgstr "在线教室"
 

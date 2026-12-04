@@ -30,6 +30,14 @@ Copyright (C) 2026, High Point Education
 //   - Cache problems (e.g. no CREATE privilege) never block the remote
 //     check; they only mean the result isn't cached.
 //
+// Update notice (module 1.16.25): check.php's answer also carries
+// latestModuleVersion. After a fresh (not cached) check, if that is newer
+// than this server's module files, gibbonConnectNotifyUpdate() puts one
+// Gibbon notification (the bell) in front of everyone allowed to Manage
+// Modules, once per new version. Schools can turn it off with the School
+// Connect setting updateNotices = 'N' (app Settings). Nothing extra is
+// sent to the licence server for this: it is only part of its answer.
+//
 // Returns [bool $allowed, ?array $licenseData].
 //
 // gibbonConnectLicenseMessage() below turns a refusal into the message the
@@ -182,8 +190,89 @@ function gibbonConnectCheckLicense(PDO $pdo): array
             }
         }
 
+        gibbonConnectNotifyUpdate($pdo, $licenseData['latestModuleVersion'] ?? null);
+
         return [true, $licenseData];
     } catch (Throwable $e) {
         return [true, null]; // any unexpected error: fail open
+    }
+}
+
+/**
+ * Tells this school's module administrators, through Gibbon's own
+ * notifications, that a newer School Connect module is available.
+ *
+ * Runs at most once a day (only after a fresh licence check) and notifies
+ * once per new version: the version last notified is kept in the School
+ * Connect setting updateNoticeVersion. Recipients are everyone with
+ * permission for System Admin > Manage Modules, the people who can install
+ * the update. Same duplicate rule as Gibbon core's NotificationSender: an
+ * identical unread notification is bumped instead of added again.
+ *
+ * Never throws and never affects sign-in.
+ */
+function gibbonConnectNotifyUpdate(PDO $pdo, $latest): void
+{
+    try {
+        if (!is_string($latest) || !preg_match('/^\d+(\.\d+){1,3}$/', $latest)) {
+            return;
+        }
+        $moduleVersion = null;
+        if (is_file(__DIR__ . '/../version.php')) {
+            include __DIR__ . '/../version.php';
+        }
+        if (!is_string($moduleVersion) || version_compare($latest, $moduleVersion, '<=')) {
+            return;
+        }
+
+        $setting = $pdo->prepare("SELECT gibbonSettingID, value FROM gibbonSetting WHERE scope = 'School Connect' AND name = ?");
+        $setting->execute(['updateNotices']);
+        $enabled = $setting->fetch(PDO::FETCH_ASSOC);
+        if ($enabled && $enabled['value'] === 'N') {
+            return;
+        }
+        $setting->execute(['updateNoticeVersion']);
+        $last = $setting->fetch(PDO::FETCH_ASSOC);
+        if ($last && $last['value'] === $latest) {
+            return;
+        }
+
+        $moduleID = $pdo->query("SELECT gibbonModuleID FROM gibbonModule WHERE name = 'School Connect'")->fetchColumn() ?: null;
+        $recipients = $pdo->query("
+            SELECT DISTINCT gibbonPerson.gibbonPersonID
+            FROM gibbonPerson
+            JOIN gibbonPermission ON (FIND_IN_SET(gibbonPermission.gibbonRoleID, gibbonPerson.gibbonRoleIDAll))
+            JOIN gibbonAction ON (gibbonAction.gibbonActionID = gibbonPermission.gibbonActionID)
+            JOIN gibbonModule ON (gibbonModule.gibbonModuleID = gibbonAction.gibbonModuleID)
+            WHERE gibbonModule.name = 'System Admin' AND gibbonAction.name = 'Manage Modules'
+            AND gibbonPerson.status = 'Full' AND gibbonPerson.canLogin = 'Y'
+        ")->fetchAll(PDO::FETCH_COLUMN);
+
+        $text = sprintf(
+            'School Connect %s is available (this server has %s). Download it, copy the School Connect folder over the old one, then click Update in System Admin > Manage Modules.',
+            $latest, $moduleVersion
+        );
+        $link = '/index.php?q=/modules/School Connect/index.php';
+
+        $find = $pdo->prepare("SELECT gibbonNotificationID FROM gibbonNotification WHERE gibbonPersonID = ? AND text = ? AND status = 'New' LIMIT 1");
+        $bump = $pdo->prepare('UPDATE gibbonNotification SET count = count + 1, timestamp = NOW() WHERE gibbonNotificationID = ?');
+        $add  = $pdo->prepare("INSERT INTO gibbonNotification (gibbonPersonID, status, gibbonModuleID, count, text, actionLink, timestamp) VALUES (?, 'New', ?, 1, ?, ?, NOW())");
+        foreach ($recipients as $personID) {
+            $find->execute([$personID, $text]);
+            $existing = $find->fetchColumn();
+            if ($existing) {
+                $bump->execute([$existing]);
+            } else {
+                $add->execute([$personID, $moduleID, $text, $link]);
+            }
+        }
+
+        if ($last) {
+            $pdo->prepare('UPDATE gibbonSetting SET value = ? WHERE gibbonSettingID = ?')->execute([$latest, $last['gibbonSettingID']]);
+        } else {
+            $pdo->prepare("INSERT INTO gibbonSetting (scope, name, nameDisplay, description, value) VALUES ('School Connect', 'updateNoticeVersion', 'updateNoticeVersion', '', ?)")->execute([$latest]);
+        }
+    } catch (Throwable $e) {
+        // A notice is a nicety: never let it affect sign-in.
     }
 }

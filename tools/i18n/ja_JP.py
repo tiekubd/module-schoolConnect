@@ -484,7 +484,11 @@ T = {'A punctuation mark or space': '句読点またはスペース',
  'Check for an app update': 'アプリの更新を確認してください',
  'Module update needed': 'モジュールの更新が必要です',
  'Module update not finished': 'モジュールの更新が完了していません',
- 'Update School Connect from the App Store or Google Play.': 'App Store または Google Play で School Connect を更新してください。'}
+ 'Update School Connect from the App Store or Google Play.': 'App Store または Google Play で School Connect を更新してください。',
+ 'Updates': '更新',
+ 'Notify administrators about module updates': 'モジュールの更新を管理者に通知',
+ 'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Gibbon でモジュールを管理できるユーザーに、新しい School Connect モジュールの公開時に通知が届きます。',
+ 'No notifications about new School Connect module versions.': 'School Connect モジュールの新しいバージョンについて通知しません。'}
 
 P = {'At least {count} character': ('{count}文字以上',),
  'Behaviour records saved for {count} student!': ('{count}人の生徒の行動記録を保存しました！',),

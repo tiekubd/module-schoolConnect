@@ -759,7 +759,12 @@ T = {'A punctuation mark or space': 'کوئی رموزِ اوقاف کا نشا�
  'Check for an app update': 'ایپ کی اپ ڈیٹ چیک کریں',
  'Module update needed': 'ماڈیول کو اپ ڈیٹ کرنا ضروری ہے',
  'Module update not finished': 'ماڈیول کی اپ ڈیٹ مکمل نہیں ہوئی',
- 'Update School Connect from the App Store or Google Play.': 'School Connect کو App Store یا Google Play سے اپ ڈیٹ کریں۔'}
+ 'Update School Connect from the App Store or Google Play.': 'School Connect کو App Store یا Google Play سے اپ ڈیٹ کریں۔',
+ 'Updates': 'اپ ڈیٹس',
+ 'Notify administrators about module updates': 'منتظمین کو ماڈیول اپ ڈیٹس کی اطلاع دیں',
+ 'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Gibbon میں ماڈیولز کا انتظام کرنے والے ہر فرد کو نیا School Connect ماڈیول جاری ہونے '
+                                                                                                                'پر اطلاع ملتی ہے۔',
+ 'No notifications about new School Connect module versions.': 'School Connect ماڈیول کے نئے ورژنز کی کوئی اطلاع نہیں۔'}
 
 P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل ہو گیا', 'آج کے تمام {count} پیریڈ مکمل ہو گئے'),
  'At least {count} character': ('کم از کم {count} حرف', 'کم از کم {count} حروف'),

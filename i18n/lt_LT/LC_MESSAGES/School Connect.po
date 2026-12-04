@@ -162,7 +162,7 @@ msgstr "Peržiūrėkite darbuotojų profilius"
 msgid "By Class"
 msgstr "Pagal grupę"
 
-#: lib/screens/admin_settings_screen.dart:180
+#: lib/screens/admin_settings_screen.dart:218
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -536,7 +536,7 @@ msgstr "Nepavyko įkelti grupės sąrašo"
 msgid "Could not load school years"
 msgstr "Nepavyko įkelti mokslo metų"
 
-#: lib/screens/admin_settings_screen.dart:54
+#: lib/screens/admin_settings_screen.dart:60
 msgid "Could not load settings"
 msgstr "Nepavyko įkelti nustatymų"
 
@@ -617,9 +617,9 @@ msgstr "Nepavyko išsaugoti lankomumo"
 msgid "Could not save for: {names}"
 msgstr "Nepavyko išsaugoti: {names}"
 
-#: lib/screens/admin_settings_screen.dart:113
-#: lib/screens/admin_settings_screen.dart:123
-#: lib/screens/admin_settings_screen.dart:81
+#: lib/screens/admin_settings_screen.dart:119
+#: lib/screens/admin_settings_screen.dart:129
+#: lib/screens/admin_settings_screen.dart:151
 msgid "Could not save setting"
 msgstr "Nepavyko išsaugoti nustatymo"
 
@@ -749,6 +749,14 @@ msgstr "Klasių srautai, į kuriuos galima registruoti"
 #: lib/screens/admin_screen.dart:79
 msgid "Enroll existing students into the active school year"
 msgstr "Registruokite esamus mokinius į einamuosius mokslo metus"
+
+#: lib/screens/admin_settings_screen.dart:234
+msgid ""
+"Everyone who can manage modules in Gibbon gets a notification when a new "
+"School Connect module is released."
+msgstr ""
+"Visi, galintys valdyti modulius Gibbon sistemoje, gauna pranešimą, kai "
+"išleidžiamas naujas School Connect modulis."
 
 #: lib/screens/data_personal_edit_screen.dart:430
 msgid "Family name as shown in ID documents"
@@ -901,7 +909,7 @@ msgstr ""
 "Baigiasi po 2 valandų. Norėdami grįžti anksčiau, ekrano viršuje spustelėkite"
 " „Grįžti į savo paskyrą“."
 
-#: lib/screens/admin_settings_screen.dart:160
+#: lib/screens/admin_settings_screen.dart:198
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -909,11 +917,11 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "Prisijungti prie nuotolinės pamokos"
 
-#: lib/screens/admin_settings_screen.dart:164
+#: lib/screens/admin_settings_screen.dart:202
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr "Mygtukas „Prisijungti prie nuotolinės pamokos“ paslėptas visur"
 
-#: lib/screens/admin_settings_screen.dart:163
+#: lib/screens/admin_settings_screen.dart:201
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr ""
 "Mygtukas „Prisijungti prie nuotolinės pamokos“ rodomas tvarkaraštyje ir "
@@ -1161,6 +1169,10 @@ msgstr "Atitikmenų nerasta"
 msgid "No notifications"
 msgstr "Pranešimų nėra"
 
+#: lib/screens/admin_settings_screen.dart:235
+msgid "No notifications about new School Connect module versions."
+msgstr "Jokių pranešimų apie naujas School Connect modulio versijas."
+
 #: lib/screens/course_class_roster_screen.dart:112
 msgid "No participants yet"
 msgstr "Dalyvių dar nėra"
@@ -1282,6 +1294,10 @@ msgstr ""
 msgid "Nothing scheduled"
 msgstr "Nieko nesuplanuota"
 
+#: lib/screens/admin_settings_screen.dart:231
+msgid "Notify administrators about module updates"
+msgstr "Pranešti administratoriams apie modulio atnaujinimus"
+
 #: lib/screens/attendance_menu_screen.dart:164
 #: lib/screens/facility_timetable_screen.dart:393
 #: lib/screens/my_timetable_screen.dart:563
@@ -1301,7 +1317,7 @@ msgstr ""
 " adresą, kad patvirtintų mokyklos prenumeratą. Jokia asmeninė informacija "
 "nesiunčiama."
 
-#: lib/screens/admin_settings_screen.dart:179
+#: lib/screens/admin_settings_screen.dart:217
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1327,7 +1343,7 @@ msgstr "Atidaroma"
 msgid "Other Registers"
 msgstr "Kiti žiniaraščiai"
 
-#: lib/screens/admin_settings_screen.dart:176
+#: lib/screens/admin_settings_screen.dart:214
 msgid "Other Registers for Administrators only"
 msgstr "Kiti žiniaraščiai tik administratoriams"
 
@@ -1930,6 +1946,10 @@ msgstr ""
 "Atnaujinkite School Connect modulį iki {version} versijos, kad veiktų visos "
 "funkcijos."
 
+#: lib/screens/admin_settings_screen.dart:227
+msgid "Updates"
+msgstr "Atnaujinimai"
+
 #: lib/screens/staff_edit_screen.dart:291
 msgid "Used to group staff in a staff directory."
 msgstr "Naudojama darbuotojams grupuoti darbuotojų kataloge."
@@ -2032,7 +2052,7 @@ msgstr "Peržiūrėkite savo pažangos ataskaitas"
 msgid "Viewing as {name}"
 msgstr "Peržiūrima kaip {name}"
 
-#: lib/screens/admin_settings_screen.dart:154
+#: lib/screens/admin_settings_screen.dart:192
 msgid "Virtual Classroom"
 msgstr "Virtuali klasė"
 

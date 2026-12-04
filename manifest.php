@@ -15,7 +15,7 @@ $description = "Mobile app API for School Connect, an app for Gibbon — provide
 $entryURL    = "index.php";
 $type        = "Additional";
 $category    = "Other";
-$version     = "1.16.24"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
+$version     = "1.16.25"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
                           // bump this whenever a change on the PHP side ships, matching
                           // whichever app version it was released alongside. Not every
                           // Flutter build number needs a bump here, just PHP module
@@ -282,6 +282,14 @@ $version     = "1.16.24"; // Tracks the Flutter app's marketing version (pubspec
                           // Privacy screen (App version header; a Status line
                           // replaces "This app is built for module", which stays
                           // translated for older apps). No schema or API change.
+                          //
+                          // 1.16.25: update notice. check.php's answer carries
+                          // latestModuleVersion; when it is newer than these files,
+                          // license.php notifies everyone with Manage Modules
+                          // permission once per version (Gibbon notification).
+                          // Setting updateNotices (app Settings; default Y) turns
+                          // it off. index.php shows an update banner and the
+                          // store links. No schema change.
 $author      = "Tieku Bortei-Doku / High Point Education";
 $url         = "https://highpointedu.com";
 
