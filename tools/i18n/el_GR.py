@@ -753,7 +753,49 @@ T = {'A punctuation mark or space': 'Ένα σημείο στίξης ή κεν�
  'No attendance has been recorded in this period yet.': 'Δεν έχουν καταγραφεί ακόμη παρουσίες σε αυτή την περίοδο.',
  'From class registers: each lesson counts once.': 'Από παρουσιολόγια ομάδων μαθημάτων: κάθε μάθημα μετράει μία φορά.',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Εβδομαδιαίο ποσοστό παρουσίας: παρόντες ως προς τους μαθητές που σημειώθηκαν '
-                                                                                                                      'παρόντες ή απόντες. Οι ημέρες που το σχολείο είναι κλειστό δεν υπολογίζονται.'}
+                                                                                                                      'παρόντες ή απόντες. Οι ημέρες που το σχολείο είναι κλειστό δεν υπολογίζονται.',
+ '4 Weeks': '4 εβδομάδες',
+ 'Lates': 'Καθυστερήσεις',
+ 'Last absent': 'Τελευταία απουσία',
+ 'since {date}': 'από {date}',
+ 'No students were absent in this period.': 'Κανένας μαθητής δεν απουσίασε σε αυτό το διάστημα.',
+ 'No students were late in this period.': 'Κανένας μαθητής δεν καθυστέρησε σε αυτό το διάστημα.',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'Μια '
+                                                                                                                                                                                              'μέρα '
+                                                                                                                                                                                              'μετράει '
+                                                                                                                                                                                              'ως '
+                                                                                                                                                                                              'απουσία '
+                                                                                                                                                                                              'όταν η '
+                                                                                                                                                                                              'τελευταία '
+                                                                                                                                                                                              'καταχώριση '
+                                                                                                                                                                                              'της '
+                                                                                                                                                                                              'μέρας '
+                                                                                                                                                                                              'είναι '
+                                                                                                                                                                                              'απουσία· '
+                                                                                                                                                                                              'η '
+                                                                                                                                                                                              'Αποχώρηση '
+                                                                                                                                                                                              'μετράει '
+                                                                                                                                                                                              'ως '
+                                                                                                                                                                                              'παρουσία. '
+                                                                                                                                                                                              'Μια '
+                                                                                                                                                                                              'μέρα '
+                                                                                                                                                                                              'καθυστέρησης '
+                                                                                                                                                                                              'μετράει '
+                                                                                                                                                                                              'μία '
+                                                                                                                                                                                              'φορά, '
+                                                                                                                                                                                              'όσες '
+                                                                                                                                                                                              'καταχωρίσεις '
+                                                                                                                                                                                              'καθυστέρησης '
+                                                                                                                                                                                              'κι αν '
+                                                                                                                                                                                              'έχει. '
+                                                                                                                                                                                              'Οι '
+                                                                                                                                                                                              'μέρες '
+                                                                                                                                                                                              'που το '
+                                                                                                                                                                                              'σχολείο '
+                                                                                                                                                                                              'είναι '
+                                                                                                                                                                                              'κλειστό '
+                                                                                                                                                                                              'δεν '
+                                                                                                                                                                                              'υπολογίζονται.'}
 
 P = {'All {count} class done for today': ('Το σημερινό μάθημα ολοκληρώθηκε', 'Και τα {count} σημερινά μαθήματα ολοκληρώθηκαν'),
  'At least {count} character': ('Τουλάχιστον {count} χαρακτήρας', 'Τουλάχιστον {count} χαρακτήρες'),
@@ -786,7 +828,11 @@ P = {'All {count} class done for today': ('Το σημερινό μάθημα ο
  '{count} entered': ('{count} καταχωρίστηκε', '{count} καταχωρίστηκαν'),
  '{count} not saved yet': ('{count} μη αποθηκευμένο', '{count} μη αποθηκευμένα'),
  '{count} not taken': ('{count} δεν ελήφθη', '{count} δεν ελήφθησαν'),
- '{count} student in registers not taken': ('{count} μαθητής σε παρουσιολόγια που δεν ελήφθησαν', '{count} μαθητές σε παρουσιολόγια που δεν ελήφθησαν')}
+ '{count} student in registers not taken': ('{count} μαθητής σε παρουσιολόγια που δεν ελήφθησαν', '{count} μαθητές σε παρουσιολόγια που δεν ελήφθησαν'),
+ 'Absent {absent} of {count} day ({rate})': ('Απών {absent} από {count} μέρα ({rate})', 'Απών {absent} από {count} μέρες ({rate})'),
+ 'Late {late} of {count} day': ('Καθυστέρηση {late} από {count} μέρα', 'Καθυστέρηση {late} από {count} μέρες'),
+ '{count} day in a row': ('{count} μέρα συνεχόμενα', '{count} μέρες συνεχόμενα'),
+ '{count} absence': ('{count} απουσία', '{count} απουσίες')}
 
 EXTRA = {'Present - Late': 'Παρών/ούσα - Καθυστέρηση', 'Present - Offsite': 'Παρών/ούσα - Εκτός σχολείου',
          'Formative': 'Διαμορφωτική', 'Summative': 'Τελική', 'Not Classified': 'Χωρίς κατάταξη'}

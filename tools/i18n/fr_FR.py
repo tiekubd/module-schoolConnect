@@ -753,7 +753,50 @@ T = {'A punctuation mark or space': 'Un signe de ponctuation ou une espace',
  'No attendance has been recorded in this period yet.': 'Aucune présence n’a encore été enregistrée sur cette période.',
  'From class registers: each lesson counts once.': 'D’après les appels de cours\xa0: chaque séance compte une fois.',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Taux de présence hebdomadaire\xa0: présents parmi les élèves marqués présents '
-                                                                                                                      'ou absents. Les jours de fermeture de l’établissement ne sont pas comptés.'}
+                                                                                                                      'ou absents. Les jours de fermeture de l’établissement ne sont pas comptés.',
+ '4 Weeks': '4 semaines',
+ 'Lates': 'Retards',
+ 'Last absent': 'Dernière absence',
+ 'since {date}': 'depuis le {date}',
+ 'No students were absent in this period.': 'Aucun élève n’a été absent sur cette période.',
+ 'No students were late in this period.': 'Aucun élève n’a été en retard sur cette période.',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'Un jour '
+                                                                                                                                                                                              'compte '
+                                                                                                                                                                                              'comme '
+                                                                                                                                                                                              'absence '
+                                                                                                                                                                                              'quand '
+                                                                                                                                                                                              'la '
+                                                                                                                                                                                              'dernière '
+                                                                                                                                                                                              'saisie '
+                                                                                                                                                                                              'du jour '
+                                                                                                                                                                                              'est une '
+                                                                                                                                                                                              'absence '
+                                                                                                                                                                                              '; Parti '
+                                                                                                                                                                                              'compte '
+                                                                                                                                                                                              'comme '
+                                                                                                                                                                                              'présent. '
+                                                                                                                                                                                              'Un jour '
+                                                                                                                                                                                              'de '
+                                                                                                                                                                                              'retard '
+                                                                                                                                                                                              'compte '
+                                                                                                                                                                                              'une '
+                                                                                                                                                                                              'fois, '
+                                                                                                                                                                                              'quel '
+                                                                                                                                                                                              'que '
+                                                                                                                                                                                              'soit le '
+                                                                                                                                                                                              'nombre '
+                                                                                                                                                                                              'de '
+                                                                                                                                                                                              'retards '
+                                                                                                                                                                                              'saisis. '
+                                                                                                                                                                                              'Les '
+                                                                                                                                                                                              'jours '
+                                                                                                                                                                                              'où '
+                                                                                                                                                                                              'l’établissement '
+                                                                                                                                                                                              'est '
+                                                                                                                                                                                              'fermé '
+                                                                                                                                                                                              'ne sont '
+                                                                                                                                                                                              'pas '
+                                                                                                                                                                                              'comptés.'}
 
 P = {'At least {count} character': ('Au moins {count} caractère', 'Au moins {count} caractères'),
  'Behaviour records saved for {count} student!': ('Fiche de comportement enregistrée pour {count} élève\xa0!', 'Fiches de comportement enregistrées pour {count} élèves\xa0!'),
@@ -786,7 +829,11 @@ P = {'At least {count} character': ('Au moins {count} caractère', 'Au moins {co
  '{count} entered': ('{count} saisie', '{count} saisies'),
  '{count} not saved yet': ('{count} non enregistrée', '{count} non enregistrées'),
  '{count} not taken': ('{count} non fait', '{count} non faits'),
- '{count} student in registers not taken': ('{count} élève dans des appels non faits', '{count} élèves dans des appels non faits')}
+ '{count} student in registers not taken': ('{count} élève dans des appels non faits', '{count} élèves dans des appels non faits'),
+ 'Absent {absent} of {count} day ({rate})': ('Absent {absent} sur {count} jour ({rate})', 'Absent {absent} sur {count} jours ({rate})'),
+ 'Late {late} of {count} day': ('En retard {late} sur {count} jour', 'En retard {late} sur {count} jours'),
+ '{count} day in a row': ('{count} jour d’affilée', '{count} jours d’affilée'),
+ '{count} absence': ('{count} absence', '{count} absences')}
 
 GAPS = {'By Form Group': 'Par classe',
  'Course': 'Matière',

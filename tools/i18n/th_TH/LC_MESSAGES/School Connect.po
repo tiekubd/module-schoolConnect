@@ -14,6 +14,20 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+#: lib/screens/insights_screen.dart:1273
+msgid "4 Weeks"
+msgstr "4 สัปดาห์"
+
+#: lib/screens/insights_screen.dart:1345
+msgid ""
+"A day counts as absent when the last mark that day is absent; Left counts as"
+" present. A late day is counted once, however many late marks it has. Days "
+"the school is closed are left out."
+msgstr ""
+"วันหนึ่งนับเป็นขาดเรียนเมื่อการบันทึกล่าสุดของวันนั้นเป็นขาดเรียน ส่วน ออก "
+"นับเป็นมาเรียน วันที่มาสายนับเพียงครั้งเดียว "
+"ไม่ว่าจะมีการบันทึกมาสายกี่ครั้ง ไม่นับวันที่โรงเรียนปิด"
+
 #: lib/screens/user_edit_screen.dart:149
 #: lib/screens/user_password_screen.dart:110
 msgid "A punctuation mark or space"
@@ -31,6 +45,12 @@ msgstr ""
 #: lib/screens/parent_dashboard_screen.dart:247
 msgid "About & Privacy"
 msgstr "เกี่ยวกับแอปและความเป็นส่วนตัว"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1380
+msgid "Absent {absent} of {count} day ({rate})"
+msgid_plural "Absent {absent} of {count} days ({rate})"
+msgstr[0] "ขาดเรียน {absent} จาก {count} วัน ({rate})"
 
 #: lib/screens/log_behaviour_screen.dart:291
 msgid "Add More"
@@ -128,7 +148,7 @@ msgstr[0] "อย่างน้อย {count} ตัวอักษร"
 msgid "Attendance This Year"
 msgstr "การมาเรียนปีนี้"
 
-#: lib/screens/insights_screen.dart:352
+#: lib/screens/insights_screen.dart:359
 msgid "Attendance not taken"
 msgstr "ยังไม่ได้เช็คชื่อ"
 
@@ -136,7 +156,7 @@ msgstr "ยังไม่ได้เช็คชื่อ"
 msgid "Attendance not taken yet today"
 msgstr "วันนี้ยังไม่ได้เช็คชื่อ"
 
-#: lib/screens/insights_screen.dart:636
+#: lib/screens/insights_screen.dart:643
 msgid "Attendance rate"
 msgstr "อัตราการมาเรียน"
 
@@ -145,11 +165,11 @@ msgstr "อัตราการมาเรียน"
 msgid "Attendance saved!"
 msgstr "บันทึกการมาเรียนแล้ว!"
 
-#: lib/screens/insights_screen.dart:352
+#: lib/screens/insights_screen.dart:359
 msgid "Attendance taken"
 msgstr "เช็คชื่อแล้ว"
 
-#: lib/screens/insights_screen.dart:1160
+#: lib/screens/insights_screen.dart:1167
 msgid "Average"
 msgstr "ค่าเฉลี่ย"
 
@@ -364,8 +384,8 @@ msgstr "สร้างชื่อผู้ใช้ไม่สำเร็จ
 msgid "Could not load Form Groups"
 msgstr "โหลดห้องประจำชั้นไม่สำเร็จ"
 
-#: lib/screens/insights_screen.dart:140 lib/screens/insights_screen.dart:324
-#: lib/screens/insights_screen.dart:551
+#: lib/screens/insights_screen.dart:1237 lib/screens/insights_screen.dart:147
+#: lib/screens/insights_screen.dart:331
 msgid "Could not load Insights"
 msgstr "โหลดสรุปข้อมูลไม่สำเร็จ"
 
@@ -797,7 +817,7 @@ msgstr "คำเรียกผู้ปกครองอย่างเป็
 msgid "From a class register"
 msgstr "จากการเช็คชื่อของกลุ่มเรียน"
 
-#: lib/screens/insights_screen.dart:1147
+#: lib/screens/insights_screen.dart:1154
 msgid "From class registers: each lesson counts once."
 msgstr "จากการเช็คชื่อของกลุ่มเรียน: นับคาบละหนึ่งครั้ง"
 
@@ -903,7 +923,7 @@ msgstr ""
 "การเข้าสู่ระบบในฐานะผู้ใช้อื่นต้องใช้โมดูล School Connect เวอร์ชัน 1.16.09 "
 "ขึ้นไปบนเซิร์ฟเวอร์ของโรงเรียน"
 
-#: lib/screens/dashboard_screen.dart:798 lib/screens/insights_screen.dart:102
+#: lib/screens/dashboard_screen.dart:798 lib/screens/insights_screen.dart:109
 msgid "Insights"
 msgstr "สรุปข้อมูล"
 
@@ -952,11 +972,25 @@ msgstr "10 วันเรียนล่าสุด — รายคาบ"
 msgid "Last 20 school days"
 msgstr "20 วันเรียนล่าสุด"
 
+#: lib/screens/insights_screen.dart:1385
+msgid "Last absent"
+msgstr "ขาดเรียนล่าสุด"
+
 #: lib/screens/dashboard_screen.dart:1099
 msgid "Last class of the day"
 msgstr "คาบสุดท้ายของวัน"
 
-#: lib/screens/insights_screen.dart:1161
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1378
+msgid "Late {late} of {count} day"
+msgid_plural "Late {late} of {count} days"
+msgstr[0] "มาสาย {late} จาก {count} วัน"
+
+#: lib/screens/insights_screen.dart:1311
+msgid "Lates"
+msgstr "มาสาย"
+
+#: lib/screens/insights_screen.dart:1168
 msgid "Latest week"
 msgstr "สัปดาห์ล่าสุด"
 
@@ -1077,7 +1111,7 @@ msgstr ""
 "ไม่มีโฆษณา ไม่มีการวิเคราะห์ข้อมูล ไม่มีการติดตาม ไม่มีการรายงานข้อขัดข้อง "
 "และไม่มีบริการแจ้งเตือนแบบพุช แอปไม่ขายหรือแบ่งปันข้อมูลของคุณ"
 
-#: lib/screens/insights_screen.dart:899
+#: lib/screens/insights_screen.dart:906
 msgid "No attendance has been recorded in this period yet."
 msgstr "ยังไม่มีการบันทึกการมาเรียนในช่วงเวลานี้"
 
@@ -1097,7 +1131,7 @@ msgstr "ไม่มีบุตรที่เชื่อมโยงกับ
 msgid "No class"
 msgstr "ไม่มีคาบเรียน"
 
-#: lib/screens/insights_screen.dart:400
+#: lib/screens/insights_screen.dart:407
 msgid "No classes are timetabled on this day."
 msgstr "ไม่มีกลุ่มเรียนในตารางสอนในวันดังกล่าว"
 
@@ -1206,7 +1240,7 @@ msgstr "ไม่พบบุคคล"
 msgid "No phone on record"
 msgstr "ไม่มีหมายเลขโทรศัพท์"
 
-#: lib/screens/insights_screen.dart:642 lib/screens/insights_screen.dart:723
+#: lib/screens/insights_screen.dart:649 lib/screens/insights_screen.dart:730
 #: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "ไม่มีข้อมูล"
@@ -1233,6 +1267,14 @@ msgstr "ปีนี้ไม่มีนักเรียนที่ลงท
 #: lib/screens/students_screen.dart:116
 msgid "No students found"
 msgstr "ไม่พบนักเรียน"
+
+#: lib/screens/insights_screen.dart:1321
+msgid "No students were absent in this period."
+msgstr "ไม่มีนักเรียนขาดเรียนในช่วงนี้"
+
+#: lib/screens/insights_screen.dart:1321
+msgid "No students were late in this period."
+msgstr "ไม่มีนักเรียนมาสายในช่วงนี้"
 
 #: lib/screens/special_days_screen.dart:178
 msgid "No terms found for this school year"
@@ -1281,7 +1323,7 @@ msgstr "ไม่ได้ลงทะเบียนในขณะนี้"
 msgid "Not enrolled in any classes yet"
 msgstr "ยังไม่ได้ลงทะเบียนกลุ่มเรียนใด"
 
-#: lib/screens/insights_screen.dart:359 lib/screens/insights_screen.dart:457
+#: lib/screens/insights_screen.dart:366 lib/screens/insights_screen.dart:464
 msgid "Not marked"
 msgstr "ยังไม่ได้บันทึก"
 
@@ -1512,11 +1554,11 @@ msgstr "การมาเรียนล่าสุด"
 msgid "Recorded earlier today"
 msgstr "บันทึกไว้แล้ววันนี้"
 
-#: lib/screens/insights_screen.dart:95
+#: lib/screens/insights_screen.dart:100
 msgid "Registers"
 msgstr "การเช็คชื่อ"
 
-#: lib/screens/insights_screen.dart:449
+#: lib/screens/insights_screen.dart:456
 msgid "Registers taken"
 msgstr "เช็คชื่อแล้ว"
 
@@ -1897,7 +1939,7 @@ msgstr "ตารางการใช้ห้อง"
 msgid "Today's Timetable"
 msgstr "ตารางเรียนวันนี้"
 
-#: lib/screens/insights_screen.dart:99
+#: lib/screens/insights_screen.dart:104
 msgid "Trends"
 msgstr "แนวโน้ม"
 
@@ -1915,7 +1957,7 @@ msgstr[0] "ทดลองใช้ — เหลืออีก {count} วั�
 msgid "Troubleshoot by seeing the app as another user"
 msgstr "แก้ไขปัญหาโดยดูแอปในมุมมองของผู้ใช้อื่น"
 
-#: lib/screens/insights_screen.dart:161
+#: lib/screens/insights_screen.dart:168
 msgid "Try Again"
 msgstr "ลองอีกครั้ง"
 
@@ -2084,7 +2126,7 @@ msgstr "กำลังดูในฐานะ {name}"
 msgid "Virtual Classroom"
 msgstr "ห้องเรียนออนไลน์"
 
-#: lib/screens/insights_screen.dart:914
+#: lib/screens/insights_screen.dart:921
 msgid ""
 "Weekly attendance rate: present out of students marked present or absent. "
 "Days the school is closed are left out."
@@ -2106,7 +2148,7 @@ msgstr "สิ่งที่แอปไม่ทำ"
 msgid "What the app keeps on this device"
 msgstr "สิ่งที่แอปเก็บไว้ในอุปกรณ์นี้"
 
-#: lib/screens/insights_screen.dart:894 lib/screens/insights_screen.dart:905
+#: lib/screens/insights_screen.dart:901 lib/screens/insights_screen.dart:912
 msgid "Whole School"
 msgstr "ทั้งโรงเรียน"
 
@@ -2142,7 +2184,7 @@ msgstr ""
 msgid "You can use this section to record your own homework."
 msgstr "คุณใช้ส่วนนี้บันทึกการบ้านของตนเองได้"
 
-#: lib/screens/insights_screen.dart:106
+#: lib/screens/insights_screen.dart:113
 msgid "You don't have access to Insights."
 msgstr "คุณไม่มีสิทธิ์ดูสรุปข้อมูล"
 
@@ -2218,6 +2260,11 @@ msgid "primary"
 msgstr "หลัก"
 
 #. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1383
+msgid "since {date}"
+msgstr "ตั้งแต่ {date}"
+
+#. Keep {placeholders} exactly as they are.
 #: lib/screens/impersonation_banner.dart:106
 msgid "until {time}"
 msgstr "ถึง {time}"
@@ -2228,7 +2275,13 @@ msgid "{absent} absent of {total} sessions recorded"
 msgstr "ขาด {absent} จาก {total} คาบที่บันทึก"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1163 lib/screens/insights_screen.dart:684
+#: lib/screens/insights_screen.dart:1387
+msgid "{count} absence"
+msgid_plural "{count} absences"
+msgstr[0] "ขาดเรียน {count} ครั้ง"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/dashboard_screen.dart:1163 lib/screens/insights_screen.dart:691
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "ขาด {count} คน"
@@ -2272,6 +2325,12 @@ msgstr[0] "วันนี้มี {count} คาบ"
 msgid "{count} day"
 msgid_plural "{count} days"
 msgstr[0] "{count} วัน"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1383
+msgid "{count} day in a row"
+msgid_plural "{count} days in a row"
+msgstr[0] "ติดต่อกัน {count} วัน"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/homework_calendar_screen.dart:461
@@ -2324,7 +2383,7 @@ msgid_plural "{count} not saved yet"
 msgstr[0] "ยังไม่บันทึก {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:409
+#: lib/screens/insights_screen.dart:416
 msgid "{count} not taken"
 msgid_plural "{count} not taken"
 msgstr[0] "ยังไม่ได้เช็คชื่อ {count}"
@@ -2380,7 +2439,7 @@ msgid_plural "{count} students enrolled"
 msgstr[0] "นักเรียนที่ลงทะเบียน {count} คน"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:461
+#: lib/screens/insights_screen.dart:468
 msgid "{count} student in registers not taken"
 msgid_plural "{count} students in registers not taken"
 msgstr[0] "นักเรียน {count} คนในห้องที่ยังไม่ได้เช็คชื่อ"
@@ -2418,7 +2477,7 @@ msgid "{label}: "
 msgstr "{label}: "
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:451
+#: lib/screens/insights_screen.dart:458
 msgid "{taken} of {total}"
 msgstr "{taken} จาก {total}"
 

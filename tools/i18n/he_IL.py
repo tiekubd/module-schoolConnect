@@ -675,7 +675,40 @@ T = {'A punctuation mark or space': 'סימן פיסוק או רווח',
  'No attendance has been recorded in this period yet.': 'עדיין לא נרשמה נוכחות בתקופה זו.',
  'From class registers: each lesson counts once.': 'מרשימות נוכחות של קבוצות לימוד: כל שיעור נספר פעם אחת.',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'שיעור נוכחות שבועי: נוכחים מתוך התלמידים שסומנו כנוכחים או כנעדרים. ימים שבהם '
-                                                                                                                      'בית הספר סגור אינם נספרים.'}
+                                                                                                                      'בית הספר סגור אינם נספרים.',
+ '4 Weeks': '4 שבועות',
+ 'Lates': 'איחורים',
+ 'Last absent': 'היעדרות אחרונה',
+ 'since {date}': 'מאז {date}',
+ 'No students were absent in this period.': 'אף תלמיד לא נעדר בתקופה זו.',
+ 'No students were late in this period.': 'אף תלמיד לא איחר בתקופה זו.',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'יום '
+                                                                                                                                                                                              'נחשב '
+                                                                                                                                                                                              'היעדרות '
+                                                                                                                                                                                              'כשהסימון '
+                                                                                                                                                                                              'האחרון '
+                                                                                                                                                                                              'באותו '
+                                                                                                                                                                                              'יום הוא '
+                                                                                                                                                                                              'היעדרות; '
+                                                                                                                                                                                              'יציאה '
+                                                                                                                                                                                              'נחשבת '
+                                                                                                                                                                                              'נוכחות. '
+                                                                                                                                                                                              'יום עם '
+                                                                                                                                                                                              'איחור '
+                                                                                                                                                                                              'נספר '
+                                                                                                                                                                                              'פעם '
+                                                                                                                                                                                              'אחת, גם '
+                                                                                                                                                                                              'אם יש '
+                                                                                                                                                                                              'בו כמה '
+                                                                                                                                                                                              'סימוני '
+                                                                                                                                                                                              'איחור. '
+                                                                                                                                                                                              'ימים '
+                                                                                                                                                                                              'שבית '
+                                                                                                                                                                                              'הספר '
+                                                                                                                                                                                              'סגור '
+                                                                                                                                                                                              'בהם '
+                                                                                                                                                                                              'אינם '
+                                                                                                                                                                                              'נכללים.'}
 
 P = {'All {count} class done for today': ('השיעור של היום הסתיים', 'כל {count} השיעורים של היום הסתיימו'),
  'At least {count} character': ('לפחות תו אחד', 'לפחות {count} תווים'),
@@ -708,12 +741,17 @@ P = {'All {count} class done for today': ('השיעור של היום הסתיי
  '{count} entered': ('הוזן {count}', 'הוזנו {count}'),
  '{count} not saved yet': ('{count} לא נשמר', '{count} לא נשמרו'),
  '{count} not taken': ('לא נבדקו: {count}', 'לא נבדקו: {count}'),
- '{count} student in registers not taken': ('תלמידים ברשימות שלא נבדקו: {count}', 'תלמידים ברשימות שלא נבדקו: {count}')}
+ '{count} student in registers not taken': ('תלמידים ברשימות שלא נבדקו: {count}', 'תלמידים ברשימות שלא נבדקו: {count}'),
+ 'Absent {absent} of {count} day ({rate})': ('ימי היעדרות: {absent} מתוך {count} ({rate})', 'ימי היעדרות: {absent} מתוך {count} ({rate})'),
+ 'Late {late} of {count} day': ('ימי איחור: {late} מתוך {count}', 'ימי איחור: {late} מתוך {count}'),
+ '{count} day in a row': ('ימים ברצף: {count}', 'ימים ברצף: {count}'),
+ '{count} absence': ('היעדרויות: {count}', 'היעדרויות: {count}')}
 
 EXTRA = {'Present - Late': 'נוכחות - איחור', 'Present - Offsite': 'נוכחות - מחוץ לבית הספר',
          'Formative': 'מעצבת', 'Summative': 'מסכמת', 'Not Classified': 'לא מסווג'}
 
-GAPS = {'By Form Group': 'לפי כיתת אם',
+GAPS = {'Absences': 'היעדרויות',
+ 'By Form Group': 'לפי כיתת אם',
  'Course': 'מקצוע',
  'Days of the Week': 'ימי השבוע',
  'Edit Enrolment': 'עריכת רישום',

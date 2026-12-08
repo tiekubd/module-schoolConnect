@@ -432,4 +432,5 @@ FINAL = {
     'Year Groups': 'Razredi',   # Insights (app 1.16.27)
     'Tutors': 'Razrednici',   # Insights (app 1.16.27)
     'Students Not Present': 'Učenici koji nisu prisutni',   # Insights (app 1.16.27)
+    'Absences': 'Izostanci',   # Insights Students (app 1.16.28)
 }

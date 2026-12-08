@@ -437,4 +437,5 @@ FINAL = {
     'Year Groups': '年級',   # Insights (app 1.16.27)
     'Tutors': '班主任',   # Insights (app 1.16.27)
     'Students Not Present': '缺席學生',   # Insights (app 1.16.27)
+    'Absences': '缺席',   # Insights Students (app 1.16.28)
 }

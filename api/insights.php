@@ -5,7 +5,8 @@ Copyright (C) 2026, High Point Education
 
 Insights (module 1.16.27+): read-only attendance charts for staff.
 Aggregates only, except the absent list, which needs the same permission as
-Gibbon core v30's Attendance > Students Not Present.
+Gibbon core v30's Attendance > Students Not Present, and the students-to-watch
+list (1.16.28+), which follows Attendance > Consecutive Absences.
 
 POST, JSON body {action, ...}. Actions:
 
@@ -19,6 +20,9 @@ POST, JSON body {action, ...}. Actions:
              yearGroupID or formGroupID
   trends     Insight 3: weekly attendance rate over `range` ('term', the
              default, or 'year') up to `until` (default today)
+  students   Insight 4 (1.16.28+): students with absent or late days over
+             `range` ('weeks', the default: the 4 weeks to `until`, or
+             'term'), most absences first
 
 Definitions (checked against school data, December 2026):
   - A register is taken when it has a gibbonAttendanceLogFormGroup /
@@ -41,6 +45,14 @@ Definitions (checked against school data, December 2026):
   - Trend weeks start on System Settings > First Day Of The Week; days the
     school is closed (outside terms, not a school day, School Closure) are
     left out. Students with no mark on a day are not in that day's rate.
+  - Students to watch: an ABSENT day is a day whose latest mark is absent (as
+    above, so Left is not an absence; core's Consecutive Absences counts it
+    as one). A LATE day is a day that isn't absent and has at least one late
+    mark (scope "Onsite - Late" or "Offsite - Late"), counted once per day
+    (core's lateness count counts every late mark). The rate is absent days
+    out of days with a mark. "In a row" is the run of absent days up to the
+    student's latest marked day; days without a mark for them don't break
+    it. Closed days are left out.
 
 Who sees what (core's permissions for the matching reports, current role):
   registers  form groups: all with "Form Groups Not Registered", else those
@@ -50,6 +62,7 @@ Who sees what (core's permissions for the matching reports, current role):
              their tutor groups; absent: the same
   trends     school by year group with "Attendance Trends"; their tutor groups
              and the classes they teach for anyone who has them
+  students   whole school with "Consecutive Absences", else their tutor groups
 Staff roles only (role category Staff), and only while the Attendance module
 is active.
 */
@@ -93,6 +106,7 @@ function gibbonInsightsAccess(PDO $pdo, array $u): array
         'registers' => ['formGroups' => '', 'classes' => ''],
         'mix'       => '',
         'trends'    => ['school' => false, 'formGroups' => false, 'classes' => false],
+        'students'  => '',
         'myFormGroupIDs' => [], 'myClassIDs' => [],
     ];
     if (($u['category'] ?? '') !== 'Staff' || empty($u['schoolYearID'])) return $none;
@@ -122,6 +136,7 @@ function gibbonInsightsAccess(PDO $pdo, array $u): array
     $clAll    = gibbonInsightsCan($pdo, $role, 'Attendance', 'report_courseClassesNotRegistered_byDate.php');
     $mixAll   = gibbonInsightsCan($pdo, $role, 'Attendance', 'report_studentsNotPresent_byDate.php');
     $trendAll = gibbonInsightsCan($pdo, $role, 'Attendance', 'report_graph_byType.php');
+    $watchAll = gibbonInsightsCan($pdo, $role, 'Attendance', 'report_consecutiveAbsences.php');
 
     $out = [
         'registers' => [
@@ -130,11 +145,12 @@ function gibbonInsightsAccess(PDO $pdo, array $u): array
         ],
         'mix'    => $mixAll ? 'all' : ($myFG ? 'own' : ''),
         'trends' => ['school' => $trendAll, 'formGroups' => (bool) $myFG, 'classes' => (bool) $myCL],
+        'students' => $watchAll ? 'all' : ($myFG ? 'own' : ''),
         'myFormGroupIDs' => $myFG,
         'myClassIDs'     => $myCL,
     ];
     $out['available'] = $out['registers']['formGroups'] !== '' || $out['registers']['classes'] !== ''
-        || $out['mix'] !== '' || in_array(true, $out['trends'], true);
+        || $out['mix'] !== '' || in_array(true, $out['trends'], true) || $out['students'] !== '';
     return $out;
 }
 
@@ -698,6 +714,119 @@ try {
             'weeks'    => array_values($weeks),
             'series'   => $series,   // each: [{id, nameShort, name, weeks: [{present, absent, rate|null}]}]
             'scope'    => $access['trends'],
+        ]);
+        exit;
+    }
+
+    // ── STUDENTS TO WATCH (Insight 4) ─────────────────────────────────────
+    if ($action === 'students') {
+        $scope = $access['students'];
+        if ($scope === '') {
+            echo json_encode(['success' => false, 'message' => "You don't have access to this insight."]);
+            exit;
+        }
+        $until = gibbonInsightsDate($input, 'until', $year);
+        $range = ($input['range'] ?? 'weeks') === 'term' ? 'term' : 'weeks';
+        $termName = null;
+        if ($range === 'term') {
+            $start = $year['firstDay'];
+            $stmt = $pdo->prepare("SELECT name, firstDay FROM gibbonSchoolYearTerm
+                WHERE gibbonSchoolYearID = ? AND firstDay <= ? ORDER BY firstDay DESC LIMIT 1");
+            $stmt->execute([$yearID, $until]);
+            if ($t = $stmt->fetch(PDO::FETCH_ASSOC)) { $start = $t['firstDay']; $termName = $t['name']; }
+        } else {
+            $start = (new DateTime($until))->modify('-27 days')->format('Y-m-d');
+            if ($start < $year['firstDay']) $start = $year['firstDay'];
+        }
+        $dates = [];
+        for ($d = new DateTime($start); $d->format('Y-m-d') <= $until; $d->modify('+1 day')) $dates[] = $d->format('Y-m-d');
+        $open = gibbonInsightsOpenDates($pdo, $yearID, $dates);
+
+        // The students in scope (enrolled this year, current on `until`).
+        $own = $scope === 'own' ? 'AND se.gibbonFormGroupID IN (' . gibbonInsightsIDs($access['myFormGroupIDs']) . ')' : '';
+        $stmt = $pdo->prepare("SELECT p.gibbonPersonID, p.firstName, p.preferredName, p.surname, p.image_240,
+                fg.nameShort AS formGroup, yg.nameShort AS yearGroup, yg.sequenceNumber AS ygSeq
+            FROM gibbonStudentEnrolment se
+            JOIN gibbonPerson p ON (p.gibbonPersonID = se.gibbonPersonID)
+            JOIN gibbonFormGroup fg ON (fg.gibbonFormGroupID = se.gibbonFormGroupID)
+            JOIN gibbonYearGroup yg ON (yg.gibbonYearGroupID = se.gibbonYearGroupID)
+            WHERE se.gibbonSchoolYearID = :year AND " . GIBBON_INSIGHTS_ACTIVE . " $own");
+        $stmt->execute(['year' => $yearID, 'date' => $until]);
+        $people = [];
+        foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $r) $people[(int) $r['gibbonPersonID']] = $r;
+
+        // Each student's latest school mark per day (as Trends), and the days
+        // with any late mark. Fetched on their own and combined here.
+        $stmt = $pdo->prepare("SELECT d.gibbonPersonID, d.date, d.wasIn FROM " . gibbonInsightsLatestMarks($countClass) . " d");
+        $stmt->execute(['rangeStart' => $start, 'rangeEnd' => $until]);
+        $marks = $stmt->fetchAll(PDO::FETCH_NUM);
+
+        $stmt = $pdo->prepare("SELECT DISTINCT l.gibbonPersonID, l.date
+            FROM gibbonAttendanceLogPerson l
+            JOIN gibbonAttendanceCode c ON (c.name = l.type)
+            WHERE l.date BETWEEN :rangeStart AND :rangeEnd
+            AND c.scope IN ('Onsite - Late', 'Offsite - Late')
+            AND " . gibbonInsightsContext($countClass, 'l'));
+        $stmt->execute(['rangeStart' => $start, 'rangeEnd' => $until]);
+        $lateOn = [];
+        foreach ($stmt->fetchAll(PDO::FETCH_NUM) as [$pid, $date]) $lateOn[(int) $pid][$date] = true;
+
+        $days = [];  // personID => [date => absent (bool)]
+        foreach ($marks as [$pid, $date, $wasIn]) {
+            $pid = (int) $pid;
+            if (!isset($people[$pid]) || !isset($open[$date])) continue;
+            $days[$pid][$date] = !(int) $wasIn;
+        }
+
+        $students = [];
+        foreach ($days as $pid => $byDate) {
+            krsort($byDate);  // newest first
+            $absent = 0; $late = 0; $lastAbsent = null; $run = 0; $since = null; $inRun = true;
+            foreach ($byDate as $date => $isAbsent) {
+                if ($isAbsent) {
+                    $absent++;
+                    $lastAbsent = $lastAbsent ?? $date;
+                    if ($inRun) { $run++; $since = $date; }
+                } else {
+                    $inRun = false;
+                    if (isset($lateOn[$pid][$date])) $late++;
+                }
+            }
+            if ($absent === 0 && $late === 0) continue;
+            $p = $people[$pid];
+            $students[] = [
+                'personID'      => (string) $p['gibbonPersonID'],
+                'firstName'     => $p['firstName'],
+                'preferredName' => $p['preferredName'],
+                'surname'       => $p['surname'],
+                'image_240'     => $p['image_240'],
+                'formGroup'     => $p['formGroup'],
+                'yearGroup'     => $p['yearGroup'],
+                'absentDays'    => $absent,
+                'lateDays'      => $late,
+                'markedDays'    => count($byDate),
+                'rate'          => round(100 * $absent / count($byDate), 1),  // absent out of marked days
+                'lastAbsent'    => $lastAbsent,
+                'absentInARow'  => $run,     // up to the latest marked day
+                'absentSince'   => $run > 0 ? $since : null,
+                '_ygSeq'        => (int) $p['ygSeq'],
+            ];
+        }
+        usort($students, fn($a, $b) => [$b['absentDays'], $b['absentInARow'], $a['_ygSeq'], $a['formGroup'], $a['surname'], $a['preferredName']]
+            <=> [$a['absentDays'], $a['absentInARow'], $b['_ygSeq'], $b['formGroup'], $b['surname'], $b['preferredName']]);
+        foreach ($students as &$st) unset($st['_ygSeq']);
+        unset($st);
+
+        echo json_encode([
+            'success'  => true,
+            'range'    => $range,
+            'termName' => $termName,
+            'start'    => $start,
+            'end'      => $until,
+            'openDays' => count($open),
+            'studentsMarked' => count($days),
+            'scope'    => $scope,      // 'all': whole school; 'own': the person's form groups
+            'students' => $students,   // absent or late at least once, most absences first
         ]);
         exit;
     }

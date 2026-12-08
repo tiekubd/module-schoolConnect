@@ -732,7 +732,51 @@ T = {'A punctuation mark or space': 'Un signo de puntuación o un espacio',
  'No attendance has been recorded in this period yet.': 'Aún no se ha registrado asistencia en este período.',
  'From class registers: each lesson counts once.': 'De la asistencia de las clases: cada sesión cuenta una vez.',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Tasa de asistencia semanal: presentes sobre los estudiantes marcados como '
-                                                                                                                      'presentes o ausentes. No se cuentan los días en que la escuela está cerrada.'}
+                                                                                                                      'presentes o ausentes. No se cuentan los días en que la escuela está cerrada.',
+ '4 Weeks': '4 semanas',
+ 'Lates': 'Tardanzas',
+ 'Last absent': 'Última ausencia',
+ 'since {date}': 'desde el {date}',
+ 'No students were absent in this period.': 'Ningún estudiante faltó en este período.',
+ 'No students were late in this period.': 'Ningún estudiante llegó tarde en este período.',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'Un día '
+                                                                                                                                                                                              'cuenta '
+                                                                                                                                                                                              'como '
+                                                                                                                                                                                              'ausencia '
+                                                                                                                                                                                              'cuando '
+                                                                                                                                                                                              'la '
+                                                                                                                                                                                              'última '
+                                                                                                                                                                                              'marca '
+                                                                                                                                                                                              'del día '
+                                                                                                                                                                                              'es de '
+                                                                                                                                                                                              'ausencia; '
+                                                                                                                                                                                              'Retirado '
+                                                                                                                                                                                              'cuenta '
+                                                                                                                                                                                              'como '
+                                                                                                                                                                                              'presente. '
+                                                                                                                                                                                              'Un día '
+                                                                                                                                                                                              'con '
+                                                                                                                                                                                              'tardanza '
+                                                                                                                                                                                              'se '
+                                                                                                                                                                                              'cuenta '
+                                                                                                                                                                                              'una '
+                                                                                                                                                                                              'sola '
+                                                                                                                                                                                              'vez, '
+                                                                                                                                                                                              'tenga '
+                                                                                                                                                                                              'las '
+                                                                                                                                                                                              'marcas '
+                                                                                                                                                                                              'de '
+                                                                                                                                                                                              'tardanza '
+                                                                                                                                                                                              'que '
+                                                                                                                                                                                              'tenga. '
+                                                                                                                                                                                              'No se '
+                                                                                                                                                                                              'cuentan '
+                                                                                                                                                                                              'los '
+                                                                                                                                                                                              'días en '
+                                                                                                                                                                                              'que la '
+                                                                                                                                                                                              'escuela '
+                                                                                                                                                                                              'está '
+                                                                                                                                                                                              'cerrada.'}
 
 P = {'All {count} class done for today': ('{count} clase terminada por hoy', 'Las {count} clases han terminado por hoy'),
  'At least {count} character': ('Al menos {count} carácter', 'Al menos {count} caracteres'),
@@ -765,7 +809,11 @@ P = {'All {count} class done for today': ('{count} clase terminada por hoy', 'La
  '{count} entered': ('{count} ingresada', '{count} ingresadas'),
  '{count} not saved yet': ('{count} sin guardar', '{count} sin guardar'),
  '{count} not taken': ('{count} no tomado', '{count} no tomados'),
- '{count} student in registers not taken': ('{count} estudiante en registros no tomados', '{count} estudiantes en registros no tomados')}
+ '{count} student in registers not taken': ('{count} estudiante en registros no tomados', '{count} estudiantes en registros no tomados'),
+ 'Absent {absent} of {count} day ({rate})': ('Ausente {absent} de {count} día ({rate})', 'Ausente {absent} de {count} días ({rate})'),
+ 'Late {late} of {count} day': ('Tarde {late} de {count} día', 'Tarde {late} de {count} días'),
+ '{count} day in a row': ('{count} día seguido', '{count} días seguidos'),
+ '{count} absence': ('{count} ausencia', '{count} ausencias')}
 
 EXTRA = {'Formative': 'Formativa', 'Not Classified': 'Sin clasificar', 'Present - Late': 'Presente - Retrasado', 'Present - Offsite': 'Presente - Fuera de la escuela', 'Summative': 'Sumativa'}
 

@@ -739,7 +739,51 @@ T = {'A punctuation mark or space': 'Un segno di punteggiatura o uno spazio',
  'No attendance has been recorded in this period yet.': 'Nessuna presenza ancora registrata in questo periodo.',
  'From class registers: each lesson counts once.': 'Dagli appelli di classe: ogni lezione conta una volta.',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Tasso di presenza settimanale: presenti sugli studenti segnati come presenti o '
-                                                                                                                      'assenti. I giorni di chiusura della scuola non sono conteggiati.'}
+                                                                                                                      'assenti. I giorni di chiusura della scuola non sono conteggiati.',
+ '4 Weeks': '4 settimane',
+ 'Lates': 'Ritardi',
+ 'Last absent': 'Ultima assenza',
+ 'since {date}': 'dal {date}',
+ 'No students were absent in this period.': 'Nessuno studente è stato assente in questo periodo.',
+ 'No students were late in this period.': 'Nessuno studente è arrivato in ritardo in questo periodo.',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'Un '
+                                                                                                                                                                                              'giorno '
+                                                                                                                                                                                              'conta '
+                                                                                                                                                                                              'come '
+                                                                                                                                                                                              'assenza '
+                                                                                                                                                                                              'quando '
+                                                                                                                                                                                              'l’ultima '
+                                                                                                                                                                                              'rilevazione '
+                                                                                                                                                                                              'del '
+                                                                                                                                                                                              'giorno '
+                                                                                                                                                                                              'è '
+                                                                                                                                                                                              'un’assenza; '
+                                                                                                                                                                                              'Uscito '
+                                                                                                                                                                                              'conta '
+                                                                                                                                                                                              'come '
+                                                                                                                                                                                              'presente. '
+                                                                                                                                                                                              'Un '
+                                                                                                                                                                                              'giorno '
+                                                                                                                                                                                              'di '
+                                                                                                                                                                                              'ritardo '
+                                                                                                                                                                                              'conta '
+                                                                                                                                                                                              'una '
+                                                                                                                                                                                              'volta, '
+                                                                                                                                                                                              'qualunque '
+                                                                                                                                                                                              'sia il '
+                                                                                                                                                                                              'numero '
+                                                                                                                                                                                              'di '
+                                                                                                                                                                                              'ritardi '
+                                                                                                                                                                                              'rilevati. '
+                                                                                                                                                                                              'I '
+                                                                                                                                                                                              'giorni '
+                                                                                                                                                                                              'di '
+                                                                                                                                                                                              'chiusura '
+                                                                                                                                                                                              'della '
+                                                                                                                                                                                              'scuola '
+                                                                                                                                                                                              'non '
+                                                                                                                                                                                              'sono '
+                                                                                                                                                                                              'conteggiati.'}
 
 P = {'At least {count} character': ('Almeno {count} carattere', 'Almeno {count} caratteri'),
  'Behaviour records saved for {count} student!': ('Nota di comportamento salvata per {count} studente!', 'Note di comportamento salvate per {count} studenti!'),
@@ -772,7 +816,11 @@ P = {'At least {count} character': ('Almeno {count} carattere', 'Almeno {count} 
  '{count} entered': ('{count} inserito', '{count} inseriti'),
  '{count} not saved yet': ('{count} non salvato', '{count} non salvati'),
  '{count} not taken': ('{count} non rilevato', '{count} non rilevati'),
- '{count} student in registers not taken': ('{count} studente in registri non rilevati', '{count} studenti in registri non rilevati')}
+ '{count} student in registers not taken': ('{count} studente in registri non rilevati', '{count} studenti in registri non rilevati'),
+ 'Absent {absent} of {count} day ({rate})': ('Assente {absent} su {count} giorno ({rate})', 'Assente {absent} su {count} giorni ({rate})'),
+ 'Late {late} of {count} day': ('In ritardo {late} su {count} giorno', 'In ritardo {late} su {count} giorni'),
+ '{count} day in a row': ('{count} giorno di fila', '{count} giorni di fila'),
+ '{count} absence': ('{count} assenza', '{count} assenze')}
 
 EXTRA = {'Present - Late': 'Presente - In Ritardo', 'Present - Offsite': 'Presente - Fuori Sede',
          'Formative': 'Formativa', 'Summative': 'Sommativa', 'Not Classified': 'Non Classificata'}

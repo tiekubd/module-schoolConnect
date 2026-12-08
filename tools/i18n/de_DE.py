@@ -731,7 +731,50 @@ T = {'A punctuation mark or space': 'Ein Satzzeichen oder ein Leerzeichen',
  'From class registers: each lesson counts once.': 'Aus Lerngruppen-Anwesenheitslisten: Jede Stunde zählt einmal.',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Wöchentliche Anwesenheitsquote: Anwesende unter den als anwesend oder abwesend '
                                                                                                                       'erfassten Schüler/innen. Tage, an denen die Schule geschlossen ist, werden '
-                                                                                                                      'nicht gezählt.'}
+                                                                                                                      'nicht gezählt.',
+ '4 Weeks': '4 Wochen',
+ 'Lates': 'Verspätungen',
+ 'Last absent': 'Zuletzt abwesend',
+ 'since {date}': 'seit {date}',
+ 'No students were absent in this period.': 'In diesem Zeitraum hat niemand gefehlt.',
+ 'No students were late in this period.': 'In diesem Zeitraum war niemand verspätet.',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'Ein Tag '
+                                                                                                                                                                                              'zählt '
+                                                                                                                                                                                              'als '
+                                                                                                                                                                                              'abwesend, '
+                                                                                                                                                                                              'wenn '
+                                                                                                                                                                                              'der '
+                                                                                                                                                                                              'letzte '
+                                                                                                                                                                                              'Eintrag '
+                                                                                                                                                                                              'des '
+                                                                                                                                                                                              'Tages '
+                                                                                                                                                                                              'abwesend '
+                                                                                                                                                                                              'ist; '
+                                                                                                                                                                                              'Gegangen '
+                                                                                                                                                                                              'zählt '
+                                                                                                                                                                                              'als '
+                                                                                                                                                                                              'anwesend. '
+                                                                                                                                                                                              'Ein Tag '
+                                                                                                                                                                                              'mit '
+                                                                                                                                                                                              'Verspätung '
+                                                                                                                                                                                              'zählt '
+                                                                                                                                                                                              'einmal, '
+                                                                                                                                                                                              'egal '
+                                                                                                                                                                                              'wie '
+                                                                                                                                                                                              'viele '
+                                                                                                                                                                                              'Verspätungen '
+                                                                                                                                                                                              'eingetragen '
+                                                                                                                                                                                              'sind. '
+                                                                                                                                                                                              'Tage, '
+                                                                                                                                                                                              'an '
+                                                                                                                                                                                              'denen '
+                                                                                                                                                                                              'die '
+                                                                                                                                                                                              'Schule '
+                                                                                                                                                                                              'geschlossen '
+                                                                                                                                                                                              'ist, '
+                                                                                                                                                                                              'werden '
+                                                                                                                                                                                              'nicht '
+                                                                                                                                                                                              'berücksichtigt.'}
 
 P = {'At least {count} character': ('Mindestens {count} Zeichen', 'Mindestens {count} Zeichen'),
  'Behaviour records saved for {count} student!': ('Verhaltenseintrag für {count} Schüler/in gespeichert!', 'Verhaltenseinträge für {count} Schüler/innen gespeichert!'),
@@ -764,7 +807,11 @@ P = {'At least {count} character': ('Mindestens {count} Zeichen', 'Mindestens {c
  '{count} entered': ('{count} eingetragen', '{count} eingetragen'),
  '{count} not saved yet': ('{count} noch nicht gespeichert', '{count} noch nicht gespeichert'),
  '{count} not taken': ('{count} nicht erfasst', '{count} nicht erfasst'),
- '{count} student in registers not taken': ('{count} Schüler/in in nicht erfassten Listen', '{count} Schüler/innen in nicht erfassten Listen')}
+ '{count} student in registers not taken': ('{count} Schüler/in in nicht erfassten Listen', '{count} Schüler/innen in nicht erfassten Listen'),
+ 'Absent {absent} of {count} day ({rate})': ('Abwesend an {absent} von {count} Tag ({rate})', 'Abwesend an {absent} von {count} Tagen ({rate})'),
+ 'Late {late} of {count} day': ('Verspätet an {late} von {count} Tag', 'Verspätet an {late} von {count} Tagen'),
+ '{count} day in a row': ('{count} Tag in Folge', '{count} Tage in Folge'),
+ '{count} absence': ('{count} Abwesenheit', '{count} Abwesenheiten')}
 
 EXTRA = {'Formative': 'Formativ', 'Not Classified': 'Nicht klassifiziert', 'Present - Late': 'Anwesend - Verspätet', 'Present - Offsite': 'Anwesend - Außer Haus', 'Summative': 'Summativ'}
 

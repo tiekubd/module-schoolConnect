@@ -504,7 +504,14 @@ T = {'A punctuation mark or space': '一个标点符号或空格',
  'No classes are timetabled on this day.': '这一天的课表中没有教学班。',
  'No attendance has been recorded in this period yet.': '这段时间还没有考勤记录。',
  'From class registers: each lesson counts once.': '来自教学班考勤：每节课计一次。',
- 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': '每周出勤率：在标记为出勤或缺勤的学生中出勤的比例。学校关闭的日子不计入。'}
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': '每周出勤率：在标记为出勤或缺勤的学生中出勤的比例。学校关闭的日子不计入。',
+ '4 Weeks': '4 周',
+ 'Lates': '迟到',
+ 'Last absent': '最近缺勤',
+ 'since {date}': '自 {date} 起',
+ 'No students were absent in this period.': '这段时间没有学生缺勤。',
+ 'No students were late in this period.': '这段时间没有学生迟到。',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': '当天最后一次记录为缺勤时，该日计为缺勤；离校计为出勤。迟到的日子只计一次，无论有几条迟到记录。学校关闭的日子不计入。'}
 
 P = {'All {count} class done for today': ('今天全部 {count} 节已完成',),
  'At least {count} character': ('至少 {count} 个字符',),
@@ -537,7 +544,11 @@ P = {'All {count} class done for today': ('今天全部 {count} 节已完成',),
  '{count} entered': ('已录入 {count}',),
  '{count} not saved yet': ('{count} 项未保存',),
  '{count} not taken': ('{count} 个未考勤',),
- '{count} student in registers not taken': ('未考勤的登记中有 {count} 名学生',)}
+ '{count} student in registers not taken': ('未考勤的登记中有 {count} 名学生',),
+ 'Absent {absent} of {count} day ({rate})': ('缺勤 {absent}/{count} 天（{rate}）',),
+ 'Late {late} of {count} day': ('迟到 {late}/{count} 天',),
+ '{count} day in a row': ('连续 {count} 天',),
+ '{count} absence': ('缺勤 {count} 次',)}
 
 EXTRA = {'Formative': '进展性', 'Not Classified': '未分类', 'Present - Late': '出勤 - 迟到', 'Present - Offsite': '出勤 - 校外', 'Summative': '总结性'}
 

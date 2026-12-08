@@ -688,7 +688,41 @@ T = {'A punctuation mark or space': 'علامة ترقيم أو مسافة',
  'No attendance has been recorded in this period yet.': 'لم يُسجَّل أي حضور في هذه الفترة بعد.',
  'From class registers: each lesson counts once.': 'من سجلات حضور الشعب: تُحتسب كل حصة مرة واحدة.',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'نسبة الحضور الأسبوعية: الحاضرون من بين الطلاب المسجلين حاضرين أو غائبين. '
-                                                                                                                      'تُستثنى الأيام التي تكون فيها المدرسة مغلقة.'}
+                                                                                                                      'تُستثنى الأيام التي تكون فيها المدرسة مغلقة.',
+ '4 Weeks': '4 أسابيع',
+ 'Lates': 'التأخرات',
+ 'Last absent': 'آخر غياب',
+ 'since {date}': 'منذ {date}',
+ 'No students were absent in this period.': 'لم يتغيب أي طالب في هذه الفترة.',
+ 'No students were late in this period.': 'لم يتأخر أي طالب في هذه الفترة.',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'يُحتسب '
+                                                                                                                                                                                              'اليوم '
+                                                                                                                                                                                              'غيابًا '
+                                                                                                                                                                                              'إذا كان '
+                                                                                                                                                                                              'آخر '
+                                                                                                                                                                                              'تسجيل '
+                                                                                                                                                                                              'فيه '
+                                                                                                                                                                                              'غيابًا، '
+                                                                                                                                                                                              'ويُحتسب '
+                                                                                                                                                                                              '«غادر» '
+                                                                                                                                                                                              'حضورًا. '
+                                                                                                                                                                                              'ويُحتسب '
+                                                                                                                                                                                              'يوم '
+                                                                                                                                                                                              'التأخر '
+                                                                                                                                                                                              'مرة '
+                                                                                                                                                                                              'واحدة '
+                                                                                                                                                                                              'مهما '
+                                                                                                                                                                                              'تعددت '
+                                                                                                                                                                                              'تسجيلات '
+                                                                                                                                                                                              'التأخر '
+                                                                                                                                                                                              'فيه. لا '
+                                                                                                                                                                                              'تُحتسب '
+                                                                                                                                                                                              'الأيام '
+                                                                                                                                                                                              'التي '
+                                                                                                                                                                                              'تكون '
+                                                                                                                                                                                              'فيها '
+                                                                                                                                                                                              'المدرسة '
+                                                                                                                                                                                              'مغلقة.'}
 
 P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف واحد على الأقل', 'حرفان على الأقل', '{count} أحرف على الأقل', '{count} حرفًا على الأقل', '{count} حرف على الأقل'),
  'Behaviour records saved for {count} student!': ('تم حفظ سجلات السلوك لـ {count} طالب!',
@@ -766,7 +800,26 @@ P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف 
                                             'الطلاب في سجلات غير مُسجَّلة: {count}',
                                             'الطلاب في سجلات غير مُسجَّلة: {count}',
                                             'الطلاب في سجلات غير مُسجَّلة: {count}',
-                                            'الطلاب في سجلات غير مُسجَّلة: {count}')}
+                                            'الطلاب في سجلات غير مُسجَّلة: {count}'),
+ 'Absent {absent} of {count} day ({rate})': ('أيام الغياب: {absent} من {count} ({rate})',
+                                             'أيام الغياب: {absent} من {count} ({rate})',
+                                             'أيام الغياب: {absent} من {count} ({rate})',
+                                             'أيام الغياب: {absent} من {count} ({rate})',
+                                             'أيام الغياب: {absent} من {count} ({rate})',
+                                             'أيام الغياب: {absent} من {count} ({rate})'),
+ 'Late {late} of {count} day': ('أيام التأخر: {late} من {count}',
+                                'أيام التأخر: {late} من {count}',
+                                'أيام التأخر: {late} من {count}',
+                                'أيام التأخر: {late} من {count}',
+                                'أيام التأخر: {late} من {count}',
+                                'أيام التأخر: {late} من {count}'),
+ '{count} day in a row': ('أيام غياب متتالية: {count}',
+                          'أيام غياب متتالية: {count}',
+                          'أيام غياب متتالية: {count}',
+                          'أيام غياب متتالية: {count}',
+                          'أيام غياب متتالية: {count}',
+                          'أيام غياب متتالية: {count}'),
+ '{count} absence': ('الغيابات: {count}', 'الغيابات: {count}', 'الغيابات: {count}', 'الغيابات: {count}', 'الغيابات: {count}', 'الغيابات: {count}')}
 
 GAPS = {'Auto-Enrol Courses?': 'التسجيل التلقائي في المناهج؟',
  'Data Updates': 'تحديثات البيانات',

@@ -786,7 +786,50 @@ T = {'A punctuation mark or space': 'Một dấu câu hoặc khoảng trắng',
  'No attendance has been recorded in this period yet.': 'Chưa có dữ liệu điểm danh trong khoảng thời gian này.',
  'From class registers: each lesson counts once.': 'Từ điểm danh lớp học: mỗi tiết được tính một lần.',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Tỷ lệ chuyên cần hằng tuần: số có mặt trên số học sinh được đánh dấu có mặt '
-                                                                                                                      'hoặc vắng mặt. Không tính những ngày trường nghỉ.'}
+                                                                                                                      'hoặc vắng mặt. Không tính những ngày trường nghỉ.',
+ '4 Weeks': '4 tuần',
+ 'Lates': 'Đi muộn',
+ 'Last absent': 'Vắng gần nhất',
+ 'since {date}': 'từ {date}',
+ 'No students were absent in this period.': 'Không có học sinh nào vắng mặt trong khoảng thời gian này.',
+ 'No students were late in this period.': 'Không có học sinh nào đi muộn trong khoảng thời gian này.',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'Một '
+                                                                                                                                                                                              'ngày '
+                                                                                                                                                                                              'được '
+                                                                                                                                                                                              'tính là '
+                                                                                                                                                                                              'vắng '
+                                                                                                                                                                                              'khi lần '
+                                                                                                                                                                                              'đánh '
+                                                                                                                                                                                              'dấu '
+                                                                                                                                                                                              'cuối '
+                                                                                                                                                                                              'cùng '
+                                                                                                                                                                                              'trong '
+                                                                                                                                                                                              'ngày là '
+                                                                                                                                                                                              'vắng; '
+                                                                                                                                                                                              'Rời '
+                                                                                                                                                                                              'trường '
+                                                                                                                                                                                              'được '
+                                                                                                                                                                                              'tính là '
+                                                                                                                                                                                              'có mặt. '
+                                                                                                                                                                                              'Một '
+                                                                                                                                                                                              'ngày đi '
+                                                                                                                                                                                              'muộn '
+                                                                                                                                                                                              'chỉ '
+                                                                                                                                                                                              'tính '
+                                                                                                                                                                                              'một '
+                                                                                                                                                                                              'lần, dù '
+                                                                                                                                                                                              'có bao '
+                                                                                                                                                                                              'nhiêu '
+                                                                                                                                                                                              'lần '
+                                                                                                                                                                                              'đánh '
+                                                                                                                                                                                              'dấu đi '
+                                                                                                                                                                                              'muộn. '
+                                                                                                                                                                                              'Không '
+                                                                                                                                                                                              'tính '
+                                                                                                                                                                                              'những '
+                                                                                                                                                                                              'ngày '
+                                                                                                                                                                                              'trường '
+                                                                                                                                                                                              'nghỉ.'}
 
 P = {'All {count} class done for today': ('Đã xong cả {count} tiết học hôm nay',),
  'At least {count} character': ('Ít nhất {count} ký tự',),
@@ -819,7 +862,11 @@ P = {'All {count} class done for today': ('Đã xong cả {count} tiết học h
  '{count} entered': ('Đã nhập {count}',),
  '{count} not saved yet': ('{count} chưa lưu',),
  '{count} not taken': ('{count} chưa điểm danh',),
- '{count} student in registers not taken': ('{count} học sinh thuộc sổ chưa điểm danh',)}
+ '{count} student in registers not taken': ('{count} học sinh thuộc sổ chưa điểm danh',),
+ 'Absent {absent} of {count} day ({rate})': ('Vắng {absent}/{count} ngày ({rate})',),
+ 'Late {late} of {count} day': ('Đi muộn {late}/{count} ngày',),
+ '{count} day in a row': ('{count} ngày liên tiếp',),
+ '{count} absence': ('{count} lần vắng',)}
 
 EXTRA = {'Present - Late': 'Có mặt - Đi muộn', 'Present - Offsite': 'Có mặt - Ngoài trường',
          'Formative': 'Thường xuyên', 'Summative': 'Định kỳ', 'Not Classified': 'Chưa phân loại'}

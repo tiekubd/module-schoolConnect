@@ -429,4 +429,5 @@ FINAL = {
     'Year Groups': 'Τάξεις',   # Insights (app 1.16.27)
     'Tutors': 'Υπεύθυνοι τμημάτων',   # Insights (app 1.16.27)
     'Students Not Present': 'Απόντες μαθητές',   # Insights (app 1.16.27)
+    'Absences': 'Απουσίες',   # Insights Students (app 1.16.28)
 }

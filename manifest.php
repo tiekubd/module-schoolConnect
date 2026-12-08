@@ -15,7 +15,7 @@ $description = "Mobile app API for School Connect, an app for Gibbon — provide
 $entryURL    = "index.php";
 $type        = "Additional";
 $category    = "Other";
-$version     = "1.16.27"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
+$version     = "1.16.28"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
                           // bump this whenever a change on the PHP side ships, matching
                           // whichever app version it was released alongside. Not every
                           // Flutter build number needs a bump here, just PHP module
@@ -297,6 +297,12 @@ $version     = "1.16.27"; // Tracks the Flutter app's marketing version (pubspec
                           // weekly attendance rates (school, tutor groups, own
                           // classes). Read-only; follows the Attendance report
                           // permissions. (1.16.26 was app-only.) No schema change.
+                          //
+                          // 1.16.28: Insights "students to watch" (insights.php
+                          // action students): students absent or late most often
+                          // in the last 4 weeks or this term, with days absent in
+                          // a row. Whole school with Attendance > Consecutive
+                          // Absences, else a tutor's own groups. No schema change.
 $author      = "Tieku Bortei-Doku / High Point Education";
 $url         = "https://highpointedu.com";
 

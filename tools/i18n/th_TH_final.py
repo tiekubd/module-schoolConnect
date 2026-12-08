@@ -429,4 +429,5 @@ FINAL = {
     'Year Groups': 'ระดับชั้น',   # Insights (app 1.16.27)
     'Tutors': 'ครูประจำชั้น',   # Insights (app 1.16.27)
     'Students Not Present': 'นักเรียนที่ไม่มาเรียน',   # Insights (app 1.16.27)
+    'Absences': 'ขาดเรียน',   # Insights Students (app 1.16.28)
 }

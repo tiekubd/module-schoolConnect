@@ -726,7 +726,43 @@ T = {'A punctuation mark or space': "'n Leesteken of spasie",
  'No attendance has been recorded in this period yet.': 'Nog geen bywoning is in hierdie tydperk aangeteken nie.',
  'From class registers: each lesson counts once.': 'Uit klasregisters: elke les tel een keer.',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Weeklikse bywoningskoers: aanwesig uit leerders wat as aanwesig of afwesig '
-                                                                                                                      'gemerk is. Dae wanneer die skool gesluit is, word uitgelaat.'}
+                                                                                                                      'gemerk is. Dae wanneer die skool gesluit is, word uitgelaat.',
+ '4 Weeks': '4 weke',
+ 'Lates': 'Laatkomings',
+ 'Last absent': 'Laaste afwesig',
+ 'since {date}': 'sedert {date}',
+ 'No students were absent in this period.': 'Geen leerders was in hierdie tydperk afwesig nie.',
+ 'No students were late in this period.': 'Geen leerders was in hierdie tydperk laat nie.',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': "'n Dag "
+                                                                                                                                                                                              'tel as '
+                                                                                                                                                                                              'afwesig '
+                                                                                                                                                                                              'wanneer '
+                                                                                                                                                                                              'die '
+                                                                                                                                                                                              'laaste '
+                                                                                                                                                                                              'merk '
+                                                                                                                                                                                              'daardie '
+                                                                                                                                                                                              'dag '
+                                                                                                                                                                                              'afwesig '
+                                                                                                                                                                                              'is; '
+                                                                                                                                                                                              'Vertrek '
+                                                                                                                                                                                              'tel as '
+                                                                                                                                                                                              'aanwesig. '
+                                                                                                                                                                                              "'n Laat "
+                                                                                                                                                                                              'dag tel '
+                                                                                                                                                                                              'een '
+                                                                                                                                                                                              'keer, '
+                                                                                                                                                                                              'hoeveel '
+                                                                                                                                                                                              'laat-merke '
+                                                                                                                                                                                              'dit ook '
+                                                                                                                                                                                              'al het. '
+                                                                                                                                                                                              'Dae '
+                                                                                                                                                                                              'wanneer '
+                                                                                                                                                                                              'die '
+                                                                                                                                                                                              'skool '
+                                                                                                                                                                                              'gesluit '
+                                                                                                                                                                                              'is, '
+                                                                                                                                                                                              'word '
+                                                                                                                                                                                              'uitgelaat.'}
 
 P = {'All {count} class done for today': ('Vandag se klas is klaar', 'Al {count} klasse vir vandag is klaar'),
  'At least {count} character': ('Minstens {count} karakter', 'Minstens {count} karakters'),
@@ -759,7 +795,11 @@ P = {'All {count} class done for today': ('Vandag se klas is klaar', 'Al {count}
  '{count} entered': ('{count} ingesleutel', '{count} ingesleutel'),
  '{count} not saved yet': ('{count} nog nie gestoor nie', '{count} nog nie gestoor nie'),
  '{count} not taken': ('{count} nie geneem nie', '{count} nie geneem nie'),
- '{count} student in registers not taken': ('{count} leerder in registers wat nie geneem is nie', '{count} leerders in registers wat nie geneem is nie')}
+ '{count} student in registers not taken': ('{count} leerder in registers wat nie geneem is nie', '{count} leerders in registers wat nie geneem is nie'),
+ 'Absent {absent} of {count} day ({rate})': ('Afwesig {absent} van {count} dag ({rate})', 'Afwesig {absent} van {count} dae ({rate})'),
+ 'Late {late} of {count} day': ('Laat {late} van {count} dag', 'Laat {late} van {count} dae'),
+ '{count} day in a row': ('{count} dag aaneen', '{count} dae aaneen'),
+ '{count} absence': ('{count} afwesigheid', '{count} afwesighede')}
 
 EXTRA = {'Present - Late': 'Aanwesig - Laat', 'Present - Offsite': 'Aanwesig - Buite die skool',
          'Formative': 'Formatief', 'Summative': 'Summatief', 'Not Classified': 'Ongeklassifiseer'}

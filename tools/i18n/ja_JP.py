@@ -507,7 +507,14 @@ T = {'A punctuation mark or space': '句読点またはスペース',
  'No classes are timetabled on this day.': 'この日に時間割に入っているクラスはありません。',
  'No attendance has been recorded in this period yet.': 'この期間の出欠はまだ記録されていません。',
  'From class registers: each lesson counts once.': 'クラスの出欠から：各授業を1回として数えます。',
- 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': '週ごとの出席率：出席または欠席と記録された生徒のうち出席した割合。学校が休みの日は含みません。'}
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': '週ごとの出席率：出席または欠席と記録された生徒のうち出席した割合。学校が休みの日は含みません。',
+ '4 Weeks': '4週間',
+ 'Lates': '遅刻',
+ 'Last absent': '最終欠席日',
+ 'since {date}': '{date}から',
+ 'No students were absent in this period.': 'この期間に欠席した生徒はいません。',
+ 'No students were late in this period.': 'この期間に遅刻した生徒はいません。',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'その日の最後の記録が欠席の場合、その日を欠席として数えます。退出は出席として数えます。遅刻の記録が複数あっても、遅刻の日は1日として数えます。学校が休みの日は含みません。'}
 
 P = {'At least {count} character': ('{count}文字以上',),
  'Behaviour records saved for {count} student!': ('{count}人の生徒の行動記録を保存しました！',),
@@ -540,7 +547,11 @@ P = {'At least {count} character': ('{count}文字以上',),
  '{count} entered': ('{count}件入力済み',),
  '{count} not saved yet': ('{count}件未保存',),
  '{count} not taken': ('未記録 {count}件',),
- '{count} student in registers not taken': ('未記録の出欠の生徒 {count}人',)}
+ '{count} student in registers not taken': ('未記録の出欠の生徒 {count}人',),
+ 'Absent {absent} of {count} day ({rate})': ('欠席 {absent}日 / {count}日 ({rate})',),
+ 'Late {late} of {count} day': ('遅刻 {late}日 / {count}日',),
+ '{count} day in a row': ('{count}日連続',),
+ '{count} absence': ('欠席 {count}日',)}
 
 EXTRA = {'Present - Late': '出席 - 遅刻', 'Present - Offsite': '出席 - 校外',
          'Formative': '形成的評価', 'Summative': '総括的評価', 'Not Classified': '未分類'}
