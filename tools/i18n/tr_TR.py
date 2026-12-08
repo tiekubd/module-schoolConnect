@@ -679,7 +679,40 @@ T = {'A punctuation mark or space': 'Bir noktalama işareti veya boşluk',
  'No attendance has been recorded in this period yet.': 'Bu dönemde henüz yoklama kaydedilmedi.',
  'From class registers: each lesson counts once.': 'Sınıf yoklamalarından: her ders bir kez sayılır.',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Haftalık devam oranı: mevcut veya devamsız olarak işaretlenen öğrenciler içinde '
-                                                                                                                      'mevcut olanlar. Okulun kapalı olduğu günler sayılmaz.'}
+                                                                                                                      'mevcut olanlar. Okulun kapalı olduğu günler sayılmaz.',
+ '4 Weeks': '4 hafta',
+ 'Lates': 'Geç kalmalar',
+ 'Last absent': 'Son devamsızlık',
+ 'since {date}': '{date} tarihinden beri',
+ 'No students were absent in this period.': 'Bu dönemde devamsızlık yapan öğrenci yok.',
+ 'No students were late in this period.': 'Bu dönemde geç kalan öğrenci yok.',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'Günün '
+                                                                                                                                                                                              'son '
+                                                                                                                                                                                              'kaydı '
+                                                                                                                                                                                              'devamsız '
+                                                                                                                                                                                              'ise o '
+                                                                                                                                                                                              'gün '
+                                                                                                                                                                                              'devamsız '
+                                                                                                                                                                                              'sayılır; '
+                                                                                                                                                                                              'Ayrıldı '
+                                                                                                                                                                                              'mevcut '
+                                                                                                                                                                                              'sayılır. '
+                                                                                                                                                                                              'Geç '
+                                                                                                                                                                                              'kalınan '
+                                                                                                                                                                                              'bir '
+                                                                                                                                                                                              'gün, '
+                                                                                                                                                                                              'kaç geç '
+                                                                                                                                                                                              'kalma '
+                                                                                                                                                                                              'kaydı '
+                                                                                                                                                                                              'olursa '
+                                                                                                                                                                                              'olsun '
+                                                                                                                                                                                              'bir kez '
+                                                                                                                                                                                              'sayılır. '
+                                                                                                                                                                                              'Okulun '
+                                                                                                                                                                                              'kapalı '
+                                                                                                                                                                                              'olduğu '
+                                                                                                                                                                                              'günler '
+                                                                                                                                                                                              'sayılmaz.'}
 
 P = {'At least {count} character': ('En az {count} karakter', 'En az {count} karakter'),
  'Behaviour records saved for {count} student!': ('{count} öğrenci için davranış kaydı kaydedildi!', '{count} öğrenci için davranış kayıtları kaydedildi!'),
@@ -712,7 +745,11 @@ P = {'At least {count} character': ('En az {count} karakter', 'En az {count} kar
  '{count} entered': ('{count} girildi', '{count} girildi'),
  '{count} not saved yet': ('{count} kaydedilmedi', '{count} kaydedilmedi'),
  '{count} not taken': ('{count} alınmadı', '{count} alınmadı'),
- '{count} student in registers not taken': ('Alınmayan yoklamalarda {count} öğrenci', 'Alınmayan yoklamalarda {count} öğrenci')}
+ '{count} student in registers not taken': ('Alınmayan yoklamalarda {count} öğrenci', 'Alınmayan yoklamalarda {count} öğrenci'),
+ 'Absent {absent} of {count} day ({rate})': ('{count} günün {absent} günü devamsız ({rate})', '{count} günün {absent} günü devamsız ({rate})'),
+ 'Late {late} of {count} day': ('{count} günün {late} günü geç', '{count} günün {late} günü geç'),
+ '{count} day in a row': ('Üst üste {count} gün', 'Üst üste {count} gün'),
+ '{count} absence': ('{count} devamsızlık', '{count} devamsızlık')}
 
 EXTRA = {'Present - Late': 'Mevcut - Geç', 'Present - Offsite': 'Mevcut - Okul Dışında',
          'Formative': 'Biçimlendirici', 'Summative': 'Düzey Belirleyici', 'Not Classified': 'Sınıflandırılmamış'}

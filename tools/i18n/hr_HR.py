@@ -727,7 +727,44 @@ T = {'A punctuation mark or space': 'Interpunkcijski znak ili razmak',
  'No attendance has been recorded in this period yet.': 'U ovom razdoblju prisutnost još nije evidentirana.',
  'From class registers: each lesson counts once.': 'Iz evidencija grupa: svaki sat broji se jednom.',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Tjedna stopa prisutnosti: prisutni u odnosu na učenike označene kao prisutne '
-                                                                                                                      'ili odsutne. Dani kada je škola zatvorena ne računaju se.'}
+                                                                                                                      'ili odsutne. Dani kada je škola zatvorena ne računaju se.',
+ '4 Weeks': '4 tjedna',
+ 'Lates': 'Kašnjenja',
+ 'Last absent': 'Zadnji izostanak',
+ 'since {date}': 'od {date}',
+ 'No students were absent in this period.': 'Nijedan učenik nije izostao u ovom razdoblju.',
+ 'No students were late in this period.': 'Nijedan učenik nije kasnio u ovom razdoblju.',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'Dan se '
+                                                                                                                                                                                              'broji '
+                                                                                                                                                                                              'kao '
+                                                                                                                                                                                              'izostanak '
+                                                                                                                                                                                              'kada je '
+                                                                                                                                                                                              'zadnja '
+                                                                                                                                                                                              'oznaka '
+                                                                                                                                                                                              'tog '
+                                                                                                                                                                                              'dana '
+                                                                                                                                                                                              'izostanak; '
+                                                                                                                                                                                              'Otišao '
+                                                                                                                                                                                              'se '
+                                                                                                                                                                                              'broji '
+                                                                                                                                                                                              'kao '
+                                                                                                                                                                                              'prisutan. '
+                                                                                                                                                                                              'Dan s '
+                                                                                                                                                                                              'kašnjenjem '
+                                                                                                                                                                                              'broji '
+                                                                                                                                                                                              'se '
+                                                                                                                                                                                              'jednom, '
+                                                                                                                                                                                              'bez '
+                                                                                                                                                                                              'obzira '
+                                                                                                                                                                                              'na broj '
+                                                                                                                                                                                              'oznaka '
+                                                                                                                                                                                              'kašnjenja. '
+                                                                                                                                                                                              'Dani '
+                                                                                                                                                                                              'kada '
+                                                                                                                                                                                              'škola '
+                                                                                                                                                                                              'ne radi '
+                                                                                                                                                                                              'nisu '
+                                                                                                                                                                                              'uključeni.'}
 
 P = {'All {count} class done for today': ('Današnja nastava je završena ({count} sat)', 'Današnja nastava je završena ({count} sata)', 'Današnja nastava je završena ({count} sati)'),
  'At least {count} character': ('Barem {count} znak', 'Barem {count} znaka', 'Barem {count} znakova'),
@@ -766,7 +803,11 @@ P = {'All {count} class done for today': ('Današnja nastava je završena ({coun
  '{count} entered': ('{count} unesena', '{count} unesene', '{count} unesenih'),
  '{count} not saved yet': ('{count} nespremljena', '{count} nespremljene', '{count} nespremljenih'),
  '{count} not taken': ('Nije evidentirano: {count}', 'Nije evidentirano: {count}', 'Nije evidentirano: {count}'),
- '{count} student in registers not taken': ('Učenici u odjelima bez evidencije: {count}', 'Učenici u odjelima bez evidencije: {count}', 'Učenici u odjelima bez evidencije: {count}')}
+ '{count} student in registers not taken': ('Učenici u odjelima bez evidencije: {count}', 'Učenici u odjelima bez evidencije: {count}', 'Učenici u odjelima bez evidencije: {count}'),
+ 'Absent {absent} of {count} day ({rate})': ('Dani izostanka: {absent} od {count} ({rate})', 'Dani izostanka: {absent} od {count} ({rate})', 'Dani izostanka: {absent} od {count} ({rate})'),
+ 'Late {late} of {count} day': ('Dani kašnjenja: {late} od {count}', 'Dani kašnjenja: {late} od {count}', 'Dani kašnjenja: {late} od {count}'),
+ '{count} day in a row': ('Uzastopni dani: {count}', 'Uzastopni dani: {count}', 'Uzastopni dani: {count}'),
+ '{count} absence': ('Izostanci: {count}', 'Izostanci: {count}', 'Izostanci: {count}')}
 
 EXTRA = {'Present - Late': 'Prisutan - kasni', 'Present - Offsite': 'Prisutan - izvan škole',
          'Formative': 'Formativno', 'Summative': 'Sumativno', 'Not Classified': 'Nerazvrstano'}

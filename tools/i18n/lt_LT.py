@@ -696,7 +696,41 @@ T = {'A punctuation mark or space': 'Skyrybos ženklas arba tarpas',
  'No attendance has been recorded in this period yet.': 'Šiuo laikotarpiu lankomumas dar nepažymėtas.',
  'From class registers: each lesson counts once.': 'Iš grupių žiniaraščių: kiekviena pamoka skaičiuojama vieną kartą.',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Savaitės lankomumo rodiklis: dalyvavę iš mokinių, pažymėtų kaip dalyvavę arba '
-                                                                                                                      'nedalyvavę. Dienos, kai mokykla uždaryta, neskaičiuojamos.'}
+                                                                                                                      'nedalyvavę. Dienos, kai mokykla uždaryta, neskaičiuojamos.',
+ '4 Weeks': '4 savaitės',
+ 'Lates': 'Vėlavimai',
+ 'Last absent': 'Paskutinį kartą neatvyko',
+ 'since {date}': 'nuo {date}',
+ 'No students were absent in this period.': 'Šiuo laikotarpiu nė vienas mokinys nepraleido pamokų.',
+ 'No students were late in this period.': 'Šiuo laikotarpiu nė vienas mokinys nevėlavo.',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'Diena '
+                                                                                                                                                                                              'laikoma '
+                                                                                                                                                                                              'praleista, '
+                                                                                                                                                                                              'kai '
+                                                                                                                                                                                              'paskutinė '
+                                                                                                                                                                                              'tos '
+                                                                                                                                                                                              'dienos '
+                                                                                                                                                                                              'žyma '
+                                                                                                                                                                                              'yra '
+                                                                                                                                                                                              '„neatvyko“; '
+                                                                                                                                                                                              'Išėjo '
+                                                                                                                                                                                              'laikoma '
+                                                                                                                                                                                              'atvykimu. '
+                                                                                                                                                                                              'Diena '
+                                                                                                                                                                                              'su '
+                                                                                                                                                                                              'vėlavimu '
+                                                                                                                                                                                              'skaičiuojama '
+                                                                                                                                                                                              'vieną '
+                                                                                                                                                                                              'kartą, '
+                                                                                                                                                                                              'kiek '
+                                                                                                                                                                                              'vėlavimo '
+                                                                                                                                                                                              'žymų ji '
+                                                                                                                                                                                              'beturėtų. '
+                                                                                                                                                                                              'Dienos, '
+                                                                                                                                                                                              'kai '
+                                                                                                                                                                                              'mokykla '
+                                                                                                                                                                                              'uždaryta, '
+                                                                                                                                                                                              'neįskaičiuojamos.'}
 
 P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})'),
  'At least {count} character': ('Bent {count} simbolis', 'Bent {count} simboliai', 'Bent {count} simbolių'),
@@ -731,7 +765,11 @@ P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({c
  '{count} entered': ('Įvesta: {count}', 'Įvesta: {count}', 'Įvesta: {count}'),
  '{count} not saved yet': ('Neišsaugota: {count}', 'Neišsaugota: {count}', 'Neišsaugota: {count}'),
  '{count} not taken': ('Nepažymėta: {count}', 'Nepažymėta: {count}', 'Nepažymėta: {count}'),
- '{count} student in registers not taken': ('Mokiniai nepažymėtuose žiniaraščiuose: {count}', 'Mokiniai nepažymėtuose žiniaraščiuose: {count}', 'Mokiniai nepažymėtuose žiniaraščiuose: {count}')}
+ '{count} student in registers not taken': ('Mokiniai nepažymėtuose žiniaraščiuose: {count}', 'Mokiniai nepažymėtuose žiniaraščiuose: {count}', 'Mokiniai nepažymėtuose žiniaraščiuose: {count}'),
+ 'Absent {absent} of {count} day ({rate})': ('Praleistos dienos: {absent} iš {count} ({rate})', 'Praleistos dienos: {absent} iš {count} ({rate})', 'Praleistos dienos: {absent} iš {count} ({rate})'),
+ 'Late {late} of {count} day': ('Dienos su vėlavimu: {late} iš {count}', 'Dienos su vėlavimu: {late} iš {count}', 'Dienos su vėlavimu: {late} iš {count}'),
+ '{count} day in a row': ('Dienos iš eilės: {count}', 'Dienos iš eilės: {count}', 'Dienos iš eilės: {count}'),
+ '{count} absence': ('Neatvykimai: {count}', 'Neatvykimai: {count}', 'Neatvykimai: {count}')}
 
 EXTRA = {'Present - Late': 'Atvyko - pavėlavo', 'Present - Offsite': 'Atvyko - ne mokykloje',
          'Formative': 'Formuojamasis', 'Summative': 'Apibendrinamasis', 'Not Classified': 'Neklasifikuota'}

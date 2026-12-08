@@ -435,4 +435,5 @@ FINAL = {
     'Year Groups': 'Ani de studiu',   # Insights (app 1.16.27)
     'Tutors': 'Diriginți',   # Insights (app 1.16.27)
     'Students Not Present': 'Elevi absenți',   # Insights (app 1.16.27)
+    'Absences': 'Absențe',   # Insights Students (app 1.16.28)
 }

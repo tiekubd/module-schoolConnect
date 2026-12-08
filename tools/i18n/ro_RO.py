@@ -739,7 +739,46 @@ T = {'A punctuation mark or space': 'Un semn de punctuație sau un spațiu',
  'No attendance has been recorded in this period yet.': 'Încă nu s-a înregistrat prezența în această perioadă.',
  'From class registers: each lesson counts once.': 'Din prezențele grupelor: fiecare oră contează o dată.',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Rata săptămânală de prezență: prezenți din elevii marcați prezenți sau absenți. '
-                                                                                                                      'Zilele în care școala este închisă nu se iau în calcul.'}
+                                                                                                                      'Zilele în care școala este închisă nu se iau în calcul.',
+ '4 Weeks': '4 săptămâni',
+ 'Lates': 'Întârzieri',
+ 'Last absent': 'Ultima absență',
+ 'since {date}': 'din {date}',
+ 'No students were absent in this period.': 'Niciun elev nu a absentat în această perioadă.',
+ 'No students were late in this period.': 'Niciun elev nu a întârziat în această perioadă.',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'O zi '
+                                                                                                                                                                                              'contează '
+                                                                                                                                                                                              'ca '
+                                                                                                                                                                                              'absență '
+                                                                                                                                                                                              'când '
+                                                                                                                                                                                              'ultimul '
+                                                                                                                                                                                              'marcaj '
+                                                                                                                                                                                              'din '
+                                                                                                                                                                                              'acea zi '
+                                                                                                                                                                                              'este '
+                                                                                                                                                                                              'absență; '
+                                                                                                                                                                                              'Plecat '
+                                                                                                                                                                                              'contează '
+                                                                                                                                                                                              'ca '
+                                                                                                                                                                                              'prezent. '
+                                                                                                                                                                                              'O zi cu '
+                                                                                                                                                                                              'întârziere '
+                                                                                                                                                                                              'se '
+                                                                                                                                                                                              'numără '
+                                                                                                                                                                                              'o dată, '
+                                                                                                                                                                                              'oricâte '
+                                                                                                                                                                                              'marcaje '
+                                                                                                                                                                                              'de '
+                                                                                                                                                                                              'întârziere '
+                                                                                                                                                                                              'ar '
+                                                                                                                                                                                              'avea. '
+                                                                                                                                                                                              'Zilele '
+                                                                                                                                                                                              'în care '
+                                                                                                                                                                                              'școala '
+                                                                                                                                                                                              'este '
+                                                                                                                                                                                              'închisă '
+                                                                                                                                                                                              'nu se '
+                                                                                                                                                                                              'numără.'}
 
 P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cele {count} ore de azi s-au încheiat', 'Toate cele {count} de ore de azi s-au încheiat'),
  'At least {count} character': ('Cel puțin {count} caracter', 'Cel puțin {count} caractere', 'Cel puțin {count} de caractere'),
@@ -776,12 +815,17 @@ P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cel
  '{count} entered': ('{count} introdusă', '{count} introduse', '{count} de introduse'),
  '{count} not saved yet': ('{count} nesalvată', '{count} nesalvate', '{count} de nesalvate'),
  '{count} not taken': ('Neluate: {count}', 'Neluate: {count}', 'Neluate: {count}'),
- '{count} student in registers not taken': ('Elevi din prezențe neluate: {count}', 'Elevi din prezențe neluate: {count}', 'Elevi din prezențe neluate: {count}')}
+ '{count} student in registers not taken': ('Elevi din prezențe neluate: {count}', 'Elevi din prezențe neluate: {count}', 'Elevi din prezențe neluate: {count}'),
+ 'Absent {absent} of {count} day ({rate})': ('Zile de absență: {absent} din {count} ({rate})', 'Zile de absență: {absent} din {count} ({rate})', 'Zile de absență: {absent} din {count} ({rate})'),
+ 'Late {late} of {count} day': ('Zile cu întârziere: {late} din {count}', 'Zile cu întârziere: {late} din {count}', 'Zile cu întârziere: {late} din {count}'),
+ '{count} day in a row': ('Zile la rând: {count}', 'Zile la rând: {count}', 'Zile la rând: {count}'),
+ '{count} absence': ('Absențe: {count}', 'Absențe: {count}', 'Absențe: {count}')}
 
 EXTRA = {'Present - Late': 'Prezent - Întârziat', 'Present - Offsite': 'Prezent - În afara școlii',
          'Formative': 'Formativă', 'Summative': 'Sumativă', 'Not Classified': 'Neclasificat'}
 
-GAPS = {'All Terms': 'Toate semestrele',
+GAPS = {'Absences': 'Absențe',
+ 'All Terms': 'Toate semestrele',
  'Apply': 'Aplică',
  'Auto-Enrol Courses?': 'Înscriere automată la materii?',
  'Before Start Date': 'Înainte de data de început',

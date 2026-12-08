@@ -733,7 +733,49 @@ T = {'A punctuation mark or space': 'Um sinal de pontuação ou um espaço',
  'No attendance has been recorded in this period yet.': 'Ainda não há frequência registrada neste período.',
  'From class registers: each lesson counts once.': 'Das chamadas das classes: cada aula conta uma vez.',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Taxa de frequência semanal: presentes entre os alunos marcados como presentes '
-                                                                                                                      'ou ausentes. Os dias em que a escola está fechada não entram na conta.'}
+                                                                                                                      'ou ausentes. Os dias em que a escola está fechada não entram na conta.',
+ '4 Weeks': '4 semanas',
+ 'Lates': 'Atrasos',
+ 'Last absent': 'Última falta',
+ 'since {date}': 'desde {date}',
+ 'No students were absent in this period.': 'Nenhum aluno faltou neste período.',
+ 'No students were late in this period.': 'Nenhum aluno chegou atrasado neste período.',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'Um dia '
+                                                                                                                                                                                              'conta '
+                                                                                                                                                                                              'como '
+                                                                                                                                                                                              'falta '
+                                                                                                                                                                                              'quando '
+                                                                                                                                                                                              'a '
+                                                                                                                                                                                              'última '
+                                                                                                                                                                                              'marcação '
+                                                                                                                                                                                              'do dia '
+                                                                                                                                                                                              'é de '
+                                                                                                                                                                                              'ausência; '
+                                                                                                                                                                                              'Saiu '
+                                                                                                                                                                                              'conta '
+                                                                                                                                                                                              'como '
+                                                                                                                                                                                              'presente. '
+                                                                                                                                                                                              'Um dia '
+                                                                                                                                                                                              'com '
+                                                                                                                                                                                              'atraso '
+                                                                                                                                                                                              'conta '
+                                                                                                                                                                                              'uma '
+                                                                                                                                                                                              'vez, '
+                                                                                                                                                                                              'não '
+                                                                                                                                                                                              'importa '
+                                                                                                                                                                                              'quantas '
+                                                                                                                                                                                              'marcações '
+                                                                                                                                                                                              'de '
+                                                                                                                                                                                              'atraso '
+                                                                                                                                                                                              'tenha. '
+                                                                                                                                                                                              'Os dias '
+                                                                                                                                                                                              'em que '
+                                                                                                                                                                                              'a '
+                                                                                                                                                                                              'escola '
+                                                                                                                                                                                              'está '
+                                                                                                                                                                                              'fechada '
+                                                                                                                                                                                              'não são '
+                                                                                                                                                                                              'contados.'}
 
 P = {'At least {count} character': ('Pelo menos {count} caractere', 'Pelo menos {count} caracteres'),
  'Behaviour records saved for {count} student!': ('Registro de comportamento salvo para {count} aluno!', 'Registros de comportamento salvos para {count} alunos!'),
@@ -766,7 +808,11 @@ P = {'At least {count} character': ('Pelo menos {count} caractere', 'Pelo menos 
  '{count} entered': ('{count} lançada', '{count} lançadas'),
  '{count} not saved yet': ('{count} não salva', '{count} não salvas'),
  '{count} not taken': ('{count} não feita', '{count} não feitas'),
- '{count} student in registers not taken': ('{count} aluno em chamadas não feitas', '{count} alunos em chamadas não feitas')}
+ '{count} student in registers not taken': ('{count} aluno em chamadas não feitas', '{count} alunos em chamadas não feitas'),
+ 'Absent {absent} of {count} day ({rate})': ('Ausente {absent} de {count} dia ({rate})', 'Ausente {absent} de {count} dias ({rate})'),
+ 'Late {late} of {count} day': ('Atrasado {late} de {count} dia', 'Atrasado {late} de {count} dias'),
+ '{count} day in a row': ('{count} dia seguido', '{count} dias seguidos'),
+ '{count} absence': ('{count} falta', '{count} faltas')}
 
 GAPS = {'Exclude from coverage?': 'Excluir da substituição?',
  'Impersonate User': 'Acessar como usuário',

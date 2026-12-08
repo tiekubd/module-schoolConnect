@@ -784,7 +784,50 @@ T = {'A punctuation mark or space': 'کوئی رموزِ اوقاف کا نشا�
  'No attendance has been recorded in this period yet.': 'اس مدت میں ابھی تک کوئی حاضری درج نہیں ہوئی۔',
  'From class registers: each lesson counts once.': 'کلاس رجسٹرز سے: ہر پیریڈ ایک بار گنا جاتا ہے۔',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'ہفتہ وار حاضری کی شرح: حاضر یا غیر حاضر درج طلبہ میں سے حاضر طلبہ۔ اسکول بند '
-                                                                                                                      'ہونے کے دن شامل نہیں کیے جاتے۔'}
+                                                                                                                      'ہونے کے دن شامل نہیں کیے جاتے۔',
+ '4 Weeks': '4 ہفتے',
+ 'Lates': 'تاخیر',
+ 'Last absent': 'آخری غیر حاضری',
+ 'since {date}': '{date} سے',
+ 'No students were absent in this period.': 'اس مدت میں کوئی طالب علم غیر حاضر نہیں رہا۔',
+ 'No students were late in this period.': 'اس مدت میں کوئی طالب علم دیر سے نہیں آیا۔',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'اگر کسی '
+                                                                                                                                                                                              'دن کا '
+                                                                                                                                                                                              'آخری '
+                                                                                                                                                                                              'اندراج '
+                                                                                                                                                                                              'غیر '
+                                                                                                                                                                                              'حاضر ہو '
+                                                                                                                                                                                              'تو وہ '
+                                                                                                                                                                                              'دن غیر '
+                                                                                                                                                                                              'حاضری '
+                                                                                                                                                                                              'شمار '
+                                                                                                                                                                                              'ہوتا '
+                                                                                                                                                                                              'ہے؛ چلا '
+                                                                                                                                                                                              'گیا '
+                                                                                                                                                                                              'حاضر '
+                                                                                                                                                                                              'شمار '
+                                                                                                                                                                                              'ہوتا '
+                                                                                                                                                                                              'ہے۔ '
+                                                                                                                                                                                              'تاخیر '
+                                                                                                                                                                                              'والا دن '
+                                                                                                                                                                                              'ایک ہی '
+                                                                                                                                                                                              'بار گنا '
+                                                                                                                                                                                              'جاتا '
+                                                                                                                                                                                              'ہے، '
+                                                                                                                                                                                              'چاہے اس '
+                                                                                                                                                                                              'میں '
+                                                                                                                                                                                              'تاخیر '
+                                                                                                                                                                                              'کے کتنے '
+                                                                                                                                                                                              'ہی '
+                                                                                                                                                                                              'اندراج '
+                                                                                                                                                                                              'ہوں۔ '
+                                                                                                                                                                                              'اسکول '
+                                                                                                                                                                                              'بند '
+                                                                                                                                                                                              'ہونے کے '
+                                                                                                                                                                                              'دن شامل '
+                                                                                                                                                                                              'نہیں '
+                                                                                                                                                                                              'کیے '
+                                                                                                                                                                                              'جاتے۔'}
 
 P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل ہو گیا', 'آج کے تمام {count} پیریڈ مکمل ہو گئے'),
  'At least {count} character': ('کم از کم {count} حرف', 'کم از کم {count} حروف'),
@@ -817,12 +860,17 @@ P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل
  '{count} entered': ('{count} درج', '{count} درج'),
  '{count} not saved yet': ('{count} ابھی محفوظ نہیں', '{count} ابھی محفوظ نہیں'),
  '{count} not taken': ('{count} نہیں لگی', '{count} نہیں لگیں'),
- '{count} student in registers not taken': ('{count} طالب علم ایسے رجسٹرز میں جن کی حاضری نہیں لگی', '{count} طلبہ ایسے رجسٹرز میں جن کی حاضری نہیں لگی')}
+ '{count} student in registers not taken': ('{count} طالب علم ایسے رجسٹرز میں جن کی حاضری نہیں لگی', '{count} طلبہ ایسے رجسٹرز میں جن کی حاضری نہیں لگی'),
+ 'Absent {absent} of {count} day ({rate})': ('{count} دن میں سے {absent} دن غیر حاضر ({rate})', '{count} دنوں میں سے {absent} دن غیر حاضر ({rate})'),
+ 'Late {late} of {count} day': ('{count} دن میں سے {late} دن تاخیر', '{count} دنوں میں سے {late} دن تاخیر'),
+ '{count} day in a row': ('مسلسل {count} دن', 'مسلسل {count} دن'),
+ '{count} absence': ('{count} غیر حاضری', '{count} غیر حاضریاں')}
 
 EXTRA = {'Present - Late': 'حاضر - دیر سے', 'Present - Offsite': 'حاضر - اسکول سے باہر',
          'Formative': 'تشکیلی', 'Summative': 'مجموعی', 'Not Classified': 'غیر درجہ بند'}
 
-GAPS = {'All Staff': 'تمام عملہ',
+GAPS = {'Absences': 'غیر حاضریاں',
+ 'All Staff': 'تمام عملہ',
  'All Terms': 'تمام ٹرمز',
  'Apply': 'لاگو کریں',
  'Assessment Complete?': 'کیا تشخیص مکمل ہے؟',

@@ -431,4 +431,5 @@ FINAL = {
     'Year Groups': 'جماعتیں',   # Insights (app 1.16.27)
     'Tutors': 'کلاس انچارجز',   # Insights (app 1.16.27)
     'Students Not Present': 'غیر حاضر طلبہ',   # Insights (app 1.16.27)
+    'Absences': 'غیر حاضریاں',   # Insights Students (app 1.16.28)
 }

@@ -514,7 +514,14 @@ T = {'A punctuation mark or space': '一個標點符號或空格',
  'No classes are timetabled on this day.': '這一天的時間表沒有科目班。',
  'No attendance has been recorded in this period yet.': '這段期間尚未有出席紀錄。',
  'From class registers: each lesson counts once.': '來自科目班點名：每節課計算一次。',
- 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': '每週出席率：在標示為出席或缺席的學生中出席的比例。學校關閉的日子不計算在內。'}
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': '每週出席率：在標示為出席或缺席的學生中出席的比例。學校關閉的日子不計算在內。',
+ '4 Weeks': '4 週',
+ 'Lates': '遲到',
+ 'Last absent': '最近缺席',
+ 'since {date}': '自 {date} 起',
+ 'No students were absent in this period.': '這段期間沒有學生缺席。',
+ 'No students were late in this period.': '這段期間沒有學生遲到。',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': '當天最後一次紀錄為缺席時，該日計為缺席；離校計為出席。遲到的日子只計算一次，無論有幾條遲到紀錄。學校關閉的日子不計算在內。'}
 
 P = {'All {count} class done for today': ('今天全部 {count} 節已完成',),
  'At least {count} character': ('最少 {count} 個字元',),
@@ -547,7 +554,11 @@ P = {'All {count} class done for today': ('今天全部 {count} 節已完成',),
  '{count} entered': ('已輸入 {count}',),
  '{count} not saved yet': ('{count} 項未儲存',),
  '{count} not taken': ('{count} 個未點名',),
- '{count} student in registers not taken': ('未點名的班別中有 {count} 名學生',)}
+ '{count} student in registers not taken': ('未點名的班別中有 {count} 名學生',),
+ 'Absent {absent} of {count} day ({rate})': ('缺席 {absent}/{count} 天（{rate}）',),
+ 'Late {late} of {count} day': ('遲到 {late}/{count} 天',),
+ '{count} day in a row': ('連續 {count} 天',),
+ '{count} absence': ('缺席 {count} 次',)}
 
 EXTRA = {'Present - Late': '出席 - 遲到', 'Present - Offsite': '出席 - 校外',
          'Formative': '進展性', 'Summative': '總結性', 'Not Classified': '未分類'}
@@ -555,7 +566,8 @@ EXTRA = {'Present - Late': '出席 - 遲到', 'Present - Offsite': '出席 - 校
 # Gibbon core strings the app uses that Gibbon's zh_HK file leaves untranslated
 # (written for Hong Kong; Gibbon's zh_CN, converted with OpenCC s2hk, used only
 # as a cross-check).
-GAPS = {'All Terms': '所有學期',
+GAPS = {'Absences': '缺席',
+ 'All Terms': '所有學期',
  'Auto-Enrol Courses?': '自動報名課程？',
  'Before Start Date': '開始日期之前',
  'By Form Group': '按班別',

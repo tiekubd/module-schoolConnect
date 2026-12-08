@@ -431,4 +431,5 @@ FINAL = {
     'Year Groups': 'Các khối',   # Insights (app 1.16.27)
     'Tutors': 'Giáo viên chủ nhiệm',   # Insights (app 1.16.27)
     'Students Not Present': 'Học sinh vắng mặt',   # Insights (app 1.16.27)
+    'Absences': 'Vắng mặt',   # Insights Students (app 1.16.28)
 }

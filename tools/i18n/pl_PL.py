@@ -723,7 +723,47 @@ T = {'A punctuation mark or space': 'Znak interpunkcyjny lub spacja',
  'No attendance has been recorded in this period yet.': 'W tym okresie nie odnotowano jeszcze obecności.',
  'From class registers: each lesson counts once.': 'Z list obecności na zajęciach: każda lekcja liczy się raz.',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Tygodniowa frekwencja: obecni spośród uczniów oznaczonych jako obecni lub '
-                                                                                                                      'nieobecni. Dni, w które szkoła jest zamknięta, nie są liczone.'}
+                                                                                                                      'nieobecni. Dni, w które szkoła jest zamknięta, nie są liczone.',
+ '4 Weeks': '4 tygodnie',
+ 'Lates': 'Spóźnienia',
+ 'Last absent': 'Ostatnia nieobecność',
+ 'since {date}': 'od {date}',
+ 'No students were absent in this period.': 'W tym okresie żaden uczeń nie był nieobecny.',
+ 'No students were late in this period.': 'W tym okresie żaden uczeń się nie spóźnił.',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'Dzień '
+                                                                                                                                                                                              'liczy '
+                                                                                                                                                                                              'się '
+                                                                                                                                                                                              'jako '
+                                                                                                                                                                                              'nieobecność, '
+                                                                                                                                                                                              'gdy '
+                                                                                                                                                                                              'ostatni '
+                                                                                                                                                                                              'wpis '
+                                                                                                                                                                                              'tego '
+                                                                                                                                                                                              'dnia to '
+                                                                                                                                                                                              'nieobecność; '
+                                                                                                                                                                                              'Wyjście '
+                                                                                                                                                                                              'liczy '
+                                                                                                                                                                                              'się '
+                                                                                                                                                                                              'jako '
+                                                                                                                                                                                              'obecność. '
+                                                                                                                                                                                              'Dzień '
+                                                                                                                                                                                              'ze '
+                                                                                                                                                                                              'spóźnieniem '
+                                                                                                                                                                                              'liczy '
+                                                                                                                                                                                              'się '
+                                                                                                                                                                                              'raz, '
+                                                                                                                                                                                              'niezależnie '
+                                                                                                                                                                                              'od '
+                                                                                                                                                                                              'liczby '
+                                                                                                                                                                                              'wpisów '
+                                                                                                                                                                                              'spóźnienia. '
+                                                                                                                                                                                              'Dni, w '
+                                                                                                                                                                                              'które '
+                                                                                                                                                                                              'szkoła '
+                                                                                                                                                                                              'jest '
+                                                                                                                                                                                              'zamknięta, '
+                                                                                                                                                                                              'są '
+                                                                                                                                                                                              'pomijane.'}
 
 P = {'All {count} class done for today': ('Zakończono dzisiejszą lekcję',
                                       'Zakończono wszystkie dzisiejsze lekcje ({count})',
@@ -774,7 +814,14 @@ P = {'All {count} class done for today': ('Zakończono dzisiejszą lekcję',
  '{count} student in registers not taken': ('Uczniowie na niesprawdzonych listach: {count}',
                                             'Uczniowie na niesprawdzonych listach: {count}',
                                             'Uczniowie na niesprawdzonych listach: {count}',
-                                            'Uczniowie na niesprawdzonych listach: {count}')}
+                                            'Uczniowie na niesprawdzonych listach: {count}'),
+ 'Absent {absent} of {count} day ({rate})': ('Dni nieobecności: {absent} z {count} ({rate})',
+                                             'Dni nieobecności: {absent} z {count} ({rate})',
+                                             'Dni nieobecności: {absent} z {count} ({rate})',
+                                             'Dni nieobecności: {absent} z {count} ({rate})'),
+ 'Late {late} of {count} day': ('Dni ze spóźnieniem: {late} z {count}', 'Dni ze spóźnieniem: {late} z {count}', 'Dni ze spóźnieniem: {late} z {count}', 'Dni ze spóźnieniem: {late} z {count}'),
+ '{count} day in a row': ('Dni z rzędu: {count}', 'Dni z rzędu: {count}', 'Dni z rzędu: {count}', 'Dni z rzędu: {count}'),
+ '{count} absence': ('Nieobecności: {count}', 'Nieobecności: {count}', 'Nieobecności: {count}', 'Nieobecności: {count}')}
 
 EXTRA = {'Present - Late': 'Obecność - spóźnienie', 'Present - Offsite': 'Obecność - poza szkołą',
          'Formative': 'Kształtujące', 'Summative': 'Podsumowujące', 'Not Classified': 'Niesklasyfikowane'}

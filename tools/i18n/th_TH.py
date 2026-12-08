@@ -562,7 +562,20 @@ T = {'A punctuation mark or space': 'เครื่องหมายวรร�
  'From class registers: each lesson counts once.': 'จากการเช็คชื่อของกลุ่มเรียน: นับคาบละหนึ่งครั้ง',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'อัตราการมาเรียนรายสัปดาห์: '
                                                                                                                       'จำนวนที่มาเรียนจากนักเรียนที่ถูกบันทึกว่ามาเรียนหรือขาดเรียน '
-                                                                                                                      'ไม่นับวันที่โรงเรียนปิด'}
+                                                                                                                      'ไม่นับวันที่โรงเรียนปิด',
+ '4 Weeks': '4 สัปดาห์',
+ 'Lates': 'มาสาย',
+ 'Last absent': 'ขาดเรียนล่าสุด',
+ 'since {date}': 'ตั้งแต่ {date}',
+ 'No students were absent in this period.': 'ไม่มีนักเรียนขาดเรียนในช่วงนี้',
+ 'No students were late in this period.': 'ไม่มีนักเรียนมาสายในช่วงนี้',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'วันหนึ่งนับเป็นขาดเรียนเมื่อการบันทึกล่าสุดของวันนั้นเป็นขาดเรียน '
+                                                                                                                                                                                              'ส่วน '
+                                                                                                                                                                                              'ออก '
+                                                                                                                                                                                              'นับเป็นมาเรียน '
+                                                                                                                                                                                              'วันที่มาสายนับเพียงครั้งเดียว '
+                                                                                                                                                                                              'ไม่ว่าจะมีการบันทึกมาสายกี่ครั้ง '
+                                                                                                                                                                                              'ไม่นับวันที่โรงเรียนปิด'}
 
 P = {'All {count} class done for today': ('วันนี้เรียนครบทั้ง {count} คาบแล้ว',),
  'At least {count} character': ('อย่างน้อย {count} ตัวอักษร',),
@@ -595,7 +608,11 @@ P = {'All {count} class done for today': ('วันนี้เรียนค�
  '{count} entered': ('ป้อนแล้ว {count}',),
  '{count} not saved yet': ('ยังไม่บันทึก {count}',),
  '{count} not taken': ('ยังไม่ได้เช็คชื่อ {count}',),
- '{count} student in registers not taken': ('นักเรียน {count} คนในห้องที่ยังไม่ได้เช็คชื่อ',)}
+ '{count} student in registers not taken': ('นักเรียน {count} คนในห้องที่ยังไม่ได้เช็คชื่อ',),
+ 'Absent {absent} of {count} day ({rate})': ('ขาดเรียน {absent} จาก {count} วัน ({rate})',),
+ 'Late {late} of {count} day': ('มาสาย {late} จาก {count} วัน',),
+ '{count} day in a row': ('ติดต่อกัน {count} วัน',),
+ '{count} absence': ('ขาดเรียน {count} ครั้ง',)}
 
 EXTRA = {'Present - Late': 'มาสาย', 'Present - Offsite': 'มาเรียน - นอกสถานที่',
          'Formative': 'ระหว่างเรียน', 'Summative': 'ปลายภาค', 'Not Classified': 'ไม่ได้จัดประเภท'}

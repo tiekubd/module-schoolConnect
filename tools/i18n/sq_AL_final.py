@@ -430,4 +430,5 @@ FINAL = {
     'Year Groups': 'Nivelet',   # Insights (app 1.16.27)
     'Tutors': 'Mësuesit kujdestarë',   # Insights (app 1.16.27)
     'Students Not Present': 'Nxënësit që mungojnë',   # Insights (app 1.16.27)
+    'Absences': 'Mungesa',   # Insights Students (app 1.16.28)
 }

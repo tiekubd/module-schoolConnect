@@ -437,4 +437,5 @@ FINAL = {
     'Year Groups': 'Leerjaren',   # Insights (app 1.16.27)
     'Tutors': 'Mentoren',   # Insights (app 1.16.27)
     'Students Not Present': 'Afwezige leerlingen',   # Insights (app 1.16.27)
+    'Absences': 'Afwezigheden',   # Insights Students (app 1.16.28)
 }

@@ -711,7 +711,42 @@ T = {'A punctuation mark or space': 'Розділовий знак або про
  'No attendance has been recorded in this period yet.': 'У цей період відвідуваність ще не відмічали.',
  'From class registers: each lesson counts once.': 'Із журналів занять: кожен урок рахується один раз.',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Тижневий рівень відвідуваності: присутні серед учнів, позначених як присутні '
-                                                                                                                      'або відсутні. Дні, коли школа зачинена, не враховуються.'}
+                                                                                                                      'або відсутні. Дні, коли школа зачинена, не враховуються.',
+ '4 Weeks': '4 тижні',
+ 'Lates': 'Запізнення',
+ 'Last absent': 'Остання відсутність',
+ 'since {date}': 'з {date}',
+ 'No students were absent in this period.': 'У цей період жоден учень не був відсутній.',
+ 'No students were late in this period.': 'У цей період жоден учень не запізнювався.',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'День '
+                                                                                                                                                                                              'вважається '
+                                                                                                                                                                                              'пропущеним, '
+                                                                                                                                                                                              'якщо '
+                                                                                                                                                                                              'останнє '
+                                                                                                                                                                                              'позначення '
+                                                                                                                                                                                              'за цей '
+                                                                                                                                                                                              'день — '
+                                                                                                                                                                                              'відсутність; '
+                                                                                                                                                                                              'Вибуття '
+                                                                                                                                                                                              'вважається '
+                                                                                                                                                                                              'присутністю. '
+                                                                                                                                                                                              'День із '
+                                                                                                                                                                                              'запізненням '
+                                                                                                                                                                                              'рахується '
+                                                                                                                                                                                              'один '
+                                                                                                                                                                                              'раз, '
+                                                                                                                                                                                              'скільки '
+                                                                                                                                                                                              'б '
+                                                                                                                                                                                              'позначень '
+                                                                                                                                                                                              'запізнення '
+                                                                                                                                                                                              'він не '
+                                                                                                                                                                                              'мав. '
+                                                                                                                                                                                              'Дні, '
+                                                                                                                                                                                              'коли '
+                                                                                                                                                                                              'школа '
+                                                                                                                                                                                              'зачинена, '
+                                                                                                                                                                                              'не '
+                                                                                                                                                                                              'враховуються.'}
 
 P = {'All {count} class done for today': ('Усі уроки на сьогодні завершено ({count})',
                                       'Усі уроки на сьогодні завершено ({count})',
@@ -768,7 +803,14 @@ P = {'All {count} class done for today': ('Усі уроки на сьогодн
  '{count} student in registers not taken': ('Учні в невідмічених журналах: {count}',
                                             'Учні в невідмічених журналах: {count}',
                                             'Учні в невідмічених журналах: {count}',
-                                            'Учні в невідмічених журналах: {count}')}
+                                            'Учні в невідмічених журналах: {count}'),
+ 'Absent {absent} of {count} day ({rate})': ('Дні відсутності: {absent} з {count} ({rate})',
+                                             'Дні відсутності: {absent} з {count} ({rate})',
+                                             'Дні відсутності: {absent} з {count} ({rate})',
+                                             'Дні відсутності: {absent} з {count} ({rate})'),
+ 'Late {late} of {count} day': ('Дні із запізненням: {late} з {count}', 'Дні із запізненням: {late} з {count}', 'Дні із запізненням: {late} з {count}', 'Дні із запізненням: {late} з {count}'),
+ '{count} day in a row': ('Днів поспіль: {count}', 'Днів поспіль: {count}', 'Днів поспіль: {count}', 'Днів поспіль: {count}'),
+ '{count} absence': ('Пропуски: {count}', 'Пропуски: {count}', 'Пропуски: {count}', 'Пропуски: {count}')}
 
 EXTRA = {'Present - Late': 'Присутність - запізнення', 'Present - Offsite': 'Присутність - поза школою',
          'Formative': 'Формувальне', 'Summative': 'Підсумкове', 'Not Classified': 'Не класифіковано'}

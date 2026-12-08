@@ -740,7 +740,49 @@ T = {'A punctuation mark or space': 'Un signe de puntuació o un espai',
  'No attendance has been recorded in this period yet.': "Encara no s'ha registrat cap assistència en aquest període.",
  'From class registers: each lesson counts once.': 'De les llistes de classe: cada sessió compta una vegada.',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': "Taxa d'assistència setmanal: presents respecte dels alumnes marcats com a "
-                                                                                                                      "presents o absents. No es compten els dies que l'escola és tancada."}
+                                                                                                                      "presents o absents. No es compten els dies que l'escola és tancada.",
+ '4 Weeks': '4 setmanes',
+ 'Lates': 'Retards',
+ 'Last absent': 'Última absència',
+ 'since {date}': 'des del {date}',
+ 'No students were absent in this period.': 'Cap alumne no ha faltat en aquest període.',
+ 'No students were late in this period.': 'Cap alumne no ha arribat tard en aquest període.',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'Un dia '
+                                                                                                                                                                                              'compta '
+                                                                                                                                                                                              'com a '
+                                                                                                                                                                                              'absència '
+                                                                                                                                                                                              'quan '
+                                                                                                                                                                                              "l'última "
+                                                                                                                                                                                              'marca '
+                                                                                                                                                                                              'del dia '
+                                                                                                                                                                                              'és '
+                                                                                                                                                                                              "d'absència; "
+                                                                                                                                                                                              'Sortida '
+                                                                                                                                                                                              'compta '
+                                                                                                                                                                                              'com a '
+                                                                                                                                                                                              'present. '
+                                                                                                                                                                                              'Un dia '
+                                                                                                                                                                                              'amb '
+                                                                                                                                                                                              'retard '
+                                                                                                                                                                                              'es '
+                                                                                                                                                                                              'compta '
+                                                                                                                                                                                              'una '
+                                                                                                                                                                                              'vegada, '
+                                                                                                                                                                                              'tingui '
+                                                                                                                                                                                              'les '
+                                                                                                                                                                                              'marques '
+                                                                                                                                                                                              'de '
+                                                                                                                                                                                              'retard '
+                                                                                                                                                                                              'que '
+                                                                                                                                                                                              'tingui. '
+                                                                                                                                                                                              'No es '
+                                                                                                                                                                                              'compten '
+                                                                                                                                                                                              'els '
+                                                                                                                                                                                              'dies '
+                                                                                                                                                                                              'que '
+                                                                                                                                                                                              "l'escola "
+                                                                                                                                                                                              'és '
+                                                                                                                                                                                              'tancada.'}
 
 P = {'All {count} class done for today': ("S'ha acabat la classe d'avui", "S'han acabat les {count} classes d'avui"),
  'At least {count} character': ('Com a mínim {count} caràcter', 'Com a mínim {count} caràcters'),
@@ -773,7 +815,11 @@ P = {'All {count} class done for today': ("S'ha acabat la classe d'avui", "S'han
  '{count} entered': ('{count} introduïda', '{count} introduïdes'),
  '{count} not saved yet': ('{count} sense desar', '{count} sense desar'),
  '{count} not taken': ('{count} no passada', '{count} no passades'),
- '{count} student in registers not taken': ('{count} alumne en llistes no passades', '{count} alumnes en llistes no passades')}
+ '{count} student in registers not taken': ('{count} alumne en llistes no passades', '{count} alumnes en llistes no passades'),
+ 'Absent {absent} of {count} day ({rate})': ('Absent {absent} de {count} dia ({rate})', 'Absent {absent} de {count} dies ({rate})'),
+ 'Late {late} of {count} day': ('Retard {late} de {count} dia', 'Retard {late} de {count} dies'),
+ '{count} day in a row': ('{count} dia seguit', '{count} dies seguits'),
+ '{count} absence': ('{count} absència', '{count} absències')}
 
 EXTRA = {'Present - Late': 'Present - Retard', 'Present - Offsite': 'Present - Fora del centre',
          'Formative': 'Formativa', 'Summative': 'Sumativa', 'Not Classified': 'Sense classificar'}

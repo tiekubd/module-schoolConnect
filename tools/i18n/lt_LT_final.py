@@ -430,4 +430,5 @@ FINAL = {
     'Year Groups': 'Klasių srautai',   # Insights (app 1.16.27)
     'Tutors': 'Klasių vadovai',   # Insights (app 1.16.27)
     'Students Not Present': 'Nedalyvaujantys mokiniai',   # Insights (app 1.16.27)
+    'Absences': 'Neatvykimai',   # Insights Students (app 1.16.28)
 }

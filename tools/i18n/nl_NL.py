@@ -743,7 +743,49 @@ T = {'A punctuation mark or space': 'Een leesteken of een spatie',
  'From class registers: each lesson counts once.': 'Uit lesgroepregistraties: elke les telt één keer.',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Wekelijks aanwezigheidspercentage: aanwezig van de leerlingen die als aanwezig '
                                                                                                                       'of afwezig zijn gemarkeerd. Dagen waarop de school gesloten is, tellen niet '
-                                                                                                                      'mee.'}
+                                                                                                                      'mee.',
+ '4 Weeks': '4 weken',
+ 'Lates': 'Te laat',
+ 'Last absent': 'Laatst afwezig',
+ 'since {date}': 'sinds {date}',
+ 'No students were absent in this period.': 'Geen leerlingen waren afwezig in deze periode.',
+ 'No students were late in this period.': 'Geen leerlingen waren te laat in deze periode.',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'Een dag '
+                                                                                                                                                                                              'telt '
+                                                                                                                                                                                              'als '
+                                                                                                                                                                                              'afwezig '
+                                                                                                                                                                                              'als de '
+                                                                                                                                                                                              'laatste '
+                                                                                                                                                                                              'registratie '
+                                                                                                                                                                                              'van die '
+                                                                                                                                                                                              'dag '
+                                                                                                                                                                                              'afwezig '
+                                                                                                                                                                                              'is; '
+                                                                                                                                                                                              'Vertrokken '
+                                                                                                                                                                                              'telt '
+                                                                                                                                                                                              'als '
+                                                                                                                                                                                              'aanwezig. '
+                                                                                                                                                                                              'Een dag '
+                                                                                                                                                                                              'met te '
+                                                                                                                                                                                              'laat '
+                                                                                                                                                                                              'komen '
+                                                                                                                                                                                              'telt '
+                                                                                                                                                                                              'één '
+                                                                                                                                                                                              'keer, '
+                                                                                                                                                                                              'hoeveel '
+                                                                                                                                                                                              'registraties '
+                                                                                                                                                                                              'te laat '
+                                                                                                                                                                                              'hij ook '
+                                                                                                                                                                                              'heeft. '
+                                                                                                                                                                                              'Dagen '
+                                                                                                                                                                                              'waarop '
+                                                                                                                                                                                              'de '
+                                                                                                                                                                                              'school '
+                                                                                                                                                                                              'gesloten '
+                                                                                                                                                                                              'is, '
+                                                                                                                                                                                              'tellen '
+                                                                                                                                                                                              'niet '
+                                                                                                                                                                                              'mee.'}
 
 P = {'At least {count} character': ('Minstens {count} teken', 'Minstens {count} tekens'),
  'Behaviour records saved for {count} student!': ('Gedragsnotitie opgeslagen voor {count} leerling!', 'Gedragsnotities opgeslagen voor {count} leerlingen!'),
@@ -776,7 +818,11 @@ P = {'At least {count} character': ('Minstens {count} teken', 'Minstens {count} 
  '{count} entered': ('{count} ingevoerd', '{count} ingevoerd'),
  '{count} not saved yet': ('{count} nog niet opgeslagen', '{count} nog niet opgeslagen'),
  '{count} not taken': ('{count} niet ingevuld', '{count} niet ingevuld'),
- '{count} student in registers not taken': ('{count} leerling in registers die niet zijn ingevuld', '{count} leerlingen in registers die niet zijn ingevuld')}
+ '{count} student in registers not taken': ('{count} leerling in registers die niet zijn ingevuld', '{count} leerlingen in registers die niet zijn ingevuld'),
+ 'Absent {absent} of {count} day ({rate})': ('Afwezig {absent} van {count} dag ({rate})', 'Afwezig {absent} van {count} dagen ({rate})'),
+ 'Late {late} of {count} day': ('Te laat {late} van {count} dag', 'Te laat {late} van {count} dagen'),
+ '{count} day in a row': ('{count} dag op rij', '{count} dagen op rij'),
+ '{count} absence': ('{count} keer afwezig', '{count} keer afwezig')}
 
 EXTRA = {'Present - Late': 'Aanwezig - te laat', 'Present - Offsite': 'Aanwezig - buiten school',
          'Formative': 'Formatief', 'Summative': 'Summatief', 'Not Classified': 'Niet ingedeeld'}

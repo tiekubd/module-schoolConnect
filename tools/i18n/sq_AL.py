@@ -760,7 +760,47 @@ T = {'A punctuation mark or space': 'Një shenjë pikësimi ose hapësirë',
  'No attendance has been recorded in this period yet.': 'Ende nuk është regjistruar frekuentim në këtë periudhë.',
  'From class registers: each lesson counts once.': 'Nga regjistrat e grupeve: çdo orë mësimi numërohet një herë.',
  'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Shkalla javore e frekuentimit: të pranishmit nga nxënësit e shënuar të '
-                                                                                                                      'pranishëm ose që mungojnë. Ditët kur shkolla është e mbyllur nuk llogariten.'}
+                                                                                                                      'pranishëm ose që mungojnë. Ditët kur shkolla është e mbyllur nuk llogariten.',
+ '4 Weeks': '4 javë',
+ 'Lates': 'Vonesa',
+ 'Last absent': 'Mungesa e fundit',
+ 'since {date}': 'që nga {date}',
+ 'No students were absent in this period.': 'Asnjë nxënës nuk ka munguar në këtë periudhë.',
+ 'No students were late in this period.': 'Asnjë nxënës nuk ka ardhur me vonesë në këtë periudhë.',
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'Një '
+                                                                                                                                                                                              'ditë '
+                                                                                                                                                                                              'llogaritet '
+                                                                                                                                                                                              'mungesë '
+                                                                                                                                                                                              'kur '
+                                                                                                                                                                                              'shënimi '
+                                                                                                                                                                                              'i '
+                                                                                                                                                                                              'fundit '
+                                                                                                                                                                                              'i asaj '
+                                                                                                                                                                                              'dite '
+                                                                                                                                                                                              'është '
+                                                                                                                                                                                              'mungesë; '
+                                                                                                                                                                                              'Larguar '
+                                                                                                                                                                                              'llogaritet '
+                                                                                                                                                                                              'si i '
+                                                                                                                                                                                              'pranishëm. '
+                                                                                                                                                                                              'Një '
+                                                                                                                                                                                              'ditë me '
+                                                                                                                                                                                              'vonesë '
+                                                                                                                                                                                              'llogaritet '
+                                                                                                                                                                                              'një '
+                                                                                                                                                                                              'herë, '
+                                                                                                                                                                                              'sado '
+                                                                                                                                                                                              'shënime '
+                                                                                                                                                                                              'vonese '
+                                                                                                                                                                                              'të '
+                                                                                                                                                                                              'ketë. '
+                                                                                                                                                                                              'Ditët '
+                                                                                                                                                                                              'kur '
+                                                                                                                                                                                              'shkolla '
+                                                                                                                                                                                              'është e '
+                                                                                                                                                                                              'mbyllur '
+                                                                                                                                                                                              'nuk '
+                                                                                                                                                                                              'llogariten.'}
 
 P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count} orët e sotme përfunduan'),
  'At least {count} character': ('Të paktën {count} karakter', 'Të paktën {count} karaktere'),
@@ -793,7 +833,11 @@ P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count}
  '{count} entered': ('{count} e vendosur', '{count} të vendosura'),
  '{count} not saved yet': ('{count} e paruajtur', '{count} të paruajtura'),
  '{count} not taken': ('{count} i pamarrë', '{count} të pamarrë'),
- '{count} student in registers not taken': ('{count} nxënës në regjistra të pamarrë', '{count} nxënës në regjistra të pamarrë')}
+ '{count} student in registers not taken': ('{count} nxënës në regjistra të pamarrë', '{count} nxënës në regjistra të pamarrë'),
+ 'Absent {absent} of {count} day ({rate})': ('Mungon {absent} nga {count} ditë ({rate})', 'Mungon {absent} nga {count} ditë ({rate})'),
+ 'Late {late} of {count} day': ('Me vonesë {late} nga {count} ditë', 'Me vonesë {late} nga {count} ditë'),
+ '{count} day in a row': ('{count} ditë rresht', '{count} ditë rresht'),
+ '{count} absence': ('{count} mungesë', '{count} mungesa')}
 
 EXTRA = {'Present - Late': 'I pranishëm - Vonesë', 'Present - Offsite': 'I pranishëm - Jashtë shkollës',
          'Formative': 'Formuese', 'Summative': 'Përmbledhëse', 'Not Classified': 'E paklasifikuar'}

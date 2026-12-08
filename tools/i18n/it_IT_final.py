@@ -437,4 +437,5 @@ FINAL = {
     'Year Groups': 'Anni di Corso',   # Insights (app 1.16.27)
     'Tutors': 'Coordinatori di Classe',   # Insights (app 1.16.27)
     'Students Not Present': 'Studenti Non Presenti',   # Insights (app 1.16.27)
+    'Absences': 'Assenze',   # Insights Students (app 1.16.28)
 }
