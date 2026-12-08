@@ -4,6 +4,8 @@
 SPARSE = True
 
 T = {'Behaviour record saved!': 'Behavior record saved!',
+ "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": "By Class and By Homeroom in View Daily Attendance follow each role's Attendance "
+                                                                                                                      'permissions, as on the website.',
  'Choose any Form Group': 'Choose any Homeroom',
  'Choose one of your Form Groups': 'Choose one of your Homerooms',
  'Class Enrolments': 'Class Enrollments',
@@ -14,6 +16,7 @@ T = {'Behaviour record saved!': 'Behavior record saved!',
  'Create linked student enrolment': 'Create linked student enrollment',
  'Enrolable Year Groups': 'Enrollable Year Groups',
  'Form Group *': 'Homeroom *',
+ 'From the form group register': 'From the homeroom register',
  'Licence check': 'License check',
  'Log Behaviour': 'Log Behavior',
  'My Form Groups': 'My Homerooms',
@@ -22,6 +25,8 @@ T = {'Behaviour record saved!': 'Behavior record saved!',
  'Not wired up here yet — enrolling here does not auto-add courses. Finish course enrolment on the website if this student needs it.': 'Not wired up here yet — enrolling here does not auto-add '
                                                                                                                                        'courses. Finish course enrollment on the website if this '
                                                                                                                                        'student needs it.',
+ 'Only Administrators see By Class and By Form Group in View Daily Attendance. Permissions on the website are not changed.': 'Only Administrators see By Class and By Homeroom in View Daily '
+                                                                                                                             'Attendance. Permissions on the website are not changed.',
  'Please select a Year Group and Form Group': 'Please select a Year Group and Homeroom',
  'Remove Enrolment': 'Remove Enrollment',
  'Remove enrolment in {class}?': 'Remove enrollment in {class}?',

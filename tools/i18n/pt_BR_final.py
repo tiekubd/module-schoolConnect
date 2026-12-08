@@ -434,4 +434,8 @@ FINAL = {
     'Your request was successful, but some data was not properly saved.': 'Sua solicitação foi concluída, mas alguns dados não foram salvos corretamente.',   # app 1.16.13–1.16.17
     'Attainment': 'Resultado',   # markbook field default names (app 1.16.18)
     'Effort': 'Esforço',   # markbook field default names (app 1.16.18)
+    'Form Groups': 'Turmas',   # Insights (app 1.16.27)
+    'Year Groups': 'Anos',   # Insights (app 1.16.27)
+    'Tutors': 'Professores Conselheiros',   # Insights (app 1.16.27)
+    'Students Not Present': 'Alunos Ausentes',   # Insights (app 1.16.27)
 }

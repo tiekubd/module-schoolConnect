@@ -27,7 +27,7 @@ msgstr ""
 "Token za prijavu, spremljen u sigurnoj pohrani uređaja (iOS Keychain ili "
 "Android Keystore)"
 
-#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:914
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:946
 #: lib/screens/parent_dashboard_screen.dart:247
 msgid "About & Privacy"
 msgstr "O aplikaciji i privatnost"
@@ -81,7 +81,7 @@ msgid "All Year Groups"
 msgstr "Svi razredi"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1073
+#: lib/screens/dashboard_screen.dart:1105
 msgid "All {count} class done for today"
 msgid_plural "All {count} classes done for today"
 msgstr[0] "Današnja nastava je završena ({count} sat)"
@@ -97,7 +97,7 @@ msgstr "Jedno veliko i jedno malo slovo"
 msgid "App version"
 msgstr "Inačica aplikacije"
 
-#: lib/screens/dashboard_screen.dart:916
+#: lib/screens/dashboard_screen.dart:948
 msgid "App version, connected school and your data"
 msgstr "Inačica aplikacije, povezana škola i vaši podaci"
 
@@ -132,14 +132,30 @@ msgstr[2] "Barem {count} znakova"
 msgid "Attendance This Year"
 msgstr "Prisutnost ove godine"
 
-#: lib/screens/dashboard_screen.dart:1134
+#: lib/screens/insights_screen.dart:352
+msgid "Attendance not taken"
+msgstr "Prisutnost nije evidentirana"
+
+#: lib/screens/dashboard_screen.dart:1166
 msgid "Attendance not taken yet today"
 msgstr "Prisutnost danas još nije evidentirana"
+
+#: lib/screens/insights_screen.dart:636
+msgid "Attendance rate"
+msgstr "Stopa prisutnosti"
 
 #: lib/screens/attendance_screen.dart:136
 #: lib/screens/form_group_attendance_screen.dart:131
 msgid "Attendance saved!"
 msgstr "Prisutnost spremljena!"
+
+#: lib/screens/insights_screen.dart:352
+msgid "Attendance taken"
+msgstr "Prisutnost evidentirana"
+
+#: lib/screens/insights_screen.dart:1160
+msgid "Average"
+msgstr "Prosjek"
 
 #: lib/screens/log_behaviour_screen.dart:218
 msgid "Behaviour record saved!"
@@ -153,7 +169,7 @@ msgstr[0] "Zapis o ponašanju spremljen je za {count} učenika!"
 msgstr[1] "Zapisi o ponašanju spremljeni su za {count} učenika!"
 msgstr[2] "Zapisi o ponašanju spremljeni su za {count} učenika!"
 
-#: lib/screens/dashboard_screen.dart:860
+#: lib/screens/dashboard_screen.dart:892
 msgid "Browse staff profiles"
 msgstr "Pregledajte profile osoblja"
 
@@ -174,11 +190,11 @@ msgstr ""
 msgid "By Date"
 msgstr "Po datumu"
 
-#: lib/screens/dashboard_screen.dart:1276
+#: lib/screens/dashboard_screen.dart:1308
 msgid "By class"
 msgstr "Po grupi"
 
-#: lib/screens/dashboard_screen.dart:1285
+#: lib/screens/dashboard_screen.dart:1317
 msgid "By student"
 msgstr "Po učeniku"
 
@@ -357,6 +373,11 @@ msgstr "Stvaranje korisničkog imena nije uspjelo"
 #: lib/screens/form_groups_screen.dart:46
 msgid "Could not load Form Groups"
 msgstr "Učitavanje razrednih odjela nije uspjelo"
+
+#: lib/screens/insights_screen.dart:140 lib/screens/insights_screen.dart:324
+#: lib/screens/insights_screen.dart:551
+msgid "Could not load Insights"
+msgstr "Učitavanje analitike nije uspjelo"
 
 #: lib/screens/parent_dashboard_screen.dart:386
 msgid "Could not load activities"
@@ -670,7 +691,7 @@ msgstr "Stvori povezani upis učenika"
 msgid "Current year"
 msgstr "Tekuća godina"
 
-#: lib/screens/dashboard_screen.dart:423
+#: lib/screens/dashboard_screen.dart:443
 #: lib/widgets/dashboard_home_action.dart:18
 msgid "Dashboard"
 msgstr "Početna"
@@ -790,6 +811,10 @@ msgstr "Službeno oslovljavanje roditelja"
 msgid "From a class register"
 msgstr "Iz evidencije grupe"
 
+#: lib/screens/insights_screen.dart:1147
+msgid "From class registers: each lesson counts once."
+msgstr "Iz evidencija grupa: svaki sat broji se jednom."
+
 #: lib/screens/attendance_status.dart:68
 msgid "From the form group register"
 msgstr "Iz evidencije razrednog odjela"
@@ -819,13 +844,13 @@ msgid "Google Sign-In, only if your school uses it and you choose it"
 msgstr ""
 "Prijava putem Googlea, samo ako je vaša škola koristi i ako je odaberete"
 
-#: lib/screens/dashboard_screen.dart:880
+#: lib/screens/dashboard_screen.dart:912
 #: lib/screens/student_grades_screen.dart:104
 #: lib/screens/student_profile_screen.dart:289
 msgid "Grades"
 msgstr "Ocjene"
 
-#: lib/screens/dashboard_screen.dart:1268
+#: lib/screens/dashboard_screen.dart:1300
 msgid "Grades, effort and comments for your classes"
 msgstr "Ocjene, trud i komentari za vaše grupe"
 
@@ -895,6 +920,10 @@ msgstr ""
 "Prijava kao drugi korisnik zahtijeva modul School Connect 1.16.09 ili noviji"
 " na školskom poslužitelju."
 
+#: lib/screens/dashboard_screen.dart:798 lib/screens/insights_screen.dart:102
+msgid "Insights"
+msgstr "Analitika"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:116
 msgid "Installed version is {version}."
@@ -942,9 +971,13 @@ msgstr "Zadnjih 10 nastavnih dana — po satima"
 msgid "Last 20 school days"
 msgstr "Zadnjih 20 nastavnih dana"
 
-#: lib/screens/dashboard_screen.dart:1067
+#: lib/screens/dashboard_screen.dart:1099
 msgid "Last class of the day"
 msgstr "Zadnji sat u danu"
+
+#: lib/screens/insights_screen.dart:1161
+msgid "Latest week"
+msgstr "Posljednji tjedan"
 
 #: lib/screens/string_store.dart
 msgid "Left (user status)"
@@ -972,7 +1005,7 @@ msgstr "Vidljivo od {date}"
 msgid "Live since {date}"
 msgstr "Vidljivo od {date}"
 
-#: lib/screens/dashboard_screen.dart:764
+#: lib/screens/dashboard_screen.dart:784
 #: lib/screens/log_behaviour_screen.dart:239
 msgid "Log Behaviour"
 msgstr "Zabilježi ponašanje"
@@ -981,7 +1014,7 @@ msgstr "Zabilježi ponašanje"
 msgid "Logged in as"
 msgstr "Prijavljeni ste kao"
 
-#: lib/screens/dashboard_screen.dart:839
+#: lib/screens/dashboard_screen.dart:871
 msgid "Manage users and school settings"
 msgstr "Upravljajte korisnicima i postavkama škole"
 
@@ -1001,7 +1034,7 @@ msgstr "Evidentirajte današnju prisutnost"
 msgid "Mark read"
 msgstr "Označi kao pročitano"
 
-#: lib/screens/dashboard_screen.dart:776
+#: lib/screens/dashboard_screen.dart:808
 #: lib/screens/master_timetable_screen.dart:116
 msgid "Master Timetable"
 msgstr "Opći raspored"
@@ -1018,8 +1051,8 @@ msgstr "Ažuriranje modula nije dovršeno"
 msgid "Must be unique if set"
 msgstr "Mora biti jedinstveno ako je postavljeno"
 
-#: lib/screens/dashboard_screen.dart:1109
-#: lib/screens/dashboard_screen.dart:869
+#: lib/screens/dashboard_screen.dart:1141
+#: lib/screens/dashboard_screen.dart:901
 #: lib/screens/form_groups_screen.dart:54
 msgid "My Form Groups"
 msgstr "Moji razredni odjeli"
@@ -1035,7 +1068,7 @@ msgstr "Naziv i kratki naziv su obavezni"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:152
-#: lib/screens/dashboard_screen.dart:746
+#: lib/screens/dashboard_screen.dart:766
 msgid "Next class: {class}"
 msgstr "Sljedeći sat: {class}"
 
@@ -1063,6 +1096,10 @@ msgstr ""
 "Bez oglasa, analitike, praćenja, izvještaja o rušenju i usluga push-"
 "obavijesti. Aplikacija nikada ne prodaje niti dijeli vaše podatke."
 
+#: lib/screens/insights_screen.dart:899
+msgid "No attendance has been recorded in this period yet."
+msgstr "U ovom razdoblju prisutnost još nije evidentirana."
+
 #: lib/screens/view_reports_screen.dart:64
 msgid "No children found"
 msgstr "Nema djece"
@@ -1079,6 +1116,10 @@ msgstr "S ovim računom nisu povezana djeca"
 msgid "No class"
 msgstr "Bez grupe"
 
+#: lib/screens/insights_screen.dart:400
+msgid "No classes are timetabled on this day."
+msgstr "Taj dan u rasporedu nema grupa."
+
 #: lib/screens/course_enrolment_by_class_screen.dart:92
 #: lib/screens/courses_screen.dart:191
 #: lib/screens/student_profile_screen.dart:337
@@ -1093,7 +1134,7 @@ msgstr "Danas u ovoj prostoriji nema nastave"
 msgid "No classes scheduled"
 msgstr "Nema zakazane nastave"
 
-#: lib/screens/dashboard_screen.dart:1037
+#: lib/screens/dashboard_screen.dart:1069
 msgid "No classes scheduled today"
 msgstr "Danas nema zakazane nastave"
 
@@ -1184,6 +1225,7 @@ msgstr "Nema osoba"
 msgid "No phone on record"
 msgstr "Nema upisanog telefona"
 
+#: lib/screens/insights_screen.dart:642 lib/screens/insights_screen.dart:723
 #: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "Nema zapisa"
@@ -1223,7 +1265,7 @@ msgstr "Nema podataka o rasporedu"
 msgid "No timetable for this day"
 msgstr "Za ovaj dan nema rasporeda"
 
-#: lib/screens/dashboard_screen.dart:1031
+#: lib/screens/dashboard_screen.dart:1063
 msgid "No timetable for today"
 msgstr "Danas nema rasporeda"
 
@@ -1259,6 +1301,10 @@ msgstr "Trenutačno nije upisan"
 #: lib/screens/person_enrolment_screen.dart:112
 msgid "Not enrolled in any classes yet"
 msgstr "Još nije upisan ni u jednu grupu"
+
+#: lib/screens/insights_screen.dart:359 lib/screens/insights_screen.dart:457
+msgid "Not marked"
+msgstr "Nije označeno"
 
 #: lib/screens/about_screen.dart:90
 msgid "Not reported: update the School Connect module"
@@ -1298,8 +1344,8 @@ msgid "Notify administrators about module updates"
 msgstr "Obavijesti administratore o ažuriranjima modula"
 
 #: lib/screens/attendance_menu_screen.dart:164
+#: lib/screens/dashboard_screen.dart:1225
 #: lib/screens/facility_timetable_screen.dart:393
-#: lib/screens/my_timetable_screen.dart:563
 msgid "Now"
 msgstr "Sada"
 
@@ -1466,7 +1512,7 @@ msgstr "Kontakti s prioritetom 1 uvijek primaju sve vrste obavijesti."
 msgid "Qualified"
 msgstr "Osposobljen"
 
-#: lib/screens/dashboard_screen.dart:796
+#: lib/screens/dashboard_screen.dart:828
 msgid "Quick Access"
 msgstr "Brzi pristup"
 
@@ -1486,6 +1532,14 @@ msgstr "Nedavna prisutnost"
 #: lib/screens/attendance_status.dart:70
 msgid "Recorded earlier today"
 msgstr "Zabilježeno ranije danas"
+
+#: lib/screens/insights_screen.dart:95
+msgid "Registers"
+msgstr "Evidencije"
+
+#: lib/screens/insights_screen.dart:449
+msgid "Registers taken"
+msgstr "Unesene evidencije"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/special_days_screen.dart:450
@@ -1602,7 +1656,7 @@ msgstr ""
 "Vrijeme otvaranja, početka, završetka i zatvaranja škole ovdje se ne "
 "postavlja — te podatke dovršite na web-stranici."
 
-#: lib/screens/dashboard_screen.dart:849
+#: lib/screens/dashboard_screen.dart:881
 msgid "Search and view student profiles"
 msgstr "Pretražite i pregledajte profile učenika"
 
@@ -1730,12 +1784,12 @@ msgstr "Poslano"
 msgid "Surname *"
 msgstr "Prezime *"
 
-#: lib/screens/dashboard_screen.dart:467
+#: lib/screens/dashboard_screen.dart:487
 #: lib/screens/parent_dashboard_screen.dart:234
 msgid "Switch Role"
 msgstr "Promijeni ulogu"
 
-#: lib/screens/dashboard_screen.dart:473
+#: lib/screens/dashboard_screen.dart:493
 #: lib/screens/parent_dashboard_screen.dart:239
 #: lib/screens/school_year_picker_screen.dart:87
 msgid "Switch School Year"
@@ -1752,7 +1806,7 @@ msgid "Taken"
 msgstr "Evidentirano"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1130
+#: lib/screens/dashboard_screen.dart:1162
 msgid "Taken at {time}"
 msgstr "Evidentirano u {time}"
 
@@ -1868,21 +1922,25 @@ msgstr ""
 "Time se uklanjaju svi podaci o upisu i rasporedu za ovu grupu. To se ne može"
 " poništiti."
 
-#: lib/screens/dashboard_screen.dart:785
+#: lib/screens/dashboard_screen.dart:817
 #: lib/screens/facility_list_screen.dart:118
 msgid "Timetable by Facility"
 msgstr "Raspored po prostorijama"
 
-#: lib/screens/dashboard_screen.dart:990
+#: lib/screens/dashboard_screen.dart:1022
 msgid "Today's Timetable"
 msgstr "Današnji raspored"
 
-#: lib/screens/dashboard_screen.dart:575
+#: lib/screens/insights_screen.dart:99
+msgid "Trends"
+msgstr "Trendovi"
+
+#: lib/screens/dashboard_screen.dart:595
 msgid "Trial access"
 msgstr "Probni pristup"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:574
+#: lib/screens/dashboard_screen.dart:594
 msgid "Trial — {count} day left"
 msgid_plural "Trial — {count} days left"
 msgstr[0] "Probno razdoblje — preostao je {count} dan"
@@ -1892,6 +1950,10 @@ msgstr[2] "Probno razdoblje — preostalo je {count} dana"
 #: lib/screens/admin_screen.dart:167
 msgid "Troubleshoot by seeing the app as another user"
 msgstr "Rješavajte probleme gledajući aplikaciju kao drugi korisnik"
+
+#: lib/screens/insights_screen.dart:161
+msgid "Try Again"
+msgstr "Pokušajte ponovno"
 
 #: lib/screens/student_personal_screen.dart:119
 #: lib/screens/student_profile_screen.dart:179
@@ -2000,7 +2062,7 @@ msgstr ""
 msgid "View Attendance"
 msgstr "Prikaži prisutnost"
 
-#: lib/screens/dashboard_screen.dart:1009
+#: lib/screens/dashboard_screen.dart:1041
 #: lib/screens/parent_dashboard_screen.dart:591
 msgid "View Full Timetable"
 msgstr "Prikaži cijeli raspored"
@@ -2017,7 +2079,7 @@ msgstr "Prikaži kalendar domaćih zadaća"
 msgid "View Timetable"
 msgstr "Prikaži raspored"
 
-#: lib/screens/dashboard_screen.dart:871
+#: lib/screens/dashboard_screen.dart:903
 msgid "View and manage Form Groups"
 msgstr "Pregledajte razredne odjele i upravljajte njima"
 
@@ -2041,11 +2103,11 @@ msgstr "Prikaži fotografiju"
 msgid "View students in this class"
 msgstr "Pregledajte učenike u ovoj grupi"
 
-#: lib/screens/dashboard_screen.dart:882
+#: lib/screens/dashboard_screen.dart:914
 msgid "View your grades"
 msgstr "Pregledajte svoje ocjene"
 
-#: lib/screens/dashboard_screen.dart:900
+#: lib/screens/dashboard_screen.dart:932
 msgid "View your report cards"
 msgstr "Pregledajte svoje izvještaje o uspjehu"
 
@@ -2058,8 +2120,16 @@ msgstr "Prikaz kao {name}"
 msgid "Virtual Classroom"
 msgstr "Virtualna učionica"
 
+#: lib/screens/insights_screen.dart:914
+msgid ""
+"Weekly attendance rate: present out of students marked present or absent. "
+"Days the school is closed are left out."
+msgstr ""
+"Tjedna stopa prisutnosti: prisutni u odnosu na učenike označene kao prisutne"
+" ili odsutne. Dani kada je škola zatvorena ne računaju se."
+
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:522
+#: lib/screens/dashboard_screen.dart:542
 msgid "Welcome, {name}!"
 msgstr "Dobro došli, {name}!"
 
@@ -2070,6 +2140,10 @@ msgstr "Što aplikacija ne radi"
 #: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "Što aplikacija sprema na ovom uređaju"
+
+#: lib/screens/insights_screen.dart:894 lib/screens/insights_screen.dart:905
+msgid "Whole School"
+msgstr "Cijela škola"
 
 #: lib/screens/student_enrolment_edit_screen.dart:221
 #: lib/screens/user_edit_screen.dart:691
@@ -2102,6 +2176,10 @@ msgstr ""
 #: lib/screens/student_homework_section.dart:226
 msgid "You can use this section to record your own homework."
 msgstr "U ovom dijelu možete bilježiti vlastite domaće zadaće."
+
+#: lib/screens/insights_screen.dart:106
+msgid "You don't have access to Insights."
+msgstr "Nemate pristup analitici."
 
 #: lib/screens/data_family_edit_screen.dart:183
 msgid ""
@@ -2188,7 +2266,7 @@ msgid "{absent} absent of {total} sessions recorded"
 msgstr "{absent} izostanaka od {total} evidentiranih sati"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1131
+#: lib/screens/dashboard_screen.dart:1163 lib/screens/insights_screen.dart:684
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} odsutan"
@@ -2222,7 +2300,7 @@ msgstr[1] "{count} grupe"
 msgstr[2] "{count} grupa"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1069
+#: lib/screens/dashboard_screen.dart:1101
 msgid "{count} class remaining · {done} done"
 msgid_plural "{count} classes remaining · {done} done"
 msgstr[0] "Preostao {count} sat · gotovo {done}"
@@ -2230,7 +2308,7 @@ msgstr[1] "Preostala {count} sata · gotovo {done}"
 msgstr[2] "Preostalo {count} sati · gotovo {done}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1071
+#: lib/screens/dashboard_screen.dart:1103
 msgid "{count} class today"
 msgid_plural "{count} classes today"
 msgstr[0] "Danas {count} sat"
@@ -2288,7 +2366,7 @@ msgstr[1] "{count} stavke"
 msgstr[2] "{count} stavki"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1132
+#: lib/screens/dashboard_screen.dart:1164
 msgid "{count} late"
 msgid_plural "{count} late"
 msgstr[0] "{count} kasni"
@@ -2296,7 +2374,7 @@ msgstr[1] "{count} kasne"
 msgstr[2] "{count} kasni"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1065
+#: lib/screens/dashboard_screen.dart:1097
 msgid "{count} more class after this · {total} today"
 msgid_plural "{count} more classes after this · {total} today"
 msgstr[0] "Nakon ovoga još {count} sat · danas ukupno {total}"
@@ -2312,6 +2390,14 @@ msgid_plural "{count} not saved yet"
 msgstr[0] "{count} nespremljena"
 msgstr[1] "{count} nespremljene"
 msgstr[2] "{count} nespremljenih"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:409
+msgid "{count} not taken"
+msgid_plural "{count} not taken"
+msgstr[0] "Nije evidentirano: {count}"
+msgstr[1] "Nije evidentirano: {count}"
+msgstr[2] "Nije evidentirano: {count}"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/student_marks_screen.dart:340
@@ -2376,6 +2462,14 @@ msgstr[1] "{count} upisana učenika"
 msgstr[2] "{count} upisanih učenika"
 
 #. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:461
+msgid "{count} student in registers not taken"
+msgid_plural "{count} students in registers not taken"
+msgstr[0] "Učenici u odjelima bez evidencije: {count}"
+msgstr[1] "Učenici u odjelima bez evidencije: {count}"
+msgstr[2] "Učenici u odjelima bez evidencije: {count}"
+
+#. Keep {placeholders} exactly as they are.
 #: lib/screens/notifications_screen.dart:253
 msgid "{count} time"
 msgid_plural "{count} times"
@@ -2410,6 +2504,11 @@ msgstr "prije {count} min"
 #: lib/screens/string_store.dart
 msgid "{label}: "
 msgstr "{label}: "
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:451
+msgid "{taken} of {total}"
+msgstr "{taken} od {total}"
 
 #: lib/screens/course_manage_list_screen.dart:283
 msgid "— None —"
@@ -2511,6 +2610,10 @@ msgstr "Osposobljenost za prvu pomoć"
 # Gibbon core string: missing from its file for this language
 msgid "Form Group"
 msgstr "Razredni odjel"
+
+# Gibbon core string: missing from its file for this language
+msgid "Form Groups"
+msgstr "Razredni odjeli"
 
 # Gibbon core string: missing from its file for this language
 msgid "Go Live Date"
@@ -3172,6 +3275,10 @@ msgid "Students"
 msgstr "Učenici"
 
 # Gibbon core string: corrects Gibbon's translation for the app
+msgid "Students Not Present"
+msgstr "Učenici koji nisu prisutni"
+
+# Gibbon core string: corrects Gibbon's translation for the app
 msgid "Submit"
 msgstr "Pošalji"
 
@@ -3211,6 +3318,10 @@ msgstr "Evidentirati prisutnost?"
 # Gibbon core string: corrects Gibbon's translation for the app
 msgid "Tutor"
 msgstr "Razrednik"
+
+# Gibbon core string: corrects Gibbon's translation for the app
+msgid "Tutors"
+msgstr "Razrednici"
 
 # Gibbon core string: corrects Gibbon's translation for the app
 msgid "Unmarked"
@@ -3271,6 +3382,10 @@ msgstr "Poslovni"
 # Gibbon core string: corrects Gibbon's translation for the app
 msgid "Year Group"
 msgstr "Razred"
+
+# Gibbon core string: corrects Gibbon's translation for the app
+msgid "Year Groups"
+msgstr "Razredi"
 
 # Gibbon core string: corrects Gibbon's translation for the app
 msgid "You do not have access to this action."

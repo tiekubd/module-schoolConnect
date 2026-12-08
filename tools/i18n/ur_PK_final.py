@@ -427,4 +427,8 @@ FINAL = {
     'Your request was successful, but some data was not properly saved.': 'آپ کی درخواست کامیاب رہی، لیکن کچھ ڈیٹا ٹھیک سے محفوظ نہیں ہوا۔',   # app 1.16.13–1.16.17
     'Attainment': 'کارکردگی',   # markbook field default names (app 1.16.18)
     'Effort': 'کوشش',   # markbook field default names (app 1.16.18)
+    'Form Groups': 'سیکشنز',   # Insights (app 1.16.27)
+    'Year Groups': 'جماعتیں',   # Insights (app 1.16.27)
+    'Tutors': 'کلاس انچارجز',   # Insights (app 1.16.27)
+    'Students Not Present': 'غیر حاضر طلبہ',   # Insights (app 1.16.27)
 }

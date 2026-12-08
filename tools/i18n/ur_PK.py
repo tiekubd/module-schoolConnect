@@ -764,7 +764,27 @@ T = {'A punctuation mark or space': 'کوئی رموزِ اوقاف کا نشا�
  'Notify administrators about module updates': 'منتظمین کو ماڈیول اپ ڈیٹس کی اطلاع دیں',
  'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Gibbon میں ماڈیولز کا انتظام کرنے والے ہر فرد کو نیا School Connect ماڈیول جاری ہونے '
                                                                                                                 'پر اطلاع ملتی ہے۔',
- 'No notifications about new School Connect module versions.': 'School Connect ماڈیول کے نئے ورژنز کی کوئی اطلاع نہیں۔'}
+ 'No notifications about new School Connect module versions.': 'School Connect ماڈیول کے نئے ورژنز کی کوئی اطلاع نہیں۔',
+ 'Insights': 'اعداد و شمار',
+ 'Registers': 'رجسٹر',
+ 'Trends': 'رجحانات',
+ 'Registers taken': 'لگی ہوئی حاضری',
+ '{taken} of {total}': '{total} میں سے {taken}',
+ 'Not marked': 'درج نہیں',
+ 'Attendance taken': 'حاضری لگ گئی',
+ 'Attendance not taken': 'حاضری نہیں لگی',
+ 'Attendance rate': 'حاضری کی شرح',
+ 'Average': 'اوسط',
+ 'Latest week': 'تازہ ترین ہفتہ',
+ 'Whole School': 'پورا اسکول',
+ 'Try Again': 'دوبارہ کوشش کریں',
+ 'Could not load Insights': 'اعداد و شمار لوڈ کرنے میں ناکام',
+ "You don't have access to Insights.": 'آپ کو اعداد و شمار تک رسائی نہیں۔',
+ 'No classes are timetabled on this day.': 'اس دن ٹائم ٹیبل میں کوئی کلاس نہیں۔',
+ 'No attendance has been recorded in this period yet.': 'اس مدت میں ابھی تک کوئی حاضری درج نہیں ہوئی۔',
+ 'From class registers: each lesson counts once.': 'کلاس رجسٹرز سے: ہر پیریڈ ایک بار گنا جاتا ہے۔',
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'ہفتہ وار حاضری کی شرح: حاضر یا غیر حاضر درج طلبہ میں سے حاضر طلبہ۔ اسکول بند '
+                                                                                                                      'ہونے کے دن شامل نہیں کیے جاتے۔'}
 
 P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل ہو گیا', 'آج کے تمام {count} پیریڈ مکمل ہو گئے'),
  'At least {count} character': ('کم از کم {count} حرف', 'کم از کم {count} حروف'),
@@ -795,7 +815,9 @@ P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل
  '{count} time': ('{count} بار', '{count} بار'),
  '{count} user': ('{count} صارف', '{count} صارفین'),
  '{count} entered': ('{count} درج', '{count} درج'),
- '{count} not saved yet': ('{count} ابھی محفوظ نہیں', '{count} ابھی محفوظ نہیں')}
+ '{count} not saved yet': ('{count} ابھی محفوظ نہیں', '{count} ابھی محفوظ نہیں'),
+ '{count} not taken': ('{count} نہیں لگی', '{count} نہیں لگیں'),
+ '{count} student in registers not taken': ('{count} طالب علم ایسے رجسٹرز میں جن کی حاضری نہیں لگی', '{count} طلبہ ایسے رجسٹرز میں جن کی حاضری نہیں لگی')}
 
 EXTRA = {'Present - Late': 'حاضر - دیر سے', 'Present - Offsite': 'حاضر - اسکول سے باہر',
          'Formative': 'تشکیلی', 'Summative': 'مجموعی', 'Not Classified': 'غیر درجہ بند'}
@@ -817,6 +839,7 @@ GAPS = {'All Staff': 'تمام عملہ',
  'Exclude from coverage?': 'متبادل ڈیوٹی سے خارج کریں؟',
  'First Aid Qualification': 'ابتدائی طبی امداد کی تربیت',
  'Follow Up': 'فالو اپ',
+ 'Form Groups': 'سیکشنز',
  'Formal Assessment': 'باضابطہ جائزہ',
  'Given Name': 'نام',
  'Home Language - Primary': 'گھر کی زبان - بنیادی',

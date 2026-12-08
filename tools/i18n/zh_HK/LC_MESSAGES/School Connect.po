@@ -25,7 +25,7 @@ msgid ""
 "Android Keystore)"
 msgstr "登入憑證，儲存在裝置的安全儲存區（iOS 鑰匙圈或 Android Keystore）"
 
-#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:914
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:946
 #: lib/screens/parent_dashboard_screen.dart:247
 msgid "About & Privacy"
 msgstr "關於及私隱"
@@ -79,7 +79,7 @@ msgid "All Year Groups"
 msgstr "所有年級"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1073
+#: lib/screens/dashboard_screen.dart:1105
 msgid "All {count} class done for today"
 msgid_plural "All {count} classes done for today"
 msgstr[0] "今天全部 {count} 節已完成"
@@ -93,7 +93,7 @@ msgstr "一個大寫字母及一個小寫字母"
 msgid "App version"
 msgstr "應用程式版本"
 
-#: lib/screens/dashboard_screen.dart:916
+#: lib/screens/dashboard_screen.dart:948
 msgid "App version, connected school and your data"
 msgstr "App 版本、已連接的學校及你的資料"
 
@@ -128,14 +128,30 @@ msgstr "按科目班點名"
 msgid "Attendance This Year"
 msgstr "本年出席"
 
-#: lib/screens/dashboard_screen.dart:1134
+#: lib/screens/insights_screen.dart:352
+msgid "Attendance not taken"
+msgstr "未點名"
+
+#: lib/screens/dashboard_screen.dart:1166
 msgid "Attendance not taken yet today"
 msgstr "今天尚未點名"
+
+#: lib/screens/insights_screen.dart:636
+msgid "Attendance rate"
+msgstr "出席率"
 
 #: lib/screens/attendance_screen.dart:136
 #: lib/screens/form_group_attendance_screen.dart:131
 msgid "Attendance saved!"
 msgstr "出席紀錄已儲存！"
+
+#: lib/screens/insights_screen.dart:352
+msgid "Attendance taken"
+msgstr "已點名"
+
+#: lib/screens/insights_screen.dart:1160
+msgid "Average"
+msgstr "平均"
 
 #: lib/screens/log_behaviour_screen.dart:218
 msgid "Behaviour record saved!"
@@ -147,7 +163,7 @@ msgid "Behaviour records saved for {count} student!"
 msgid_plural "Behaviour records saved for {count} students!"
 msgstr[0] "已為 {count} 名學生儲存行為紀錄！"
 
-#: lib/screens/dashboard_screen.dart:860
+#: lib/screens/dashboard_screen.dart:892
 msgid "Browse staff profiles"
 msgstr "瀏覽教職員檔案"
 
@@ -166,11 +182,11 @@ msgstr "「查看每日出席」中的「按科目班」和「按班別」與網
 msgid "By Date"
 msgstr "按日期"
 
-#: lib/screens/dashboard_screen.dart:1276
+#: lib/screens/dashboard_screen.dart:1308
 msgid "By class"
 msgstr "按科目班"
 
-#: lib/screens/dashboard_screen.dart:1285
+#: lib/screens/dashboard_screen.dart:1317
 msgid "By student"
 msgstr "按學生"
 
@@ -339,6 +355,11 @@ msgstr "無法產生用戶名稱"
 #: lib/screens/form_groups_screen.dart:46
 msgid "Could not load Form Groups"
 msgstr "無法載入班別"
+
+#: lib/screens/insights_screen.dart:140 lib/screens/insights_screen.dart:324
+#: lib/screens/insights_screen.dart:551
+msgid "Could not load Insights"
+msgstr "無法載入統計"
 
 #: lib/screens/parent_dashboard_screen.dart:386
 msgid "Could not load activities"
@@ -652,7 +673,7 @@ msgstr "建立相連的學生報名"
 msgid "Current year"
 msgstr "本學年"
 
-#: lib/screens/dashboard_screen.dart:423
+#: lib/screens/dashboard_screen.dart:443
 #: lib/widgets/dashboard_home_action.dart:18
 msgid "Dashboard"
 msgstr "主頁"
@@ -766,6 +787,10 @@ msgstr "稱呼家長時使用的正式名稱"
 msgid "From a class register"
 msgstr "來自科目班點名"
 
+#: lib/screens/insights_screen.dart:1147
+msgid "From class registers: each lesson counts once."
+msgstr "來自科目班點名：每節課計算一次。"
+
 #: lib/screens/attendance_status.dart:68
 msgid "From the form group register"
 msgstr "來自班別點名"
@@ -792,13 +817,13 @@ msgstr "Gibbon™ 是 Gibbon Education Ltd.（香港）的商標，經許可使�
 msgid "Google Sign-In, only if your school uses it and you choose it"
 msgstr "Google 登入，只限學校有使用而你亦選擇使用時"
 
-#: lib/screens/dashboard_screen.dart:880
+#: lib/screens/dashboard_screen.dart:912
 #: lib/screens/student_grades_screen.dart:104
 #: lib/screens/student_profile_screen.dart:289
 msgid "Grades"
 msgstr "成績"
 
-#: lib/screens/dashboard_screen.dart:1268
+#: lib/screens/dashboard_screen.dart:1300
 msgid "Grades, effort and comments for your classes"
 msgstr "你的科目班的成績、努力和評語"
 
@@ -864,6 +889,10 @@ msgstr "以其他用戶身分登入需要學校伺服器安裝 School Connect �
 msgid "In"
 msgstr "出席"
 
+#: lib/screens/dashboard_screen.dart:798 lib/screens/insights_screen.dart:102
+msgid "Insights"
+msgstr "統計"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:116
 msgid "Installed version is {version}."
@@ -907,9 +936,13 @@ msgstr "最近 10 個上課日 — 按節數"
 msgid "Last 20 school days"
 msgstr "最近 20 個上課日"
 
-#: lib/screens/dashboard_screen.dart:1067
+#: lib/screens/dashboard_screen.dart:1099
 msgid "Last class of the day"
 msgstr "今天最後一節"
+
+#: lib/screens/insights_screen.dart:1161
+msgid "Latest week"
+msgstr "最近一週"
 
 #: lib/screens/string_store.dart
 msgid "Left (user status)"
@@ -937,7 +970,7 @@ msgstr "{date}起可見"
 msgid "Live since {date}"
 msgstr "自{date}起可見"
 
-#: lib/screens/dashboard_screen.dart:764
+#: lib/screens/dashboard_screen.dart:784
 #: lib/screens/log_behaviour_screen.dart:239
 msgid "Log Behaviour"
 msgstr "記錄行為"
@@ -946,7 +979,7 @@ msgstr "記錄行為"
 msgid "Logged in as"
 msgstr "登入身分"
 
-#: lib/screens/dashboard_screen.dart:839
+#: lib/screens/dashboard_screen.dart:871
 msgid "Manage users and school settings"
 msgstr "管理用戶及學校設定"
 
@@ -966,7 +999,7 @@ msgstr "為今天點名"
 msgid "Mark read"
 msgstr "標示為已讀"
 
-#: lib/screens/dashboard_screen.dart:776
+#: lib/screens/dashboard_screen.dart:808
 #: lib/screens/master_timetable_screen.dart:116
 msgid "Master Timetable"
 msgstr "總時間表"
@@ -983,8 +1016,8 @@ msgstr "模組更新未完成"
 msgid "Must be unique if set"
 msgstr "如有填寫則不可重複"
 
-#: lib/screens/dashboard_screen.dart:1109
-#: lib/screens/dashboard_screen.dart:869
+#: lib/screens/dashboard_screen.dart:1141
+#: lib/screens/dashboard_screen.dart:901
 #: lib/screens/form_groups_screen.dart:54
 msgid "My Form Groups"
 msgstr "我的班別"
@@ -1000,7 +1033,7 @@ msgstr "必須填寫名稱及簡稱"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:152
-#: lib/screens/dashboard_screen.dart:746
+#: lib/screens/dashboard_screen.dart:766
 msgid "Next class: {class}"
 msgstr "下一節課：{class}"
 
@@ -1026,6 +1059,10 @@ msgid ""
 "notification services. The app never sells or shares your data."
 msgstr "沒有廣告、沒有分析、沒有追蹤、沒有當機報告，亦沒有推送通知服務。App 絕不會出售或分享你的資料。"
 
+#: lib/screens/insights_screen.dart:899
+msgid "No attendance has been recorded in this period yet."
+msgstr "這段期間尚未有出席紀錄。"
+
 #: lib/screens/view_reports_screen.dart:64
 msgid "No children found"
 msgstr "找不到子女"
@@ -1042,6 +1079,10 @@ msgstr "此帳戶沒有相連的子女"
 msgid "No class"
 msgstr "沒有課"
 
+#: lib/screens/insights_screen.dart:400
+msgid "No classes are timetabled on this day."
+msgstr "這一天的時間表沒有科目班。"
+
 #: lib/screens/course_enrolment_by_class_screen.dart:92
 #: lib/screens/courses_screen.dart:191
 #: lib/screens/student_profile_screen.dart:337
@@ -1056,7 +1097,7 @@ msgstr "今天此課室沒有課"
 msgid "No classes scheduled"
 msgstr "沒有編排課堂"
 
-#: lib/screens/dashboard_screen.dart:1037
+#: lib/screens/dashboard_screen.dart:1069
 msgid "No classes scheduled today"
 msgstr "今天沒有編排課堂"
 
@@ -1147,6 +1188,7 @@ msgstr "找不到人員"
 msgid "No phone on record"
 msgstr "沒有電話紀錄"
 
+#: lib/screens/insights_screen.dart:642 lib/screens/insights_screen.dart:723
 #: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "沒有紀錄"
@@ -1186,7 +1228,7 @@ msgstr "找不到時間表資料"
 msgid "No timetable for this day"
 msgstr "當天沒有時間表"
 
-#: lib/screens/dashboard_screen.dart:1031
+#: lib/screens/dashboard_screen.dart:1063
 msgid "No timetable for today"
 msgstr "今天沒有時間表"
 
@@ -1220,6 +1262,10 @@ msgstr "目前未有報名"
 #: lib/screens/person_enrolment_screen.dart:112
 msgid "Not enrolled in any classes yet"
 msgstr "尚未報名任何科目班"
+
+#: lib/screens/insights_screen.dart:359 lib/screens/insights_screen.dart:457
+msgid "Not marked"
+msgstr "未標示"
 
 #: lib/screens/about_screen.dart:90
 msgid "Not reported: update the School Connect module"
@@ -1255,8 +1301,8 @@ msgid "Notify administrators about module updates"
 msgstr "通知管理員模組更新"
 
 #: lib/screens/attendance_menu_screen.dart:164
+#: lib/screens/dashboard_screen.dart:1225
 #: lib/screens/facility_timetable_screen.dart:393
-#: lib/screens/my_timetable_screen.dart:563
 msgid "Now"
 msgstr "現在"
 
@@ -1418,7 +1464,7 @@ msgstr "第一優先聯絡人會收到所有類型的聯絡。"
 msgid "Qualified"
 msgstr "合資格"
 
-#: lib/screens/dashboard_screen.dart:796
+#: lib/screens/dashboard_screen.dart:828
 msgid "Quick Access"
 msgstr "快捷功能"
 
@@ -1442,6 +1488,14 @@ msgstr "最近紀錄"
 #: lib/screens/attendance_status.dart:70
 msgid "Recorded earlier today"
 msgstr "今天較早時已記錄"
+
+#: lib/screens/insights_screen.dart:95
+msgid "Registers"
+msgstr "點名紀錄"
+
+#: lib/screens/insights_screen.dart:449
+msgid "Registers taken"
+msgstr "已點名"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/special_days_screen.dart:450
@@ -1549,7 +1603,7 @@ msgid ""
 " on the website."
 msgstr "學校開門、上課、放學及關門時間不在此設定 — 請在網站完成這些詳情。"
 
-#: lib/screens/dashboard_screen.dart:849
+#: lib/screens/dashboard_screen.dart:881
 msgid "Search and view student profiles"
 msgstr "搜尋及查看學生資料"
 
@@ -1675,12 +1729,12 @@ msgstr "已提交"
 msgid "Surname *"
 msgstr "姓氏 *"
 
-#: lib/screens/dashboard_screen.dart:467
+#: lib/screens/dashboard_screen.dart:487
 #: lib/screens/parent_dashboard_screen.dart:234
 msgid "Switch Role"
 msgstr "切換角色"
 
-#: lib/screens/dashboard_screen.dart:473
+#: lib/screens/dashboard_screen.dart:493
 #: lib/screens/parent_dashboard_screen.dart:239
 #: lib/screens/school_year_picker_screen.dart:87
 msgid "Switch School Year"
@@ -1697,7 +1751,7 @@ msgid "Taken"
 msgstr "已點名"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1130
+#: lib/screens/dashboard_screen.dart:1162
 msgid "Taken at {time}"
 msgstr "{time} 已點名"
 
@@ -1799,21 +1853,25 @@ msgid ""
 " undone."
 msgstr "這會刪除此科目班的所有報名及時間表資料。此操作無法復原。"
 
-#: lib/screens/dashboard_screen.dart:785
+#: lib/screens/dashboard_screen.dart:817
 #: lib/screens/facility_list_screen.dart:118
 msgid "Timetable by Facility"
 msgstr "場地時間表"
 
-#: lib/screens/dashboard_screen.dart:990
+#: lib/screens/dashboard_screen.dart:1022
 msgid "Today's Timetable"
 msgstr "今天的時間表"
 
-#: lib/screens/dashboard_screen.dart:575
+#: lib/screens/insights_screen.dart:99
+msgid "Trends"
+msgstr "趨勢"
+
+#: lib/screens/dashboard_screen.dart:595
 msgid "Trial access"
 msgstr "試用"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:574
+#: lib/screens/dashboard_screen.dart:594
 msgid "Trial — {count} day left"
 msgid_plural "Trial — {count} days left"
 msgstr[0] "試用 — 尚餘 {count} 天"
@@ -1821,6 +1879,10 @@ msgstr[0] "試用 — 尚餘 {count} 天"
 #: lib/screens/admin_screen.dart:167
 msgid "Troubleshoot by seeing the app as another user"
 msgstr "以其他用戶身分查看 App，以作疑難排解"
+
+#: lib/screens/insights_screen.dart:161
+msgid "Try Again"
+msgstr "重試"
 
 #: lib/screens/student_personal_screen.dart:119
 #: lib/screens/student_profile_screen.dart:179
@@ -1931,7 +1993,7 @@ msgstr "查看出席"
 msgid "View Daily Attendance"
 msgstr "查看每日出席"
 
-#: lib/screens/dashboard_screen.dart:1009
+#: lib/screens/dashboard_screen.dart:1041
 #: lib/screens/parent_dashboard_screen.dart:591
 msgid "View Full Timetable"
 msgstr "查看完整時間表"
@@ -1948,7 +2010,7 @@ msgstr "查看家庭作業日曆"
 msgid "View Timetable"
 msgstr "查看時間表"
 
-#: lib/screens/dashboard_screen.dart:871
+#: lib/screens/dashboard_screen.dart:903
 msgid "View and manage Form Groups"
 msgstr "查看及管理班別"
 
@@ -1972,11 +2034,11 @@ msgstr "查看相片"
 msgid "View students in this class"
 msgstr "查看此科目班的學生"
 
-#: lib/screens/dashboard_screen.dart:882
+#: lib/screens/dashboard_screen.dart:914
 msgid "View your grades"
 msgstr "查看你的成績"
 
-#: lib/screens/dashboard_screen.dart:900
+#: lib/screens/dashboard_screen.dart:932
 msgid "View your report cards"
 msgstr "查看你的成績報告"
 
@@ -1989,8 +2051,14 @@ msgstr "正以 {name} 身分查看"
 msgid "Virtual Classroom"
 msgstr "網上課室"
 
+#: lib/screens/insights_screen.dart:914
+msgid ""
+"Weekly attendance rate: present out of students marked present or absent. "
+"Days the school is closed are left out."
+msgstr "每週出席率：在標示為出席或缺席的學生中出席的比例。學校關閉的日子不計算在內。"
+
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:522
+#: lib/screens/dashboard_screen.dart:542
 msgid "Welcome, {name}!"
 msgstr "歡迎，{name}！"
 
@@ -2001,6 +2069,10 @@ msgstr "App 不會做的事"
 #: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "App 在此裝置上儲存的資料"
+
+#: lib/screens/insights_screen.dart:894 lib/screens/insights_screen.dart:905
+msgid "Whole School"
+msgstr "全校"
 
 #: lib/screens/student_enrolment_edit_screen.dart:221
 #: lib/screens/user_edit_screen.dart:691
@@ -2028,6 +2100,10 @@ msgstr "你正在查看 {year} 學年，並非本學年。部分資料可能不�
 #: lib/screens/student_homework_section.dart:226
 msgid "You can use this section to record your own homework."
 msgstr "你可以在此記錄自己的家庭作業。"
+
+#: lib/screens/insights_screen.dart:106
+msgid "You don't have access to Insights."
+msgstr "你沒有權限查看統計。"
 
 #: lib/screens/data_family_edit_screen.dart:183
 msgid ""
@@ -2105,7 +2181,7 @@ msgid "{absent} absent of {total} sessions recorded"
 msgstr "已記錄 {total} 節中缺席 {absent} 節"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1131
+#: lib/screens/dashboard_screen.dart:1163 lib/screens/insights_screen.dart:684
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} 人缺席"
@@ -2131,13 +2207,13 @@ msgid_plural "{count} classes"
 msgstr[0] "{count} 個科目班"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1069
+#: lib/screens/dashboard_screen.dart:1101
 msgid "{count} class remaining · {done} done"
 msgid_plural "{count} classes remaining · {done} done"
 msgstr[0] "尚餘 {count} 節 · 已完成 {done} 節"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1071
+#: lib/screens/dashboard_screen.dart:1103
 msgid "{count} class today"
 msgid_plural "{count} classes today"
 msgstr[0] "今天 {count} 節"
@@ -2181,13 +2257,13 @@ msgid_plural "{count} items"
 msgstr[0] "{count} 項"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1132
+#: lib/screens/dashboard_screen.dart:1164
 msgid "{count} late"
 msgid_plural "{count} late"
 msgstr[0] "{count} 人遲到"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1065
+#: lib/screens/dashboard_screen.dart:1097
 msgid "{count} more class after this · {total} today"
 msgid_plural "{count} more classes after this · {total} today"
 msgstr[0] "之後尚有 {count} 節 · 今天共 {total} 節"
@@ -2199,6 +2275,12 @@ msgstr[0] "之後尚有 {count} 節 · 今天共 {total} 節"
 msgid "{count} not saved yet"
 msgid_plural "{count} not saved yet"
 msgstr[0] "{count} 項未儲存"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:409
+msgid "{count} not taken"
+msgid_plural "{count} not taken"
+msgstr[0] "{count} 個未點名"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/student_marks_screen.dart:340
@@ -2251,6 +2333,12 @@ msgid_plural "{count} students enrolled"
 msgstr[0] "{count} 名學生已報名"
 
 #. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:461
+msgid "{count} student in registers not taken"
+msgid_plural "{count} students in registers not taken"
+msgstr[0] "未點名的班別中有 {count} 名學生"
+
+#. Keep {placeholders} exactly as they are.
 #: lib/screens/notifications_screen.dart:253
 msgid "{count} time"
 msgid_plural "{count} times"
@@ -2281,6 +2369,11 @@ msgstr "{count} 分鐘前"
 #: lib/screens/string_store.dart
 msgid "{label}: "
 msgstr "{label}："
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:451
+msgid "{taken} of {total}"
+msgstr "{taken}/{total}"
 
 #: lib/screens/course_manage_list_screen.dart:283
 msgid "— None —"
@@ -2385,6 +2478,10 @@ msgstr "急救資格"
 
 # Gibbon core string: missing from its file for this language
 msgid "Form Group"
+msgstr "班別"
+
+# Gibbon core string: missing from its file for this language
+msgid "Form Groups"
 msgstr "班別"
 
 # Gibbon core string: missing from its file for this language
@@ -3301,6 +3398,10 @@ msgid "Student Recorded Homework"
 msgstr "學生記錄的家庭作業"
 
 # Gibbon core string: corrects Gibbon's translation for the app
+msgid "Students Not Present"
+msgstr "缺席學生"
+
+# Gibbon core string: corrects Gibbon's translation for the app
 msgid "Submitted Work"
 msgstr "已提交的功課"
 
@@ -3386,6 +3487,10 @@ msgstr "誘因"
 # Gibbon core string: corrects Gibbon's translation for the app
 msgid "Tue"
 msgstr "週二"
+
+# Gibbon core string: corrects Gibbon's translation for the app
+msgid "Tutors"
+msgstr "班主任"
 
 # Gibbon core string: corrects Gibbon's translation for the app
 msgid "Unit, Building, Street"

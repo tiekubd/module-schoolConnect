@@ -428,4 +428,8 @@ FINAL = {
     'Your request was successful, but some data was not properly saved.': 'Vaš zahtjev je bio uspješan, ali dio podataka nije ispravno spremljen.',   # app 1.16.13–1.16.17
     'Attainment': 'Postignuće',   # markbook field default names (app 1.16.18)
     'Effort': 'Trud',   # markbook field default names (app 1.16.18)
+    'Form Groups': 'Razredni odjeli',   # Insights (app 1.16.27)
+    'Year Groups': 'Razredi',   # Insights (app 1.16.27)
+    'Tutors': 'Razrednici',   # Insights (app 1.16.27)
+    'Students Not Present': 'Učenici koji nisu prisutni',   # Insights (app 1.16.27)
 }

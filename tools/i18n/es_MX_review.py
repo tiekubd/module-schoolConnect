@@ -109,6 +109,7 @@ MANUAL = {"Access data on family's children?": '¿Acceder a los datos de los hij
  'Student Enrolment': 'Matrícula de Estudiante',
  'Student ID': 'ID del Estudiante',
  'Student Recorded Homework': 'Tareas Registradas del Estudiante',
+ 'Students Not Present': 'Estudiantes no presentes',
  'Submitted Work': 'Trabajo Entregado',
  'Support': 'Apoyo',
  'System login name.': 'Nombre de inicio de sesión en el sistema.',
@@ -129,5 +130,6 @@ MANUAL = {"Access data on family's children?": '¿Acceder a los datos de los hij
  'Website': 'Sitio Web',
  'Wed': 'Mié',
  'Year Group': 'Grado',
+ 'Year Groups': 'Grados',
  'You have multiple roles within the system. Use the list below to switch role:': 'Tiene varios roles en el sistema. Use la lista de abajo para cambiar de rol:',
  'Your request was successful, but some data was not properly saved.': 'Su solicitud se completó, pero algunos datos no se guardaron correctamente.'}

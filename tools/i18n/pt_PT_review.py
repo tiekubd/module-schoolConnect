@@ -87,10 +87,12 @@ MANUAL = {'Add Staff': 'Adicionar Colaborador',
  'Track Attendance?': 'Registar Assiduidade?',
  'Tracking': 'Monitorização',
  'Triggers': 'Fatores Desencadeantes',
+ 'Tutors': 'Diretores de Turma',
  'Under Enrolled': 'Matrículas Abaixo do Mínimo',
  'Update Staff Data': 'Atualizar Dados do Colaborador',
  'User Admin': 'Administração de Utilizadores',
  'View Planner': 'Ver Planificação',
  'View Reports': 'Ver Boletins',
  'Website': 'Site',
- 'Year Group': 'Ano de Escolaridade'}
+ 'Year Group': 'Ano de Escolaridade',
+ 'Year Groups': 'Anos de Escolaridade'}

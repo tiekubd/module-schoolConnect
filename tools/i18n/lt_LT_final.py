@@ -426,4 +426,8 @@ FINAL = {
     'Your request was successful, but some data was not properly saved.': 'Jūsų užklausa įvykdyta, tačiau kai kurie duomenys nebuvo tinkamai išsaugoti.',   # app 1.16.13–1.16.17
     'Attainment': 'Pasiekimai',   # markbook field default names (app 1.16.18)
     'Effort': 'Pastangos',   # markbook field default names (app 1.16.18)
+    'Form Groups': 'Klasės',   # Insights (app 1.16.27)
+    'Year Groups': 'Klasių srautai',   # Insights (app 1.16.27)
+    'Tutors': 'Klasių vadovai',   # Insights (app 1.16.27)
+    'Students Not Present': 'Nedalyvaujantys mokiniai',   # Insights (app 1.16.27)
 }

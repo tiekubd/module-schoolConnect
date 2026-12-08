@@ -25,7 +25,7 @@ msgid ""
 "Android Keystore)"
 msgstr "登录凭证，保存在设备的安全保存区（iOS 钥匙圈或 Android Keystore）"
 
-#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:914
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:946
 #: lib/screens/parent_dashboard_screen.dart:247
 msgid "About & Privacy"
 msgstr "关于与隐私"
@@ -79,7 +79,7 @@ msgid "All Year Groups"
 msgstr "所有年级"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1073
+#: lib/screens/dashboard_screen.dart:1105
 msgid "All {count} class done for today"
 msgid_plural "All {count} classes done for today"
 msgstr[0] "今天全部 {count} 节已完成"
@@ -93,7 +93,7 @@ msgstr "一个大写字母和一个小写字母"
 msgid "App version"
 msgstr "应用版本"
 
-#: lib/screens/dashboard_screen.dart:916
+#: lib/screens/dashboard_screen.dart:948
 msgid "App version, connected school and your data"
 msgstr "App 版本、已连接的学校和您的数据"
 
@@ -124,14 +124,30 @@ msgstr[0] "至少 {count} 个字符"
 msgid "Attendance This Year"
 msgstr "本年考勤"
 
-#: lib/screens/dashboard_screen.dart:1134
+#: lib/screens/insights_screen.dart:352
+msgid "Attendance not taken"
+msgstr "未考勤"
+
+#: lib/screens/dashboard_screen.dart:1166
 msgid "Attendance not taken yet today"
 msgstr "今天尚未考勤"
+
+#: lib/screens/insights_screen.dart:636
+msgid "Attendance rate"
+msgstr "出勤率"
 
 #: lib/screens/attendance_screen.dart:136
 #: lib/screens/form_group_attendance_screen.dart:131
 msgid "Attendance saved!"
 msgstr "考勤已保存！"
+
+#: lib/screens/insights_screen.dart:352
+msgid "Attendance taken"
+msgstr "已考勤"
+
+#: lib/screens/insights_screen.dart:1160
+msgid "Average"
+msgstr "平均"
 
 #: lib/screens/log_behaviour_screen.dart:218
 msgid "Behaviour record saved!"
@@ -143,7 +159,7 @@ msgid "Behaviour records saved for {count} student!"
 msgid_plural "Behaviour records saved for {count} students!"
 msgstr[0] "已为 {count} 名学生保存表现记录！"
 
-#: lib/screens/dashboard_screen.dart:860
+#: lib/screens/dashboard_screen.dart:892
 msgid "Browse staff profiles"
 msgstr "浏览教职工档案"
 
@@ -162,11 +178,11 @@ msgstr "“查看每日考勤”中的“按教学班”和“按班级”与网
 msgid "By Date"
 msgstr "按日期"
 
-#: lib/screens/dashboard_screen.dart:1276
+#: lib/screens/dashboard_screen.dart:1308
 msgid "By class"
 msgstr "按教学班"
 
-#: lib/screens/dashboard_screen.dart:1285
+#: lib/screens/dashboard_screen.dart:1317
 msgid "By student"
 msgstr "按学生"
 
@@ -335,6 +351,11 @@ msgstr "无法生成用户名"
 #: lib/screens/form_groups_screen.dart:46
 msgid "Could not load Form Groups"
 msgstr "无法加载班级"
+
+#: lib/screens/insights_screen.dart:140 lib/screens/insights_screen.dart:324
+#: lib/screens/insights_screen.dart:551
+msgid "Could not load Insights"
+msgstr "无法加载统计"
 
 #: lib/screens/parent_dashboard_screen.dart:386
 msgid "Could not load activities"
@@ -648,7 +669,7 @@ msgstr "建立关联的学生注册"
 msgid "Current year"
 msgstr "本学年"
 
-#: lib/screens/dashboard_screen.dart:423
+#: lib/screens/dashboard_screen.dart:443
 #: lib/widgets/dashboard_home_action.dart:18
 msgid "Dashboard"
 msgstr "首页"
@@ -762,6 +783,10 @@ msgstr "称呼家长时使用的正式名称"
 msgid "From a class register"
 msgstr "来自教学班考勤"
 
+#: lib/screens/insights_screen.dart:1147
+msgid "From class registers: each lesson counts once."
+msgstr "来自教学班考勤：每节课计一次。"
+
 #: lib/screens/attendance_status.dart:68
 msgid "From the form group register"
 msgstr "来自班级考勤"
@@ -788,13 +813,13 @@ msgstr "Gibbon™ 是 Gibbon Education Ltd.（香港）的商标，经许可使�
 msgid "Google Sign-In, only if your school uses it and you choose it"
 msgstr "Google 登录，仅限学校有使用而您也选择使用时"
 
-#: lib/screens/dashboard_screen.dart:880
+#: lib/screens/dashboard_screen.dart:912
 #: lib/screens/student_grades_screen.dart:104
 #: lib/screens/student_profile_screen.dart:289
 msgid "Grades"
 msgstr "成绩"
 
-#: lib/screens/dashboard_screen.dart:1268
+#: lib/screens/dashboard_screen.dart:1300
 msgid "Grades, effort and comments for your classes"
 msgstr "您教学班的成绩、努力程度和评语"
 
@@ -856,6 +881,10 @@ msgid ""
 "server."
 msgstr "以其他用户身份登录需要学校服务器安装 School Connect 模块 1.16.09 或更高版本。"
 
+#: lib/screens/dashboard_screen.dart:798 lib/screens/insights_screen.dart:102
+msgid "Insights"
+msgstr "统计"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:116
 msgid "Installed version is {version}."
@@ -899,9 +928,13 @@ msgstr "最近 10 个上课日 — 按节数"
 msgid "Last 20 school days"
 msgstr "最近 20 个上课日"
 
-#: lib/screens/dashboard_screen.dart:1067
+#: lib/screens/dashboard_screen.dart:1099
 msgid "Last class of the day"
 msgstr "今天最后一节"
+
+#: lib/screens/insights_screen.dart:1161
+msgid "Latest week"
+msgstr "最近一周"
 
 #: lib/screens/string_store.dart
 msgid "Left (user status)"
@@ -929,7 +962,7 @@ msgstr "{date}起可见"
 msgid "Live since {date}"
 msgstr "自{date}起可见"
 
-#: lib/screens/dashboard_screen.dart:764
+#: lib/screens/dashboard_screen.dart:784
 #: lib/screens/log_behaviour_screen.dart:239
 msgid "Log Behaviour"
 msgstr "记录表现"
@@ -938,7 +971,7 @@ msgstr "记录表现"
 msgid "Logged in as"
 msgstr "登录身份"
 
-#: lib/screens/dashboard_screen.dart:839
+#: lib/screens/dashboard_screen.dart:871
 msgid "Manage users and school settings"
 msgstr "管理用户和学校设置"
 
@@ -958,7 +991,7 @@ msgstr "记录今天的考勤"
 msgid "Mark read"
 msgstr "标记为已读"
 
-#: lib/screens/dashboard_screen.dart:776
+#: lib/screens/dashboard_screen.dart:808
 #: lib/screens/master_timetable_screen.dart:116
 msgid "Master Timetable"
 msgstr "总课程表"
@@ -975,8 +1008,8 @@ msgstr "模块更新未完成"
 msgid "Must be unique if set"
 msgstr "如有填写则不可重复"
 
-#: lib/screens/dashboard_screen.dart:1109
-#: lib/screens/dashboard_screen.dart:869
+#: lib/screens/dashboard_screen.dart:1141
+#: lib/screens/dashboard_screen.dart:901
 #: lib/screens/form_groups_screen.dart:54
 msgid "My Form Groups"
 msgstr "我的班级"
@@ -992,7 +1025,7 @@ msgstr "必须填写名称和简称"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:152
-#: lib/screens/dashboard_screen.dart:746
+#: lib/screens/dashboard_screen.dart:766
 msgid "Next class: {class}"
 msgstr "下一节课：{class}"
 
@@ -1018,6 +1051,10 @@ msgid ""
 "notification services. The app never sells or shares your data."
 msgstr "没有广告、没有分析、没有追踪、没有崩溃报告，也没有推送通知服务。App 绝不会出售或分享您的数据。"
 
+#: lib/screens/insights_screen.dart:899
+msgid "No attendance has been recorded in this period yet."
+msgstr "这段时间还没有考勤记录。"
+
 #: lib/screens/view_reports_screen.dart:64
 msgid "No children found"
 msgstr "找不到子女"
@@ -1034,6 +1071,10 @@ msgstr "此账户没有关联的子女"
 msgid "No class"
 msgstr "没有课"
 
+#: lib/screens/insights_screen.dart:400
+msgid "No classes are timetabled on this day."
+msgstr "这一天的课表中没有教学班。"
+
 #: lib/screens/course_enrolment_by_class_screen.dart:92
 #: lib/screens/courses_screen.dart:191
 #: lib/screens/student_profile_screen.dart:337
@@ -1048,7 +1089,7 @@ msgstr "今天此教室没有课"
 msgid "No classes scheduled"
 msgstr "没有安排课堂"
 
-#: lib/screens/dashboard_screen.dart:1037
+#: lib/screens/dashboard_screen.dart:1069
 msgid "No classes scheduled today"
 msgstr "今天没有安排课堂"
 
@@ -1139,6 +1180,7 @@ msgstr "找不到人员"
 msgid "No phone on record"
 msgstr "没有电话记录"
 
+#: lib/screens/insights_screen.dart:642 lib/screens/insights_screen.dart:723
 #: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "没有记录"
@@ -1178,7 +1220,7 @@ msgstr "找不到课程表数据"
 msgid "No timetable for this day"
 msgstr "当天没有课程表"
 
-#: lib/screens/dashboard_screen.dart:1031
+#: lib/screens/dashboard_screen.dart:1063
 msgid "No timetable for today"
 msgstr "今天没有课程表"
 
@@ -1212,6 +1254,10 @@ msgstr "目前未注册"
 #: lib/screens/person_enrolment_screen.dart:112
 msgid "Not enrolled in any classes yet"
 msgstr "尚未注册任何教学班"
+
+#: lib/screens/insights_screen.dart:359 lib/screens/insights_screen.dart:457
+msgid "Not marked"
+msgstr "未标记"
 
 #: lib/screens/about_screen.dart:90
 msgid "Not reported: update the School Connect module"
@@ -1247,8 +1293,8 @@ msgid "Notify administrators about module updates"
 msgstr "通知管理员模块更新"
 
 #: lib/screens/attendance_menu_screen.dart:164
+#: lib/screens/dashboard_screen.dart:1225
 #: lib/screens/facility_timetable_screen.dart:393
-#: lib/screens/my_timetable_screen.dart:563
 msgid "Now"
 msgstr "现在"
 
@@ -1406,7 +1452,7 @@ msgstr "第一优先联系人会收到所有类型的联系。"
 msgid "Qualified"
 msgstr "合格"
 
-#: lib/screens/dashboard_screen.dart:796
+#: lib/screens/dashboard_screen.dart:828
 msgid "Quick Access"
 msgstr "快捷功能"
 
@@ -1426,6 +1472,14 @@ msgstr "最近考勤"
 #: lib/screens/attendance_status.dart:70
 msgid "Recorded earlier today"
 msgstr "今天早些时候已记录"
+
+#: lib/screens/insights_screen.dart:95
+msgid "Registers"
+msgstr "考勤登记"
+
+#: lib/screens/insights_screen.dart:449
+msgid "Registers taken"
+msgstr "已完成考勤"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/special_days_screen.dart:450
@@ -1533,7 +1587,7 @@ msgid ""
 " on the website."
 msgstr "学校开门、上课、放学和关门时间不在此设置 — 请在网站完成这些详情。"
 
-#: lib/screens/dashboard_screen.dart:849
+#: lib/screens/dashboard_screen.dart:881
 msgid "Search and view student profiles"
 msgstr "搜索和查看学生档案"
 
@@ -1659,12 +1713,12 @@ msgstr "已提交"
 msgid "Surname *"
 msgstr "姓氏 *"
 
-#: lib/screens/dashboard_screen.dart:467
+#: lib/screens/dashboard_screen.dart:487
 #: lib/screens/parent_dashboard_screen.dart:234
 msgid "Switch Role"
 msgstr "切换角色"
 
-#: lib/screens/dashboard_screen.dart:473
+#: lib/screens/dashboard_screen.dart:493
 #: lib/screens/parent_dashboard_screen.dart:239
 #: lib/screens/school_year_picker_screen.dart:87
 msgid "Switch School Year"
@@ -1681,7 +1735,7 @@ msgid "Taken"
 msgstr "已考勤"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1130
+#: lib/screens/dashboard_screen.dart:1162
 msgid "Taken at {time}"
 msgstr "{time} 已考勤"
 
@@ -1776,21 +1830,25 @@ msgid ""
 " undone."
 msgstr "这会删除此教学班的所有注册和课程表数据。此操作无法复原。"
 
-#: lib/screens/dashboard_screen.dart:785
+#: lib/screens/dashboard_screen.dart:817
 #: lib/screens/facility_list_screen.dart:118
 msgid "Timetable by Facility"
 msgstr "教室课程表"
 
-#: lib/screens/dashboard_screen.dart:990
+#: lib/screens/dashboard_screen.dart:1022
 msgid "Today's Timetable"
 msgstr "今天的课程表"
 
-#: lib/screens/dashboard_screen.dart:575
+#: lib/screens/insights_screen.dart:99
+msgid "Trends"
+msgstr "趋势"
+
+#: lib/screens/dashboard_screen.dart:595
 msgid "Trial access"
 msgstr "试用期"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:574
+#: lib/screens/dashboard_screen.dart:594
 msgid "Trial — {count} day left"
 msgid_plural "Trial — {count} days left"
 msgstr[0] "试用期 — 剩余 {count} 天"
@@ -1798,6 +1856,10 @@ msgstr[0] "试用期 — 剩余 {count} 天"
 #: lib/screens/admin_screen.dart:167
 msgid "Troubleshoot by seeing the app as another user"
 msgstr "以其他用户身份查看 App，以作故障排除"
+
+#: lib/screens/insights_screen.dart:161
+msgid "Try Again"
+msgstr "重试"
 
 #: lib/screens/student_personal_screen.dart:119
 #: lib/screens/student_profile_screen.dart:179
@@ -1904,7 +1966,7 @@ msgstr "视频课堂：在线课堂使用学校选择的视频服务（默认为
 msgid "View Attendance"
 msgstr "查看考勤"
 
-#: lib/screens/dashboard_screen.dart:1009
+#: lib/screens/dashboard_screen.dart:1041
 #: lib/screens/parent_dashboard_screen.dart:591
 msgid "View Full Timetable"
 msgstr "查看完整课程表"
@@ -1921,7 +1983,7 @@ msgstr "查看作业日历"
 msgid "View Timetable"
 msgstr "查看课程表"
 
-#: lib/screens/dashboard_screen.dart:871
+#: lib/screens/dashboard_screen.dart:903
 msgid "View and manage Form Groups"
 msgstr "查看和管理班级"
 
@@ -1945,11 +2007,11 @@ msgstr "查看照片"
 msgid "View students in this class"
 msgstr "查看此教学班的学生"
 
-#: lib/screens/dashboard_screen.dart:882
+#: lib/screens/dashboard_screen.dart:914
 msgid "View your grades"
 msgstr "查看您的成绩"
 
-#: lib/screens/dashboard_screen.dart:900
+#: lib/screens/dashboard_screen.dart:932
 msgid "View your report cards"
 msgstr "查看您的成绩报告"
 
@@ -1962,8 +2024,14 @@ msgstr "正以 {name} 身份查看"
 msgid "Virtual Classroom"
 msgstr "在线教室"
 
+#: lib/screens/insights_screen.dart:914
+msgid ""
+"Weekly attendance rate: present out of students marked present or absent. "
+"Days the school is closed are left out."
+msgstr "每周出勤率：在标记为出勤或缺勤的学生中出勤的比例。学校关闭的日子不计入。"
+
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:522
+#: lib/screens/dashboard_screen.dart:542
 msgid "Welcome, {name}!"
 msgstr "欢迎，{name}！"
 
@@ -1974,6 +2042,10 @@ msgstr "App 不会做的事"
 #: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "App 在此设备上保存的数据"
+
+#: lib/screens/insights_screen.dart:894 lib/screens/insights_screen.dart:905
+msgid "Whole School"
+msgstr "全校"
 
 #: lib/screens/student_enrolment_edit_screen.dart:221
 #: lib/screens/user_edit_screen.dart:691
@@ -2001,6 +2073,10 @@ msgstr "您正在查看 {year} 学年，并非本学年。部分数据可能不�
 #: lib/screens/student_homework_section.dart:226
 msgid "You can use this section to record your own homework."
 msgstr "您可以在此记录自己的作业。"
+
+#: lib/screens/insights_screen.dart:106
+msgid "You don't have access to Insights."
+msgstr "您没有权限查看统计。"
 
 #: lib/screens/data_family_edit_screen.dart:183
 msgid ""
@@ -2078,7 +2154,7 @@ msgid "{absent} absent of {total} sessions recorded"
 msgstr "已记录 {total} 节中缺席 {absent} 节"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1131
+#: lib/screens/dashboard_screen.dart:1163 lib/screens/insights_screen.dart:684
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} 人缺勤"
@@ -2104,13 +2180,13 @@ msgid_plural "{count} classes"
 msgstr[0] "{count} 个教学班"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1069
+#: lib/screens/dashboard_screen.dart:1101
 msgid "{count} class remaining · {done} done"
 msgid_plural "{count} classes remaining · {done} done"
 msgstr[0] "剩余 {count} 节 · 已完成 {done} 节"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1071
+#: lib/screens/dashboard_screen.dart:1103
 msgid "{count} class today"
 msgid_plural "{count} classes today"
 msgstr[0] "今天 {count} 节"
@@ -2154,13 +2230,13 @@ msgid_plural "{count} items"
 msgstr[0] "{count} 项"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1132
+#: lib/screens/dashboard_screen.dart:1164
 msgid "{count} late"
 msgid_plural "{count} late"
 msgstr[0] "{count} 人迟到"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1065
+#: lib/screens/dashboard_screen.dart:1097
 msgid "{count} more class after this · {total} today"
 msgid_plural "{count} more classes after this · {total} today"
 msgstr[0] "之后还有 {count} 节 · 今天共 {total} 节"
@@ -2172,6 +2248,12 @@ msgstr[0] "之后还有 {count} 节 · 今天共 {total} 节"
 msgid "{count} not saved yet"
 msgid_plural "{count} not saved yet"
 msgstr[0] "{count} 项未保存"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:409
+msgid "{count} not taken"
+msgid_plural "{count} not taken"
+msgstr[0] "{count} 个未考勤"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/student_marks_screen.dart:340
@@ -2224,6 +2306,12 @@ msgid_plural "{count} students enrolled"
 msgstr[0] "{count} 名学生已注册"
 
 #. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:461
+msgid "{count} student in registers not taken"
+msgid_plural "{count} students in registers not taken"
+msgstr[0] "未考勤的登记中有 {count} 名学生"
+
+#. Keep {placeholders} exactly as they are.
 #: lib/screens/notifications_screen.dart:253
 msgid "{count} time"
 msgid_plural "{count} times"
@@ -2254,6 +2342,11 @@ msgstr "{count} 分钟前"
 #: lib/screens/string_store.dart
 msgid "{label}: "
 msgstr "{label}："
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:451
+msgid "{taken} of {total}"
+msgstr "{taken}/{total}"
 
 #: lib/screens/course_manage_list_screen.dart:283
 msgid "— None —"
@@ -2570,6 +2663,10 @@ msgstr "跟进"
 
 # Gibbon core string: corrects Gibbon's translation for the app
 msgid "Form Group"
+msgstr "班级"
+
+# Gibbon core string: corrects Gibbon's translation for the app
+msgid "Form Groups"
 msgstr "班级"
 
 # Gibbon core string: corrects Gibbon's translation for the app
@@ -2972,6 +3069,10 @@ msgid "Student Recorded Homework"
 msgstr "学生自记作业"
 
 # Gibbon core string: corrects Gibbon's translation for the app
+msgid "Students Not Present"
+msgstr "缺勤学生"
+
+# Gibbon core string: corrects Gibbon's translation for the app
 msgid "Sun"
 msgstr "周日"
 
@@ -3033,6 +3134,10 @@ msgstr "周二"
 
 # Gibbon core string: corrects Gibbon's translation for the app
 msgid "Tutor"
+msgstr "班主任"
+
+# Gibbon core string: corrects Gibbon's translation for the app
+msgid "Tutors"
 msgstr "班主任"
 
 # Gibbon core string: corrects Gibbon's translation for the app

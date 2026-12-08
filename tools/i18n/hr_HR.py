@@ -707,7 +707,27 @@ T = {'A punctuation mark or space': 'Interpunkcijski znak ili razmak',
  'Notify administrators about module updates': 'Obavijesti administratore o ažuriranjima modula',
  'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Svi koji mogu upravljati modulima u Gibbonu dobivaju obavijest kada izađe novi modul '
                                                                                                                 'School Connect.',
- 'No notifications about new School Connect module versions.': 'Bez obavijesti o novim inačicama modula School Connect.'}
+ 'No notifications about new School Connect module versions.': 'Bez obavijesti o novim inačicama modula School Connect.',
+ 'Insights': 'Analitika',
+ 'Registers': 'Evidencije',
+ 'Trends': 'Trendovi',
+ 'Registers taken': 'Unesene evidencije',
+ '{taken} of {total}': '{taken} od {total}',
+ 'Not marked': 'Nije označeno',
+ 'Attendance taken': 'Prisutnost evidentirana',
+ 'Attendance not taken': 'Prisutnost nije evidentirana',
+ 'Attendance rate': 'Stopa prisutnosti',
+ 'Average': 'Prosjek',
+ 'Latest week': 'Posljednji tjedan',
+ 'Whole School': 'Cijela škola',
+ 'Try Again': 'Pokušajte ponovno',
+ 'Could not load Insights': 'Učitavanje analitike nije uspjelo',
+ "You don't have access to Insights.": 'Nemate pristup analitici.',
+ 'No classes are timetabled on this day.': 'Taj dan u rasporedu nema grupa.',
+ 'No attendance has been recorded in this period yet.': 'U ovom razdoblju prisutnost još nije evidentirana.',
+ 'From class registers: each lesson counts once.': 'Iz evidencija grupa: svaki sat broji se jednom.',
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Tjedna stopa prisutnosti: prisutni u odnosu na učenike označene kao prisutne '
+                                                                                                                      'ili odsutne. Dani kada je škola zatvorena ne računaju se.'}
 
 P = {'All {count} class done for today': ('Današnja nastava je završena ({count} sat)', 'Današnja nastava je završena ({count} sata)', 'Današnja nastava je završena ({count} sati)'),
  'At least {count} character': ('Barem {count} znak', 'Barem {count} znaka', 'Barem {count} znakova'),
@@ -744,7 +764,9 @@ P = {'All {count} class done for today': ('Današnja nastava je završena ({coun
  '{count} time': ('{count} put', '{count} puta', '{count} puta'),
  '{count} user': ('{count} korisnik', '{count} korisnika', '{count} korisnika'),
  '{count} entered': ('{count} unesena', '{count} unesene', '{count} unesenih'),
- '{count} not saved yet': ('{count} nespremljena', '{count} nespremljene', '{count} nespremljenih')}
+ '{count} not saved yet': ('{count} nespremljena', '{count} nespremljene', '{count} nespremljenih'),
+ '{count} not taken': ('Nije evidentirano: {count}', 'Nije evidentirano: {count}', 'Nije evidentirano: {count}'),
+ '{count} student in registers not taken': ('Učenici u odjelima bez evidencije: {count}', 'Učenici u odjelima bez evidencije: {count}', 'Učenici u odjelima bez evidencije: {count}')}
 
 EXTRA = {'Present - Late': 'Prisutan - kasni', 'Present - Offsite': 'Prisutan - izvan škole',
          'Formative': 'Formativno', 'Summative': 'Sumativno', 'Not Classified': 'Nerazvrstano'}
@@ -767,6 +789,7 @@ GAPS = {"Access data on family's children?": 'Pristup podacima o djeci iz obitel
  'Exclude from coverage?': 'Isključiti iz zamjena?',
  'First Aid Qualification': 'Osposobljenost za prvu pomoć',
  'Form Group': 'Razredni odjel',
+ 'Form Groups': 'Razredni odjeli',
  'Go Live Date': 'Datum objave',
  'Head of Year': 'Voditelj razreda',
  'Home Address (District)': 'Kućna adresa (općina)',

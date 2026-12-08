@@ -655,7 +655,27 @@ T = {'A punctuation mark or space': 'סימן פיסוק או רווח',
  'Updates': 'עדכונים',
  'Notify administrators about module updates': 'הודעה למנהלי מערכת על עדכוני המודול',
  'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'כל מי שיכול לנהל מודולים ב-Gibbon יקבל התראה כאשר יוצא מודול School Connect חדש.',
- 'No notifications about new School Connect module versions.': 'ללא התראות על גרסאות חדשות של מודול School Connect.'}
+ 'No notifications about new School Connect module versions.': 'ללא התראות על גרסאות חדשות של מודול School Connect.',
+ 'Insights': 'תובנות',
+ 'Registers': 'רשימות נוכחות',
+ 'Trends': 'מגמות',
+ 'Registers taken': 'רשימות נוכחות שנבדקו',
+ '{taken} of {total}': '{taken} מתוך {total}',
+ 'Not marked': 'לא סומן',
+ 'Attendance taken': 'הנוכחות נבדקה',
+ 'Attendance not taken': 'הנוכחות לא נבדקה',
+ 'Attendance rate': 'שיעור נוכחות',
+ 'Average': 'ממוצע',
+ 'Latest week': 'השבוע האחרון',
+ 'Whole School': 'כל בית הספר',
+ 'Try Again': 'ניסיון חוזר',
+ 'Could not load Insights': 'לא ניתן לטעון את התובנות',
+ "You don't have access to Insights.": 'אין לך הרשאה לתובנות.',
+ 'No classes are timetabled on this day.': 'אין קבוצות לימוד במערכת השעות ביום זה.',
+ 'No attendance has been recorded in this period yet.': 'עדיין לא נרשמה נוכחות בתקופה זו.',
+ 'From class registers: each lesson counts once.': 'מרשימות נוכחות של קבוצות לימוד: כל שיעור נספר פעם אחת.',
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'שיעור נוכחות שבועי: נוכחים מתוך התלמידים שסומנו כנוכחים או כנעדרים. ימים שבהם '
+                                                                                                                      'בית הספר סגור אינם נספרים.'}
 
 P = {'All {count} class done for today': ('השיעור של היום הסתיים', 'כל {count} השיעורים של היום הסתיימו'),
  'At least {count} character': ('לפחות תו אחד', 'לפחות {count} תווים'),
@@ -686,7 +706,9 @@ P = {'All {count} class done for today': ('השיעור של היום הסתיי
  '{count} time': ('פעם אחת', '{count} פעמים'),
  '{count} user': ('משתמש אחד', '{count} משתמשים'),
  '{count} entered': ('הוזן {count}', 'הוזנו {count}'),
- '{count} not saved yet': ('{count} לא נשמר', '{count} לא נשמרו')}
+ '{count} not saved yet': ('{count} לא נשמר', '{count} לא נשמרו'),
+ '{count} not taken': ('לא נבדקו: {count}', 'לא נבדקו: {count}'),
+ '{count} student in registers not taken': ('תלמידים ברשימות שלא נבדקו: {count}', 'תלמידים ברשימות שלא נבדקו: {count}')}
 
 EXTRA = {'Present - Late': 'נוכחות - איחור', 'Present - Offsite': 'נוכחות - מחוץ לבית הספר',
          'Formative': 'מעצבת', 'Summative': 'מסכמת', 'Not Classified': 'לא מסווג'}
@@ -695,6 +717,7 @@ GAPS = {'By Form Group': 'לפי כיתת אם',
  'Course': 'מקצוע',
  'Days of the Week': 'ימי השבוע',
  'Edit Enrolment': 'עריכת רישום',
+ 'Form Groups': 'כיתות אם',
  'Higher priority substitutes appear first when booking coverage.': 'ממלאי מקום בעדיפות גבוהה יותר מופיעים ראשונים בשיבוץ החלפות.',
  'Homework + Due Dates': 'שיעורי בית ומועדי הגשה',
  'Impersonate User': 'התחברות בתור משתמש',

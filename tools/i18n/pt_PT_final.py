@@ -434,4 +434,9 @@ FINAL = {
     'Your request was successful, but some data was not properly saved.': 'O seu pedido foi bem-sucedido, mas alguns dados não foram guardados corretamente.',   # app 1.16.13–1.16.17
     'Attainment': 'Aproveitamento',   # markbook field default names (app 1.16.18)
     'Effort': 'Empenho',   # markbook field default names (app 1.16.18)
+    'Form Groups': 'Turmas',   # Insights (app 1.16.27)
+    'Year Groups': 'Anos de Escolaridade',   # Insights (app 1.16.27)
+    'Tutors': 'Diretores de Turma',   # Insights (app 1.16.27)
+    'Students Not Present': 'Estudantes Ausentes',   # Insights (app 1.16.27)
+    'All Classes': 'Todas as aulas',   # missing from Gibbon's pt_PT file (Attendance menu, Courses)
 }

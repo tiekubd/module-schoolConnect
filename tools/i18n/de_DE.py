@@ -710,7 +710,28 @@ T = {'A punctuation mark or space': 'Ein Satzzeichen oder ein Leerzeichen',
  'Notify administrators about module updates': 'Administrator/innen über Modul-Updates benachrichtigen',
  'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Alle, die in Gibbon Module verwalten dürfen, erhalten eine Benachrichtigung, wenn ein '
                                                                                                                 'neues School Connect-Modul erscheint.',
- 'No notifications about new School Connect module versions.': 'Keine Benachrichtigungen über neue Versionen des School Connect-Moduls.'}
+ 'No notifications about new School Connect module versions.': 'Keine Benachrichtigungen über neue Versionen des School Connect-Moduls.',
+ 'Insights': 'Auswertungen',
+ 'Registers': 'Anwesenheitslisten',
+ 'Trends': 'Trends',
+ 'Registers taken': 'Erfasste Anwesenheitslisten',
+ '{taken} of {total}': '{taken} von {total}',
+ 'Not marked': 'Ohne Eintrag',
+ 'Attendance taken': 'Anwesenheit erfasst',
+ 'Attendance not taken': 'Anwesenheit nicht erfasst',
+ 'Attendance rate': 'Anwesenheitsquote',
+ 'Average': 'Durchschnitt',
+ 'Latest week': 'Letzte Woche',
+ 'Whole School': 'Ganze Schule',
+ 'Try Again': 'Erneut versuchen',
+ 'Could not load Insights': 'Auswertungen konnten nicht geladen werden',
+ "You don't have access to Insights.": 'Sie haben keinen Zugriff auf Auswertungen.',
+ 'No classes are timetabled on this day.': 'An diesem Tag stehen keine Lerngruppen im Stundenplan.',
+ 'No attendance has been recorded in this period yet.': 'In diesem Zeitraum wurde noch keine Anwesenheit erfasst.',
+ 'From class registers: each lesson counts once.': 'Aus Lerngruppen-Anwesenheitslisten: Jede Stunde zählt einmal.',
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Wöchentliche Anwesenheitsquote: Anwesende unter den als anwesend oder abwesend '
+                                                                                                                      'erfassten Schüler/innen. Tage, an denen die Schule geschlossen ist, werden '
+                                                                                                                      'nicht gezählt.'}
 
 P = {'At least {count} character': ('Mindestens {count} Zeichen', 'Mindestens {count} Zeichen'),
  'Behaviour records saved for {count} student!': ('Verhaltenseintrag für {count} Schüler/in gespeichert!', 'Verhaltenseinträge für {count} Schüler/innen gespeichert!'),
@@ -741,7 +762,9 @@ P = {'At least {count} character': ('Mindestens {count} Zeichen', 'Mindestens {c
  '{count} item': ('{count} Eintrag', '{count} Einträge'),
  '{count} more class after this · {total} today': ('Danach noch {count} Stunde · {total} heute', 'Danach noch {count} Stunden · {total} heute'),
  '{count} entered': ('{count} eingetragen', '{count} eingetragen'),
- '{count} not saved yet': ('{count} noch nicht gespeichert', '{count} noch nicht gespeichert')}
+ '{count} not saved yet': ('{count} noch nicht gespeichert', '{count} noch nicht gespeichert'),
+ '{count} not taken': ('{count} nicht erfasst', '{count} nicht erfasst'),
+ '{count} student in registers not taken': ('{count} Schüler/in in nicht erfassten Listen', '{count} Schüler/innen in nicht erfassten Listen')}
 
 EXTRA = {'Formative': 'Formativ', 'Not Classified': 'Nicht klassifiziert', 'Present - Late': 'Anwesend - Verspätet', 'Present - Offsite': 'Anwesend - Außer Haus', 'Summative': 'Summativ'}
 
@@ -756,6 +779,7 @@ GAPS = {'Apply': 'Anwenden',
  'Enrolment should not exceed this number of students.': 'Die Einschreibung sollte diese Schülerzahl nicht überschreiten.',
  'Exclude from coverage?': 'Von Vertretungen ausnehmen?',
  'First Aid Qualification': 'Erste-Hilfe-Qualifikation',
+ 'Form Groups': 'Klassen',
  'Homework + Due Dates': 'Hausaufgaben und Abgabetermine',
  'Impersonate User': 'Als Benutzer anmelden',
  'Issue Date': 'Ausstellungsdatum',

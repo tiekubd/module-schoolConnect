@@ -713,7 +713,27 @@ T = {'A punctuation mark or space': 'Um sinal de pontuação ou um espaço',
  'Notify administrators about module updates': 'Avisar os administradores sobre atualizações do módulo',
  'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Quem pode gerenciar módulos no Gibbon recebe uma notificação quando um novo módulo do '
                                                                                                                 'School Connect é lançado.',
- 'No notifications about new School Connect module versions.': 'Sem notificações sobre novas versões do módulo do School Connect.'}
+ 'No notifications about new School Connect module versions.': 'Sem notificações sobre novas versões do módulo do School Connect.',
+ 'Insights': 'Estatísticas',
+ 'Registers': 'Chamadas',
+ 'Trends': 'Tendências',
+ 'Registers taken': 'Chamadas feitas',
+ '{taken} of {total}': '{taken} de {total}',
+ 'Not marked': 'Sem marcação',
+ 'Attendance taken': 'Chamada feita',
+ 'Attendance not taken': 'Chamada não feita',
+ 'Attendance rate': 'Taxa de frequência',
+ 'Average': 'Média',
+ 'Latest week': 'Última semana',
+ 'Whole School': 'Escola inteira',
+ 'Try Again': 'Tentar novamente',
+ 'Could not load Insights': 'Não foi possível carregar as estatísticas',
+ "You don't have access to Insights.": 'Você não tem acesso às estatísticas.',
+ 'No classes are timetabled on this day.': 'Nenhuma classe na grade horária neste dia.',
+ 'No attendance has been recorded in this period yet.': 'Ainda não há frequência registrada neste período.',
+ 'From class registers: each lesson counts once.': 'Das chamadas das classes: cada aula conta uma vez.',
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Taxa de frequência semanal: presentes entre os alunos marcados como presentes '
+                                                                                                                      'ou ausentes. Os dias em que a escola está fechada não entram na conta.'}
 
 P = {'At least {count} character': ('Pelo menos {count} caractere', 'Pelo menos {count} caracteres'),
  'Behaviour records saved for {count} student!': ('Registro de comportamento salvo para {count} aluno!', 'Registros de comportamento salvos para {count} alunos!'),
@@ -744,7 +764,9 @@ P = {'At least {count} character': ('Pelo menos {count} caractere', 'Pelo menos 
  '{count} item': ('{count} item', '{count} itens'),
  '{count} more class after this · {total} today': ('Mais {count} aula depois desta · {total} hoje', 'Mais {count} aulas depois desta · {total} hoje'),
  '{count} entered': ('{count} lançada', '{count} lançadas'),
- '{count} not saved yet': ('{count} não salva', '{count} não salvas')}
+ '{count} not saved yet': ('{count} não salva', '{count} não salvas'),
+ '{count} not taken': ('{count} não feita', '{count} não feitas'),
+ '{count} student in registers not taken': ('{count} aluno em chamadas não feitas', '{count} alunos em chamadas não feitas')}
 
 GAPS = {'Exclude from coverage?': 'Excluir da substituição?',
  'Impersonate User': 'Acessar como usuário',

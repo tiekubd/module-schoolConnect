@@ -168,6 +168,7 @@ MANUAL = {"Access data on family's children?": 'Toegang tot die gesin se kinders
  'Track Attendance?': 'Hou bywoning by?',
  'Tracking': 'Vordering',
  'Tutor': 'Registeronderwyser',
+ 'Tutors': 'Registeronderwysers',
  'Under Enrolled': 'Te min ingeskryf',
  'Unmarked': 'Nie gemerk nie',
  'Update Required': 'Opdatering nodig',
@@ -178,5 +179,6 @@ MANUAL = {"Access data on family's children?": 'Toegang tot die gesin se kinders
  'View Planner': 'Bekyk beplanner',
  'View Reports': 'Bekyk rapporte',
  'Year Group': 'Graad',
+ 'Year Groups': 'Grade',
  'You have multiple roles within the system. Use the list below to switch role:': 'Jy het verskeie rolle in die stelsel. Gebruik die lys hieronder om van rol te wissel:',
  'Your request was successful, but some data was not properly saved.': 'Jou versoek was suksesvol, maar sommige data is nie behoorlik gestoor nie.'}

@@ -425,4 +425,8 @@ FINAL = {
     'Your request was successful, but some data was not properly saved.': 'Το αίτημά σας ολοκληρώθηκε, αλλά ορισμένα δεδομένα δεν αποθηκεύτηκαν σωστά.',   # app 1.16.13–1.16.17
     'Attainment': 'Επίδοση',   # markbook field default names (app 1.16.18)
     'Effort': 'Προσπάθεια',   # markbook field default names (app 1.16.18)
+    'Form Groups': 'Τμήματα',   # Insights (app 1.16.27)
+    'Year Groups': 'Τάξεις',   # Insights (app 1.16.27)
+    'Tutors': 'Υπεύθυνοι τμημάτων',   # Insights (app 1.16.27)
+    'Students Not Present': 'Απόντες μαθητές',   # Insights (app 1.16.27)
 }

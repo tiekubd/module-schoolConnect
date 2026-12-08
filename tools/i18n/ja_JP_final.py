@@ -433,4 +433,8 @@ FINAL = {
     'Your request was successful, but some data was not properly saved.': '要求は完了しましたが、一部のデータが正しく保存されませんでした。',   # app 1.16.13–1.16.17
     'Attainment': '到達度',   # markbook field default names (app 1.16.18)
     'Effort': '努力',   # markbook field default names (app 1.16.18)
+    'Form Groups': 'ホームルーム',   # Insights (app 1.16.27)
+    'Year Groups': '学年',   # Insights (app 1.16.27)
+    'Tutors': '担任',   # Insights (app 1.16.27)
+    'Students Not Present': '欠席の生徒',   # Insights (app 1.16.27)
 }

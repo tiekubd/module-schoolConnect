@@ -431,4 +431,8 @@ FINAL = {
     'Your request was successful, but some data was not properly saved.': 'Cererea a reușit, dar unele date nu au fost salvate corect.',   # app 1.16.13–1.16.17
     'Attainment': 'Rezultat',   # markbook field default names (app 1.16.18)
     'Effort': 'Efort',   # markbook field default names (app 1.16.18)
+    'Form Groups': 'Clase',   # Insights (app 1.16.27)
+    'Year Groups': 'Ani de studiu',   # Insights (app 1.16.27)
+    'Tutors': 'Diriginți',   # Insights (app 1.16.27)
+    'Students Not Present': 'Elevi absenți',   # Insights (app 1.16.27)
 }

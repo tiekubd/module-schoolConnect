@@ -720,7 +720,27 @@ T = {'A punctuation mark or space': 'Un signe de puntuació o un espai',
  'Notify administrators about module updates': 'Avisa els administradors de les actualitzacions del mòdul',
  'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Qui pot gestionar mòduls a Gibbon rep una notificació quan es publica un nou mòdul de '
                                                                                                                 'School Connect.',
- 'No notifications about new School Connect module versions.': 'Sense notificacions sobre noves versions del mòdul de School Connect.'}
+ 'No notifications about new School Connect module versions.': 'Sense notificacions sobre noves versions del mòdul de School Connect.',
+ 'Insights': 'Estadístiques',
+ 'Registers': 'Llistes',
+ 'Trends': 'Tendències',
+ 'Registers taken': 'Llistes passades',
+ '{taken} of {total}': '{taken} de {total}',
+ 'Not marked': 'Sense marcar',
+ 'Attendance taken': "S'ha passat llista",
+ 'Attendance not taken': "No s'ha passat llista",
+ 'Attendance rate': "Taxa d'assistència",
+ 'Average': 'Mitjana',
+ 'Latest week': 'Darrera setmana',
+ 'Whole School': "Tota l'escola",
+ 'Try Again': 'Torneu-ho a provar',
+ 'Could not load Insights': "No s'han pogut carregar les estadístiques",
+ "You don't have access to Insights.": 'No teniu accés a les estadístiques.',
+ 'No classes are timetabled on this day.': "No hi ha classes a l'horari aquest dia.",
+ 'No attendance has been recorded in this period yet.': "Encara no s'ha registrat cap assistència en aquest període.",
+ 'From class registers: each lesson counts once.': 'De les llistes de classe: cada sessió compta una vegada.',
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': "Taxa d'assistència setmanal: presents respecte dels alumnes marcats com a "
+                                                                                                                      "presents o absents. No es compten els dies que l'escola és tancada."}
 
 P = {'All {count} class done for today': ("S'ha acabat la classe d'avui", "S'han acabat les {count} classes d'avui"),
  'At least {count} character': ('Com a mínim {count} caràcter', 'Com a mínim {count} caràcters'),
@@ -751,7 +771,9 @@ P = {'All {count} class done for today': ("S'ha acabat la classe d'avui", "S'han
  '{count} time': ('{count} vegada', '{count} vegades'),
  '{count} user': ('{count} usuari', '{count} usuaris'),
  '{count} entered': ('{count} introduïda', '{count} introduïdes'),
- '{count} not saved yet': ('{count} sense desar', '{count} sense desar')}
+ '{count} not saved yet': ('{count} sense desar', '{count} sense desar'),
+ '{count} not taken': ('{count} no passada', '{count} no passades'),
+ '{count} student in registers not taken': ('{count} alumne en llistes no passades', '{count} alumnes en llistes no passades')}
 
 EXTRA = {'Present - Late': 'Present - Retard', 'Present - Offsite': 'Present - Fora del centre',
          'Formative': 'Formativa', 'Summative': 'Sumativa', 'Not Classified': 'Sense classificar'}

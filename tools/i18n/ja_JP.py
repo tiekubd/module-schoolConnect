@@ -488,7 +488,26 @@ T = {'A punctuation mark or space': '句読点またはスペース',
  'Updates': '更新',
  'Notify administrators about module updates': 'モジュールの更新を管理者に通知',
  'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Gibbon でモジュールを管理できるユーザーに、新しい School Connect モジュールの公開時に通知が届きます。',
- 'No notifications about new School Connect module versions.': 'School Connect モジュールの新しいバージョンについて通知しません。'}
+ 'No notifications about new School Connect module versions.': 'School Connect モジュールの新しいバージョンについて通知しません。',
+ 'Insights': '集計',
+ 'Registers': '出欠記録',
+ 'Trends': '推移',
+ 'Registers taken': '記録済みの出欠',
+ '{taken} of {total}': '{total}件中{taken}件',
+ 'Not marked': '未入力',
+ 'Attendance taken': '出欠記録済み',
+ 'Attendance not taken': '出欠未記録',
+ 'Attendance rate': '出席率',
+ 'Average': '平均',
+ 'Latest week': '直近の週',
+ 'Whole School': '学校全体',
+ 'Try Again': '再試行',
+ 'Could not load Insights': '集計を読み込めませんでした',
+ "You don't have access to Insights.": '集計を表示する権限がありません。',
+ 'No classes are timetabled on this day.': 'この日に時間割に入っているクラスはありません。',
+ 'No attendance has been recorded in this period yet.': 'この期間の出欠はまだ記録されていません。',
+ 'From class registers: each lesson counts once.': 'クラスの出欠から：各授業を1回として数えます。',
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': '週ごとの出席率：出席または欠席と記録された生徒のうち出席した割合。学校が休みの日は含みません。'}
 
 P = {'At least {count} character': ('{count}文字以上',),
  'Behaviour records saved for {count} student!': ('{count}人の生徒の行動記録を保存しました！',),
@@ -519,7 +538,9 @@ P = {'At least {count} character': ('{count}文字以上',),
  '{count} item': ('{count}件',),
  '{count} more class after this · {total} today': ('このあと{count}コマ · 本日{total}コマ',),
  '{count} entered': ('{count}件入力済み',),
- '{count} not saved yet': ('{count}件未保存',)}
+ '{count} not saved yet': ('{count}件未保存',),
+ '{count} not taken': ('未記録 {count}件',),
+ '{count} student in registers not taken': ('未記録の出欠の生徒 {count}人',)}
 
 EXTRA = {'Present - Late': '出席 - 遅刻', 'Present - Offsite': '出席 - 校外',
          'Formative': '形成的評価', 'Summative': '総括的評価', 'Not Classified': '未分類'}

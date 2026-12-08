@@ -152,6 +152,7 @@ MANUAL = {"Access data on family's children?": 'Accéder aux données des enfant
  'Siblings': 'Frères et sœurs',
  'Staff': 'Personnel',
  'Student Enrolment': 'Inscription de l’élève',
+ 'Students Not Present': 'Élèves non présents',
  'Submitted Work': 'Travail rendu',
  'Support': 'Non enseignant',
  'Support Staff': 'Personnel non enseignant',
@@ -175,6 +176,7 @@ MANUAL = {"Access data on family's children?": 'Accéder aux données des enfant
  'Track Attendance?': 'Suivre les présences\xa0?',
  'Tracking': 'Suivi',
  'Tutor': 'Professeur principal',
+ 'Tutors': 'Professeurs principaux',
  'Under Enrolled': 'Effectif insuffisant',
  'Unit, Building, Street': 'Appartement, bâtiment, rue',
  'Update Family Data': 'Mettre à jour les données familiales',
@@ -191,6 +193,7 @@ MANUAL = {"Access data on family's children?": 'Accéder aux données des enfant
  'Website': 'Site web',
  'Work': 'Travail',
  'Year Group': 'Niveau',
+ 'Year Groups': 'Niveaux',
  'You do not have access to this action.': 'Vous n’avez pas accès à cette action.',
  'You have multiple roles within the system. Use the list below to switch role:': "Vous avez plusieurs profils au sein du système. Utilisez la liste ci-dessous pour passer d'un profil à un autre\xa0"
                                                                                   ':',

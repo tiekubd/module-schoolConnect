@@ -676,7 +676,27 @@ T = {'A punctuation mark or space': 'Skyrybos ženklas arba tarpas',
  'Notify administrators about module updates': 'Pranešti administratoriams apie modulio atnaujinimus',
  'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Visi, galintys valdyti modulius Gibbon sistemoje, gauna pranešimą, kai išleidžiamas '
                                                                                                                 'naujas School Connect modulis.',
- 'No notifications about new School Connect module versions.': 'Jokių pranešimų apie naujas School Connect modulio versijas.'}
+ 'No notifications about new School Connect module versions.': 'Jokių pranešimų apie naujas School Connect modulio versijas.',
+ 'Insights': 'Įžvalgos',
+ 'Registers': 'Žiniaraščiai',
+ 'Trends': 'Tendencijos',
+ 'Registers taken': 'Pažymėti žiniaraščiai',
+ '{taken} of {total}': '{taken} iš {total}',
+ 'Not marked': 'Be žymos',
+ 'Attendance taken': 'Lankomumas pažymėtas',
+ 'Attendance not taken': 'Lankomumas nepažymėtas',
+ 'Attendance rate': 'Lankomumo rodiklis',
+ 'Average': 'Vidurkis',
+ 'Latest week': 'Paskutinė savaitė',
+ 'Whole School': 'Visa mokykla',
+ 'Try Again': 'Bandyti dar kartą',
+ 'Could not load Insights': 'Nepavyko įkelti įžvalgų',
+ "You don't have access to Insights.": 'Neturite prieigos prie įžvalgų.',
+ 'No classes are timetabled on this day.': 'Šią dieną tvarkaraštyje nėra grupių.',
+ 'No attendance has been recorded in this period yet.': 'Šiuo laikotarpiu lankomumas dar nepažymėtas.',
+ 'From class registers: each lesson counts once.': 'Iš grupių žiniaraščių: kiekviena pamoka skaičiuojama vieną kartą.',
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Savaitės lankomumo rodiklis: dalyvavę iš mokinių, pažymėtų kaip dalyvavę arba '
+                                                                                                                      'nedalyvavę. Dienos, kai mokykla uždaryta, neskaičiuojamos.'}
 
 P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})'),
  'At least {count} character': ('Bent {count} simbolis', 'Bent {count} simboliai', 'Bent {count} simbolių'),
@@ -709,7 +729,9 @@ P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({c
  '{count} time': ('{count} kartą', '{count} kartus', '{count} kartų'),
  '{count} user': ('{count} naudotojas', '{count} naudotojai', '{count} naudotojų'),
  '{count} entered': ('Įvesta: {count}', 'Įvesta: {count}', 'Įvesta: {count}'),
- '{count} not saved yet': ('Neišsaugota: {count}', 'Neišsaugota: {count}', 'Neišsaugota: {count}')}
+ '{count} not saved yet': ('Neišsaugota: {count}', 'Neišsaugota: {count}', 'Neišsaugota: {count}'),
+ '{count} not taken': ('Nepažymėta: {count}', 'Nepažymėta: {count}', 'Nepažymėta: {count}'),
+ '{count} student in registers not taken': ('Mokiniai nepažymėtuose žiniaraščiuose: {count}', 'Mokiniai nepažymėtuose žiniaraščiuose: {count}', 'Mokiniai nepažymėtuose žiniaraščiuose: {count}')}
 
 EXTRA = {'Present - Late': 'Atvyko - pavėlavo', 'Present - Offsite': 'Atvyko - ne mokykloje',
          'Formative': 'Formuojamasis', 'Summative': 'Apibendrinamasis', 'Not Classified': 'Neklasifikuota'}

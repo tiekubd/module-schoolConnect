@@ -719,7 +719,27 @@ T = {'A punctuation mark or space': 'Un semn de punctuație sau un spațiu',
  'Notify administrators about module updates': 'Anunțați administratorii despre actualizările modulului',
  'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Toți cei care pot gestiona module în Gibbon primesc o notificare când apare un nou '
                                                                                                                 'modul School Connect.',
- 'No notifications about new School Connect module versions.': 'Fără notificări despre versiunile noi ale modulului School Connect.'}
+ 'No notifications about new School Connect module versions.': 'Fără notificări despre versiunile noi ale modulului School Connect.',
+ 'Insights': 'Statistici',
+ 'Registers': 'Cataloage',
+ 'Trends': 'Tendințe',
+ 'Registers taken': 'Prezențe luate',
+ '{taken} of {total}': '{taken} din {total}',
+ 'Not marked': 'Nemarcat',
+ 'Attendance taken': 'Prezență luată',
+ 'Attendance not taken': 'Prezență neluată',
+ 'Attendance rate': 'Rata de prezență',
+ 'Average': 'Medie',
+ 'Latest week': 'Ultima săptămână',
+ 'Whole School': 'Toată școala',
+ 'Try Again': 'Încercați din nou',
+ 'Could not load Insights': 'Nu s-au putut încărca statisticile',
+ "You don't have access to Insights.": 'Nu aveți acces la statistici.',
+ 'No classes are timetabled on this day.': 'Nicio grupă în orar în această zi.',
+ 'No attendance has been recorded in this period yet.': 'Încă nu s-a înregistrat prezența în această perioadă.',
+ 'From class registers: each lesson counts once.': 'Din prezențele grupelor: fiecare oră contează o dată.',
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Rata săptămânală de prezență: prezenți din elevii marcați prezenți sau absenți. '
+                                                                                                                      'Zilele în care școala este închisă nu se iau în calcul.'}
 
 P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cele {count} ore de azi s-au încheiat', 'Toate cele {count} de ore de azi s-au încheiat'),
  'At least {count} character': ('Cel puțin {count} caracter', 'Cel puțin {count} caractere', 'Cel puțin {count} de caractere'),
@@ -754,7 +774,9 @@ P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cel
  '{count} time': ('{count} dată', '{count} ori', '{count} de ori'),
  '{count} user': ('{count} utilizator', '{count} utilizatori', '{count} de utilizatori'),
  '{count} entered': ('{count} introdusă', '{count} introduse', '{count} de introduse'),
- '{count} not saved yet': ('{count} nesalvată', '{count} nesalvate', '{count} de nesalvate')}
+ '{count} not saved yet': ('{count} nesalvată', '{count} nesalvate', '{count} de nesalvate'),
+ '{count} not taken': ('Neluate: {count}', 'Neluate: {count}', 'Neluate: {count}'),
+ '{count} student in registers not taken': ('Elevi din prezențe neluate: {count}', 'Elevi din prezențe neluate: {count}', 'Elevi din prezențe neluate: {count}')}
 
 EXTRA = {'Present - Late': 'Prezent - Întârziat', 'Present - Offsite': 'Prezent - În afara școlii',
          'Formative': 'Formativă', 'Summative': 'Sumativă', 'Not Classified': 'Neclasificat'}
@@ -782,6 +804,7 @@ GAPS = {'All Terms': 'Toate semestrele',
  'Exclude from coverage?': 'Exclus de la suplinire?',
  'First Aid Qualification': 'Atestat de prim ajutor',
  'Form Group': 'Clasă',
+ 'Form Groups': 'Clase',
  'Formal Assessment': 'Evaluare formală',
  'Generate': 'Generează',
  'Given Name': 'Prenume',

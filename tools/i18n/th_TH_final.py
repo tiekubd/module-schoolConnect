@@ -425,4 +425,8 @@ FINAL = {
     'Your request was successful, but some data was not properly saved.': 'คำขอของคุณสำเร็จ แต่ข้อมูลบางส่วนไม่ได้บันทึกอย่างถูกต้อง',   # app 1.16.13–1.16.17
     'Attainment': 'ผลสัมฤทธิ์ทางการเรียน',   # markbook field default names (app 1.16.18)
     'Effort': 'ความพยายาม',   # markbook field default names (app 1.16.18)
+    'Form Groups': 'ห้องประจำชั้น',   # Insights (app 1.16.27)
+    'Year Groups': 'ระดับชั้น',   # Insights (app 1.16.27)
+    'Tutors': 'ครูประจำชั้น',   # Insights (app 1.16.27)
+    'Students Not Present': 'นักเรียนที่ไม่มาเรียน',   # Insights (app 1.16.27)
 }

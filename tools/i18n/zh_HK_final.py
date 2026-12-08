@@ -433,4 +433,8 @@ FINAL = {
     'Your request was successful, but some data was not properly saved.': '你的要求已完成，但部分數據未能正確儲存。',   # app 1.16.13–1.16.17
     'Attainment': '學業水平',   # markbook field default names (app 1.16.18)
     'Effort': '努力',   # markbook field default names (app 1.16.18)
+    'Form Groups': '班別',   # Insights (app 1.16.27)
+    'Year Groups': '年級',   # Insights (app 1.16.27)
+    'Tutors': '班主任',   # Insights (app 1.16.27)
+    'Students Not Present': '缺席學生',   # Insights (app 1.16.27)
 }
