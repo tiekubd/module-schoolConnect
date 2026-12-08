@@ -719,7 +719,27 @@ T = {'A punctuation mark or space': 'Un segno di punteggiatura o uno spazio',
  'Notify administrators about module updates': 'Avvisa gli amministratori degli aggiornamenti del modulo',
  'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Chi può gestire i moduli in Gibbon riceve una notifica quando esce un nuovo modulo '
                                                                                                                 'School Connect.',
- 'No notifications about new School Connect module versions.': 'Nessuna notifica sulle nuove versioni del modulo School Connect.'}
+ 'No notifications about new School Connect module versions.': 'Nessuna notifica sulle nuove versioni del modulo School Connect.',
+ 'Insights': 'Statistiche',
+ 'Registers': 'Registri',
+ 'Trends': 'Tendenze',
+ 'Registers taken': 'Registri rilevati',
+ '{taken} of {total}': '{taken} su {total}',
+ 'Not marked': 'Non segnato',
+ 'Attendance taken': 'Presenze rilevate',
+ 'Attendance not taken': 'Presenze non rilevate',
+ 'Attendance rate': 'Tasso di presenza',
+ 'Average': 'Media',
+ 'Latest week': 'Ultima settimana',
+ 'Whole School': 'Tutta la scuola',
+ 'Try Again': 'Riprova',
+ 'Could not load Insights': 'Impossibile caricare le statistiche',
+ "You don't have access to Insights.": 'Non hai accesso alle statistiche.',
+ 'No classes are timetabled on this day.': 'Nessuna classe in orario in questo giorno.',
+ 'No attendance has been recorded in this period yet.': 'Nessuna presenza ancora registrata in questo periodo.',
+ 'From class registers: each lesson counts once.': 'Dagli appelli di classe: ogni lezione conta una volta.',
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Tasso di presenza settimanale: presenti sugli studenti segnati come presenti o '
+                                                                                                                      'assenti. I giorni di chiusura della scuola non sono conteggiati.'}
 
 P = {'At least {count} character': ('Almeno {count} carattere', 'Almeno {count} caratteri'),
  'Behaviour records saved for {count} student!': ('Nota di comportamento salvata per {count} studente!', 'Note di comportamento salvate per {count} studenti!'),
@@ -750,7 +770,9 @@ P = {'At least {count} character': ('Almeno {count} carattere', 'Almeno {count} 
  '{count} item': ('{count} elemento', '{count} elementi'),
  '{count} more class after this · {total} today': ('Ancora {count} lezione dopo questa · {total} oggi', 'Ancora {count} lezioni dopo questa · {total} oggi'),
  '{count} entered': ('{count} inserito', '{count} inseriti'),
- '{count} not saved yet': ('{count} non salvato', '{count} non salvati')}
+ '{count} not saved yet': ('{count} non salvato', '{count} non salvati'),
+ '{count} not taken': ('{count} non rilevato', '{count} non rilevati'),
+ '{count} student in registers not taken': ('{count} studente in registri non rilevati', '{count} studenti in registri non rilevati')}
 
 EXTRA = {'Present - Late': 'Presente - In Ritardo', 'Present - Offsite': 'Presente - Fuori Sede',
          'Formative': 'Formativa', 'Summative': 'Sommativa', 'Not Classified': 'Non Classificata'}
@@ -767,6 +789,7 @@ GAPS = {'Apply': 'Applica',
  'Enrolment should not exceed this number of students.': 'Le iscrizioni non dovrebbero superare questo numero di studenti.',
  'Exclude from coverage?': 'Escludere dalle sostituzioni?',
  'First Aid Qualification': 'Abilitazione al Primo Soccorso',
+ 'Form Groups': 'Gruppi Classe',
  'Higher priority substitutes appear first when booking coverage.': 'I supplenti con priorità più alta compaiono per primi quando si prenotano le sostituzioni.',
  'Homework + Due Dates': 'Compiti e Consegne',
  'Impersonate User': 'Accedi come Utente',

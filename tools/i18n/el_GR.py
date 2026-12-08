@@ -733,7 +733,27 @@ T = {'A punctuation mark or space': 'Ένα σημείο στίξης ή κεν�
  'Notify administrators about module updates': 'Ειδοποίηση διαχειριστών για ενημερώσεις της λειτουργίας',
  'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Όσοι μπορούν να διαχειρίζονται λειτουργίες στο Gibbon λαμβάνουν ειδοποίηση όταν '
                                                                                                                 'κυκλοφορεί νέα λειτουργία School Connect.',
- 'No notifications about new School Connect module versions.': 'Χωρίς ειδοποιήσεις για νέες εκδόσεις της λειτουργίας School Connect.'}
+ 'No notifications about new School Connect module versions.': 'Χωρίς ειδοποιήσεις για νέες εκδόσεις της λειτουργίας School Connect.',
+ 'Insights': 'Στατιστικά',
+ 'Registers': 'Παρουσιολόγια',
+ 'Trends': 'Τάσεις',
+ 'Registers taken': 'Παρουσιολόγια που συμπληρώθηκαν',
+ '{taken} of {total}': '{taken} από {total}',
+ 'Not marked': 'Χωρίς σήμανση',
+ 'Attendance taken': 'Ελήφθησαν παρουσίες',
+ 'Attendance not taken': 'Δεν ελήφθησαν παρουσίες',
+ 'Attendance rate': 'Ποσοστό παρουσίας',
+ 'Average': 'Μέσος όρος',
+ 'Latest week': 'Τελευταία εβδομάδα',
+ 'Whole School': 'Όλο το σχολείο',
+ 'Try Again': 'Δοκιμάστε ξανά',
+ 'Could not load Insights': 'Δεν ήταν δυνατή η φόρτωση των στατιστικών',
+ "You don't have access to Insights.": 'Δεν έχετε πρόσβαση στα Στατιστικά.',
+ 'No classes are timetabled on this day.': 'Δεν υπάρχουν ομάδες μαθημάτων στο ωρολόγιο πρόγραμμα αυτή την ημέρα.',
+ 'No attendance has been recorded in this period yet.': 'Δεν έχουν καταγραφεί ακόμη παρουσίες σε αυτή την περίοδο.',
+ 'From class registers: each lesson counts once.': 'Από παρουσιολόγια ομάδων μαθημάτων: κάθε μάθημα μετράει μία φορά.',
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Εβδομαδιαίο ποσοστό παρουσίας: παρόντες ως προς τους μαθητές που σημειώθηκαν '
+                                                                                                                      'παρόντες ή απόντες. Οι ημέρες που το σχολείο είναι κλειστό δεν υπολογίζονται.'}
 
 P = {'All {count} class done for today': ('Το σημερινό μάθημα ολοκληρώθηκε', 'Και τα {count} σημερινά μαθήματα ολοκληρώθηκαν'),
  'At least {count} character': ('Τουλάχιστον {count} χαρακτήρας', 'Τουλάχιστον {count} χαρακτήρες'),
@@ -764,7 +784,9 @@ P = {'All {count} class done for today': ('Το σημερινό μάθημα ο
  '{count} time': ('{count} φορά', '{count} φορές'),
  '{count} user': ('{count} χρήστης', '{count} χρήστες'),
  '{count} entered': ('{count} καταχωρίστηκε', '{count} καταχωρίστηκαν'),
- '{count} not saved yet': ('{count} μη αποθηκευμένο', '{count} μη αποθηκευμένα')}
+ '{count} not saved yet': ('{count} μη αποθηκευμένο', '{count} μη αποθηκευμένα'),
+ '{count} not taken': ('{count} δεν ελήφθη', '{count} δεν ελήφθησαν'),
+ '{count} student in registers not taken': ('{count} μαθητής σε παρουσιολόγια που δεν ελήφθησαν', '{count} μαθητές σε παρουσιολόγια που δεν ελήφθησαν')}
 
 EXTRA = {'Present - Late': 'Παρών/ούσα - Καθυστέρηση', 'Present - Offsite': 'Παρών/ούσα - Εκτός σχολείου',
          'Formative': 'Διαμορφωτική', 'Summative': 'Τελική', 'Not Classified': 'Χωρίς κατάταξη'}

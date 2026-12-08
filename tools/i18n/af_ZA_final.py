@@ -427,4 +427,8 @@ FINAL = {
     'Your request was successful, but some data was not properly saved.': 'Jou versoek was suksesvol, maar sommige data is nie behoorlik gestoor nie.',   # app 1.16.13–1.16.17
     'Attainment': 'Prestasie',   # markbook field default names (app 1.16.18)
     'Effort': 'Poging',   # markbook field default names (app 1.16.18)
+    'Form Groups': 'Registerklasse',   # Insights (app 1.16.27)
+    'Year Groups': 'Grade',   # Insights (app 1.16.27)
+    'Tutors': 'Registeronderwysers',   # Insights (app 1.16.27)
+    'Students Not Present': 'Leerders nie teenwoordig nie',   # Insights (app 1.16.27)
 }

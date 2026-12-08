@@ -541,7 +541,28 @@ T = {'A punctuation mark or space': 'เครื่องหมายวรร�
  'Updates': 'การอัปเดต',
  'Notify administrators about module updates': 'แจ้งผู้ดูแลระบบเมื่อมีการอัปเดตโมดูล',
  'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'ผู้ที่จัดการโมดูลใน Gibbon ได้จะได้รับการแจ้งเตือนเมื่อมีโมดูล School Connect ใหม่',
- 'No notifications about new School Connect module versions.': 'ไม่แจ้งเตือนเกี่ยวกับโมดูล School Connect เวอร์ชันใหม่'}
+ 'No notifications about new School Connect module versions.': 'ไม่แจ้งเตือนเกี่ยวกับโมดูล School Connect เวอร์ชันใหม่',
+ 'Insights': 'สรุปข้อมูล',
+ 'Registers': 'การเช็คชื่อ',
+ 'Trends': 'แนวโน้ม',
+ 'Registers taken': 'เช็คชื่อแล้ว',
+ '{taken} of {total}': '{taken} จาก {total}',
+ 'Not marked': 'ยังไม่ได้บันทึก',
+ 'Attendance taken': 'เช็คชื่อแล้ว',
+ 'Attendance not taken': 'ยังไม่ได้เช็คชื่อ',
+ 'Attendance rate': 'อัตราการมาเรียน',
+ 'Average': 'ค่าเฉลี่ย',
+ 'Latest week': 'สัปดาห์ล่าสุด',
+ 'Whole School': 'ทั้งโรงเรียน',
+ 'Try Again': 'ลองอีกครั้ง',
+ 'Could not load Insights': 'โหลดสรุปข้อมูลไม่สำเร็จ',
+ "You don't have access to Insights.": 'คุณไม่มีสิทธิ์ดูสรุปข้อมูล',
+ 'No classes are timetabled on this day.': 'ไม่มีกลุ่มเรียนในตารางสอนในวันดังกล่าว',
+ 'No attendance has been recorded in this period yet.': 'ยังไม่มีการบันทึกการมาเรียนในช่วงเวลานี้',
+ 'From class registers: each lesson counts once.': 'จากการเช็คชื่อของกลุ่มเรียน: นับคาบละหนึ่งครั้ง',
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'อัตราการมาเรียนรายสัปดาห์: '
+                                                                                                                      'จำนวนที่มาเรียนจากนักเรียนที่ถูกบันทึกว่ามาเรียนหรือขาดเรียน '
+                                                                                                                      'ไม่นับวันที่โรงเรียนปิด'}
 
 P = {'All {count} class done for today': ('วันนี้เรียนครบทั้ง {count} คาบแล้ว',),
  'At least {count} character': ('อย่างน้อย {count} ตัวอักษร',),
@@ -572,7 +593,9 @@ P = {'All {count} class done for today': ('วันนี้เรียนค�
  '{count} time': ('{count} ครั้ง',),
  '{count} user': ('ผู้ใช้ {count} คน',),
  '{count} entered': ('ป้อนแล้ว {count}',),
- '{count} not saved yet': ('ยังไม่บันทึก {count}',)}
+ '{count} not saved yet': ('ยังไม่บันทึก {count}',),
+ '{count} not taken': ('ยังไม่ได้เช็คชื่อ {count}',),
+ '{count} student in registers not taken': ('นักเรียน {count} คนในห้องที่ยังไม่ได้เช็คชื่อ',)}
 
 EXTRA = {'Present - Late': 'มาสาย', 'Present - Offsite': 'มาเรียน - นอกสถานที่',
          'Formative': 'ระหว่างเรียน', 'Summative': 'ปลายภาค', 'Not Classified': 'ไม่ได้จัดประเภท'}
@@ -587,6 +610,7 @@ GAPS = {'Apply': 'ใช้',
  'Due on {date} at {time}.': 'กำหนดส่ง {date} เวลา {time}',
  'Enrolment should not exceed this number of students.': 'จำนวนนักเรียนที่ลงทะเบียนไม่ควรเกินจำนวนนี้',
  'Exclude from coverage?': 'ไม่ต้องจัดให้สอนแทนหรือไม่?',
+ 'Form Groups': 'ห้องประจำชั้น',
  'Homework + Due Dates': 'การบ้านและกำหนดส่ง',
  'Impersonate User': 'เข้าสู่ระบบในฐานะผู้ใช้อื่น',
  'Last Login: IP': 'เข้าสู่ระบบล่าสุด: IP',

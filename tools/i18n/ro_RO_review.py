@@ -194,6 +194,7 @@ MANUAL = {"Access data on family's children?": 'Acces la datele copiilor din fam
  'Student Profile': 'Profilul elevului',
  'Student Recorded Homework': 'Teme notate de elev',
  'Students': 'Elevi',
+ 'Students Not Present': 'Elevi absenți',
  'Summary': 'Rezumat',
  'Sun': 'Dum',
  'Support': 'Suport',
@@ -221,6 +222,7 @@ MANUAL = {"Access data on family's children?": 'Acces la datele copiilor din fam
  "Today's Messages": 'Mesajele de azi',
  'Tue': 'Mar',
  'Tutor': 'Diriginte',
+ 'Tutors': 'Diriginți',
  'Unit, Building, Street': 'Apartament, bloc, stradă',
  'User Account': 'Cont de utilizator',
  'User Photo': 'Fotografia utilizatorului',
@@ -232,5 +234,6 @@ MANUAL = {"Access data on family's children?": 'Acces la datele copiilor din fam
  'Website': 'Site web',
  'Wed': 'Mie',
  'Work': 'Serviciu',
+ 'Year Groups': 'Ani de studiu',
  'You have multiple roles within the system. Use the list below to switch role:': 'Aveți mai multe roluri în sistem. Folosiți lista de mai jos pentru a schimba rolul:',
  'Your request was successful, but some data was not properly saved.': 'Cererea a reușit, dar unele date nu au fost salvate corect.'}

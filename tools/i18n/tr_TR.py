@@ -659,7 +659,27 @@ T = {'A punctuation mark or space': 'Bir noktalama işareti veya boşluk',
  'Notify administrators about module updates': 'Modül güncellemelerini yöneticilere bildir',
  'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': "Gibbon'da modülleri yönetebilen herkes, yeni bir School Connect modülü "
                                                                                                                 'yayımlandığında bildirim alır.',
- 'No notifications about new School Connect module versions.': 'Yeni School Connect modülü sürümleri hakkında bildirim yok.'}
+ 'No notifications about new School Connect module versions.': 'Yeni School Connect modülü sürümleri hakkında bildirim yok.',
+ 'Insights': 'İstatistikler',
+ 'Registers': 'Yoklamalar',
+ 'Trends': 'Eğilimler',
+ 'Registers taken': 'Alınan yoklamalar',
+ '{taken} of {total}': '{total} içinden {taken}',
+ 'Not marked': 'İşaretlenmedi',
+ 'Attendance taken': 'Yoklama alındı',
+ 'Attendance not taken': 'Yoklama alınmadı',
+ 'Attendance rate': 'Devam oranı',
+ 'Average': 'Ortalama',
+ 'Latest week': 'Son hafta',
+ 'Whole School': 'Tüm okul',
+ 'Try Again': 'Tekrar dene',
+ 'Could not load Insights': 'İstatistikler yüklenemedi',
+ "You don't have access to Insights.": 'İstatistiklere erişiminiz yok.',
+ 'No classes are timetabled on this day.': 'Bu gün ders programında sınıf yok.',
+ 'No attendance has been recorded in this period yet.': 'Bu dönemde henüz yoklama kaydedilmedi.',
+ 'From class registers: each lesson counts once.': 'Sınıf yoklamalarından: her ders bir kez sayılır.',
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Haftalık devam oranı: mevcut veya devamsız olarak işaretlenen öğrenciler içinde '
+                                                                                                                      'mevcut olanlar. Okulun kapalı olduğu günler sayılmaz.'}
 
 P = {'At least {count} character': ('En az {count} karakter', 'En az {count} karakter'),
  'Behaviour records saved for {count} student!': ('{count} öğrenci için davranış kaydı kaydedildi!', '{count} öğrenci için davranış kayıtları kaydedildi!'),
@@ -690,7 +710,9 @@ P = {'At least {count} character': ('En az {count} karakter', 'En az {count} kar
  '{count} item': ('{count} öğe', '{count} öğe'),
  '{count} more class after this · {total} today': ('Bundan sonra {count} ders daha · bugün {total}', 'Bundan sonra {count} ders daha · bugün {total}'),
  '{count} entered': ('{count} girildi', '{count} girildi'),
- '{count} not saved yet': ('{count} kaydedilmedi', '{count} kaydedilmedi')}
+ '{count} not saved yet': ('{count} kaydedilmedi', '{count} kaydedilmedi'),
+ '{count} not taken': ('{count} alınmadı', '{count} alınmadı'),
+ '{count} student in registers not taken': ('Alınmayan yoklamalarda {count} öğrenci', 'Alınmayan yoklamalarda {count} öğrenci')}
 
 EXTRA = {'Present - Late': 'Mevcut - Geç', 'Present - Offsite': 'Mevcut - Okul Dışında',
          'Formative': 'Biçimlendirici', 'Summative': 'Düzey Belirleyici', 'Not Classified': 'Sınıflandırılmamış'}
@@ -702,6 +724,7 @@ GAPS = {'By Form Group': 'Şubeye Göre',
  'Course': 'Ders',
  'Enrolment should not exceed this number of students.': 'Kayıt sayısı bu öğrenci sayısını aşmamalıdır.',
  'Exclude from coverage?': 'Vekâletten hariç tutulsun mu?',
+ 'Form Groups': 'Şubeler',
  'Homework + Due Dates': 'Ödevler ve Teslim Tarihleri',
  'Impersonate User': 'Kullanıcı Olarak Giriş Yap',
  'Last Login: IP': 'Son Giriş: IP',

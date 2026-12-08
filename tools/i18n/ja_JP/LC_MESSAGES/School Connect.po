@@ -25,7 +25,7 @@ msgid ""
 "Android Keystore)"
 msgstr "デバイスの安全な保存領域（iOS のキーチェーンまたは Android Keystore）に保存されるサインイン用トークン"
 
-#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:914
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:946
 #: lib/screens/parent_dashboard_screen.dart:247
 msgid "About & Privacy"
 msgstr "このアプリについて・プライバシー"
@@ -79,7 +79,7 @@ msgid "All Year Groups"
 msgstr "すべての学年"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1073
+#: lib/screens/dashboard_screen.dart:1105
 msgid "All {count} class done for today"
 msgid_plural "All {count} classes done for today"
 msgstr[0] "本日の授業 {count}コマすべて完了"
@@ -93,7 +93,7 @@ msgstr "大文字と小文字を各1文字"
 msgid "App version"
 msgstr "アプリのバージョン"
 
-#: lib/screens/dashboard_screen.dart:916
+#: lib/screens/dashboard_screen.dart:948
 msgid "App version, connected school and your data"
 msgstr "バージョン、接続先の学校、あなたのデータ"
 
@@ -124,14 +124,30 @@ msgstr[0] "{count}文字以上"
 msgid "Attendance This Year"
 msgstr "今年度の出欠"
 
-#: lib/screens/dashboard_screen.dart:1134
+#: lib/screens/insights_screen.dart:352
+msgid "Attendance not taken"
+msgstr "出欠未記録"
+
+#: lib/screens/dashboard_screen.dart:1166
 msgid "Attendance not taken yet today"
 msgstr "本日はまだ出欠が取られていません"
+
+#: lib/screens/insights_screen.dart:636
+msgid "Attendance rate"
+msgstr "出席率"
 
 #: lib/screens/attendance_screen.dart:136
 #: lib/screens/form_group_attendance_screen.dart:131
 msgid "Attendance saved!"
 msgstr "出欠を保存しました！"
+
+#: lib/screens/insights_screen.dart:352
+msgid "Attendance taken"
+msgstr "出欠記録済み"
+
+#: lib/screens/insights_screen.dart:1160
+msgid "Average"
+msgstr "平均"
 
 #: lib/screens/log_behaviour_screen.dart:218
 msgid "Behaviour record saved!"
@@ -143,7 +159,7 @@ msgid "Behaviour records saved for {count} student!"
 msgid_plural "Behaviour records saved for {count} students!"
 msgstr[0] "{count}人の生徒の行動記録を保存しました！"
 
-#: lib/screens/dashboard_screen.dart:860
+#: lib/screens/dashboard_screen.dart:892
 msgid "Browse staff profiles"
 msgstr "教職員のプロフィールを見る"
 
@@ -162,11 +178,11 @@ msgstr "「デイリーアテンダンスを見る」の「クラス別」と「
 msgid "By Date"
 msgstr "日付別"
 
-#: lib/screens/dashboard_screen.dart:1276
+#: lib/screens/dashboard_screen.dart:1308
 msgid "By class"
 msgstr "クラス別"
 
-#: lib/screens/dashboard_screen.dart:1285
+#: lib/screens/dashboard_screen.dart:1317
 msgid "By student"
 msgstr "生徒別"
 
@@ -335,6 +351,11 @@ msgstr "ユーザー名を生成できませんでした"
 #: lib/screens/form_groups_screen.dart:46
 msgid "Could not load Form Groups"
 msgstr "ホームルームを読み込めませんでした"
+
+#: lib/screens/insights_screen.dart:140 lib/screens/insights_screen.dart:324
+#: lib/screens/insights_screen.dart:551
+msgid "Could not load Insights"
+msgstr "集計を読み込めませんでした"
 
 #: lib/screens/parent_dashboard_screen.dart:386
 msgid "Could not load activities"
@@ -648,7 +669,7 @@ msgstr "紐づく生徒の登録を作成"
 msgid "Current year"
 msgstr "今年度"
 
-#: lib/screens/dashboard_screen.dart:423
+#: lib/screens/dashboard_screen.dart:443
 #: lib/widgets/dashboard_home_action.dart:18
 msgid "Dashboard"
 msgstr "ダッシュボード"
@@ -762,6 +783,10 @@ msgstr "保護者への正式な呼び方"
 msgid "From a class register"
 msgstr "クラスの出欠から"
 
+#: lib/screens/insights_screen.dart:1147
+msgid "From class registers: each lesson counts once."
+msgstr "クラスの出欠から：各授業を1回として数えます。"
+
 #: lib/screens/attendance_status.dart:68
 msgid "From the form group register"
 msgstr "ホームルームの出欠から"
@@ -788,13 +813,13 @@ msgstr "Gibbon™ は Gibbon Education Ltd.（香港）の商標であり、許�
 msgid "Google Sign-In, only if your school uses it and you choose it"
 msgstr "Google でのサインイン（学校が採用し、あなたが選んだ場合のみ）"
 
-#: lib/screens/dashboard_screen.dart:880
+#: lib/screens/dashboard_screen.dart:912
 #: lib/screens/student_grades_screen.dart:104
 #: lib/screens/student_profile_screen.dart:289
 msgid "Grades"
 msgstr "成績"
 
-#: lib/screens/dashboard_screen.dart:1268
+#: lib/screens/dashboard_screen.dart:1300
 msgid "Grades, effort and comments for your classes"
 msgstr "クラスの成績・努力・コメント"
 
@@ -857,6 +882,10 @@ msgid ""
 "server."
 msgstr "ユーザーとしてのログインには、学校のサーバーに School Connect モジュール 1.16.09 以降が必要です。"
 
+#: lib/screens/dashboard_screen.dart:798 lib/screens/insights_screen.dart:102
+msgid "Insights"
+msgstr "集計"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:116
 msgid "Installed version is {version}."
@@ -900,9 +929,13 @@ msgstr "直近10登校日 — 時限ごと"
 msgid "Last 20 school days"
 msgstr "直近20登校日"
 
-#: lib/screens/dashboard_screen.dart:1067
+#: lib/screens/dashboard_screen.dart:1099
 msgid "Last class of the day"
 msgstr "本日最後の授業"
+
+#: lib/screens/insights_screen.dart:1161
+msgid "Latest week"
+msgstr "直近の週"
 
 #: lib/screens/string_store.dart
 msgid "Left (user status)"
@@ -930,7 +963,7 @@ msgstr "{date}から公開"
 msgid "Live since {date}"
 msgstr "{date}から公開中"
 
-#: lib/screens/dashboard_screen.dart:764
+#: lib/screens/dashboard_screen.dart:784
 #: lib/screens/log_behaviour_screen.dart:239
 msgid "Log Behaviour"
 msgstr "行動を記録"
@@ -939,7 +972,7 @@ msgstr "行動を記録"
 msgid "Logged in as"
 msgstr "ログイン中のユーザー"
 
-#: lib/screens/dashboard_screen.dart:839
+#: lib/screens/dashboard_screen.dart:871
 msgid "Manage users and school settings"
 msgstr "ユーザーと学校の設定を管理"
 
@@ -959,7 +992,7 @@ msgstr "本日の出欠を取る"
 msgid "Mark read"
 msgstr "既読にする"
 
-#: lib/screens/dashboard_screen.dart:776
+#: lib/screens/dashboard_screen.dart:808
 #: lib/screens/master_timetable_screen.dart:116
 msgid "Master Timetable"
 msgstr "全体時間割"
@@ -976,8 +1009,8 @@ msgstr "モジュールの更新が完了していません"
 msgid "Must be unique if set"
 msgstr "入力する場合は重複不可"
 
-#: lib/screens/dashboard_screen.dart:1109
-#: lib/screens/dashboard_screen.dart:869
+#: lib/screens/dashboard_screen.dart:1141
+#: lib/screens/dashboard_screen.dart:901
 #: lib/screens/form_groups_screen.dart:54
 msgid "My Form Groups"
 msgstr "担当ホームルーム"
@@ -993,7 +1026,7 @@ msgstr "名称と略称は必須です"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:152
-#: lib/screens/dashboard_screen.dart:746
+#: lib/screens/dashboard_screen.dart:766
 msgid "Next class: {class}"
 msgstr "次の授業：{class}"
 
@@ -1020,6 +1053,10 @@ msgid ""
 msgstr ""
 "広告、分析、トラッキング、クラッシュレポート、プッシュ通知サービスは一切ありません。アプリがあなたのデータを販売・共有することはありません。"
 
+#: lib/screens/insights_screen.dart:899
+msgid "No attendance has been recorded in this period yet."
+msgstr "この期間の出欠はまだ記録されていません。"
+
 #: lib/screens/view_reports_screen.dart:64
 msgid "No children found"
 msgstr "子どもが見つかりません"
@@ -1036,6 +1073,10 @@ msgstr "このアカウントに紐づく子どもはいません"
 msgid "No class"
 msgstr "クラスなし"
 
+#: lib/screens/insights_screen.dart:400
+msgid "No classes are timetabled on this day."
+msgstr "この日に時間割に入っているクラスはありません。"
+
 #: lib/screens/course_enrolment_by_class_screen.dart:92
 #: lib/screens/courses_screen.dart:191
 #: lib/screens/student_profile_screen.dart:337
@@ -1050,7 +1091,7 @@ msgstr "本日この教室での授業はありません"
 msgid "No classes scheduled"
 msgstr "予定されている授業はありません"
 
-#: lib/screens/dashboard_screen.dart:1037
+#: lib/screens/dashboard_screen.dart:1069
 msgid "No classes scheduled today"
 msgstr "本日予定されている授業はありません"
 
@@ -1141,6 +1182,7 @@ msgstr "人物が見つかりません"
 msgid "No phone on record"
 msgstr "登録されている電話番号はありません"
 
+#: lib/screens/insights_screen.dart:642 lib/screens/insights_screen.dart:723
 #: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "記録なし"
@@ -1180,7 +1222,7 @@ msgstr "時間割のデータが見つかりません"
 msgid "No timetable for this day"
 msgstr "この日の時間割はありません"
 
-#: lib/screens/dashboard_screen.dart:1031
+#: lib/screens/dashboard_screen.dart:1063
 msgid "No timetable for today"
 msgstr "本日の時間割はありません"
 
@@ -1214,6 +1256,10 @@ msgstr "現在登録されていません"
 #: lib/screens/person_enrolment_screen.dart:112
 msgid "Not enrolled in any classes yet"
 msgstr "まだどのクラスにも登録されていません"
+
+#: lib/screens/insights_screen.dart:359 lib/screens/insights_screen.dart:457
+msgid "Not marked"
+msgstr "未入力"
 
 #: lib/screens/about_screen.dart:90
 msgid "Not reported: update the School Connect module"
@@ -1249,8 +1295,8 @@ msgid "Notify administrators about module updates"
 msgstr "モジュールの更新を管理者に通知"
 
 #: lib/screens/attendance_menu_screen.dart:164
+#: lib/screens/dashboard_screen.dart:1225
 #: lib/screens/facility_timetable_screen.dart:393
-#: lib/screens/my_timetable_screen.dart:563
 msgid "Now"
 msgstr "現在"
 
@@ -1409,7 +1455,7 @@ msgstr "優先度1の連絡先には、常にすべての種類の連絡が届�
 msgid "Qualified"
 msgstr "有資格"
 
-#: lib/screens/dashboard_screen.dart:796
+#: lib/screens/dashboard_screen.dart:828
 msgid "Quick Access"
 msgstr "クイックアクセス"
 
@@ -1429,6 +1475,14 @@ msgstr "最近の出欠"
 #: lib/screens/attendance_status.dart:70
 msgid "Recorded earlier today"
 msgstr "今日すでに記録済み"
+
+#: lib/screens/insights_screen.dart:95
+msgid "Registers"
+msgstr "出欠記録"
+
+#: lib/screens/insights_screen.dart:449
+msgid "Registers taken"
+msgstr "記録済みの出欠"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/special_days_screen.dart:450
@@ -1537,7 +1591,7 @@ msgid ""
 " on the website."
 msgstr "開門・始業・終業・閉門の時刻はここでは設定しません — ウェブサイトで設定してください。"
 
-#: lib/screens/dashboard_screen.dart:849
+#: lib/screens/dashboard_screen.dart:881
 msgid "Search and view student profiles"
 msgstr "生徒のプロフィールを検索・表示"
 
@@ -1664,12 +1718,12 @@ msgstr "送信済み"
 msgid "Surname *"
 msgstr "姓 *"
 
-#: lib/screens/dashboard_screen.dart:467
+#: lib/screens/dashboard_screen.dart:487
 #: lib/screens/parent_dashboard_screen.dart:234
 msgid "Switch Role"
 msgstr "役割を切り替え"
 
-#: lib/screens/dashboard_screen.dart:473
+#: lib/screens/dashboard_screen.dart:493
 #: lib/screens/parent_dashboard_screen.dart:239
 #: lib/screens/school_year_picker_screen.dart:87
 msgid "Switch School Year"
@@ -1686,7 +1740,7 @@ msgid "Taken"
 msgstr "取得済み"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1130
+#: lib/screens/dashboard_screen.dart:1162
 msgid "Taken at {time}"
 msgstr "{time} に取得"
 
@@ -1782,21 +1836,25 @@ msgid ""
 " undone."
 msgstr "このクラスの登録と時間割のデータがすべて削除されます。元に戻すことはできません。"
 
-#: lib/screens/dashboard_screen.dart:785
+#: lib/screens/dashboard_screen.dart:817
 #: lib/screens/facility_list_screen.dart:118
 msgid "Timetable by Facility"
 msgstr "施設別の時間割"
 
-#: lib/screens/dashboard_screen.dart:990
+#: lib/screens/dashboard_screen.dart:1022
 msgid "Today's Timetable"
 msgstr "本日の時間割"
 
-#: lib/screens/dashboard_screen.dart:575
+#: lib/screens/insights_screen.dart:99
+msgid "Trends"
+msgstr "推移"
+
+#: lib/screens/dashboard_screen.dart:595
 msgid "Trial access"
 msgstr "試用アクセス"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:574
+#: lib/screens/dashboard_screen.dart:594
 msgid "Trial — {count} day left"
 msgid_plural "Trial — {count} days left"
 msgstr[0] "試用期間 — 残り{count}日"
@@ -1804,6 +1862,10 @@ msgstr[0] "試用期間 — 残り{count}日"
 #: lib/screens/admin_screen.dart:167
 msgid "Troubleshoot by seeing the app as another user"
 msgstr "別のユーザーの表示でアプリを確認してトラブルに対応"
+
+#: lib/screens/insights_screen.dart:161
+msgid "Try Again"
+msgstr "再試行"
 
 #: lib/screens/student_personal_screen.dart:119
 #: lib/screens/student_profile_screen.dart:179
@@ -1910,7 +1972,7 @@ msgstr "ビデオ授業：オンライン授業には学校が選んだビデオ
 msgid "View Attendance"
 msgstr "出欠を見る"
 
-#: lib/screens/dashboard_screen.dart:1009
+#: lib/screens/dashboard_screen.dart:1041
 #: lib/screens/parent_dashboard_screen.dart:591
 msgid "View Full Timetable"
 msgstr "時間割全体を見る"
@@ -1927,7 +1989,7 @@ msgstr "宿題カレンダーを見る"
 msgid "View Timetable"
 msgstr "時間割を見る"
 
-#: lib/screens/dashboard_screen.dart:871
+#: lib/screens/dashboard_screen.dart:903
 msgid "View and manage Form Groups"
 msgstr "ホームルームの表示・管理"
 
@@ -1951,11 +2013,11 @@ msgstr "写真を見る"
 msgid "View students in this class"
 msgstr "このクラスの生徒を見る"
 
-#: lib/screens/dashboard_screen.dart:882
+#: lib/screens/dashboard_screen.dart:914
 msgid "View your grades"
 msgstr "自分の成績を見る"
 
-#: lib/screens/dashboard_screen.dart:900
+#: lib/screens/dashboard_screen.dart:932
 msgid "View your report cards"
 msgstr "通知表を見る"
 
@@ -1968,8 +2030,14 @@ msgstr "{name} として表示中"
 msgid "Virtual Classroom"
 msgstr "オンライン教室"
 
+#: lib/screens/insights_screen.dart:914
+msgid ""
+"Weekly attendance rate: present out of students marked present or absent. "
+"Days the school is closed are left out."
+msgstr "週ごとの出席率：出席または欠席と記録された生徒のうち出席した割合。学校が休みの日は含みません。"
+
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:522
+#: lib/screens/dashboard_screen.dart:542
 msgid "Welcome, {name}!"
 msgstr "ようこそ、{name} さん！"
 
@@ -1980,6 +2048,10 @@ msgstr "アプリが行わないこと"
 #: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "アプリがこのデバイスに保存するもの"
+
+#: lib/screens/insights_screen.dart:894 lib/screens/insights_screen.dart:905
+msgid "Whole School"
+msgstr "学校全体"
 
 #: lib/screens/student_enrolment_edit_screen.dart:221
 #: lib/screens/user_edit_screen.dart:691
@@ -2008,6 +2080,10 @@ msgstr ""
 #: lib/screens/student_homework_section.dart:226
 msgid "You can use this section to record your own homework."
 msgstr "ここで自分の宿題を記録できます。"
+
+#: lib/screens/insights_screen.dart:106
+msgid "You don't have access to Insights."
+msgstr "集計を表示する権限がありません。"
 
 #: lib/screens/data_family_edit_screen.dart:183
 msgid ""
@@ -2087,7 +2163,7 @@ msgid "{absent} absent of {total} sessions recorded"
 msgstr "記録された {total} 回中 {absent} 回欠席"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1131
+#: lib/screens/dashboard_screen.dart:1163 lib/screens/insights_screen.dart:684
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "欠席 {count}人"
@@ -2113,13 +2189,13 @@ msgid_plural "{count} classes"
 msgstr[0] "{count}クラス"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1069
+#: lib/screens/dashboard_screen.dart:1101
 msgid "{count} class remaining · {done} done"
 msgid_plural "{count} classes remaining · {done} done"
 msgstr[0] "残り{count}コマ · 完了{done}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1071
+#: lib/screens/dashboard_screen.dart:1103
 msgid "{count} class today"
 msgid_plural "{count} classes today"
 msgstr[0] "本日の授業 {count}コマ"
@@ -2163,13 +2239,13 @@ msgid_plural "{count} items"
 msgstr[0] "{count}件"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1132
+#: lib/screens/dashboard_screen.dart:1164
 msgid "{count} late"
 msgid_plural "{count} late"
 msgstr[0] "遅刻 {count}人"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1065
+#: lib/screens/dashboard_screen.dart:1097
 msgid "{count} more class after this · {total} today"
 msgid_plural "{count} more classes after this · {total} today"
 msgstr[0] "このあと{count}コマ · 本日{total}コマ"
@@ -2181,6 +2257,12 @@ msgstr[0] "このあと{count}コマ · 本日{total}コマ"
 msgid "{count} not saved yet"
 msgid_plural "{count} not saved yet"
 msgstr[0] "{count}件未保存"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:409
+msgid "{count} not taken"
+msgid_plural "{count} not taken"
+msgstr[0] "未記録 {count}件"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/student_marks_screen.dart:340
@@ -2233,6 +2315,12 @@ msgid_plural "{count} students enrolled"
 msgstr[0] "登録生徒 {count}人"
 
 #. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:461
+msgid "{count} student in registers not taken"
+msgid_plural "{count} students in registers not taken"
+msgstr[0] "未記録の出欠の生徒 {count}人"
+
+#. Keep {placeholders} exactly as they are.
 #: lib/screens/notifications_screen.dart:253
 msgid "{count} time"
 msgid_plural "{count} times"
@@ -2263,6 +2351,11 @@ msgstr "{count}分前"
 #: lib/screens/string_store.dart
 msgid "{label}: "
 msgstr "{label}："
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:451
+msgid "{taken} of {total}"
+msgstr "{total}件中{taken}件"
 
 #: lib/screens/course_manage_list_screen.dart:283
 msgid "— None —"
@@ -2790,6 +2883,10 @@ msgid "Form Group"
 msgstr "ホームルーム"
 
 # Gibbon core string: corrects Gibbon's translation for the app
+msgid "Form Groups"
+msgstr "ホームルーム"
+
+# Gibbon core string: corrects Gibbon's translation for the app
 msgid "Formal Assessment"
 msgstr "外部評価"
 
@@ -3285,6 +3382,10 @@ msgstr "生徒番号"
 # Gibbon core string: corrects Gibbon's translation for the app
 msgid "Student Recorded Homework"
 msgstr "生徒が記録した宿題"
+
+# Gibbon core string: corrects Gibbon's translation for the app
+msgid "Students Not Present"
+msgstr "欠席の生徒"
 
 # Gibbon core string: corrects Gibbon's translation for the app
 msgid "Submit"

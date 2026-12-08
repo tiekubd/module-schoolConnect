@@ -722,7 +722,28 @@ T = {'A punctuation mark or space': 'Een leesteken of een spatie',
  'Notify administrators about module updates': 'Beheerders informeren over module-updates',
  'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Iedereen die in Gibbon modules mag beheren, krijgt een melding als er een nieuwe '
                                                                                                                 'School Connect-module uitkomt.',
- 'No notifications about new School Connect module versions.': 'Geen meldingen over nieuwe versies van de School Connect-module.'}
+ 'No notifications about new School Connect module versions.': 'Geen meldingen over nieuwe versies van de School Connect-module.',
+ 'Insights': 'Inzichten',
+ 'Registers': 'Registers',
+ 'Trends': 'Trends',
+ 'Registers taken': 'Ingevulde registers',
+ '{taken} of {total}': '{taken} van {total}',
+ 'Not marked': 'Niet gemarkeerd',
+ 'Attendance taken': 'Aanwezigheid geregistreerd',
+ 'Attendance not taken': 'Aanwezigheid niet geregistreerd',
+ 'Attendance rate': 'Aanwezigheidspercentage',
+ 'Average': 'Gemiddeld',
+ 'Latest week': 'Laatste week',
+ 'Whole School': 'Hele school',
+ 'Try Again': 'Opnieuw proberen',
+ 'Could not load Insights': 'Inzichten laden mislukt',
+ "You don't have access to Insights.": 'Je hebt geen toegang tot Inzichten.',
+ 'No classes are timetabled on this day.': 'Er staan op deze dag geen lesgroepen op het rooster.',
+ 'No attendance has been recorded in this period yet.': 'In deze periode is nog geen aanwezigheid geregistreerd.',
+ 'From class registers: each lesson counts once.': 'Uit lesgroepregistraties: elke les telt één keer.',
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Wekelijks aanwezigheidspercentage: aanwezig van de leerlingen die als aanwezig '
+                                                                                                                      'of afwezig zijn gemarkeerd. Dagen waarop de school gesloten is, tellen niet '
+                                                                                                                      'mee.'}
 
 P = {'At least {count} character': ('Minstens {count} teken', 'Minstens {count} tekens'),
  'Behaviour records saved for {count} student!': ('Gedragsnotitie opgeslagen voor {count} leerling!', 'Gedragsnotities opgeslagen voor {count} leerlingen!'),
@@ -753,7 +774,9 @@ P = {'At least {count} character': ('Minstens {count} teken', 'Minstens {count} 
  '{count} item': ('{count} item', '{count} items'),
  '{count} more class after this · {total} today': ('Nog {count} les hierna · {total} vandaag', 'Nog {count} lessen hierna · {total} vandaag'),
  '{count} entered': ('{count} ingevoerd', '{count} ingevoerd'),
- '{count} not saved yet': ('{count} nog niet opgeslagen', '{count} nog niet opgeslagen')}
+ '{count} not saved yet': ('{count} nog niet opgeslagen', '{count} nog niet opgeslagen'),
+ '{count} not taken': ('{count} niet ingevuld', '{count} niet ingevuld'),
+ '{count} student in registers not taken': ('{count} leerling in registers die niet zijn ingevuld', '{count} leerlingen in registers die niet zijn ingevuld')}
 
 EXTRA = {'Present - Late': 'Aanwezig - te laat', 'Present - Offsite': 'Aanwezig - buiten school',
          'Formative': 'Formatief', 'Summative': 'Summatief', 'Not Classified': 'Niet ingedeeld'}

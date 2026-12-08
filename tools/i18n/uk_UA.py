@@ -691,7 +691,27 @@ T = {'A punctuation mark or space': 'Розділовий знак або про
  'Notify administrators about module updates': 'Сповіщати адміністраторів про оновлення модуля',
  'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Усі, хто може керувати модулями в Gibbon, отримують сповіщення, коли виходить новий '
                                                                                                                 'модуль School Connect.',
- 'No notifications about new School Connect module versions.': 'Без сповіщень про нові версії модуля School Connect.'}
+ 'No notifications about new School Connect module versions.': 'Без сповіщень про нові версії модуля School Connect.',
+ 'Insights': 'Аналітика',
+ 'Registers': 'Журнали',
+ 'Trends': 'Тенденції',
+ 'Registers taken': 'Відмічені журнали',
+ '{taken} of {total}': '{taken} з {total}',
+ 'Not marked': 'Не позначено',
+ 'Attendance taken': 'Присутність відмічено',
+ 'Attendance not taken': 'Присутність не відмічено',
+ 'Attendance rate': 'Рівень відвідуваності',
+ 'Average': 'Середнє',
+ 'Latest week': 'Останній тиждень',
+ 'Whole School': 'Уся школа',
+ 'Try Again': 'Спробувати ще раз',
+ 'Could not load Insights': 'Не вдалося завантажити аналітику',
+ "You don't have access to Insights.": 'У вас немає доступу до аналітики.',
+ 'No classes are timetabled on this day.': 'Цього дня в розкладі немає занять.',
+ 'No attendance has been recorded in this period yet.': 'У цей період відвідуваність ще не відмічали.',
+ 'From class registers: each lesson counts once.': 'Із журналів занять: кожен урок рахується один раз.',
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Тижневий рівень відвідуваності: присутні серед учнів, позначених як присутні '
+                                                                                                                      'або відсутні. Дні, коли школа зачинена, не враховуються.'}
 
 P = {'All {count} class done for today': ('Усі уроки на сьогодні завершено ({count})',
                                       'Усі уроки на сьогодні завершено ({count})',
@@ -743,7 +763,12 @@ P = {'All {count} class done for today': ('Усі уроки на сьогодн
  '{count} time': ('{count} раз', '{count} рази', '{count} разів', '{count} разу'),
  '{count} user': ('{count} користувач', '{count} користувачі', '{count} користувачів', '{count} користувача'),
  '{count} entered': ('{count} введена', '{count} введені', '{count} введених', '{count} введеної'),
- '{count} not saved yet': ('{count} незбережена', '{count} незбережені', '{count} незбережених', '{count} незбереженої')}
+ '{count} not saved yet': ('{count} незбережена', '{count} незбережені', '{count} незбережених', '{count} незбереженої'),
+ '{count} not taken': ('Не відмічено: {count}', 'Не відмічено: {count}', 'Не відмічено: {count}', 'Не відмічено: {count}'),
+ '{count} student in registers not taken': ('Учні в невідмічених журналах: {count}',
+                                            'Учні в невідмічених журналах: {count}',
+                                            'Учні в невідмічених журналах: {count}',
+                                            'Учні в невідмічених журналах: {count}')}
 
 EXTRA = {'Present - Late': 'Присутність - запізнення', 'Present - Offsite': 'Присутність - поза школою',
          'Formative': 'Формувальне', 'Summative': 'Підсумкове', 'Not Classified': 'Не класифіковано'}
@@ -758,6 +783,7 @@ GAPS = {'Apply': 'Застосувати',
  'Enrolment should not exceed this number of students.': 'Кількість зарахованих учнів не повинна перевищувати це число.',
  'Exclude from coverage?': 'Не залучати до замін?',
  'First Aid Qualification': 'Кваліфікація з першої допомоги',
+ 'Form Groups': 'Класи',
  'Homework + Due Dates': 'Домашні завдання й терміни',
  'Impersonate User': 'Увійти як користувач',
  'Last Login: IP': 'Останній вхід: IP',

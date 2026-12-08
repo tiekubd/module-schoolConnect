@@ -144,6 +144,7 @@ MANUAL = {"Access data on family's children?": '¿Acceder a los datos de los hij
  'Staff': 'Personal',
  'Student Enrolment': 'Matrícula de estudiante',
  'Student ID': 'ID del estudiante',
+ 'Students Not Present': 'Estudiantes no presentes',
  'Submitted Work': 'Trabajo entregado',
  'Support': 'Apoyo',
  'Support Staff': 'Personal de apoyo',

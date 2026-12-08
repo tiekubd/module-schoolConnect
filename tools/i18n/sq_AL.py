@@ -740,7 +740,27 @@ T = {'A punctuation mark or space': 'Një shenjë pikësimi ose hapësirë',
  'Notify administrators about module updates': 'Njoftoni administratorët për përditësimet e modulit',
  'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Kushdo që mund të menaxhojë modulet në Gibbon merr një njoftim kur del një modul i ri '
                                                                                                                 'School Connect.',
- 'No notifications about new School Connect module versions.': 'Pa njoftime për versione të reja të modulit School Connect.'}
+ 'No notifications about new School Connect module versions.': 'Pa njoftime për versione të reja të modulit School Connect.',
+ 'Insights': 'Statistika',
+ 'Registers': 'Regjistrat',
+ 'Trends': 'Tendencat',
+ 'Registers taken': 'Regjistra të marrë',
+ '{taken} of {total}': '{taken} nga {total}',
+ 'Not marked': 'Pa shënuar',
+ 'Attendance taken': 'Frekuentimi u mor',
+ 'Attendance not taken': 'Frekuentimi nuk u mor',
+ 'Attendance rate': 'Shkalla e frekuentimit',
+ 'Average': 'Mesatarja',
+ 'Latest week': 'Java e fundit',
+ 'Whole School': 'Gjithë shkolla',
+ 'Try Again': 'Provoni përsëri',
+ 'Could not load Insights': 'Statistikat nuk u ngarkuan dot',
+ "You don't have access to Insights.": 'Nuk keni qasje në statistika.',
+ 'No classes are timetabled on this day.': 'Nuk ka grupe në orar këtë ditë.',
+ 'No attendance has been recorded in this period yet.': 'Ende nuk është regjistruar frekuentim në këtë periudhë.',
+ 'From class registers: each lesson counts once.': 'Nga regjistrat e grupeve: çdo orë mësimi numërohet një herë.',
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Shkalla javore e frekuentimit: të pranishmit nga nxënësit e shënuar të '
+                                                                                                                      'pranishëm ose që mungojnë. Ditët kur shkolla është e mbyllur nuk llogariten.'}
 
 P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count} orët e sotme përfunduan'),
  'At least {count} character': ('Të paktën {count} karakter', 'Të paktën {count} karaktere'),
@@ -771,7 +791,9 @@ P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count}
  '{count} time': ('{count} herë', '{count} herë'),
  '{count} user': ('{count} përdorues', '{count} përdorues'),
  '{count} entered': ('{count} e vendosur', '{count} të vendosura'),
- '{count} not saved yet': ('{count} e paruajtur', '{count} të paruajtura')}
+ '{count} not saved yet': ('{count} e paruajtur', '{count} të paruajtura'),
+ '{count} not taken': ('{count} i pamarrë', '{count} të pamarrë'),
+ '{count} student in registers not taken': ('{count} nxënës në regjistra të pamarrë', '{count} nxënës në regjistra të pamarrë')}
 
 EXTRA = {'Present - Late': 'I pranishëm - Vonesë', 'Present - Offsite': 'I pranishëm - Jashtë shkollës',
          'Formative': 'Formuese', 'Summative': 'Përmbledhëse', 'Not Classified': 'E paklasifikuar'}
@@ -792,6 +814,7 @@ GAPS = {'Apply': 'Zbato',
  'Exclude from coverage?': 'Të përjashtohet nga zëvendësimet?',
  'First Aid Qualification': 'Certifikata e ndihmës së parë',
  'Form Group': 'Klasa',
+ 'Form Groups': 'Klasat',
  'Generate': 'Gjenero',
  'Head of Year': 'Përgjegjësi i nivelit',
  'Homework + Due Dates': 'Detyrat e shtëpisë dhe afatet',

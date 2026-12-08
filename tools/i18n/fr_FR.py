@@ -733,7 +733,27 @@ T = {'A punctuation mark or space': 'Un signe de ponctuation ou une espace',
  'Notify administrators about module updates': 'Avertir les administrateurs des mises à jour du module',
  'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Les personnes qui peuvent gérer les modules dans Gibbon reçoivent une notification à '
                                                                                                                 'la sortie d’un nouveau module School Connect.',
- 'No notifications about new School Connect module versions.': 'Aucune notification sur les nouvelles versions du module School Connect.'}
+ 'No notifications about new School Connect module versions.': 'Aucune notification sur les nouvelles versions du module School Connect.',
+ 'Insights': 'Statistiques',
+ 'Registers': 'Appels',
+ 'Trends': 'Tendances',
+ 'Registers taken': 'Appels faits',
+ '{taken} of {total}': '{taken} sur {total}',
+ 'Not marked': 'Non marqué',
+ 'Attendance taken': 'Présences prises',
+ 'Attendance not taken': 'Présences non prises',
+ 'Attendance rate': 'Taux de présence',
+ 'Average': 'Moyenne',
+ 'Latest week': 'Dernière semaine',
+ 'Whole School': 'Tout l’établissement',
+ 'Try Again': 'Réessayer',
+ 'Could not load Insights': 'Impossible de charger les statistiques',
+ "You don't have access to Insights.": 'Vous n’avez pas accès aux statistiques.',
+ 'No classes are timetabled on this day.': 'Aucun cours n’est prévu à l’emploi du temps ce jour-là.',
+ 'No attendance has been recorded in this period yet.': 'Aucune présence n’a encore été enregistrée sur cette période.',
+ 'From class registers: each lesson counts once.': 'D’après les appels de cours\xa0: chaque séance compte une fois.',
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Taux de présence hebdomadaire\xa0: présents parmi les élèves marqués présents '
+                                                                                                                      'ou absents. Les jours de fermeture de l’établissement ne sont pas comptés.'}
 
 P = {'At least {count} character': ('Au moins {count} caractère', 'Au moins {count} caractères'),
  'Behaviour records saved for {count} student!': ('Fiche de comportement enregistrée pour {count} élève\xa0!', 'Fiches de comportement enregistrées pour {count} élèves\xa0!'),
@@ -764,11 +784,14 @@ P = {'At least {count} character': ('Au moins {count} caractère', 'Au moins {co
  '{count} item': ('{count} élément', '{count} éléments'),
  '{count} more class after this · {total} today': ('Encore {count} cours ensuite · {total} aujourd’hui', 'Encore {count} cours ensuite · {total} aujourd’hui'),
  '{count} entered': ('{count} saisie', '{count} saisies'),
- '{count} not saved yet': ('{count} non enregistrée', '{count} non enregistrées')}
+ '{count} not saved yet': ('{count} non enregistrée', '{count} non enregistrées'),
+ '{count} not taken': ('{count} non fait', '{count} non faits'),
+ '{count} student in registers not taken': ('{count} élève dans des appels non faits', '{count} élèves dans des appels non faits')}
 
 GAPS = {'By Form Group': 'Par classe',
  'Course': 'Matière',
  'Descriptor': 'Descripteur',
+ 'Form Groups': 'Classes',
  'Homework + Due Dates': 'Devoirs et dates limites',
  'Layers': 'Couches',
  'No upcoming due dates!': 'Aucune date limite à venir\xa0!',

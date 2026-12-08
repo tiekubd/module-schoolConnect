@@ -426,4 +426,8 @@ FINAL = {
     'Your request was successful, but some data was not properly saved.': 'La sol·licitud s’ha completat, però algunes dades no s’han desat correctament.',   # app 1.16.13–1.16.17
     'Attainment': 'Assoliment',   # markbook field default names (app 1.16.18)
     'Effort': 'Esforç',   # markbook field default names (app 1.16.18)
+    'Form Groups': 'Grups classe',   # Insights (app 1.16.27)
+    'Year Groups': 'Nivells',   # Insights (app 1.16.27)
+    'Tutors': 'Tutors',   # Insights (app 1.16.27)
+    'Students Not Present': 'Alumnes no presents',   # Insights (app 1.16.27)
 }

@@ -485,7 +485,26 @@ T = {'A punctuation mark or space': '一个标点符号或空格',
  'Updates': '更新',
  'Notify administrators about module updates': '通知管理员模块更新',
  'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': '可在 Gibbon 中管理模块的用户会在新的 School Connect 模块发布时收到通知。',
- 'No notifications about new School Connect module versions.': '不通知 School Connect 模块的新版本。'}
+ 'No notifications about new School Connect module versions.': '不通知 School Connect 模块的新版本。',
+ 'Insights': '统计',
+ 'Registers': '考勤登记',
+ 'Trends': '趋势',
+ 'Registers taken': '已完成考勤',
+ '{taken} of {total}': '{taken}/{total}',
+ 'Not marked': '未标记',
+ 'Attendance taken': '已考勤',
+ 'Attendance not taken': '未考勤',
+ 'Attendance rate': '出勤率',
+ 'Average': '平均',
+ 'Latest week': '最近一周',
+ 'Whole School': '全校',
+ 'Try Again': '重试',
+ 'Could not load Insights': '无法加载统计',
+ "You don't have access to Insights.": '您没有权限查看统计。',
+ 'No classes are timetabled on this day.': '这一天的课表中没有教学班。',
+ 'No attendance has been recorded in this period yet.': '这段时间还没有考勤记录。',
+ 'From class registers: each lesson counts once.': '来自教学班考勤：每节课计一次。',
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': '每周出勤率：在标记为出勤或缺勤的学生中出勤的比例。学校关闭的日子不计入。'}
 
 P = {'All {count} class done for today': ('今天全部 {count} 节已完成',),
  'At least {count} character': ('至少 {count} 个字符',),
@@ -516,7 +535,9 @@ P = {'All {count} class done for today': ('今天全部 {count} 节已完成',),
  '{count} time': ('{count} 次',),
  '{count} user': ('{count} 名用户',),
  '{count} entered': ('已录入 {count}',),
- '{count} not saved yet': ('{count} 项未保存',)}
+ '{count} not saved yet': ('{count} 项未保存',),
+ '{count} not taken': ('{count} 个未考勤',),
+ '{count} student in registers not taken': ('未考勤的登记中有 {count} 名学生',)}
 
 EXTRA = {'Formative': '进展性', 'Not Classified': '未分类', 'Present - Late': '出勤 - 迟到', 'Present - Offsite': '出勤 - 校外', 'Summative': '总结性'}
 

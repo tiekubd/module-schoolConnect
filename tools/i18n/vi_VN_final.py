@@ -427,4 +427,8 @@ FINAL = {
     'Your request was successful, but some data was not properly saved.': 'Yêu cầu của bạn đã thực hiện, nhưng một số dữ liệu không được lưu đúng cách.',   # app 1.16.13–1.16.17
     'Attainment': 'Kết quả học tập',   # markbook field default names (app 1.16.18)
     'Effort': 'Nỗ lực',   # markbook field default names (app 1.16.18)
+    'Form Groups': 'Các lớp chủ nhiệm',   # Insights (app 1.16.27)
+    'Year Groups': 'Các khối',   # Insights (app 1.16.27)
+    'Tutors': 'Giáo viên chủ nhiệm',   # Insights (app 1.16.27)
+    'Students Not Present': 'Học sinh vắng mặt',   # Insights (app 1.16.27)
 }

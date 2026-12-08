@@ -426,4 +426,8 @@ FINAL = {
     'Your request was successful, but some data was not properly saved.': 'Kërkesa juaj u krye, por disa të dhëna nuk u ruajtën si duhet.',   # app 1.16.13–1.16.17
     'Attainment': 'Arritja',   # markbook field default names (app 1.16.18)
     'Effort': 'Përpjekja',   # markbook field default names (app 1.16.18)
+    'Form Groups': 'Klasat',   # Insights (app 1.16.27)
+    'Year Groups': 'Nivelet',   # Insights (app 1.16.27)
+    'Tutors': 'Mësuesit kujdestarë',   # Insights (app 1.16.27)
+    'Students Not Present': 'Nxënësit që mungojnë',   # Insights (app 1.16.27)
 }

@@ -766,7 +766,27 @@ T = {'A punctuation mark or space': 'Một dấu câu hoặc khoảng trắng',
  'Notify administrators about module updates': 'Thông báo cho quản trị viên về bản cập nhật module',
  'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'Những người quản lý module trong Gibbon sẽ nhận thông báo khi có module School '
                                                                                                                 'Connect mới.',
- 'No notifications about new School Connect module versions.': 'Không thông báo về phiên bản module School Connect mới.'}
+ 'No notifications about new School Connect module versions.': 'Không thông báo về phiên bản module School Connect mới.',
+ 'Insights': 'Thống kê',
+ 'Registers': 'Sổ điểm danh',
+ 'Trends': 'Xu hướng',
+ 'Registers taken': 'Đã điểm danh',
+ '{taken} of {total}': '{taken}/{total}',
+ 'Not marked': 'Chưa đánh dấu',
+ 'Attendance taken': 'Đã điểm danh',
+ 'Attendance not taken': 'Chưa điểm danh',
+ 'Attendance rate': 'Tỷ lệ chuyên cần',
+ 'Average': 'Trung bình',
+ 'Latest week': 'Tuần gần nhất',
+ 'Whole School': 'Toàn trường',
+ 'Try Again': 'Thử lại',
+ 'Could not load Insights': 'Không thể tải thống kê',
+ "You don't have access to Insights.": 'Bạn không có quyền xem thống kê.',
+ 'No classes are timetabled on this day.': 'Không có lớp học nào trong thời khóa biểu vào ngày này.',
+ 'No attendance has been recorded in this period yet.': 'Chưa có dữ liệu điểm danh trong khoảng thời gian này.',
+ 'From class registers: each lesson counts once.': 'Từ điểm danh lớp học: mỗi tiết được tính một lần.',
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'Tỷ lệ chuyên cần hằng tuần: số có mặt trên số học sinh được đánh dấu có mặt '
+                                                                                                                      'hoặc vắng mặt. Không tính những ngày trường nghỉ.'}
 
 P = {'All {count} class done for today': ('Đã xong cả {count} tiết học hôm nay',),
  'At least {count} character': ('Ít nhất {count} ký tự',),
@@ -797,7 +817,9 @@ P = {'All {count} class done for today': ('Đã xong cả {count} tiết học h
  '{count} time': ('{count} lần',),
  '{count} user': ('{count} người dùng',),
  '{count} entered': ('Đã nhập {count}',),
- '{count} not saved yet': ('{count} chưa lưu',)}
+ '{count} not saved yet': ('{count} chưa lưu',),
+ '{count} not taken': ('{count} chưa điểm danh',),
+ '{count} student in registers not taken': ('{count} học sinh thuộc sổ chưa điểm danh',)}
 
 EXTRA = {'Present - Late': 'Có mặt - Đi muộn', 'Present - Offsite': 'Có mặt - Ngoài trường',
          'Formative': 'Thường xuyên', 'Summative': 'Định kỳ', 'Not Classified': 'Chưa phân loại'}
@@ -816,6 +838,7 @@ GAPS = {'Apply': 'Áp dụng',
  'Enrolment should not exceed this number of students.': 'Số học sinh ghi danh không nên vượt quá số này.',
  'Exclude from coverage?': 'Không phân công dạy thay?',
  'First Aid Qualification': 'Chứng chỉ sơ cứu',
+ 'Form Groups': 'Các lớp chủ nhiệm',
  'Head of Year': 'Trưởng khối',
  'Homework + Due Dates': 'Bài tập về nhà và hạn nộp',
  'Impersonate User': 'Đăng nhập với tư cách người dùng',

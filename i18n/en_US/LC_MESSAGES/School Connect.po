@@ -25,6 +25,14 @@ msgid_plural "Behaviour records saved for {count} students!"
 msgstr[0] "Behavior records saved for {count} student!"
 msgstr[1] "Behavior records saved for {count} students!"
 
+#: lib/screens/admin_settings_screen.dart:218
+msgid ""
+"By Class and By Form Group in View Daily Attendance follow each role's "
+"Attendance permissions, as on the website."
+msgstr ""
+"By Class and By Homeroom in View Daily Attendance follow each role's "
+"Attendance permissions, as on the website."
+
 #: lib/screens/attendance_menu_screen.dart:124
 msgid "Choose any Form Group"
 msgstr "Choose any Homeroom"
@@ -68,17 +76,21 @@ msgstr "Enrollable Year Groups"
 msgid "Form Group *"
 msgstr "Homeroom *"
 
+#: lib/screens/attendance_status.dart:68
+msgid "From the form group register"
+msgstr "From the homeroom register"
+
 #: lib/screens/about_screen.dart:291
 msgid "Licence check"
 msgstr "License check"
 
-#: lib/screens/dashboard_screen.dart:764
+#: lib/screens/dashboard_screen.dart:784
 #: lib/screens/log_behaviour_screen.dart:239
 msgid "Log Behaviour"
 msgstr "Log Behavior"
 
-#: lib/screens/dashboard_screen.dart:1109
-#: lib/screens/dashboard_screen.dart:869
+#: lib/screens/dashboard_screen.dart:1141
+#: lib/screens/dashboard_screen.dart:901
 #: lib/screens/form_groups_screen.dart:54
 msgid "My Form Groups"
 msgstr "My Homerooms"
@@ -98,6 +110,14 @@ msgid ""
 msgstr ""
 "Not wired up here yet — enrolling here does not auto-add courses. Finish "
 "course enrollment on the website if this student needs it."
+
+#: lib/screens/admin_settings_screen.dart:217
+msgid ""
+"Only Administrators see By Class and By Form Group in View Daily Attendance."
+" Permissions on the website are not changed."
+msgstr ""
+"Only Administrators see By Class and By Homeroom in View Daily Attendance. "
+"Permissions on the website are not changed."
 
 #: lib/screens/student_enrolment_edit_screen.dart:134
 #: lib/screens/user_edit_screen.dart:393
@@ -129,7 +149,7 @@ msgstr ""
 "This removes all enrollment and timetable data for this class. This cannot "
 "be undone."
 
-#: lib/screens/dashboard_screen.dart:871
+#: lib/screens/dashboard_screen.dart:903
 msgid "View and manage Form Groups"
 msgstr "View and manage Homerooms"
 

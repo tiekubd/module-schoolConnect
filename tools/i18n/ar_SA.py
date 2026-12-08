@@ -668,7 +668,27 @@ T = {'A punctuation mark or space': 'علامة ترقيم أو مسافة',
  'Notify administrators about module updates': 'إشعار المسؤولين بتحديثات الوحدة',
  'Everyone who can manage modules in Gibbon gets a notification when a new School Connect module is released.': 'يتلقى كل من يمكنه إدارة الوحدات في Gibbon إشعارًا عند إصدار وحدة School Connect '
                                                                                                                 'جديدة.',
- 'No notifications about new School Connect module versions.': 'لا إشعارات بشأن الإصدارات الجديدة من وحدة School Connect.'}
+ 'No notifications about new School Connect module versions.': 'لا إشعارات بشأن الإصدارات الجديدة من وحدة School Connect.',
+ 'Insights': 'رؤى',
+ 'Registers': 'السجلات',
+ 'Trends': 'الاتجاهات',
+ 'Registers taken': 'سجلات الحضور المُسجَّلة',
+ '{taken} of {total}': '{taken} من {total}',
+ 'Not marked': 'لم يُسجَّل بعد',
+ 'Attendance taken': 'تم تسجيل الحضور',
+ 'Attendance not taken': 'لم يُسجَّل الحضور',
+ 'Attendance rate': 'نسبة الحضور',
+ 'Average': 'المتوسط',
+ 'Latest week': 'آخر أسبوع',
+ 'Whole School': 'المدرسة كلها',
+ 'Try Again': 'حاول مرة أخرى',
+ 'Could not load Insights': 'تعذّر تحميل الرؤى',
+ "You don't have access to Insights.": 'ليس لديك إذن الوصول إلى الرؤى.',
+ 'No classes are timetabled on this day.': 'لا توجد شعب مجدولة في هذا اليوم.',
+ 'No attendance has been recorded in this period yet.': 'لم يُسجَّل أي حضور في هذه الفترة بعد.',
+ 'From class registers: each lesson counts once.': 'من سجلات حضور الشعب: تُحتسب كل حصة مرة واحدة.',
+ 'Weekly attendance rate: present out of students marked present or absent. Days the school is closed are left out.': 'نسبة الحضور الأسبوعية: الحاضرون من بين الطلاب المسجلين حاضرين أو غائبين. '
+                                                                                                                      'تُستثنى الأيام التي تكون فيها المدرسة مغلقة.'}
 
 P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف واحد على الأقل', 'حرفان على الأقل', '{count} أحرف على الأقل', '{count} حرفًا على الأقل', '{count} حرف على الأقل'),
  'Behaviour records saved for {count} student!': ('تم حفظ سجلات السلوك لـ {count} طالب!',
@@ -739,7 +759,14 @@ P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف 
                                                    '{count} حصة أخرى بعد هذه · {total} اليوم',
                                                    '{count} حصة أخرى بعد هذه · {total} اليوم'),
  '{count} entered': ('أُدخلت: {count}', 'أُدخلت: {count}', 'أُدخلت: {count}', 'أُدخلت: {count}', 'أُدخلت: {count}', 'أُدخلت: {count}'),
- '{count} not saved yet': ('لم يُحفظ: {count}', 'لم يُحفظ: {count}', 'لم يُحفظ: {count}', 'لم يُحفظ: {count}', 'لم يُحفظ: {count}', 'لم يُحفظ: {count}')}
+ '{count} not saved yet': ('لم يُحفظ: {count}', 'لم يُحفظ: {count}', 'لم يُحفظ: {count}', 'لم يُحفظ: {count}', 'لم يُحفظ: {count}', 'لم يُحفظ: {count}'),
+ '{count} not taken': ('غير مُسجَّل: {count}', 'غير مُسجَّل: {count}', 'غير مُسجَّل: {count}', 'غير مُسجَّل: {count}', 'غير مُسجَّل: {count}', 'غير مُسجَّل: {count}'),
+ '{count} student in registers not taken': ('الطلاب في سجلات غير مُسجَّلة: {count}',
+                                            'الطلاب في سجلات غير مُسجَّلة: {count}',
+                                            'الطلاب في سجلات غير مُسجَّلة: {count}',
+                                            'الطلاب في سجلات غير مُسجَّلة: {count}',
+                                            'الطلاب في سجلات غير مُسجَّلة: {count}',
+                                            'الطلاب في سجلات غير مُسجَّلة: {count}')}
 
 GAPS = {'Auto-Enrol Courses?': 'التسجيل التلقائي في المناهج؟',
  'Data Updates': 'تحديثات البيانات',
