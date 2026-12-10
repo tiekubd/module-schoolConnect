@@ -525,7 +525,23 @@ T = {'A punctuation mark or space': '一个标点符号或空格',
  'All marks are entered in the marked columns.': '已完成的列中所有成绩都已录入。',
  "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": '本学期的列。缺少的成绩指班级中某学生在标记为完成的列中没有成绩。平均分按 '
                                                                                                                                                                                                                                        'Gibbon '
-                                                                                                                                                                                                                                       '成绩册的方式计算：默认评估量表、数字成绩以及每列的权重。'}
+                                                                                                                                                                                                                                       '成绩册的方式计算：默认评估量表、数字成绩以及每列的权重。',
+ 'A lesson on the timetable is planned when its class has a lesson plan in the Planner that day at an overlapping time, so one plan can cover a double lesson. Closed days and classes off timetable are left out. A lesson taught by two teachers counts for each of them.': '当一个教学班当天在“教学计划”中有与课时时间重叠的教案时，课表上的该节课即视为已备课，因此一份教案可以覆盖连堂课。学校关闭的日子和停课的教学班不计入。两位教师共同任教的课分别计入每位教师。',
+ "Behaviour records of current students, as in Gibbon's Find Behaviour Patterns.": '在读学生的表现记录，与 Gibbon 的“查找表现模式”相同。',
+ "Behaviour records you created for current students, as in Gibbon's Behaviour module.": '您为在读学生创建的表现记录，与 Gibbon 的“表现”模块相同。',
+ 'Lessons planned each week': '每周已备课节数',
+ 'Next lesson without a plan': '下一节未备课的课',
+ 'No behaviour records in this period.': '这段时间没有表现记录。',
+ 'No negative records in this period.': '这段时间没有负面记录。',
+ 'No positive records in this period.': '这段时间没有正面记录。',
+ 'No records: {list}': '无记录：{list}',
+ 'No timetabled lessons this term.': '本学期课表上没有课。',
+ 'Records each week': '每周记录',
+ 'This term': '本学期',
+ 'This term so far': '本学期至今',
+ 'This week': '本周',
+ 'Next week': '下周',
+ 'Last school week': '最后一个教学周'}
 
 P = {'All {count} class done for today': ('今天全部 {count} 节已完成',),
  'At least {count} character': ('至少 {count} 个字符',),
@@ -566,7 +582,14 @@ P = {'All {count} class done for today': ('今天全部 {count} 节已完成',),
  '{count} class with nothing marked': ('{count} 个班级未评分',),
  '{count} missing mark': ('缺少 {count} 个成绩',),
  '{done} of {count} class fully marked': ('{done}/{count} 个班级已全部评分',),
- '{marked} of {count} column marked': ('已评分 {marked}/{count} 列',)}
+ '{marked} of {count} column marked': ('已评分 {marked}/{count} 列',),
+ '{planned} of {count} lesson planned': ('{count} 节课中 {planned} 节已备课',),
+ '{count} with homework': ('{count} 节有作业',),
+ '{count} record': ('{count} 条记录',),
+ '{count} negative record': ('{count} 条负面记录',),
+ '{count} positive record': ('{count} 条正面记录',),
+ 'recorded by {count} staff member': ('由 {count} 名教职员记录',),
+ '{done} of {count} student with a negative record': ('{count} 名学生中 {done} 名有负面记录',)}
 
 EXTRA = {'Formative': '进展性', 'Not Classified': '未分类', 'Present - Late': '出勤 - 迟到', 'Present - Offsite': '出勤 - 校外', 'Summative': '总结性'}
 

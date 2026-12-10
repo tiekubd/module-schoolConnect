@@ -821,7 +821,70 @@ T = {'A punctuation mark or space': 'Ein Satzzeichen oder ein Leerzeichen',
                                                                                                                                                                                                                                        'die '
                                                                                                                                                                                                                                        'Gewichtung '
                                                                                                                                                                                                                                        'jeder '
-                                                                                                                                                                                                                                       'Spalte.'}
+                                                                                                                                                                                                                                       'Spalte.',
+ 'A lesson on the timetable is planned when its class has a lesson plan in the Planner that day at an overlapping time, so one plan can cover a double lesson. Closed days and classes off timetable are left out. A lesson taught by two teachers counts for each of them.': 'Eine '
+                                                                                                                                                                                                                                                                              'Stunde '
+                                                                                                                                                                                                                                                                              'im '
+                                                                                                                                                                                                                                                                              'Stundenplan '
+                                                                                                                                                                                                                                                                              'gilt '
+                                                                                                                                                                                                                                                                              'als '
+                                                                                                                                                                                                                                                                              'geplant, '
+                                                                                                                                                                                                                                                                              'wenn '
+                                                                                                                                                                                                                                                                              'ihre '
+                                                                                                                                                                                                                                                                              'Lerngruppe '
+                                                                                                                                                                                                                                                                              'an '
+                                                                                                                                                                                                                                                                              'diesem '
+                                                                                                                                                                                                                                                                              'Tag '
+                                                                                                                                                                                                                                                                              'im '
+                                                                                                                                                                                                                                                                              'Planer '
+                                                                                                                                                                                                                                                                              'einen '
+                                                                                                                                                                                                                                                                              'Stundenentwurf '
+                                                                                                                                                                                                                                                                              'zu '
+                                                                                                                                                                                                                                                                              'einer '
+                                                                                                                                                                                                                                                                              'überschneidenden '
+                                                                                                                                                                                                                                                                              'Zeit '
+                                                                                                                                                                                                                                                                              'hat, '
+                                                                                                                                                                                                                                                                              'sodass '
+                                                                                                                                                                                                                                                                              'ein '
+                                                                                                                                                                                                                                                                              'Entwurf '
+                                                                                                                                                                                                                                                                              'eine '
+                                                                                                                                                                                                                                                                              'Doppelstunde '
+                                                                                                                                                                                                                                                                              'abdecken '
+                                                                                                                                                                                                                                                                              'kann. '
+                                                                                                                                                                                                                                                                              'Schließtage '
+                                                                                                                                                                                                                                                                              'und '
+                                                                                                                                                                                                                                                                              'Lerngruppen '
+                                                                                                                                                                                                                                                                              'außerhalb '
+                                                                                                                                                                                                                                                                              'des '
+                                                                                                                                                                                                                                                                              'Stundenplans '
+                                                                                                                                                                                                                                                                              'werden '
+                                                                                                                                                                                                                                                                              'nicht '
+                                                                                                                                                                                                                                                                              'berücksichtigt. '
+                                                                                                                                                                                                                                                                              'Eine '
+                                                                                                                                                                                                                                                                              'Stunde '
+                                                                                                                                                                                                                                                                              'mit '
+                                                                                                                                                                                                                                                                              'zwei '
+                                                                                                                                                                                                                                                                              'Lehrkräften '
+                                                                                                                                                                                                                                                                              'zählt '
+                                                                                                                                                                                                                                                                              'für '
+                                                                                                                                                                                                                                                                              'jede '
+                                                                                                                                                                                                                                                                              'von '
+                                                                                                                                                                                                                                                                              'ihnen.',
+ "Behaviour records of current students, as in Gibbon's Find Behaviour Patterns.": 'Verhaltenseinträge aktueller Schüler/innen, wie in Gibbons „Finden Sie Verhaltensmuster“.',
+ "Behaviour records you created for current students, as in Gibbon's Behaviour module.": 'Verhaltenseinträge, die Sie für aktuelle Schüler/innen erstellt haben, wie im Gibbon-Modul Verhalten.',
+ 'Lessons planned each week': 'Geplante Stunden pro Woche',
+ 'Next lesson without a plan': 'Nächste Stunde ohne Entwurf',
+ 'No behaviour records in this period.': 'Keine Verhaltenseinträge in diesem Zeitraum.',
+ 'No negative records in this period.': 'Keine negativen Einträge in diesem Zeitraum.',
+ 'No positive records in this period.': 'Keine positiven Einträge in diesem Zeitraum.',
+ 'No records: {list}': 'Keine Einträge: {list}',
+ 'No timetabled lessons this term.': 'Keine Stunden im Stundenplan in diesem Halbjahr.',
+ 'Records each week': 'Einträge pro Woche',
+ 'This term': 'Dieses Halbjahr',
+ 'This term so far': 'Dieses Halbjahr bisher',
+ 'This week': 'Diese Woche',
+ 'Next week': 'Nächste Woche',
+ 'Last school week': 'Letzte Schulwoche'}
 
 P = {'At least {count} character': ('Mindestens {count} Zeichen', 'Mindestens {count} Zeichen'),
  'Behaviour records saved for {count} student!': ('Verhaltenseintrag für {count} Schüler/in gespeichert!', 'Verhaltenseinträge für {count} Schüler/innen gespeichert!'),
@@ -862,7 +925,14 @@ P = {'At least {count} character': ('Mindestens {count} Zeichen', 'Mindestens {c
  '{count} class with nothing marked': ('{count} Klasse ohne Bewertung', '{count} Klassen ohne Bewertung'),
  '{count} missing mark': ('{count} fehlende Note', '{count} fehlende Noten'),
  '{done} of {count} class fully marked': ('{done} von {count} Klasse vollständig bewertet', '{done} von {count} Klassen vollständig bewertet'),
- '{marked} of {count} column marked': ('{marked} von {count} Spalte bewertet', '{marked} von {count} Spalten bewertet')}
+ '{marked} of {count} column marked': ('{marked} von {count} Spalte bewertet', '{marked} von {count} Spalten bewertet'),
+ '{planned} of {count} lesson planned': ('{planned} von {count} Stunde geplant', '{planned} von {count} Stunden geplant'),
+ '{count} with homework': ('{count} mit Hausaufgaben', '{count} mit Hausaufgaben'),
+ '{count} record': ('{count} Eintrag', '{count} Einträge'),
+ '{count} negative record': ('{count} negativer Eintrag', '{count} negative Einträge'),
+ '{count} positive record': ('{count} positiver Eintrag', '{count} positive Einträge'),
+ 'recorded by {count} staff member': ('erfasst von {count} Mitarbeiter/in', 'erfasst von {count} Mitarbeiter/innen'),
+ '{done} of {count} student with a negative record': ('{done} von {count} Schüler/in mit negativem Eintrag', '{done} von {count} Schüler/innen mit negativem Eintrag')}
 
 EXTRA = {'Formative': 'Formativ', 'Not Classified': 'Nicht klassifiziert', 'Present - Late': 'Anwesend - Verspätet', 'Present - Offsite': 'Anwesend - Außer Haus', 'Summative': 'Summativ'}
 
@@ -890,6 +960,7 @@ GAPS = {'Apply': 'Anwenden',
  'My Students': 'Meine Schüler/innen',
  'No upcoming due dates!': 'Keine anstehenden Abgabetermine!',
  'Not Reportable': 'Nicht zeugnisrelevant',
+ 'Observation': 'Beobachtung',
  'Off Timetable': 'Außerhalb des Stundenplans',
  'Over Enrolled': 'Überbelegt',
  'Raw Attainment Mark': 'Punktzahl',

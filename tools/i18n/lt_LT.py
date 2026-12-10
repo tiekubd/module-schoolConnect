@@ -770,7 +770,61 @@ T = {'A punctuation mark or space': 'Skyrybos ženklas arba tarpas',
                                                                                                                                                                                                                                        'ir '
                                                                                                                                                                                                                                        'kiekvieno '
                                                                                                                                                                                                                                        'stulpelio '
-                                                                                                                                                                                                                                       'svoris.'}
+                                                                                                                                                                                                                                       'svoris.',
+ 'A lesson on the timetable is planned when its class has a lesson plan in the Planner that day at an overlapping time, so one plan can cover a double lesson. Closed days and classes off timetable are left out. A lesson taught by two teachers counts for each of them.': 'Tvarkaraščio '
+                                                                                                                                                                                                                                                                              'pamoka '
+                                                                                                                                                                                                                                                                              'laikoma '
+                                                                                                                                                                                                                                                                              'suplanuota, '
+                                                                                                                                                                                                                                                                              'kai '
+                                                                                                                                                                                                                                                                              'jos '
+                                                                                                                                                                                                                                                                              'grupė '
+                                                                                                                                                                                                                                                                              'tą '
+                                                                                                                                                                                                                                                                              'dieną '
+                                                                                                                                                                                                                                                                              'Pamokų '
+                                                                                                                                                                                                                                                                              'planuoklyje '
+                                                                                                                                                                                                                                                                              'turi '
+                                                                                                                                                                                                                                                                              'pamokos '
+                                                                                                                                                                                                                                                                              'planą '
+                                                                                                                                                                                                                                                                              'persidengiančiu '
+                                                                                                                                                                                                                                                                              'laiku, '
+                                                                                                                                                                                                                                                                              'todėl '
+                                                                                                                                                                                                                                                                              'vienas '
+                                                                                                                                                                                                                                                                              'planas '
+                                                                                                                                                                                                                                                                              'gali '
+                                                                                                                                                                                                                                                                              'apimti '
+                                                                                                                                                                                                                                                                              'dvigubą '
+                                                                                                                                                                                                                                                                              'pamoką. '
+                                                                                                                                                                                                                                                                              'Nedarbo '
+                                                                                                                                                                                                                                                                              'dienos '
+                                                                                                                                                                                                                                                                              'ir '
+                                                                                                                                                                                                                                                                              'grupės '
+                                                                                                                                                                                                                                                                              'ne '
+                                                                                                                                                                                                                                                                              'pagal '
+                                                                                                                                                                                                                                                                              'tvarkaraštį '
+                                                                                                                                                                                                                                                                              'neįtraukiamos. '
+                                                                                                                                                                                                                                                                              'Pamoka '
+                                                                                                                                                                                                                                                                              'su '
+                                                                                                                                                                                                                                                                              'dviem '
+                                                                                                                                                                                                                                                                              'mokytojais '
+                                                                                                                                                                                                                                                                              'skaičiuojama '
+                                                                                                                                                                                                                                                                              'kiekvienam '
+                                                                                                                                                                                                                                                                              'iš '
+                                                                                                                                                                                                                                                                              'jų.',
+ "Behaviour records of current students, as in Gibbon's Find Behaviour Patterns.": 'Dabartinių mokinių elgesio įrašai, kaip Gibbon puslapyje „Rasti elgsenos šablonus“.',
+ "Behaviour records you created for current students, as in Gibbon's Behaviour module.": 'Jūsų sukurti dabartinių mokinių elgesio įrašai, kaip Gibbon modulyje „Elgesys“.',
+ 'Lessons planned each week': 'Suplanuotos pamokos kiekvieną savaitę',
+ 'Next lesson without a plan': 'Kita pamoka be plano',
+ 'No behaviour records in this period.': 'Šiuo laikotarpiu elgesio įrašų nėra.',
+ 'No negative records in this period.': 'Šiuo laikotarpiu neigiamų įrašų nėra.',
+ 'No positive records in this period.': 'Šiuo laikotarpiu teigiamų įrašų nėra.',
+ 'No records: {list}': 'Be įrašų: {list}',
+ 'No timetabled lessons this term.': 'Šį trimestrą tvarkaraštyje pamokų nėra.',
+ 'Records each week': 'Įrašai kiekvieną savaitę',
+ 'This term': 'Šis trimestras',
+ 'This term so far': 'Šis trimestras iki šiol',
+ 'This week': 'Ši savaitė',
+ 'Next week': 'Kita savaitė',
+ 'Last school week': 'Paskutinė mokslo savaitė'}
 
 P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})'),
  'At least {count} character': ('Bent {count} simbolis', 'Bent {count} simboliai', 'Bent {count} simbolių'),
@@ -813,7 +867,16 @@ P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({c
  '{count} class with nothing marked': ('Klasės be pažymių: {count}', 'Klasės be pažymių: {count}', 'Klasės be pažymių: {count}'),
  '{count} missing mark': ('Trūkstami pažymiai: {count}', 'Trūkstami pažymiai: {count}', 'Trūkstami pažymiai: {count}'),
  '{done} of {count} class fully marked': ('Visiškai įvertintos klasės: {done} iš {count}', 'Visiškai įvertintos klasės: {done} iš {count}', 'Visiškai įvertintos klasės: {done} iš {count}'),
- '{marked} of {count} column marked': ('Įvertinti stulpeliai: {marked} iš {count}', 'Įvertinti stulpeliai: {marked} iš {count}', 'Įvertinti stulpeliai: {marked} iš {count}')}
+ '{marked} of {count} column marked': ('Įvertinti stulpeliai: {marked} iš {count}', 'Įvertinti stulpeliai: {marked} iš {count}', 'Įvertinti stulpeliai: {marked} iš {count}'),
+ '{planned} of {count} lesson planned': ('Suplanuota pamokų: {planned} iš {count}', 'Suplanuota pamokų: {planned} iš {count}', 'Suplanuota pamokų: {planned} iš {count}'),
+ '{count} with homework': ('Su namų darbais: {count}', 'Su namų darbais: {count}', 'Su namų darbais: {count}'),
+ '{count} record': ('Įrašai: {count}', 'Įrašai: {count}', 'Įrašai: {count}'),
+ '{count} negative record': ('Neigiami įrašai: {count}', 'Neigiami įrašai: {count}', 'Neigiami įrašai: {count}'),
+ '{count} positive record': ('Teigiami įrašai: {count}', 'Teigiami įrašai: {count}', 'Teigiami įrašai: {count}'),
+ 'recorded by {count} staff member': ('Įrašė darbuotojų: {count}', 'Įrašė darbuotojų: {count}', 'Įrašė darbuotojų: {count}'),
+ '{done} of {count} student with a negative record': ('Mokiniai su neigiamu įrašu: {done} iš {count}',
+                                                      'Mokiniai su neigiamu įrašu: {done} iš {count}',
+                                                      'Mokiniai su neigiamu įrašu: {done} iš {count}')}
 
 EXTRA = {'Present - Late': 'Atvyko - pavėlavo', 'Present - Offsite': 'Atvyko - ne mokykloje',
          'Formative': 'Formuojamasis', 'Summative': 'Apibendrinamasis', 'Not Classified': 'Neklasifikuota'}
@@ -830,6 +893,7 @@ GAPS = {'Cancel Activities?': 'Atšaukti būrelius?',
  'Minimum Enrolment': 'Mažiausias mokinių skaičius',
  'My Students': 'Mano mokiniai',
  'Not Reportable': 'Neįtraukiama į ataskaitas',
+ 'Observation': 'Stebėjimas',
  'Off Timetable': 'Ne pagal tvarkaraštį',
  'Over Enrolled': 'Per daug mokinių',
  'Teacher': 'Mokytojas',

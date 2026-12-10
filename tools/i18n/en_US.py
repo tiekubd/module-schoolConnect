@@ -4,6 +4,8 @@
 SPARSE = True
 
 T = {'Behaviour record saved!': 'Behavior record saved!',
+ "Behaviour records of current students, as in Gibbon's Find Behaviour Patterns.": "Behavior records of current students, as in Gibbon's Find Behavior Patterns.",
+ "Behaviour records you created for current students, as in Gibbon's Behaviour module.": "Behavior records you created for current students, as in Gibbon's Behavior module.",
  "By Class and By Form Group in View Daily Attendance follow each role's Attendance permissions, as on the website.": "By Class and By Homeroom in View Daily Attendance follow each role's Attendance "
                                                                                                                       'permissions, as on the website.',
  'Choose any Form Group': 'Choose any Homeroom',
@@ -21,6 +23,7 @@ T = {'Behaviour record saved!': 'Behavior record saved!',
  'Log Behaviour': 'Log Behavior',
  'My Form Groups': 'My Homerooms',
  'No Form Groups found': 'No Homerooms found',
+ 'No behaviour records in this period.': 'No behavior records in this period.',
  'No markbook entries yet': 'No gradebook entries yet',
  'Not wired up here yet — enrolling here does not auto-add courses. Finish course enrolment on the website if this student needs it.': 'Not wired up here yet — enrolling here does not auto-add '
                                                                                                                                        'courses. Finish course enrollment on the website if this '

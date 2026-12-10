@@ -749,7 +749,64 @@ T = {'A punctuation mark or space': 'סימן פיסוק או רווח',
                                                                                                                                                                                                                                        'והשקילה '
                                                                                                                                                                                                                                        'של '
                                                                                                                                                                                                                                        'כל '
-                                                                                                                                                                                                                                       'עמודה.'}
+                                                                                                                                                                                                                                       'עמודה.',
+ 'A lesson on the timetable is planned when its class has a lesson plan in the Planner that day at an overlapping time, so one plan can cover a double lesson. Closed days and classes off timetable are left out. A lesson taught by two teachers counts for each of them.': 'שיעור '
+                                                                                                                                                                                                                                                                              'במערכת '
+                                                                                                                                                                                                                                                                              'נחשב '
+                                                                                                                                                                                                                                                                              'מתוכנן '
+                                                                                                                                                                                                                                                                              'כאשר '
+                                                                                                                                                                                                                                                                              'לקבוצת '
+                                                                                                                                                                                                                                                                              'הלימוד '
+                                                                                                                                                                                                                                                                              'שלו '
+                                                                                                                                                                                                                                                                              'יש '
+                                                                                                                                                                                                                                                                              'מערך '
+                                                                                                                                                                                                                                                                              'שיעור '
+                                                                                                                                                                                                                                                                              'במתכנן '
+                                                                                                                                                                                                                                                                              'השיעורים '
+                                                                                                                                                                                                                                                                              'באותו '
+                                                                                                                                                                                                                                                                              'יום '
+                                                                                                                                                                                                                                                                              'בשעה '
+                                                                                                                                                                                                                                                                              'חופפת, '
+                                                                                                                                                                                                                                                                              'כך '
+                                                                                                                                                                                                                                                                              'שמערך '
+                                                                                                                                                                                                                                                                              'אחד '
+                                                                                                                                                                                                                                                                              'יכול '
+                                                                                                                                                                                                                                                                              'לכסות '
+                                                                                                                                                                                                                                                                              'שיעור '
+                                                                                                                                                                                                                                                                              'כפול. '
+                                                                                                                                                                                                                                                                              'ימים '
+                                                                                                                                                                                                                                                                              'שבהם '
+                                                                                                                                                                                                                                                                              'בית '
+                                                                                                                                                                                                                                                                              'הספר '
+                                                                                                                                                                                                                                                                              'סגור '
+                                                                                                                                                                                                                                                                              'וקבוצות '
+                                                                                                                                                                                                                                                                              'מחוץ '
+                                                                                                                                                                                                                                                                              'למערכת '
+                                                                                                                                                                                                                                                                              'אינם '
+                                                                                                                                                                                                                                                                              'נכללים. '
+                                                                                                                                                                                                                                                                              'שיעור '
+                                                                                                                                                                                                                                                                              'עם '
+                                                                                                                                                                                                                                                                              'שני '
+                                                                                                                                                                                                                                                                              'מורים '
+                                                                                                                                                                                                                                                                              'נספר '
+                                                                                                                                                                                                                                                                              'לכל '
+                                                                                                                                                                                                                                                                              'אחד '
+                                                                                                                                                                                                                                                                              'מהם.',
+ "Behaviour records of current students, as in Gibbon's Find Behaviour Patterns.": 'רשומות התנהגות של תלמידים נוכחיים, כמו ב״מצא תבניות התנהגות״ ב-Gibbon.',
+ "Behaviour records you created for current students, as in Gibbon's Behaviour module.": 'רשומות התנהגות שיצרת עבור תלמידים נוכחיים, כמו במודול ההתנהגות ב-Gibbon.',
+ 'Lessons planned each week': 'שיעורים מתוכננים בכל שבוע',
+ 'Next lesson without a plan': 'השיעור הבא ללא מערך',
+ 'No behaviour records in this period.': 'אין רשומות התנהגות בתקופה זו.',
+ 'No negative records in this period.': 'אין רשומות שליליות בתקופה זו.',
+ 'No positive records in this period.': 'אין רשומות חיוביות בתקופה זו.',
+ 'No records: {list}': 'ללא רשומות: {list}',
+ 'No timetabled lessons this term.': 'אין שיעורים במערכת במחצית זו.',
+ 'Records each week': 'רשומות בכל שבוע',
+ 'This term': 'המחצית הזו',
+ 'This term so far': 'המחצית הזו עד כה',
+ 'This week': 'השבוע',
+ 'Next week': 'השבוע הבא',
+ 'Last school week': 'שבוע הלימודים האחרון'}
 
 P = {'All {count} class done for today': ('השיעור של היום הסתיים', 'כל {count} השיעורים של היום הסתיימו'),
  'At least {count} character': ('לפחות תו אחד', 'לפחות {count} תווים'),
@@ -790,7 +847,14 @@ P = {'All {count} class done for today': ('השיעור של היום הסתיי
  '{count} class with nothing marked': ('כיתות ללא ציונים: {count}', 'כיתות ללא ציונים: {count}'),
  '{count} missing mark': ('ציונים חסרים: {count}', 'ציונים חסרים: {count}'),
  '{done} of {count} class fully marked': ('כיתות שהוזנו במלואן: {done} מתוך {count}', 'כיתות שהוזנו במלואן: {done} מתוך {count}'),
- '{marked} of {count} column marked': ('עמודות שהוזנו: {marked} מתוך {count}', 'עמודות שהוזנו: {marked} מתוך {count}')}
+ '{marked} of {count} column marked': ('עמודות שהוזנו: {marked} מתוך {count}', 'עמודות שהוזנו: {marked} מתוך {count}'),
+ '{planned} of {count} lesson planned': ('שיעורים מתוכננים: {planned} מתוך {count}', 'שיעורים מתוכננים: {planned} מתוך {count}'),
+ '{count} with homework': ('עם שיעורי בית: {count}', 'עם שיעורי בית: {count}'),
+ '{count} record': ('רשומות: {count}', 'רשומות: {count}'),
+ '{count} negative record': ('רשומות שליליות: {count}', 'רשומות שליליות: {count}'),
+ '{count} positive record': ('רשומות חיוביות: {count}', 'רשומות חיוביות: {count}'),
+ 'recorded by {count} staff member': ('אנשי צוות שרשמו: {count}', 'אנשי צוות שרשמו: {count}'),
+ '{done} of {count} student with a negative record': ('תלמידים עם רשומה שלילית: {done} מתוך {count}', 'תלמידים עם רשומה שלילית: {done} מתוך {count}')}
 
 EXTRA = {'Present - Late': 'נוכחות - איחור', 'Present - Offsite': 'נוכחות - מחוץ לבית הספר',
          'Formative': 'מעצבת', 'Summative': 'מסכמת', 'Not Classified': 'לא מסווג'}
@@ -810,6 +874,7 @@ GAPS = {'Absences': 'היעדרויות',
  'No upcoming due dates!': 'אין מועדי הגשה קרובים!',
  'Not Reportable': 'לא מדווח',
  'Not Taken': 'לא נבדק',
+ 'Observation': 'תצפית',
  'Report': 'תעודה',
  'Save': 'שמירה',
  'Should this student be automatically enrolled in courses for their Form Group?': 'האם לרשום את התלמיד אוטומטית למקצועות של כיתת האם שלו?',

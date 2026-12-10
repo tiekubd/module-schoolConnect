@@ -825,7 +825,75 @@ T = {'A punctuation mark or space': 'Un semn de punctuație sau un spațiu',
                                                                                                                                                                                                                                        'și '
                                                                                                                                                                                                                                        'ponderea '
                                                                                                                                                                                                                                        'fiecărei '
-                                                                                                                                                                                                                                       'coloane.'}
+                                                                                                                                                                                                                                       'coloane.',
+ 'A lesson on the timetable is planned when its class has a lesson plan in the Planner that day at an overlapping time, so one plan can cover a double lesson. Closed days and classes off timetable are left out. A lesson taught by two teachers counts for each of them.': 'O '
+                                                                                                                                                                                                                                                                              'oră '
+                                                                                                                                                                                                                                                                              'din '
+                                                                                                                                                                                                                                                                              'orar '
+                                                                                                                                                                                                                                                                              'este '
+                                                                                                                                                                                                                                                                              'planificată '
+                                                                                                                                                                                                                                                                              'când '
+                                                                                                                                                                                                                                                                              'grupa '
+                                                                                                                                                                                                                                                                              'ei '
+                                                                                                                                                                                                                                                                              'are '
+                                                                                                                                                                                                                                                                              'în '
+                                                                                                                                                                                                                                                                              'acea '
+                                                                                                                                                                                                                                                                              'zi '
+                                                                                                                                                                                                                                                                              'un '
+                                                                                                                                                                                                                                                                              'plan '
+                                                                                                                                                                                                                                                                              'de '
+                                                                                                                                                                                                                                                                              'lecție '
+                                                                                                                                                                                                                                                                              'în '
+                                                                                                                                                                                                                                                                              'Planificare '
+                                                                                                                                                                                                                                                                              'la '
+                                                                                                                                                                                                                                                                              'o '
+                                                                                                                                                                                                                                                                              'oră '
+                                                                                                                                                                                                                                                                              'care '
+                                                                                                                                                                                                                                                                              'se '
+                                                                                                                                                                                                                                                                              'suprapune, '
+                                                                                                                                                                                                                                                                              'astfel '
+                                                                                                                                                                                                                                                                              'încât '
+                                                                                                                                                                                                                                                                              'un '
+                                                                                                                                                                                                                                                                              'plan '
+                                                                                                                                                                                                                                                                              'poate '
+                                                                                                                                                                                                                                                                              'acoperi '
+                                                                                                                                                                                                                                                                              'o '
+                                                                                                                                                                                                                                                                              'oră '
+                                                                                                                                                                                                                                                                              'dublă. '
+                                                                                                                                                                                                                                                                              'Zilele '
+                                                                                                                                                                                                                                                                              'libere '
+                                                                                                                                                                                                                                                                              'și '
+                                                                                                                                                                                                                                                                              'grupele '
+                                                                                                                                                                                                                                                                              'în '
+                                                                                                                                                                                                                                                                              'afara '
+                                                                                                                                                                                                                                                                              'orarului '
+                                                                                                                                                                                                                                                                              'sunt '
+                                                                                                                                                                                                                                                                              'excluse. '
+                                                                                                                                                                                                                                                                              'O '
+                                                                                                                                                                                                                                                                              'oră '
+                                                                                                                                                                                                                                                                              'cu '
+                                                                                                                                                                                                                                                                              'doi '
+                                                                                                                                                                                                                                                                              'profesori '
+                                                                                                                                                                                                                                                                              'contează '
+                                                                                                                                                                                                                                                                              'pentru '
+                                                                                                                                                                                                                                                                              'fiecare '
+                                                                                                                                                                                                                                                                              'dintre '
+                                                                                                                                                                                                                                                                              'ei.',
+ "Behaviour records of current students, as in Gibbon's Find Behaviour Patterns.": 'Înregistrări de comportament ale elevilor actuali, ca în „Caută modele comportament” din Gibbon.',
+ "Behaviour records you created for current students, as in Gibbon's Behaviour module.": 'Înregistrări de comportament create de dvs. pentru elevii actuali, ca în modulul Comportament din Gibbon.',
+ 'Lessons planned each week': 'Ore planificate în fiecare săptămână',
+ 'Next lesson without a plan': 'Următoarea oră fără plan',
+ 'No behaviour records in this period.': 'Nicio înregistrare de comportament în această perioadă.',
+ 'No negative records in this period.': 'Nicio înregistrare negativă în această perioadă.',
+ 'No positive records in this period.': 'Nicio înregistrare pozitivă în această perioadă.',
+ 'No records: {list}': 'Fără înregistrări: {list}',
+ 'No timetabled lessons this term.': 'Nicio oră în orar în acest semestru.',
+ 'Records each week': 'Înregistrări în fiecare săptămână',
+ 'This term': 'Acest semestru',
+ 'This term so far': 'Acest semestru până acum',
+ 'This week': 'Săptămâna aceasta',
+ 'Next week': 'Săptămâna viitoare',
+ 'Last school week': 'Ultima săptămână de școală'}
 
 P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cele {count} ore de azi s-au încheiat', 'Toate cele {count} de ore de azi s-au încheiat'),
  'At least {count} character': ('Cel puțin {count} caracter', 'Cel puțin {count} caractere', 'Cel puțin {count} de caractere'),
@@ -870,7 +938,16 @@ P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cel
  '{count} class with nothing marked': ('Clase fără note: {count}', 'Clase fără note: {count}', 'Clase fără note: {count}'),
  '{count} missing mark': ('Note lipsă: {count}', 'Note lipsă: {count}', 'Note lipsă: {count}'),
  '{done} of {count} class fully marked': ('Clase notate complet: {done} din {count}', 'Clase notate complet: {done} din {count}', 'Clase notate complet: {done} din {count}'),
- '{marked} of {count} column marked': ('Coloane notate: {marked} din {count}', 'Coloane notate: {marked} din {count}', 'Coloane notate: {marked} din {count}')}
+ '{marked} of {count} column marked': ('Coloane notate: {marked} din {count}', 'Coloane notate: {marked} din {count}', 'Coloane notate: {marked} din {count}'),
+ '{planned} of {count} lesson planned': ('Ore planificate: {planned} din {count}', 'Ore planificate: {planned} din {count}', 'Ore planificate: {planned} din {count}'),
+ '{count} with homework': ('Cu temă: {count}', 'Cu temă: {count}', 'Cu temă: {count}'),
+ '{count} record': ('Înregistrări: {count}', 'Înregistrări: {count}', 'Înregistrări: {count}'),
+ '{count} negative record': ('Înregistrări negative: {count}', 'Înregistrări negative: {count}', 'Înregistrări negative: {count}'),
+ '{count} positive record': ('Înregistrări pozitive: {count}', 'Înregistrări pozitive: {count}', 'Înregistrări pozitive: {count}'),
+ 'recorded by {count} staff member': ('Înregistrate de personal: {count}', 'Înregistrate de personal: {count}', 'Înregistrate de personal: {count}'),
+ '{done} of {count} student with a negative record': ('Elevi cu o înregistrare negativă: {done} din {count}',
+                                                      'Elevi cu o înregistrare negativă: {done} din {count}',
+                                                      'Elevi cu o înregistrare negativă: {done} din {count}')}
 
 EXTRA = {'Present - Late': 'Prezent - Întârziat', 'Present - Offsite': 'Prezent - În afara școlii',
          'Formative': 'Formativă', 'Summative': 'Sumativă', 'Not Classified': 'Neclasificat'}
@@ -931,6 +1008,7 @@ GAPS = {'Absences': 'Absențe',
  'No upcoming due dates!': 'Niciun termen apropiat!',
  'Not Reportable': 'Nu se raportează',
  'Not Taken': 'Neluată',
+ 'Observation': 'Observație',
  'Off Timetable': 'În afara orarului',
  'Over Enrolled': 'Prea mulți înscriși',
  'Parent Dashboard': 'Panoul părintelui',

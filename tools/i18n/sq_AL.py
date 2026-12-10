@@ -854,7 +854,78 @@ T = {'A punctuation mark or space': 'Një shenjë pikësimi ose hapësirë',
                                                                                                                                                                                                                                        'ponderimi '
                                                                                                                                                                                                                                        'i '
                                                                                                                                                                                                                                        'çdo '
-                                                                                                                                                                                                                                       'kolone.'}
+                                                                                                                                                                                                                                       'kolone.',
+ 'A lesson on the timetable is planned when its class has a lesson plan in the Planner that day at an overlapping time, so one plan can cover a double lesson. Closed days and classes off timetable are left out. A lesson taught by two teachers counts for each of them.': 'Një '
+                                                                                                                                                                                                                                                                              'orë '
+                                                                                                                                                                                                                                                                              'mësimi '
+                                                                                                                                                                                                                                                                              'në '
+                                                                                                                                                                                                                                                                              'orar '
+                                                                                                                                                                                                                                                                              'është '
+                                                                                                                                                                                                                                                                              'e '
+                                                                                                                                                                                                                                                                              'planifikuar '
+                                                                                                                                                                                                                                                                              'kur '
+                                                                                                                                                                                                                                                                              'grupi '
+                                                                                                                                                                                                                                                                              'i '
+                                                                                                                                                                                                                                                                              'saj '
+                                                                                                                                                                                                                                                                              'ka '
+                                                                                                                                                                                                                                                                              'atë '
+                                                                                                                                                                                                                                                                              'ditë '
+                                                                                                                                                                                                                                                                              'një '
+                                                                                                                                                                                                                                                                              'plan '
+                                                                                                                                                                                                                                                                              'mësimi '
+                                                                                                                                                                                                                                                                              'në '
+                                                                                                                                                                                                                                                                              'Planifikuesin '
+                                                                                                                                                                                                                                                                              'e '
+                                                                                                                                                                                                                                                                              'mësimit '
+                                                                                                                                                                                                                                                                              'në '
+                                                                                                                                                                                                                                                                              'një '
+                                                                                                                                                                                                                                                                              'kohë '
+                                                                                                                                                                                                                                                                              'që '
+                                                                                                                                                                                                                                                                              'mbivendoset, '
+                                                                                                                                                                                                                                                                              'kështu '
+                                                                                                                                                                                                                                                                              'që '
+                                                                                                                                                                                                                                                                              'një '
+                                                                                                                                                                                                                                                                              'plan '
+                                                                                                                                                                                                                                                                              'mund '
+                                                                                                                                                                                                                                                                              'të '
+                                                                                                                                                                                                                                                                              'mbulojë '
+                                                                                                                                                                                                                                                                              'një '
+                                                                                                                                                                                                                                                                              'orë '
+                                                                                                                                                                                                                                                                              'të '
+                                                                                                                                                                                                                                                                              'dyfishtë. '
+                                                                                                                                                                                                                                                                              'Ditët '
+                                                                                                                                                                                                                                                                              'pushim '
+                                                                                                                                                                                                                                                                              'dhe '
+                                                                                                                                                                                                                                                                              'grupet '
+                                                                                                                                                                                                                                                                              'jashtë '
+                                                                                                                                                                                                                                                                              'orarit '
+                                                                                                                                                                                                                                                                              'nuk '
+                                                                                                                                                                                                                                                                              'përfshihen. '
+                                                                                                                                                                                                                                                                              'Një '
+                                                                                                                                                                                                                                                                              'orë '
+                                                                                                                                                                                                                                                                              'me '
+                                                                                                                                                                                                                                                                              'dy '
+                                                                                                                                                                                                                                                                              'mësues '
+                                                                                                                                                                                                                                                                              'llogaritet '
+                                                                                                                                                                                                                                                                              'për '
+                                                                                                                                                                                                                                                                              'secilin '
+                                                                                                                                                                                                                                                                              'prej '
+                                                                                                                                                                                                                                                                              'tyre.',
+ "Behaviour records of current students, as in Gibbon's Find Behaviour Patterns.": 'Të dhënat e sjelljes së nxënësve aktualë, si te Gjej modelet e sjelljes në Gibbon.',
+ "Behaviour records you created for current students, as in Gibbon's Behaviour module.": 'Të dhënat e sjelljes që keni krijuar për nxënësit aktualë, si te moduli Sjellja në Gibbon.',
+ 'Lessons planned each week': 'Orë të planifikuara çdo javë',
+ 'Next lesson without a plan': 'Ora tjetër pa plan',
+ 'No behaviour records in this period.': 'Asnjë e dhënë sjelljeje në këtë periudhë.',
+ 'No negative records in this period.': 'Asnjë e dhënë negative në këtë periudhë.',
+ 'No positive records in this period.': 'Asnjë e dhënë pozitive në këtë periudhë.',
+ 'No records: {list}': 'Pa të dhëna: {list}',
+ 'No timetabled lessons this term.': 'Asnjë orë në orar këtë periudhë.',
+ 'Records each week': 'Të dhëna çdo javë',
+ 'This term': 'Kjo periudhë',
+ 'This term so far': 'Kjo periudhë deri tani',
+ 'This week': 'Kjo javë',
+ 'Next week': 'Java tjetër',
+ 'Last school week': 'Java e fundit e mësimit'}
 
 P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count} orët e sotme përfunduan'),
  'At least {count} character': ('Të paktën {count} karakter', 'Të paktën {count} karaktere'),
@@ -895,7 +966,14 @@ P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count}
  '{count} class with nothing marked': ('{count} klasë pa asgjë të vlerësuar', '{count} klasa pa asgjë të vlerësuar'),
  '{count} missing mark': ('{count} notë që mungon', '{count} nota që mungojnë'),
  '{done} of {count} class fully marked': ('{done} nga {count} klasë e vlerësuar plotësisht', '{done} nga {count} klasa të vlerësuara plotësisht'),
- '{marked} of {count} column marked': ('{marked} nga {count} kolonë e vlerësuar', '{marked} nga {count} kolona të vlerësuara')}
+ '{marked} of {count} column marked': ('{marked} nga {count} kolonë e vlerësuar', '{marked} nga {count} kolona të vlerësuara'),
+ '{planned} of {count} lesson planned': ('{planned} nga {count} orë e planifikuar', '{planned} nga {count} orë të planifikuara'),
+ '{count} with homework': ('{count} me detyrë shtëpie', '{count} me detyrë shtëpie'),
+ '{count} record': ('{count} e dhënë', '{count} të dhëna'),
+ '{count} negative record': ('{count} e dhënë negative', '{count} të dhëna negative'),
+ '{count} positive record': ('{count} e dhënë pozitive', '{count} të dhëna pozitive'),
+ 'recorded by {count} staff member': ('regjistruar nga {count} punonjës', 'regjistruar nga {count} punonjës'),
+ '{done} of {count} student with a negative record': ('{done} nga {count} nxënës me një të dhënë negative', '{done} nga {count} nxënës me një të dhënë negative')}
 
 EXTRA = {'Present - Late': 'I pranishëm - Vonesë', 'Present - Offsite': 'I pranishëm - Jashtë shkollës',
          'Formative': 'Formuese', 'Summative': 'Përmbledhëse', 'Not Classified': 'E paklasifikuar'}
@@ -933,6 +1011,7 @@ GAPS = {'Apply': 'Zbato',
  'My Students': 'Nxënësit e mi',
  'No upcoming due dates!': 'Nuk ka afate të afërta!',
  'Not Reportable': 'Jashtë dëftesave',
+ 'Observation': 'Vëzhgim',
  'Off Timetable': 'Jashtë orarit',
  'Over Enrolled': 'Mbi numrin e lejuar',
  'Save': 'Ruaj',

@@ -890,7 +890,89 @@ T = {'A punctuation mark or space': 'Một dấu câu hoặc khoảng trắng',
                                                                                                                                                                                                                                        'số '
                                                                                                                                                                                                                                        'của '
                                                                                                                                                                                                                                        'từng '
-                                                                                                                                                                                                                                       'cột.'}
+                                                                                                                                                                                                                                       'cột.',
+ 'A lesson on the timetable is planned when its class has a lesson plan in the Planner that day at an overlapping time, so one plan can cover a double lesson. Closed days and classes off timetable are left out. A lesson taught by two teachers counts for each of them.': 'Một '
+                                                                                                                                                                                                                                                                              'tiết '
+                                                                                                                                                                                                                                                                              'trong '
+                                                                                                                                                                                                                                                                              'thời '
+                                                                                                                                                                                                                                                                              'khóa '
+                                                                                                                                                                                                                                                                              'biểu '
+                                                                                                                                                                                                                                                                              'được '
+                                                                                                                                                                                                                                                                              'coi '
+                                                                                                                                                                                                                                                                              'là '
+                                                                                                                                                                                                                                                                              'đã '
+                                                                                                                                                                                                                                                                              'có '
+                                                                                                                                                                                                                                                                              'kế '
+                                                                                                                                                                                                                                                                              'hoạch '
+                                                                                                                                                                                                                                                                              'khi '
+                                                                                                                                                                                                                                                                              'lớp '
+                                                                                                                                                                                                                                                                              'học '
+                                                                                                                                                                                                                                                                              'đó '
+                                                                                                                                                                                                                                                                              'có '
+                                                                                                                                                                                                                                                                              'giáo '
+                                                                                                                                                                                                                                                                              'án '
+                                                                                                                                                                                                                                                                              'trong '
+                                                                                                                                                                                                                                                                              'Kế '
+                                                                                                                                                                                                                                                                              'hoạch '
+                                                                                                                                                                                                                                                                              'bài '
+                                                                                                                                                                                                                                                                              'dạy '
+                                                                                                                                                                                                                                                                              'vào '
+                                                                                                                                                                                                                                                                              'ngày '
+                                                                                                                                                                                                                                                                              'đó '
+                                                                                                                                                                                                                                                                              'ở '
+                                                                                                                                                                                                                                                                              'khung '
+                                                                                                                                                                                                                                                                              'giờ '
+                                                                                                                                                                                                                                                                              'trùng '
+                                                                                                                                                                                                                                                                              'nhau, '
+                                                                                                                                                                                                                                                                              'nên '
+                                                                                                                                                                                                                                                                              'một '
+                                                                                                                                                                                                                                                                              'giáo '
+                                                                                                                                                                                                                                                                              'án '
+                                                                                                                                                                                                                                                                              'có '
+                                                                                                                                                                                                                                                                              'thể '
+                                                                                                                                                                                                                                                                              'bao '
+                                                                                                                                                                                                                                                                              'gồm '
+                                                                                                                                                                                                                                                                              'một '
+                                                                                                                                                                                                                                                                              'tiết '
+                                                                                                                                                                                                                                                                              'đôi. '
+                                                                                                                                                                                                                                                                              'Ngày '
+                                                                                                                                                                                                                                                                              'trường '
+                                                                                                                                                                                                                                                                              'nghỉ '
+                                                                                                                                                                                                                                                                              'và '
+                                                                                                                                                                                                                                                                              'lớp '
+                                                                                                                                                                                                                                                                              'học '
+                                                                                                                                                                                                                                                                              'ngoài '
+                                                                                                                                                                                                                                                                              'thời '
+                                                                                                                                                                                                                                                                              'khóa '
+                                                                                                                                                                                                                                                                              'biểu '
+                                                                                                                                                                                                                                                                              'không '
+                                                                                                                                                                                                                                                                              'được '
+                                                                                                                                                                                                                                                                              'tính. '
+                                                                                                                                                                                                                                                                              'Tiết '
+                                                                                                                                                                                                                                                                              'có '
+                                                                                                                                                                                                                                                                              'hai '
+                                                                                                                                                                                                                                                                              'giáo '
+                                                                                                                                                                                                                                                                              'viên '
+                                                                                                                                                                                                                                                                              'được '
+                                                                                                                                                                                                                                                                              'tính '
+                                                                                                                                                                                                                                                                              'cho '
+                                                                                                                                                                                                                                                                              'mỗi '
+                                                                                                                                                                                                                                                                              'người.',
+ "Behaviour records of current students, as in Gibbon's Find Behaviour Patterns.": 'Bản ghi hành vi của học sinh hiện tại, như trong Tìm Hành vi của các Học viên của Gibbon.',
+ "Behaviour records you created for current students, as in Gibbon's Behaviour module.": 'Bản ghi hành vi bạn đã tạo cho học sinh hiện tại, như trong mô-đun Hành vi của Gibbon.',
+ 'Lessons planned each week': 'Số tiết có kế hoạch mỗi tuần',
+ 'Next lesson without a plan': 'Tiết tiếp theo chưa có kế hoạch',
+ 'No behaviour records in this period.': 'Không có bản ghi hành vi nào trong khoảng thời gian này.',
+ 'No negative records in this period.': 'Không có bản ghi tiêu cực nào trong khoảng thời gian này.',
+ 'No positive records in this period.': 'Không có bản ghi tích cực nào trong khoảng thời gian này.',
+ 'No records: {list}': 'Không có bản ghi: {list}',
+ 'No timetabled lessons this term.': 'Không có tiết nào trong thời khóa biểu học kỳ này.',
+ 'Records each week': 'Bản ghi mỗi tuần',
+ 'This term': 'Học kỳ này',
+ 'This term so far': 'Học kỳ này đến nay',
+ 'This week': 'Tuần này',
+ 'Next week': 'Tuần sau',
+ 'Last school week': 'Tuần học cuối cùng'}
 
 P = {'All {count} class done for today': ('Đã xong cả {count} tiết học hôm nay',),
  'At least {count} character': ('Ít nhất {count} ký tự',),
@@ -931,7 +1013,14 @@ P = {'All {count} class done for today': ('Đã xong cả {count} tiết học h
  '{count} class with nothing marked': ('{count} lớp chưa chấm điểm',),
  '{count} missing mark': ('{count} điểm còn thiếu',),
  '{done} of {count} class fully marked': ('{done}/{count} lớp đã chấm đủ',),
- '{marked} of {count} column marked': ('Đã chấm {marked}/{count} cột',)}
+ '{marked} of {count} column marked': ('Đã chấm {marked}/{count} cột',),
+ '{planned} of {count} lesson planned': ('{planned}/{count} tiết đã có kế hoạch',),
+ '{count} with homework': ('{count} có bài tập về nhà',),
+ '{count} record': ('{count} bản ghi',),
+ '{count} negative record': ('{count} bản ghi tiêu cực',),
+ '{count} positive record': ('{count} bản ghi tích cực',),
+ 'recorded by {count} staff member': ('do {count} nhân viên ghi nhận',),
+ '{done} of {count} student with a negative record': ('{done}/{count} học sinh có bản ghi tiêu cực',)}
 
 EXTRA = {'Present - Late': 'Có mặt - Đi muộn', 'Present - Offsite': 'Có mặt - Ngoài trường',
          'Formative': 'Thường xuyên', 'Summative': 'Định kỳ', 'Not Classified': 'Chưa phân loại'}
@@ -968,6 +1057,7 @@ GAPS = {'Apply': 'Áp dụng',
  'No upcoming due dates!': 'Không có hạn nộp sắp tới!',
  'Not Reportable': 'Không đưa vào phiếu báo điểm',
  'Not Taken': 'Chưa điểm danh',
+ 'Observation': 'Quan sát',
  'Off Timetable': 'Ngoài thời khóa biểu',
  'Over Enrolled': 'Vượt sĩ số',
  'Report': 'Phiếu báo điểm',

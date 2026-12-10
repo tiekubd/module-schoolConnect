@@ -593,7 +593,28 @@ T = {'A punctuation mark or space': 'เครื่องหมายวรร�
                                                                                                                                                                                                                                        'Gibbon: '
                                                                                                                                                                                                                                        'ใช้ระดับการประเมินค่าเริ่มต้น '
                                                                                                                                                                                                                                        'คะแนนที่เป็นตัวเลข '
-                                                                                                                                                                                                                                       'และน้ำหนักของแต่ละคอลัมน์'}
+                                                                                                                                                                                                                                       'และน้ำหนักของแต่ละคอลัมน์',
+ 'A lesson on the timetable is planned when its class has a lesson plan in the Planner that day at an overlapping time, so one plan can cover a double lesson. Closed days and classes off timetable are left out. A lesson taught by two teachers counts for each of them.': 'คาบในตารางสอนถือว่าวางแผนแล้วเมื่อกลุ่มเรียนของคาบนั้นมีแผนการสอนใน '
+                                                                                                                                                                                                                                                                              '"แผนการสอน" '
+                                                                                                                                                                                                                                                                              'ในวันนั้นในช่วงเวลาที่ทับซ้อนกัน '
+                                                                                                                                                                                                                                                                              'แผนเดียวจึงครอบคลุมคาบคู่ได้ '
+                                                                                                                                                                                                                                                                              'ไม่นับวันที่โรงเรียนปิดและกลุ่มเรียนที่งดตามตาราง '
+                                                                                                                                                                                                                                                                              'คาบที่มีครูสองคนนับให้ครูแต่ละคน',
+ "Behaviour records of current students, as in Gibbon's Find Behaviour Patterns.": 'บันทึกพฤติกรรมของนักเรียนปัจจุบัน ตาม "ค้นหารูปแบบพฤติกรรม" ใน Gibbon',
+ "Behaviour records you created for current students, as in Gibbon's Behaviour module.": 'บันทึกพฤติกรรมที่คุณสร้างให้นักเรียนปัจจุบัน ตามโมดูลพฤติกรรมใน Gibbon',
+ 'Lessons planned each week': 'คาบที่วางแผนแล้วแต่ละสัปดาห์',
+ 'Next lesson without a plan': 'คาบถัดไปที่ยังไม่มีแผน',
+ 'No behaviour records in this period.': 'ไม่มีบันทึกพฤติกรรมในช่วงนี้',
+ 'No negative records in this period.': 'ไม่มีบันทึกเชิงลบในช่วงนี้',
+ 'No positive records in this period.': 'ไม่มีบันทึกเชิงบวกในช่วงนี้',
+ 'No records: {list}': 'ไม่มีบันทึก: {list}',
+ 'No timetabled lessons this term.': 'ไม่มีคาบในตารางสอนในภาคเรียนนี้',
+ 'Records each week': 'บันทึกแต่ละสัปดาห์',
+ 'This term': 'ภาคเรียนนี้',
+ 'This term so far': 'ภาคเรียนนี้จนถึงตอนนี้',
+ 'This week': 'สัปดาห์นี้',
+ 'Next week': 'สัปดาห์หน้า',
+ 'Last school week': 'สัปดาห์เรียนสุดท้าย'}
 
 P = {'All {count} class done for today': ('วันนี้เรียนครบทั้ง {count} คาบแล้ว',),
  'At least {count} character': ('อย่างน้อย {count} ตัวอักษร',),
@@ -634,7 +655,14 @@ P = {'All {count} class done for today': ('วันนี้เรียนค�
  '{count} class with nothing marked': ('ชั้นเรียนที่ยังไม่ได้ให้คะแนน {count} ชั้น',),
  '{count} missing mark': ('คะแนนที่ขาด {count} รายการ',),
  '{done} of {count} class fully marked': ('ให้คะแนนครบ {done} จาก {count} ชั้น',),
- '{marked} of {count} column marked': ('ให้คะแนนแล้ว {marked} จาก {count} คอลัมน์',)}
+ '{marked} of {count} column marked': ('ให้คะแนนแล้ว {marked} จาก {count} คอลัมน์',),
+ '{planned} of {count} lesson planned': ('วางแผนแล้ว {planned} จาก {count} คาบ',),
+ '{count} with homework': ('มีการบ้าน {count}',),
+ '{count} record': ('{count} บันทึก',),
+ '{count} negative record': ('เชิงลบ {count} บันทึก',),
+ '{count} positive record': ('เชิงบวก {count} บันทึก',),
+ 'recorded by {count} staff member': ('บันทึกโดยบุคลากร {count} คน',),
+ '{done} of {count} student with a negative record': ('นักเรียนที่มีบันทึกเชิงลบ {done} จาก {count} คน',)}
 
 EXTRA = {'Present - Late': 'มาสาย', 'Present - Offsite': 'มาเรียน - นอกสถานที่',
          'Formative': 'ระหว่างเรียน', 'Summative': 'ปลายภาค', 'Not Classified': 'ไม่ได้จัดประเภท'}
@@ -661,6 +689,7 @@ GAPS = {'Apply': 'ใช้',
  'My Students': 'นักเรียนของฉัน',
  'No upcoming due dates!': 'ไม่มีกำหนดส่งที่ใกล้จะถึง!',
  'Not Reportable': 'ไม่รายงานผล',
+ 'Observation': 'การสังเกต',
  'Off Timetable': 'นอกตารางเรียน',
  'Over Enrolled': 'ลงทะเบียนเกินจำนวน',
  'Select Students': 'เลือกนักเรียน',

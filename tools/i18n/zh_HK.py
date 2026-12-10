@@ -535,7 +535,23 @@ T = {'A punctuation mark or space': '一個標點符號或空格',
  'All marks are entered in the marked columns.': '已完成的欄中所有成績都已輸入。',
  "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": '本學期的欄。缺少的成績指班級中某學生在標記為完成的欄中沒有成績。平均分按 '
                                                                                                                                                                                                                                        'Gibbon '
-                                                                                                                                                                                                                                       '成績冊的方式計算：預設評估量表、數字成績以及每欄的比重。'}
+                                                                                                                                                                                                                                       '成績冊的方式計算：預設評估量表、數字成績以及每欄的比重。',
+ 'A lesson on the timetable is planned when its class has a lesson plan in the Planner that day at an overlapping time, so one plan can cover a double lesson. Closed days and classes off timetable are left out. A lesson taught by two teachers counts for each of them.': '當一個科目班當天在「計劃表」中有與課節時間重疊的教案時，時間表上的該節課即視為已備課，因此一份教案可以涵蓋連堂。學校關閉的日子及停課的科目班不計算在內。由兩位老師任教的課節分別計入每位老師。',
+ "Behaviour records of current students, as in Gibbon's Find Behaviour Patterns.": '在讀學生的行為記錄，與 Gibbon 的「尋找行為的模式」相同。',
+ "Behaviour records you created for current students, as in Gibbon's Behaviour module.": '你為在讀學生建立的行為記錄，與 Gibbon 的「行為」模組相同。',
+ 'Lessons planned each week': '每週已備課節數',
+ 'Next lesson without a plan': '下一節未備課的課',
+ 'No behaviour records in this period.': '這段期間沒有行為記錄。',
+ 'No negative records in this period.': '這段期間沒有負面記錄。',
+ 'No positive records in this period.': '這段期間沒有正面記錄。',
+ 'No records: {list}': '沒有記錄：{list}',
+ 'No timetabled lessons this term.': '本學期時間表上沒有課。',
+ 'Records each week': '每週記錄',
+ 'This term': '本學期',
+ 'This term so far': '本學期至今',
+ 'This week': '本週',
+ 'Next week': '下週',
+ 'Last school week': '最後一個上課週'}
 
 P = {'All {count} class done for today': ('今天全部 {count} 節已完成',),
  'At least {count} character': ('最少 {count} 個字元',),
@@ -576,7 +592,14 @@ P = {'All {count} class done for today': ('今天全部 {count} 節已完成',),
  '{count} class with nothing marked': ('{count} 個班級未評分',),
  '{count} missing mark': ('缺少 {count} 個成績',),
  '{done} of {count} class fully marked': ('{done}/{count} 個班級已全部評分',),
- '{marked} of {count} column marked': ('已評分 {marked}/{count} 欄',)}
+ '{marked} of {count} column marked': ('已評分 {marked}/{count} 欄',),
+ '{planned} of {count} lesson planned': ('{count} 節課中 {planned} 節已備課',),
+ '{count} with homework': ('{count} 節有家課',),
+ '{count} record': ('{count} 項記錄',),
+ '{count} negative record': ('{count} 項負面記錄',),
+ '{count} positive record': ('{count} 項正面記錄',),
+ 'recorded by {count} staff member': ('由 {count} 名教職員記錄',),
+ '{done} of {count} student with a negative record': ('{count} 名學生中 {done} 名有負面記錄',)}
 
 EXTRA = {'Present - Late': '出席 - 遲到', 'Present - Offsite': '出席 - 校外',
          'Formative': '進展性', 'Summative': '總結性', 'Not Classified': '未分類'}
@@ -628,6 +651,7 @@ GAPS = {'Absences': '缺席',
  'No upcoming due dates!': '沒有即將到期的項目！',
  'Not Reportable': '不列入成績報告',
  'Not Taken': '未點名',
+ 'Observation': '觀察',
  'Off Timetable': '時間表以外',
  'Over Enrolled': '超額報名',
  'Parent Dashboard': '家長主頁',

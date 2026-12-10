@@ -815,7 +815,79 @@ T = {'A punctuation mark or space': "'n Leesteken of spasie",
                                                                                                                                                                                                                                        'elke '
                                                                                                                                                                                                                                        'kolom '
                                                                                                                                                                                                                                        'se '
-                                                                                                                                                                                                                                       'gewig.'}
+                                                                                                                                                                                                                                       'gewig.',
+ 'A lesson on the timetable is planned when its class has a lesson plan in the Planner that day at an overlapping time, so one plan can cover a double lesson. Closed days and classes off timetable are left out. A lesson taught by two teachers counts for each of them.': "'n "
+                                                                                                                                                                                                                                                                              'Les '
+                                                                                                                                                                                                                                                                              'op '
+                                                                                                                                                                                                                                                                              'die '
+                                                                                                                                                                                                                                                                              'rooster '
+                                                                                                                                                                                                                                                                              'is '
+                                                                                                                                                                                                                                                                              'beplan '
+                                                                                                                                                                                                                                                                              'wanneer '
+                                                                                                                                                                                                                                                                              'sy '
+                                                                                                                                                                                                                                                                              'klas '
+                                                                                                                                                                                                                                                                              'daardie '
+                                                                                                                                                                                                                                                                              'dag '
+                                                                                                                                                                                                                                                                              "'n "
+                                                                                                                                                                                                                                                                              'lesplan '
+                                                                                                                                                                                                                                                                              'in '
+                                                                                                                                                                                                                                                                              'die '
+                                                                                                                                                                                                                                                                              'Beplanner '
+                                                                                                                                                                                                                                                                              'het '
+                                                                                                                                                                                                                                                                              'op '
+                                                                                                                                                                                                                                                                              "'n "
+                                                                                                                                                                                                                                                                              'tyd '
+                                                                                                                                                                                                                                                                              'wat '
+                                                                                                                                                                                                                                                                              'oorvleuel, '
+                                                                                                                                                                                                                                                                              'sodat '
+                                                                                                                                                                                                                                                                              'een '
+                                                                                                                                                                                                                                                                              'plan '
+                                                                                                                                                                                                                                                                              "'n "
+                                                                                                                                                                                                                                                                              'dubbele '
+                                                                                                                                                                                                                                                                              'les '
+                                                                                                                                                                                                                                                                              'kan '
+                                                                                                                                                                                                                                                                              'dek. '
+                                                                                                                                                                                                                                                                              'Dae '
+                                                                                                                                                                                                                                                                              'waarop '
+                                                                                                                                                                                                                                                                              'die '
+                                                                                                                                                                                                                                                                              'skool '
+                                                                                                                                                                                                                                                                              'gesluit '
+                                                                                                                                                                                                                                                                              'is '
+                                                                                                                                                                                                                                                                              'en '
+                                                                                                                                                                                                                                                                              'klasse '
+                                                                                                                                                                                                                                                                              'buite '
+                                                                                                                                                                                                                                                                              'die '
+                                                                                                                                                                                                                                                                              'rooster '
+                                                                                                                                                                                                                                                                              'word '
+                                                                                                                                                                                                                                                                              'uitgelaat. '
+                                                                                                                                                                                                                                                                              "'n "
+                                                                                                                                                                                                                                                                              'Les '
+                                                                                                                                                                                                                                                                              'wat '
+                                                                                                                                                                                                                                                                              'deur '
+                                                                                                                                                                                                                                                                              'twee '
+                                                                                                                                                                                                                                                                              'onderwysers '
+                                                                                                                                                                                                                                                                              'aangebied '
+                                                                                                                                                                                                                                                                              'word, '
+                                                                                                                                                                                                                                                                              'tel '
+                                                                                                                                                                                                                                                                              'vir '
+                                                                                                                                                                                                                                                                              'elkeen '
+                                                                                                                                                                                                                                                                              'van '
+                                                                                                                                                                                                                                                                              'hulle.',
+ "Behaviour records of current students, as in Gibbon's Find Behaviour Patterns.": 'Gedragsrekords van huidige leerders, soos in Gibbon se Vind gedragspatrone.',
+ "Behaviour records you created for current students, as in Gibbon's Behaviour module.": 'Gedragsrekords wat jy vir huidige leerders geskep het, soos in Gibbon se Gedrag-module.',
+ 'Lessons planned each week': 'Lesse elke week beplan',
+ 'Next lesson without a plan': 'Volgende les sonder ’n plan',
+ 'No behaviour records in this period.': 'Geen gedragsrekords in hierdie tydperk nie.',
+ 'No negative records in this period.': 'Geen negatiewe rekords in hierdie tydperk nie.',
+ 'No positive records in this period.': 'Geen positiewe rekords in hierdie tydperk nie.',
+ 'No records: {list}': 'Geen rekords nie: {list}',
+ 'No timetabled lessons this term.': 'Geen lesse op die rooster hierdie kwartaal nie.',
+ 'Records each week': 'Rekords elke week',
+ 'This term': 'Hierdie kwartaal',
+ 'This term so far': 'Hierdie kwartaal tot dusver',
+ 'This week': 'Hierdie week',
+ 'Next week': 'Volgende week',
+ 'Last school week': 'Laaste skoolweek'}
 
 P = {'All {count} class done for today': ('Vandag se klas is klaar', 'Al {count} klasse vir vandag is klaar'),
  'At least {count} character': ('Minstens {count} karakter', 'Minstens {count} karakters'),
@@ -856,7 +928,14 @@ P = {'All {count} class done for today': ('Vandag se klas is klaar', 'Al {count}
  '{count} class with nothing marked': ('{count} klas met niks gemerk nie', '{count} klasse met niks gemerk nie'),
  '{count} missing mark': ('{count} ontbrekende punt', '{count} ontbrekende punte'),
  '{done} of {count} class fully marked': ('{done} van {count} klas volledig gemerk', '{done} van {count} klasse volledig gemerk'),
- '{marked} of {count} column marked': ('{marked} van {count} kolom gemerk', '{marked} van {count} kolomme gemerk')}
+ '{marked} of {count} column marked': ('{marked} van {count} kolom gemerk', '{marked} van {count} kolomme gemerk'),
+ '{planned} of {count} lesson planned': ('{planned} van {count} les beplan', '{planned} van {count} lesse beplan'),
+ '{count} with homework': ('{count} met huiswerk', '{count} met huiswerk'),
+ '{count} record': ('{count} rekord', '{count} rekords'),
+ '{count} negative record': ('{count} negatiewe rekord', '{count} negatiewe rekords'),
+ '{count} positive record': ('{count} positiewe rekord', '{count} positiewe rekords'),
+ 'recorded by {count} staff member': ('aangeteken deur {count} personeellid', 'aangeteken deur {count} personeellede'),
+ '{done} of {count} student with a negative record': ('{done} van {count} leerder met ’n negatiewe rekord', '{done} van {count} leerders met ’n negatiewe rekord')}
 
 EXTRA = {'Present - Late': 'Aanwesig - Laat', 'Present - Offsite': 'Aanwesig - Buite die skool',
          'Formative': 'Formatief', 'Summative': 'Summatief', 'Not Classified': 'Ongeklassifiseer'}
@@ -869,6 +948,7 @@ GAPS = {'By Form Group': 'Per registerklas',
  'Layers': 'Lae',
  'No upcoming due dates!': 'Geen komende indieningsdatums nie!',
  'Not Reportable': 'Nie op rapport nie',
+ 'Observation': 'Waarneming',
  'Pager': 'Roeper',
  'Personalised target grade': 'Persoonlike teikenpunt',
  'Raw Attainment Mark': 'Rou punt',

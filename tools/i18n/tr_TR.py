@@ -753,7 +753,61 @@ T = {'A punctuation mark or space': 'Bir noktalama işareti veya boşluk',
                                                                                                                                                                                                                                        've '
                                                                                                                                                                                                                                        'her '
                                                                                                                                                                                                                                        'sütunun '
-                                                                                                                                                                                                                                       'ağırlığı.'}
+                                                                                                                                                                                                                                       'ağırlığı.',
+ 'A lesson on the timetable is planned when its class has a lesson plan in the Planner that day at an overlapping time, so one plan can cover a double lesson. Closed days and classes off timetable are left out. A lesson taught by two teachers counts for each of them.': 'Ders '
+                                                                                                                                                                                                                                                                              'programındaki '
+                                                                                                                                                                                                                                                                              'bir '
+                                                                                                                                                                                                                                                                              'ders, '
+                                                                                                                                                                                                                                                                              'sınıfının '
+                                                                                                                                                                                                                                                                              'o '
+                                                                                                                                                                                                                                                                              'gün '
+                                                                                                                                                                                                                                                                              'Planlayıcı’da '
+                                                                                                                                                                                                                                                                              'çakışan '
+                                                                                                                                                                                                                                                                              'bir '
+                                                                                                                                                                                                                                                                              'saatte '
+                                                                                                                                                                                                                                                                              'ders '
+                                                                                                                                                                                                                                                                              'planı '
+                                                                                                                                                                                                                                                                              'olduğunda '
+                                                                                                                                                                                                                                                                              'planlanmış '
+                                                                                                                                                                                                                                                                              'sayılır; '
+                                                                                                                                                                                                                                                                              'böylece '
+                                                                                                                                                                                                                                                                              'bir '
+                                                                                                                                                                                                                                                                              'plan '
+                                                                                                                                                                                                                                                                              'blok '
+                                                                                                                                                                                                                                                                              'dersi '
+                                                                                                                                                                                                                                                                              'kapsayabilir. '
+                                                                                                                                                                                                                                                                              'Okulun '
+                                                                                                                                                                                                                                                                              'kapalı '
+                                                                                                                                                                                                                                                                              'olduğu '
+                                                                                                                                                                                                                                                                              'günler '
+                                                                                                                                                                                                                                                                              've '
+                                                                                                                                                                                                                                                                              'program '
+                                                                                                                                                                                                                                                                              'dışı '
+                                                                                                                                                                                                                                                                              'sınıflar '
+                                                                                                                                                                                                                                                                              'sayılmaz. '
+                                                                                                                                                                                                                                                                              'İki '
+                                                                                                                                                                                                                                                                              'öğretmenli '
+                                                                                                                                                                                                                                                                              'bir '
+                                                                                                                                                                                                                                                                              'ders '
+                                                                                                                                                                                                                                                                              'her '
+                                                                                                                                                                                                                                                                              'biri '
+                                                                                                                                                                                                                                                                              'için '
+                                                                                                                                                                                                                                                                              'sayılır.',
+ "Behaviour records of current students, as in Gibbon's Find Behaviour Patterns.": 'Mevcut öğrencilerin davranış kayıtları, Gibbon’daki Davranış Örüntülerini Bul sayfasındaki gibi.',
+ "Behaviour records you created for current students, as in Gibbon's Behaviour module.": 'Mevcut öğrenciler için oluşturduğunuz davranış kayıtları, Gibbon’un Davranış modülündeki gibi.',
+ 'Lessons planned each week': 'Her hafta planlanan dersler',
+ 'Next lesson without a plan': 'Planı olmayan sonraki ders',
+ 'No behaviour records in this period.': 'Bu dönemde davranış kaydı yok.',
+ 'No negative records in this period.': 'Bu dönemde olumsuz kayıt yok.',
+ 'No positive records in this period.': 'Bu dönemde olumlu kayıt yok.',
+ 'No records: {list}': 'Kaydı olmayanlar: {list}',
+ 'No timetabled lessons this term.': 'Bu dönem ders programında ders yok.',
+ 'Records each week': 'Her hafta kayıtlar',
+ 'This term': 'Bu dönem',
+ 'This term so far': 'Bu dönem şimdiye kadar',
+ 'This week': 'Bu hafta',
+ 'Next week': 'Gelecek hafta',
+ 'Last school week': 'Son okul haftası'}
 
 P = {'At least {count} character': ('En az {count} karakter', 'En az {count} karakter'),
  'Behaviour records saved for {count} student!': ('{count} öğrenci için davranış kaydı kaydedildi!', '{count} öğrenci için davranış kayıtları kaydedildi!'),
@@ -794,7 +848,14 @@ P = {'At least {count} character': ('En az {count} karakter', 'En az {count} kar
  '{count} class with nothing marked': ('Not girilmeyen {count} sınıf', 'Not girilmeyen {count} sınıf'),
  '{count} missing mark': ('{count} eksik not', '{count} eksik not'),
  '{done} of {count} class fully marked': ('{count} sınıfın {done} tanesi tamamen notlandı', '{count} sınıfın {done} tanesi tamamen notlandı'),
- '{marked} of {count} column marked': ('{count} sütunun {marked} tanesi notlandı', '{count} sütunun {marked} tanesi notlandı')}
+ '{marked} of {count} column marked': ('{count} sütunun {marked} tanesi notlandı', '{count} sütunun {marked} tanesi notlandı'),
+ '{planned} of {count} lesson planned': ('{count} dersten {planned} planlandı', '{count} dersten {planned} planlandı'),
+ '{count} with homework': ('{count} ödevli', '{count} ödevli'),
+ '{count} record': ('{count} kayıt', '{count} kayıt'),
+ '{count} negative record': ('{count} olumsuz kayıt', '{count} olumsuz kayıt'),
+ '{count} positive record': ('{count} olumlu kayıt', '{count} olumlu kayıt'),
+ 'recorded by {count} staff member': ('{count} personel tarafından kaydedildi', '{count} personel tarafından kaydedildi'),
+ '{done} of {count} student with a negative record': ('{count} öğrenciden {done} olumsuz kayıtlı', '{count} öğrenciden {done} olumsuz kayıtlı')}
 
 EXTRA = {'Present - Late': 'Mevcut - Geç', 'Present - Offsite': 'Mevcut - Okul Dışında',
          'Formative': 'Biçimlendirici', 'Summative': 'Düzey Belirleyici', 'Not Classified': 'Sınıflandırılmamış'}
@@ -818,6 +879,7 @@ GAPS = {'By Form Group': 'Şubeye Göre',
  'My Students': 'Öğrencilerim',
  'No upcoming due dates!': 'Yaklaşan teslim tarihi yok!',
  'Not Reportable': 'Karneye Dahil Değil',
+ 'Observation': 'Gözlem',
  'Off Timetable': 'Ders Programı Dışında',
  'Over Enrolled': 'Kontenjan Aşıldı',
  'Should this student be automatically enrolled in courses for their Form Group?': 'Bu öğrenci şubesinin derslerine otomatik olarak kaydedilsin mi?',

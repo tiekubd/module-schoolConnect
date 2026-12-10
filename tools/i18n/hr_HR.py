@@ -811,7 +811,65 @@ T = {'A punctuation mark or space': 'Interpunkcijski znak ili razmak',
                                                                                                                                                                                                                                        'i '
                                                                                                                                                                                                                                        'težina '
                                                                                                                                                                                                                                        'svakog '
-                                                                                                                                                                                                                                       'stupca.'}
+                                                                                                                                                                                                                                       'stupca.',
+ 'A lesson on the timetable is planned when its class has a lesson plan in the Planner that day at an overlapping time, so one plan can cover a double lesson. Closed days and classes off timetable are left out. A lesson taught by two teachers counts for each of them.': 'Sat '
+                                                                                                                                                                                                                                                                              'u '
+                                                                                                                                                                                                                                                                              'rasporedu '
+                                                                                                                                                                                                                                                                              'je '
+                                                                                                                                                                                                                                                                              'pripremljen '
+                                                                                                                                                                                                                                                                              'kada '
+                                                                                                                                                                                                                                                                              'njegova '
+                                                                                                                                                                                                                                                                              'grupa '
+                                                                                                                                                                                                                                                                              'toga '
+                                                                                                                                                                                                                                                                              'dana '
+                                                                                                                                                                                                                                                                              'ima '
+                                                                                                                                                                                                                                                                              'pripremu '
+                                                                                                                                                                                                                                                                              'sata '
+                                                                                                                                                                                                                                                                              'u '
+                                                                                                                                                                                                                                                                              'Planeru '
+                                                                                                                                                                                                                                                                              'u '
+                                                                                                                                                                                                                                                                              'vrijeme '
+                                                                                                                                                                                                                                                                              'koje '
+                                                                                                                                                                                                                                                                              'se '
+                                                                                                                                                                                                                                                                              'preklapa, '
+                                                                                                                                                                                                                                                                              'pa '
+                                                                                                                                                                                                                                                                              'jedna '
+                                                                                                                                                                                                                                                                              'priprema '
+                                                                                                                                                                                                                                                                              'može '
+                                                                                                                                                                                                                                                                              'pokriti '
+                                                                                                                                                                                                                                                                              'dvosat. '
+                                                                                                                                                                                                                                                                              'Neradni '
+                                                                                                                                                                                                                                                                              'dani '
+                                                                                                                                                                                                                                                                              'i '
+                                                                                                                                                                                                                                                                              'grupe '
+                                                                                                                                                                                                                                                                              'izvan '
+                                                                                                                                                                                                                                                                              'rasporeda '
+                                                                                                                                                                                                                                                                              'nisu '
+                                                                                                                                                                                                                                                                              'uključeni. '
+                                                                                                                                                                                                                                                                              'Sat '
+                                                                                                                                                                                                                                                                              's '
+                                                                                                                                                                                                                                                                              'dva '
+                                                                                                                                                                                                                                                                              'nastavnika '
+                                                                                                                                                                                                                                                                              'broji '
+                                                                                                                                                                                                                                                                              'se '
+                                                                                                                                                                                                                                                                              'svakome '
+                                                                                                                                                                                                                                                                              'od '
+                                                                                                                                                                                                                                                                              'njih.',
+ "Behaviour records of current students, as in Gibbon's Find Behaviour Patterns.": 'Zapisi o ponašanju sadašnjih učenika, kao u Gibbonovoj stranici Pronađi uzorke ponašanja.',
+ "Behaviour records you created for current students, as in Gibbon's Behaviour module.": 'Zapisi o ponašanju koje ste izradili za sadašnje učenike, kao u Gibbonovom modulu Ponašanje.',
+ 'Lessons planned each week': 'Pripremljeni sati po tjednu',
+ 'Next lesson without a plan': 'Sljedeći sat bez pripreme',
+ 'No behaviour records in this period.': 'Nema zapisa o ponašanju u ovom razdoblju.',
+ 'No negative records in this period.': 'Nema negativnih zapisa u ovom razdoblju.',
+ 'No positive records in this period.': 'Nema pozitivnih zapisa u ovom razdoblju.',
+ 'No records: {list}': 'Bez zapisa: {list}',
+ 'No timetabled lessons this term.': 'Nema sati u rasporedu u ovom polugodištu.',
+ 'Records each week': 'Zapisi po tjednu',
+ 'This term': 'Ovo polugodište',
+ 'This term so far': 'Ovo polugodište do sada',
+ 'This week': 'Ovaj tjedan',
+ 'Next week': 'Sljedeći tjedan',
+ 'Last school week': 'Posljednji školski tjedan'}
 
 P = {'All {count} class done for today': ('Današnja nastava je završena ({count} sat)', 'Današnja nastava je završena ({count} sata)', 'Današnja nastava je završena ({count} sati)'),
  'At least {count} character': ('Barem {count} znak', 'Barem {count} znaka', 'Barem {count} znakova'),
@@ -858,7 +916,16 @@ P = {'All {count} class done for today': ('Današnja nastava je završena ({coun
  '{count} class with nothing marked': ('Razredi bez ocjena: {count}', 'Razredi bez ocjena: {count}', 'Razredi bez ocjena: {count}'),
  '{count} missing mark': ('Ocjene koje nedostaju: {count}', 'Ocjene koje nedostaju: {count}', 'Ocjene koje nedostaju: {count}'),
  '{done} of {count} class fully marked': ('Potpuno ocijenjeni razredi: {done} od {count}', 'Potpuno ocijenjeni razredi: {done} od {count}', 'Potpuno ocijenjeni razredi: {done} od {count}'),
- '{marked} of {count} column marked': ('Ocijenjeni stupci: {marked} od {count}', 'Ocijenjeni stupci: {marked} od {count}', 'Ocijenjeni stupci: {marked} od {count}')}
+ '{marked} of {count} column marked': ('Ocijenjeni stupci: {marked} od {count}', 'Ocijenjeni stupci: {marked} od {count}', 'Ocijenjeni stupci: {marked} od {count}'),
+ '{planned} of {count} lesson planned': ('Pripremljeni sati: {planned} od {count}', 'Pripremljeni sati: {planned} od {count}', 'Pripremljeni sati: {planned} od {count}'),
+ '{count} with homework': ('S domaćom zadaćom: {count}', 'S domaćom zadaćom: {count}', 'S domaćom zadaćom: {count}'),
+ '{count} record': ('Zapisi: {count}', 'Zapisi: {count}', 'Zapisi: {count}'),
+ '{count} negative record': ('Negativni zapisi: {count}', 'Negativni zapisi: {count}', 'Negativni zapisi: {count}'),
+ '{count} positive record': ('Pozitivni zapisi: {count}', 'Pozitivni zapisi: {count}', 'Pozitivni zapisi: {count}'),
+ 'recorded by {count} staff member': ('Zapisali djelatnici: {count}', 'Zapisali djelatnici: {count}', 'Zapisali djelatnici: {count}'),
+ '{done} of {count} student with a negative record': ('Učenici s negativnim zapisom: {done} od {count}',
+                                                      'Učenici s negativnim zapisom: {done} od {count}',
+                                                      'Učenici s negativnim zapisom: {done} od {count}')}
 
 EXTRA = {'Present - Late': 'Prisutan - kasni', 'Present - Offsite': 'Prisutan - izvan škole',
          'Formative': 'Formativno', 'Summative': 'Sumativno', 'Not Classified': 'Nerazvrstano'}
@@ -908,6 +975,7 @@ GAPS = {"Access data on family's children?": 'Pristup podacima o djeci iz obitel
  'No upcoming due dates!': 'Nema nadolazećih rokova!',
  'Not Reportable': 'Nije za izvještaj',
  'Not Taken': 'Nije evidentirano',
+ 'Observation': 'Opažanje',
  'Off Timetable': 'Izvan rasporeda',
  'Over Enrolled': 'Previše upisanih',
  'Personalised target grade': 'Osobna ciljna ocjena',

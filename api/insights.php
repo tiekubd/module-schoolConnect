@@ -23,6 +23,16 @@ POST, JSON body {action, ...}. Actions:
   students   Insight 4 (1.16.28+): students with absent or late days over
              `range` ('weeks', the default: the 4 weeks to `until`, or
              'term'), most absences first
+  markbook   Insight 7 (1.16.29+): this term's markbook columns by class
+             (markbookClass: one class's columns)
+  behaviour  Insight 6 (1.16.30+): behaviour records over `range` ('weeks',
+             the default: the 4 weeks to `until`, or 'term'): totals by
+             type, week by week, by year group, and the students with
+             records, most negative first
+  planning   Insight 5 (1.16.30+): timetabled lessons with a lesson plan:
+             this week and next (or, in a holiday, the last school week),
+             this term week by week, by class and by teacher; see
+             gibbonInsightsPlanningData() for the definitions
 
 Definitions (checked against school data, December 2026):
   - A register is taken when it has a gibbonAttendanceLogFormGroup /
@@ -63,8 +73,14 @@ Who sees what (core's permissions for the matching reports, current role):
   trends     school by year group with "Attendance Trends"; their tutor groups
              and the classes they teach for anyone who has them
   students   whole school with "Consecutive Absences", else their tutor groups
-Staff roles only (role category Staff), and only while the Attendance module
-is active.
+  markbook   all classes with View Markbook_allClassesAllData, else the
+             classes they teach with View Markbook_myClasses
+  behaviour  whole school with View Behaviour Records_all, else the records
+             they created (View or Manage Behaviour Records_my)
+  planning   all classes and teachers with Lesson Planner_viewEditAllClasses
+             or _viewOnly, else the classes they teach (no teacher list)
+Staff roles only (role category Staff). The attendance insights need the
+Attendance module active; markbook, planning and behaviour do not.
 */
 
 require_once __DIR__ . '/cors.php';
@@ -143,13 +159,17 @@ function gibbonInsightsAccess(PDO $pdo, array $u): array
         'trends'    => ['school' => false, 'formGroups' => false, 'classes' => false],
         'students'  => '',
         'markbook'  => '',
-        'myFormGroupIDs' => [], 'myClassIDs' => [], 'myMarkbookClassIDs' => [],
+        'planning'  => '',
+        'behaviour' => '',
+        'myFormGroupIDs' => [], 'myClassIDs' => [], 'myMarkbookClassIDs' => [], 'myPlanningClassIDs' => [],
     ];
     if (($u['category'] ?? '') !== 'Staff' || empty($u['schoolYearID'])) return $none;
     [$none['markbook'], $none['myMarkbookClassIDs']] = gibbonInsightsMarkbookAccess($pdo, $u);
-    $none['available'] = $none['markbook'] !== '';
+    [$none['planning'], $none['myPlanningClassIDs']] = gibbonInsightsPlanningAccess($pdo, $u);
+    $none['behaviour'] = gibbonInsightsBehaviourAccess($pdo, $u);
+    $none['available'] = $none['markbook'] !== '' || $none['planning'] !== '' || $none['behaviour'] !== '';
     $active = $pdo->query("SELECT 1 FROM gibbonModule WHERE name = 'Attendance' AND active = 'Y'")->fetchColumn();
-    if (!$active) return $none;  // Markbook may still be available
+    if (!$active) return $none;  // Markbook, planning and behaviour may still be available
 
     $pid = $u['personID'];
     $year = $u['schoolYearID'];
@@ -185,20 +205,23 @@ function gibbonInsightsAccess(PDO $pdo, array $u): array
         'trends' => ['school' => $trendAll, 'formGroups' => (bool) $myFG, 'classes' => (bool) $myCL],
         'students' => $watchAll ? 'all' : ($myFG ? 'own' : ''),
         'markbook' => $none['markbook'],
+        'planning' => $none['planning'],
+        'behaviour' => $none['behaviour'],
         'myFormGroupIDs' => $myFG,
         'myClassIDs'     => $myCL,
         'myMarkbookClassIDs' => $none['myMarkbookClassIDs'],
+        'myPlanningClassIDs' => $none['myPlanningClassIDs'],
     ];
     $out['available'] = $out['registers']['formGroups'] !== '' || $out['registers']['classes'] !== ''
         || $out['mix'] !== '' || in_array(true, $out['trends'], true) || $out['students'] !== ''
-        || $out['markbook'] !== '';
+        || $out['markbook'] !== '' || $out['planning'] !== '' || $out['behaviour'] !== '';
     return $out;
 }
 
 /** The access answer the app sees (without the ID lists). */
 function gibbonInsightsPublicAccess(array $a): array
 {
-    unset($a['myFormGroupIDs'], $a['myClassIDs'], $a['myMarkbookClassIDs']);
+    unset($a['myFormGroupIDs'], $a['myClassIDs'], $a['myMarkbookClassIDs'], $a['myPlanningClassIDs']);
     return $a;
 }
 
@@ -413,6 +436,284 @@ function gibbonInsightsMarkbookData(PDO $pdo, $yearID, ?array $term, ?array $ids
         return $ka <=> $kb;
     });
     return ['classes' => $out, 'detail' => $detail, 'percent' => $percent];
+}
+
+/** Lesson planning access (1.16.30+), following the Planner's grouped
+ *  actions (planner.php): 'all' with Lesson Planner_viewEditAllClasses or
+ *  Lesson Planner_viewOnly (all classes), 'own' with
+ *  Lesson Planner_viewAllEditMyClasses or _viewMyClasses for someone who
+ *  teaches classes this year, else ''. Also the classes they teach. */
+function gibbonInsightsPlanningAccess(PDO $pdo, array $u): array
+{
+    $role = $u['roleID'] ?? '';
+    $stmt = $pdo->prepare("SELECT DISTINCT cc.gibbonCourseClassID
+        FROM gibbonCourseClassPerson ccp
+        JOIN gibbonCourseClass cc ON (cc.gibbonCourseClassID = ccp.gibbonCourseClassID)
+        JOIN gibbonCourse c ON (c.gibbonCourseID = cc.gibbonCourseID)
+        WHERE ccp.gibbonPersonID = :p AND ccp.role = 'Teacher' AND c.gibbonSchoolYearID = :year");
+    $stmt->execute(['p' => $u['personID'], 'year' => $u['schoolYearID']]);
+    $mine = array_map('intval', $stmt->fetchAll(PDO::FETCH_COLUMN));
+    if (gibbonInsightsCanAction($pdo, $role, 'Planner', 'Lesson Planner_viewEditAllClasses')
+        || gibbonInsightsCanAction($pdo, $role, 'Planner', 'Lesson Planner_viewOnly')) $scope = 'all';
+    elseif ($mine && (gibbonInsightsCanAction($pdo, $role, 'Planner', 'Lesson Planner_viewAllEditMyClasses')
+        || gibbonInsightsCanAction($pdo, $role, 'Planner', 'Lesson Planner_viewMyClasses'))) $scope = 'own';
+    else $scope = '';
+    return [$scope, $mine];
+}
+
+/** Behaviour access (1.16.30+), following the Behaviour module's grouped
+ *  actions: 'all' with View Behaviour Records_all (behaviour_view.php: every
+ *  student), 'own' with View Behaviour Records_my or Manage Behaviour
+ *  Records_my (the records they created), else ''. */
+function gibbonInsightsBehaviourAccess(PDO $pdo, array $u): string
+{
+    $role = $u['roleID'] ?? '';
+    if (gibbonInsightsCanAction($pdo, $role, 'Behaviour', 'View Behaviour Records_all')) return 'all';
+    if (gibbonInsightsCanAction($pdo, $role, 'Behaviour', 'View Behaviour Records_my')
+        || gibbonInsightsCanAction($pdo, $role, 'Behaviour', 'Manage Behaviour Records_my')) return 'own';
+    return '';
+}
+
+/**
+ * Lesson planning (module 1.16.30+). Definitions, from Gibbon core and checked
+ * on Stepping Stones' data (December 2026):
+ *  - TIMETABLED LESSON: a class in a timetable period on a date
+ *    (gibbonTTDayRowClass x gibbonTTDayDate) of an active timetable of the
+ *    year, on an open day (in a term, a school day of the week, not a School
+ *    Closure), not a special day with Cancel Classes (core 30's Timetable),
+ *    and the class not wholly off timetable (it has students that day and all
+ *    are in an Off Timetable day's groups: getIsClassOffTimetableByDate).
+ *  - PLANNED: a lesson plan for the class that day whose times overlap the
+ *    lesson. Core matches plans to periods by exact start and end time, but
+ *    teachers often write one plan for a double period, or other times; a
+ *    plan whose end is not after its start (12:45-01:30) counts from its
+ *    start. HOMEWORK: an overlapping plan has homework set.
+ *  - A lesson's TEACHERS: class role Teacher, status Full, not excused from
+ *    that period (gibbonTTDayRowClassException); a shared lesson counts for
+ *    each teacher.
+ *  - Weeks start on First Day Of The Week. TERM = latest term started (else
+ *    the first); "term" counts are lessons from its first day to today.
+ *  - Weeks shown: this week and next week while there are lessons; in a
+ *    holiday, the last week with lessons (kind 'last').
+ * $ids: null for all classes, else these classes.
+ */
+function gibbonInsightsPlanningData(PDO $pdo, $yearID, ?array $ids, string $today): array
+{
+    $term = gibbonInsightsMarkbookTerm($pdo, $yearID, $today);
+    $empty = ['term' => $term, 'weeks' => [], 'trend' => [],
+        'summary' => ['lessons' => 0, 'planned' => 0, 'homework' => 0], 'classes' => [], 'teachers' => []];
+    if (!$term) return $empty;
+
+    $firstDay = gibbonConnectFirstDayOfWeek($pdo);
+    $weekOf = function (string $d) use ($firstDay): string {
+        return gibbonConnectWeekStartFor(new DateTime($d), $firstDay)->format('Y-m-d');
+    };
+    $thisWeek = $weekOf($today);
+    $nextWeek = (new DateTime($thisWeek))->modify('+7 days')->format('Y-m-d');
+    $from = $term['firstDay'];
+    $to = (new DateTime($nextWeek))->modify('+6 days')->format('Y-m-d');
+    if ($to < $from) return $empty;
+
+    // Days with classes: open days, less Cancel Classes days.
+    $dates = [];
+    for ($d = new DateTime($from); $d->format('Y-m-d') <= $to; $d->modify('+1 day')) $dates[] = $d->format('Y-m-d');
+    $open = gibbonInsightsOpenDates($pdo, $yearID, $dates);
+    $stmt = $pdo->prepare("SELECT DISTINCT date FROM gibbonSchoolYearSpecialDay WHERE cancelClasses = 'Y' AND date BETWEEN ? AND ?");
+    $stmt->execute([$from, $to]);
+    foreach ($stmt->fetchAll(PDO::FETCH_COLUMN) as $d) unset($open[$d]);
+
+    $only = $ids === null ? '' : 'AND rc.gibbonCourseClassID IN (' . gibbonInsightsIDs($ids) . ')';
+    $stmt = $pdo->prepare("SELECT rc.gibbonTTDayRowClassID AS slot, rc.gibbonCourseClassID AS class, dd.date,
+            cr.timeStart, cr.timeEnd
+        FROM gibbonTTDayDate dd
+        JOIN gibbonTTDay d ON (d.gibbonTTDayID = dd.gibbonTTDayID)
+        JOIN gibbonTT tt ON (tt.gibbonTTID = d.gibbonTTID AND tt.gibbonSchoolYearID = :year AND tt.active = 'Y')
+        JOIN gibbonTTDayRowClass rc ON (rc.gibbonTTDayID = d.gibbonTTDayID)
+        JOIN gibbonTTColumnRow cr ON (cr.gibbonTTColumnRowID = rc.gibbonTTColumnRowID)
+        WHERE dd.date BETWEEN :from AND :to $only
+        ORDER BY dd.date, cr.timeStart");
+    $stmt->execute(['year' => $yearID, 'from' => $from, 'to' => $to]);
+    $lessons = array_filter($stmt->fetchAll(PDO::FETCH_ASSOC), fn($l) => isset($open[$l['date']]));
+    if (!$lessons) return $empty;
+
+    // Classes wholly off timetable, on Off Timetable days.
+    $off = [];  // date => [classID => true]
+    $stmt = $pdo->prepare("SELECT DISTINCT date FROM gibbonSchoolYearSpecialDay WHERE type = 'Off Timetable' AND date BETWEEN ? AND ?");
+    $stmt->execute([$from, $to]);
+    foreach ($stmt->fetchAll(PDO::FETCH_COLUMN) as $date) {
+        if (!isset($open[$date])) continue;
+        $s = $pdo->prepare("SELECT ccp.gibbonCourseClassID AS id, COUNT(*) AS total,
+                SUM(" . GIBBON_INSIGHTS_ON_TIMETABLE . ") AS onTimetable
+            FROM gibbonCourseClassPerson ccp
+            JOIN gibbonPerson p ON (p.gibbonPersonID = ccp.gibbonPersonID)
+            JOIN gibbonStudentEnrolment se ON (se.gibbonPersonID = p.gibbonPersonID AND se.gibbonSchoolYearID = :year)
+            WHERE ccp.role = 'Student' AND " . GIBBON_INSIGHTS_ACTIVE . "
+            GROUP BY ccp.gibbonCourseClassID");
+        $s->execute(['year' => $yearID, 'date' => $date]);
+        foreach ($s->fetchAll(PDO::FETCH_ASSOC) as $r) {
+            if ((int) $r['total'] > 0 && (int) $r['onTimetable'] === 0) $off[$date][(int) $r['id']] = true;
+        }
+    }
+
+    // Plans, by class and date: [start, effective end, homework].
+    $onlyP = $ids === null ? '' : 'AND gibbonCourseClassID IN (' . gibbonInsightsIDs($ids) . ')';
+    $stmt = $pdo->prepare("SELECT gibbonCourseClassID AS class, date, timeStart, timeEnd, homework
+        FROM gibbonPlannerEntry WHERE date BETWEEN ? AND ? AND timeStart IS NOT NULL $onlyP");
+    $stmt->execute([$from, $to]);
+    $plans = [];
+    foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $p) {
+        $end = ($p['timeEnd'] !== null && $p['timeEnd'] > $p['timeStart'])
+            ? $p['timeEnd'] : date('H:i:s', strtotime('2000-01-01 ' . $p['timeStart']) + 60);
+        $plans[(int) $p['class'] . '|' . $p['date']][] = [$p['timeStart'], $end, $p['homework'] === 'Y'];
+    }
+
+    // Classes, their teachers, and periods teachers are excused from.
+    $onlyC = $ids === null ? '' : 'AND cc.gibbonCourseClassID IN (' . gibbonInsightsIDs($ids) . ')';
+    $stmt = $pdo->prepare("SELECT cc.gibbonCourseClassID AS id, CONCAT(c.nameShort, '.', cc.nameShort) AS nameShort,
+            c.name AS course
+        FROM gibbonCourseClass cc JOIN gibbonCourse c ON (c.gibbonCourseID = cc.gibbonCourseID)
+        WHERE c.gibbonSchoolYearID = ? $onlyC");
+    $stmt->execute([$yearID]);
+    $classInfo = [];
+    foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $r) $classInfo[(int) $r['id']] = $r;
+
+    $stmt = $pdo->prepare("SELECT ccp.gibbonCourseClassID AS class, p.gibbonPersonID AS id, p.preferredName, p.surname
+        FROM gibbonCourseClassPerson ccp
+        JOIN gibbonPerson p ON (p.gibbonPersonID = ccp.gibbonPersonID)
+        JOIN gibbonCourseClass cc ON (cc.gibbonCourseClassID = ccp.gibbonCourseClassID)
+        JOIN gibbonCourse c ON (c.gibbonCourseID = cc.gibbonCourseID)
+        WHERE c.gibbonSchoolYearID = ? AND ccp.role = 'Teacher' AND p.status = 'Full' $onlyC
+        ORDER BY p.surname, p.preferredName");
+    $stmt->execute([$yearID]);
+    $teachersOf = [];  // classID => [personID => true]
+    $people = [];      // personID => [preferredName, surname]
+    foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $r) {
+        $teachersOf[(int) $r['class']][(int) $r['id']] = true;
+        $people[(int) $r['id']] = [$r['preferredName'], $r['surname']];
+    }
+    $stmt = $pdo->prepare("SELECT x.gibbonTTDayRowClassID AS slot, x.gibbonPersonID AS id
+        FROM gibbonTTDayRowClassException x
+        JOIN gibbonTTDayRowClass rc ON (rc.gibbonTTDayRowClassID = x.gibbonTTDayRowClassID)
+        JOIN gibbonCourseClass cc ON (cc.gibbonCourseClassID = rc.gibbonCourseClassID)
+        JOIN gibbonCourse c ON (c.gibbonCourseID = cc.gibbonCourseID)
+        WHERE c.gibbonSchoolYearID = ? $onlyC");
+    $stmt->execute([$yearID]);
+    $excused = [];
+    foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $r) $excused[(int) $r['slot'] . '|' . (int) $r['id']] = true;
+
+    // Count.
+    $zero = ['lessons' => 0, 'planned' => 0, 'homework' => 0];
+    $add = function (array &$t, bool $planned, bool $hw) {
+        $t['lessons']++;
+        if ($planned) $t['planned']++;
+        if ($hw) $t['homework']++;
+    };
+    $weeks = [];    // weekStart => counts + start/end dates
+    $classes = [];  // classID => ['term' => counts, 'weeks' => [weekStart => counts], 'nextUnplanned' => date]
+    $teachers = []; // personID => ['term' => counts, 'weeks' => [...], 'classes' => [id => true]]
+    foreach ($lessons as $l) {
+        $cid = (int) $l['class'];
+        if (isset($off[$l['date']][$cid])) continue;
+        $planned = false; $hw = false;
+        foreach ($plans[$cid . '|' . $l['date']] ?? [] as [$ps, $pe, $ph]) {
+            if ($ps < $l['timeEnd'] && $pe > $l['timeStart']) {
+                $planned = true;
+                if ($ph) $hw = true;
+            }
+        }
+        $w = $weekOf($l['date']);
+        $toDate = $l['date'] <= $today;
+        if (!isset($weeks[$w])) $weeks[$w] = $zero + ['start' => $l['date'], 'end' => $l['date']];
+        $add($weeks[$w], $planned, $hw);
+        $weeks[$w]['end'] = max($weeks[$w]['end'], $l['date']);
+
+        if (!isset($classes[$cid])) $classes[$cid] = ['term' => $zero, 'weeks' => [], 'nextUnplanned' => null];
+        $c = &$classes[$cid];
+        if ($toDate) $add($c['term'], $planned, $hw);
+        if (!isset($c['weeks'][$w])) $c['weeks'][$w] = $zero;
+        $add($c['weeks'][$w], $planned, $hw);
+        if (!$planned && $l['date'] >= $today && ($c['nextUnplanned'] === null || $l['date'] < $c['nextUnplanned'])) {
+            $c['nextUnplanned'] = $l['date'];
+        }
+        unset($c);
+
+        foreach (array_keys($teachersOf[$cid] ?? []) as $pid) {
+            if (isset($excused[(int) $l['slot'] . '|' . $pid])) continue;
+            if (!isset($teachers[$pid])) $teachers[$pid] = ['term' => $zero, 'weeks' => [], 'classes' => []];
+            $t = &$teachers[$pid];
+            $t['classes'][$cid] = true;
+            if ($toDate) $add($t['term'], $planned, $hw);
+            if (!isset($t['weeks'][$w])) $t['weeks'][$w] = $zero;
+            $add($t['weeks'][$w], $planned, $hw);
+            unset($t);
+        }
+    }
+    ksort($weeks);
+
+    // Weeks to show.
+    $shown = [];
+    if (isset($weeks[$thisWeek])) {
+        $shown[$thisWeek] = 'this';
+        if (isset($weeks[$nextWeek])) $shown[$nextWeek] = 'next';
+    } elseif (isset($weeks[$nextWeek])) {
+        $shown[$nextWeek] = 'next';
+    } else {
+        $past = array_filter(array_keys($weeks), fn($w) => $w < $thisWeek);
+        if ($past) $shown[max($past)] = 'last';
+    }
+    $weekCounts = function (array $byWeek) use ($shown, $zero): array {
+        $out = [];
+        foreach (array_keys($shown) as $w) $out[] = $byWeek[$w] ?? $zero;
+        return $out;
+    };
+    $pct = fn(array $t) => $t['lessons'] ? $t['planned'] / $t['lessons'] : 2;  // no lessons: last
+
+    $outClasses = [];
+    foreach ($classes as $cid => $c) {
+        $names = [];
+        foreach (array_keys($teachersOf[$cid] ?? []) as $pid) $names[] = $people[$pid][0] . ' ' . $people[$pid][1];
+        $outClasses[] = [
+            'id' => (string) $cid,
+            'nameShort' => $classInfo[$cid]['nameShort'] ?? (string) $cid,
+            'course' => $classInfo[$cid]['course'] ?? '',
+            'teachers' => implode(', ', $names),
+            'term' => $c['term'],
+            'weeks' => $weekCounts($c['weeks']),
+            'nextUnplanned' => $c['nextUnplanned'],
+        ];
+    }
+    usort($outClasses, fn($a, $b) => [$pct($a['term']), $a['nameShort']] <=> [$pct($b['term']), $b['nameShort']]);
+
+    $outTeachers = [];
+    foreach ($teachers as $pid => $t) {
+        $outTeachers[] = [
+            'id' => (string) $pid,
+            'name' => $people[$pid][0] . ' ' . $people[$pid][1],
+            'preferredName' => $people[$pid][0],
+            'surname' => $people[$pid][1],
+            'classes' => count($t['classes']),
+            'term' => $t['term'],
+            'weeks' => $weekCounts($t['weeks']),
+        ];
+    }
+    usort($outTeachers, fn($a, $b) => [$pct($a['term']), $a['surname'], $a['preferredName']] <=> [$pct($b['term']), $b['surname'], $b['preferredName']]);
+
+    $summary = $zero;
+    foreach ($classes as $c) foreach ($c['term'] as $k => $v) $summary[$k] += $v;
+
+    $outWeeks = [];
+    foreach ($shown as $w => $kind) {
+        $outWeeks[] = ['kind' => $kind, 'start' => $weeks[$w]['start'], 'end' => $weeks[$w]['end'],
+            'lessons' => $weeks[$w]['lessons'], 'planned' => $weeks[$w]['planned'], 'homework' => $weeks[$w]['homework']];
+    }
+    $trend = [];
+    foreach ($weeks as $w => $v) {
+        $trend[] = ['week' => $w, 'start' => $v['start'], 'end' => $v['end'],
+            'lessons' => $v['lessons'], 'planned' => $v['planned'], 'homework' => $v['homework']];
+    }
+
+    return ['term' => $term, 'weeks' => $outWeeks, 'trend' => $trend, 'summary' => $summary,
+        'classes' => $outClasses, 'teachers' => $outTeachers];
 }
 
 /** First and last day of the selected school year. */
@@ -1111,6 +1412,145 @@ try {
         exit;
     }
 
+    // ── BEHAVIOUR (Insight 6) ─────────────────────────────────────────────
+    // As core's Find Behaviour Patterns (BehaviourGateway::
+    // queryBehaviourPatternsBySchoolYear): this year's records of students
+    // enrolled this year with status Full. 'own': the records they created.
+    if ($action === 'behaviour') {
+        $scope = $access['behaviour'];
+        if ($scope === '') {
+            echo json_encode(['success' => false, 'message' => "You don't have access to this insight."]);
+            exit;
+        }
+        $until = gibbonInsightsDate($input, 'until', $year);
+        $range = ($input['range'] ?? 'weeks') === 'term' ? 'term' : 'weeks';
+        $termName = null;
+        if ($range === 'term') {
+            $start = $year['firstDay'];
+            $stmt = $pdo->prepare("SELECT name, firstDay FROM gibbonSchoolYearTerm
+                WHERE gibbonSchoolYearID = ? AND firstDay <= ? ORDER BY firstDay DESC LIMIT 1");
+            $stmt->execute([$yearID, $until]);
+            if ($t = $stmt->fetch(PDO::FETCH_ASSOC)) { $start = $t['firstDay']; $termName = $t['name']; }
+        } else {
+            $start = (new DateTime($until))->modify('-27 days')->format('Y-m-d');
+            if ($start < $year['firstDay']) $start = $year['firstDay'];
+        }
+
+        // School weeks in the range (open days), so weeks with no records show.
+        $dates = [];
+        for ($d = new DateTime($start); $d->format('Y-m-d') <= $until; $d->modify('+1 day')) $dates[] = $d->format('Y-m-d');
+        $open = gibbonInsightsOpenDates($pdo, $yearID, $dates);
+        $firstDay = gibbonConnectFirstDayOfWeek($pdo);
+        $zero = ['positive' => 0, 'negative' => 0, 'observation' => 0];
+        $weeks = [];
+        $weekStart = function (string $d) use ($firstDay): string {
+            return gibbonConnectWeekStartFor(new DateTime($d), $firstDay)->format('Y-m-d');
+        };
+        foreach (array_keys($open) as $d) {
+            $w = $weekStart($d);
+            if (!isset($weeks[$w])) $weeks[$w] = ['start' => $d, 'end' => $d] + $zero;
+            $weeks[$w]['end'] = $d;
+        }
+
+        // Current students (enrolled this year, status Full) and year groups.
+        $stmt = $pdo->prepare("SELECT p.gibbonPersonID, p.firstName, p.preferredName, p.surname, p.image_240,
+                fg.nameShort AS formGroup, yg.gibbonYearGroupID AS ygID, yg.nameShort AS yearGroup, yg.name AS ygName,
+                yg.sequenceNumber AS ygSeq
+            FROM gibbonStudentEnrolment se
+            JOIN gibbonPerson p ON (p.gibbonPersonID = se.gibbonPersonID)
+            JOIN gibbonFormGroup fg ON (fg.gibbonFormGroupID = se.gibbonFormGroupID)
+            JOIN gibbonYearGroup yg ON (yg.gibbonYearGroupID = se.gibbonYearGroupID)
+            WHERE se.gibbonSchoolYearID = ? AND p.status = 'Full'");
+        $stmt->execute([$yearID]);
+        $people = [];
+        $yearGroups = [];
+        foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $r) {
+            $people[(int) $r['gibbonPersonID']] = $r;
+            $yg = (int) $r['ygID'];
+            if (!isset($yearGroups[$yg])) {
+                $yearGroups[$yg] = ['id' => (string) $yg, 'nameShort' => $r['yearGroup'], 'name' => $r['ygName'],
+                    'students' => 0, '_seq' => (int) $r['ygSeq'], '_neg' => [], '_pos' => []] + $zero;
+            }
+            $yearGroups[$yg]['students']++;
+        }
+
+        $mine = $scope === 'own' ? 'AND b.gibbonPersonIDCreator = :me' : '';
+        $stmt = $pdo->prepare("SELECT b.gibbonPersonID, b.date, b.type, b.descriptor, b.level, b.gibbonPersonIDCreator
+            FROM gibbonBehaviour b
+            WHERE b.gibbonSchoolYearID = :year AND b.date BETWEEN :start AND :until $mine
+            ORDER BY b.date, b.gibbonBehaviourID");
+        $params = ['year' => $yearID, 'start' => $start, 'until' => $until];
+        if ($scope === 'own') $params['me'] = $authUser['personID'];
+        $stmt->execute($params);
+
+        $summary = $zero;
+        $students = [];
+        $recorders = [];
+        foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $b) {
+            $pid = (int) $b['gibbonPersonID'];
+            if (!isset($people[$pid])) continue;  // not a current student
+            $key = strtolower($b['type']);
+            if (!isset($zero[$key])) continue;
+            $p = $people[$pid];
+            $summary[$key]++;
+            $recorders[(int) $b['gibbonPersonIDCreator']] = true;
+            $w = $weekStart($b['date']);
+            if (!isset($weeks[$w])) $weeks[$w] = ['start' => $b['date'], 'end' => $b['date']] + $zero;  // e.g. a weekend
+            $weeks[$w][$key]++;
+            $yg = (int) $p['ygID'];
+            $yearGroups[$yg][$key]++;
+            if ($key === 'negative') $yearGroups[$yg]['_neg'][$pid] = true;
+            if ($key === 'positive') $yearGroups[$yg]['_pos'][$pid] = true;
+            if (!isset($students[$pid])) {
+                $students[$pid] = [
+                    'personID' => (string) $p['gibbonPersonID'], 'firstName' => $p['firstName'],
+                    'preferredName' => $p['preferredName'], 'surname' => $p['surname'], 'image_240' => $p['image_240'],
+                    'formGroup' => $p['formGroup'], 'yearGroup' => $p['yearGroup'],
+                    'last' => null, 'lastNegative' => null, 'lastPositive' => null, '_seq' => (int) $p['ygSeq'],
+                ] + $zero;
+            }
+            $st = &$students[$pid];
+            $st[$key]++;
+            $st['last'] = $b['date'];  // records come oldest first
+            $rec = ['date' => $b['date'], 'descriptor' => (string) $b['descriptor'], 'level' => (string) $b['level']];
+            if ($key === 'negative') $st['lastNegative'] = $rec;
+            if ($key === 'positive') $st['lastPositive'] = $rec;
+            unset($st);
+        }
+        ksort($weeks);
+
+        $students = array_values($students);
+        usort($students, fn($a, $b) => [$b['negative'], $b['lastNegative']['date'] ?? '', $b['positive'], $a['_seq'], $a['surname'], $a['preferredName']]
+            <=> [$a['negative'], $a['lastNegative']['date'] ?? '', $a['positive'], $b['_seq'], $b['surname'], $b['preferredName']]);
+        foreach ($students as &$st) unset($st['_seq']);
+        unset($st);
+
+        uasort($yearGroups, fn($a, $b) => [$a['_seq'], $a['nameShort']] <=> [$b['_seq'], $b['nameShort']]);
+        $outYG = [];
+        foreach ($yearGroups as $yg) {
+            $yg['studentsNegative'] = count($yg['_neg']);
+            $yg['studentsPositive'] = count($yg['_pos']);
+            unset($yg['_seq'], $yg['_neg'], $yg['_pos']);
+            $outYG[] = $yg;
+        }
+        $outWeeks = [];
+        foreach ($weeks as $w => $v) $outWeeks[] = ['week' => $w] + $v;
+
+        echo json_encode([
+            'success'    => true,
+            'scope'      => $scope,      // 'all': whole school; 'own': the records they created
+            'range'      => $range,
+            'termName'   => $termName,
+            'start'      => $start,
+            'end'        => $until,
+            'summary'    => $summary + ['students' => count($students), 'recordedBy' => count($recorders)],
+            'weeks'      => $outWeeks,   // [{week, start, end, positive, negative, observation}]
+            'yearGroups' => $outYG,      // year groups with current students, in order
+            'students'   => $students,   // students with records, most negative first
+        ]);
+        exit;
+    }
+
     // ── MARKBOOK (Insight 7) ──────────────────────────────────────────────
     if ($action === 'markbook' || $action === 'markbookClass') {
         $scope = $access['markbook'];
@@ -1157,6 +1597,29 @@ try {
                 'missing'       => array_sum(array_column($classes, 'missing')),
             ],
             'classes' => $classes,  // least complete first
+        ]);
+        exit;
+    }
+
+    // ── LESSON PLANNING (Insight 5) ───────────────────────────────────────
+    if ($action === 'planning') {
+        $scope = $access['planning'];
+        if ($scope === '') {
+            echo json_encode(['success' => false, 'message' => "You don't have access to this insight."]);
+            exit;
+        }
+        $today = date('Y-m-d');
+        $pl = gibbonInsightsPlanningData($pdo, $yearID, $scope === 'own' ? $access['myPlanningClassIDs'] : null, $today);
+        echo json_encode([
+            'success'  => true,
+            'scope'    => $scope,     // 'all': whole school; 'own': the classes they teach
+            'today'    => $today,
+            'term'     => $pl['term'],     // {id, name, firstDay, lastDay} or null
+            'weeks'    => $pl['weeks'],    // [{kind: this|next|last, start, end, lessons, planned, homework}]
+            'trend'    => $pl['trend'],    // this term, week by week (to the end of next week)
+            'summary'  => $pl['summary'],  // this term to today: {lessons, planned, homework}
+            'classes'  => $pl['classes'],  // least planned first; weeks[] matches weeks[]
+            'teachers' => $scope === 'all' ? $pl['teachers'] : [],
         ]);
         exit;
     }

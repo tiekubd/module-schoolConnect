@@ -440,4 +440,5 @@ FINAL = {
     'Absences': 'Absences',   # Insights Students (app 1.16.28)
     'Columns': 'Colonnes',   # Insights Markbook (app 1.16.29)
     'Weighting': 'Pondération',   # Insights Markbook (app 1.16.29)
+    'Observation': 'Observation',   # Insights Behaviour (app 1.16.30)
 }
