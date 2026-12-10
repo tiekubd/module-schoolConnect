@@ -778,7 +778,54 @@ T = {'A punctuation mark or space': 'Un semn de punctuație sau un spațiu',
                                                                                                                                                                                               'este '
                                                                                                                                                                                               'închisă '
                                                                                                                                                                                               'nu se '
-                                                                                                                                                                                              'numără.'}
+                                                                                                                                                                                              'numără.',
+ 'Nothing marked': 'Nimic notat',
+ 'Missing marks': 'Note lipsă',
+ 'Nothing marked yet': 'Încă nimic notat',
+ 'No columns this term': 'Nicio coloană în acest semestru',
+ 'Last marked': 'Ultima notare',
+ 'Marked {date}': 'Notat pe {date}',
+ 'Class average': 'Media clasei',
+ 'Students missing marks': 'Elevi cu note lipsă',
+ 'No classes to show.': 'Nicio clasă de afișat.',
+ 'No classes match this filter.': 'Nicio clasă nu corespunde acestui filtru.',
+ 'All marks are entered in the marked columns.': 'Toate notele sunt introduse în coloanele finalizate.',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'Coloanele '
+                                                                                                                                                                                                                                       'acestui '
+                                                                                                                                                                                                                                       'semestru. '
+                                                                                                                                                                                                                                       'O '
+                                                                                                                                                                                                                                       'notă '
+                                                                                                                                                                                                                                       'lipsă '
+                                                                                                                                                                                                                                       'este '
+                                                                                                                                                                                                                                       'un '
+                                                                                                                                                                                                                                       'elev '
+                                                                                                                                                                                                                                       'al '
+                                                                                                                                                                                                                                       'clasei '
+                                                                                                                                                                                                                                       'fără '
+                                                                                                                                                                                                                                       'notă '
+                                                                                                                                                                                                                                       'într-o '
+                                                                                                                                                                                                                                       'coloană '
+                                                                                                                                                                                                                                       'marcată '
+                                                                                                                                                                                                                                       'ca '
+                                                                                                                                                                                                                                       'finalizată. '
+                                                                                                                                                                                                                                       'Mediile '
+                                                                                                                                                                                                                                       'se '
+                                                                                                                                                                                                                                       'calculează '
+                                                                                                                                                                                                                                       'ca '
+                                                                                                                                                                                                                                       'în '
+                                                                                                                                                                                                                                       'Catalogul '
+                                                                                                                                                                                                                                       'din '
+                                                                                                                                                                                                                                       'Gibbon: '
+                                                                                                                                                                                                                                       'scala '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'evaluare '
+                                                                                                                                                                                                                                       'implicită, '
+                                                                                                                                                                                                                                       'notele '
+                                                                                                                                                                                                                                       'numerice '
+                                                                                                                                                                                                                                       'și '
+                                                                                                                                                                                                                                       'ponderea '
+                                                                                                                                                                                                                                       'fiecărei '
+                                                                                                                                                                                                                                       'coloane.'}
 
 P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cele {count} ore de azi s-au încheiat', 'Toate cele {count} de ore de azi s-au încheiat'),
  'At least {count} character': ('Cel puțin {count} caracter', 'Cel puțin {count} caractere', 'Cel puțin {count} de caractere'),
@@ -819,7 +866,11 @@ P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cel
  'Absent {absent} of {count} day ({rate})': ('Zile de absență: {absent} din {count} ({rate})', 'Zile de absență: {absent} din {count} ({rate})', 'Zile de absență: {absent} din {count} ({rate})'),
  'Late {late} of {count} day': ('Zile cu întârziere: {late} din {count}', 'Zile cu întârziere: {late} din {count}', 'Zile cu întârziere: {late} din {count}'),
  '{count} day in a row': ('Zile la rând: {count}', 'Zile la rând: {count}', 'Zile la rând: {count}'),
- '{count} absence': ('Absențe: {count}', 'Absențe: {count}', 'Absențe: {count}')}
+ '{count} absence': ('Absențe: {count}', 'Absențe: {count}', 'Absențe: {count}'),
+ '{count} class with nothing marked': ('Clase fără note: {count}', 'Clase fără note: {count}', 'Clase fără note: {count}'),
+ '{count} missing mark': ('Note lipsă: {count}', 'Note lipsă: {count}', 'Note lipsă: {count}'),
+ '{done} of {count} class fully marked': ('Clase notate complet: {done} din {count}', 'Clase notate complet: {done} din {count}', 'Clase notate complet: {done} din {count}'),
+ '{marked} of {count} column marked': ('Coloane notate: {marked} din {count}', 'Coloane notate: {marked} din {count}', 'Coloane notate: {marked} din {count}')}
 
 EXTRA = {'Present - Late': 'Prezent - Întârziat', 'Present - Offsite': 'Prezent - În afara școlii',
          'Formative': 'Formativă', 'Summative': 'Sumativă', 'Not Classified': 'Neclasificat'}
@@ -913,6 +964,7 @@ GAPS = {'Absences': 'Absențe',
  'Update Staff Data': 'Actualizare date angajat',
  'View Invoices': 'Vezi facturile',
  'View Reports': 'Vezi rapoartele',
+ 'Weighting': 'Pondere',
  'Your active session will be switched to the selected user.': 'Sesiunea activă va fi comutată pe utilizatorul selectat.',
  'students': 'elevi',
  '{count} min': '{count} min'}

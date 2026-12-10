@@ -438,4 +438,6 @@ FINAL = {
     'Tutors': 'Mentoren',   # Insights (app 1.16.27)
     'Students Not Present': 'Afwezige leerlingen',   # Insights (app 1.16.27)
     'Absences': 'Afwezigheden',   # Insights Students (app 1.16.28)
+    'Columns': 'Kolommen',   # Insights Markbook (app 1.16.29)
+    'Weighting': 'Weging',   # Insights Markbook (app 1.16.29)
 }

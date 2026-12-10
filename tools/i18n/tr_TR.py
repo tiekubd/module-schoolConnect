@@ -712,7 +712,48 @@ T = {'A punctuation mark or space': 'Bir noktalama işareti veya boşluk',
                                                                                                                                                                                               'kapalı '
                                                                                                                                                                                               'olduğu '
                                                                                                                                                                                               'günler '
-                                                                                                                                                                                              'sayılmaz.'}
+                                                                                                                                                                                              'sayılmaz.',
+ 'Nothing marked': 'Not girilmedi',
+ 'Missing marks': 'Eksik notlar',
+ 'Nothing marked yet': 'Henüz not girilmedi',
+ 'No columns this term': 'Bu dönem sütun yok',
+ 'Last marked': 'Son not girişi',
+ 'Marked {date}': '{date} tarihinde not girildi',
+ 'Class average': 'Sınıf ortalaması',
+ 'Students missing marks': 'Eksik notu olan öğrenciler',
+ 'No classes to show.': 'Gösterilecek sınıf yok.',
+ 'No classes match this filter.': 'Bu filtreye uyan sınıf yok.',
+ 'All marks are entered in the marked columns.': 'Tamamlanan sütunlardaki tüm notlar girildi.',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'Bu '
+                                                                                                                                                                                                                                       'dönemin '
+                                                                                                                                                                                                                                       'sütunları. '
+                                                                                                                                                                                                                                       'Eksik '
+                                                                                                                                                                                                                                       'not, '
+                                                                                                                                                                                                                                       'tamamlandı '
+                                                                                                                                                                                                                                       'olarak '
+                                                                                                                                                                                                                                       'işaretlenmiş '
+                                                                                                                                                                                                                                       'bir '
+                                                                                                                                                                                                                                       'sütunda '
+                                                                                                                                                                                                                                       'notu '
+                                                                                                                                                                                                                                       'olmayan '
+                                                                                                                                                                                                                                       'sınıftaki '
+                                                                                                                                                                                                                                       'bir '
+                                                                                                                                                                                                                                       'öğrencidir. '
+                                                                                                                                                                                                                                       'Ortalamalar '
+                                                                                                                                                                                                                                       "Gibbon'un "
+                                                                                                                                                                                                                                       'Puan '
+                                                                                                                                                                                                                                       "Defteri'ndeki "
+                                                                                                                                                                                                                                       'gibi '
+                                                                                                                                                                                                                                       'hesaplanır: '
+                                                                                                                                                                                                                                       'varsayılan '
+                                                                                                                                                                                                                                       'değerlendirme '
+                                                                                                                                                                                                                                       'ölçeği, '
+                                                                                                                                                                                                                                       'sayısal '
+                                                                                                                                                                                                                                       'notlar '
+                                                                                                                                                                                                                                       've '
+                                                                                                                                                                                                                                       'her '
+                                                                                                                                                                                                                                       'sütunun '
+                                                                                                                                                                                                                                       'ağırlığı.'}
 
 P = {'At least {count} character': ('En az {count} karakter', 'En az {count} karakter'),
  'Behaviour records saved for {count} student!': ('{count} öğrenci için davranış kaydı kaydedildi!', '{count} öğrenci için davranış kayıtları kaydedildi!'),
@@ -749,7 +790,11 @@ P = {'At least {count} character': ('En az {count} karakter', 'En az {count} kar
  'Absent {absent} of {count} day ({rate})': ('{count} günün {absent} günü devamsız ({rate})', '{count} günün {absent} günü devamsız ({rate})'),
  'Late {late} of {count} day': ('{count} günün {late} günü geç', '{count} günün {late} günü geç'),
  '{count} day in a row': ('Üst üste {count} gün', 'Üst üste {count} gün'),
- '{count} absence': ('{count} devamsızlık', '{count} devamsızlık')}
+ '{count} absence': ('{count} devamsızlık', '{count} devamsızlık'),
+ '{count} class with nothing marked': ('Not girilmeyen {count} sınıf', 'Not girilmeyen {count} sınıf'),
+ '{count} missing mark': ('{count} eksik not', '{count} eksik not'),
+ '{done} of {count} class fully marked': ('{count} sınıfın {done} tanesi tamamen notlandı', '{count} sınıfın {done} tanesi tamamen notlandı'),
+ '{marked} of {count} column marked': ('{count} sütunun {marked} tanesi notlandı', '{count} sütunun {marked} tanesi notlandı')}
 
 EXTRA = {'Present - Late': 'Mevcut - Geç', 'Present - Offsite': 'Mevcut - Okul Dışında',
          'Formative': 'Biçimlendirici', 'Summative': 'Düzey Belirleyici', 'Not Classified': 'Sınıflandırılmamış'}

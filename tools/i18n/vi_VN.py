@@ -829,7 +829,68 @@ T = {'A punctuation mark or space': 'Một dấu câu hoặc khoảng trắng',
                                                                                                                                                                                               'những '
                                                                                                                                                                                               'ngày '
                                                                                                                                                                                               'trường '
-                                                                                                                                                                                              'nghỉ.'}
+                                                                                                                                                                                              'nghỉ.',
+ 'Nothing marked': 'Chưa chấm điểm',
+ 'Missing marks': 'Điểm còn thiếu',
+ 'Nothing marked yet': 'Chưa chấm điểm gì',
+ 'No columns this term': 'Không có cột nào trong học kỳ này',
+ 'Last marked': 'Chấm lần cuối',
+ 'Marked {date}': 'Đã chấm {date}',
+ 'Class average': 'Điểm trung bình lớp',
+ 'Students missing marks': 'Học sinh còn thiếu điểm',
+ 'No classes to show.': 'Không có lớp nào để hiển thị.',
+ 'No classes match this filter.': 'Không có lớp nào khớp với bộ lọc này.',
+ 'All marks are entered in the marked columns.': 'Đã nhập đủ điểm trong các cột đã hoàn thành.',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'Các '
+                                                                                                                                                                                                                                       'cột '
+                                                                                                                                                                                                                                       'của '
+                                                                                                                                                                                                                                       'học '
+                                                                                                                                                                                                                                       'kỳ '
+                                                                                                                                                                                                                                       'này. '
+                                                                                                                                                                                                                                       'Điểm '
+                                                                                                                                                                                                                                       'còn '
+                                                                                                                                                                                                                                       'thiếu '
+                                                                                                                                                                                                                                       'là '
+                                                                                                                                                                                                                                       'học '
+                                                                                                                                                                                                                                       'sinh '
+                                                                                                                                                                                                                                       'trong '
+                                                                                                                                                                                                                                       'lớp '
+                                                                                                                                                                                                                                       'chưa '
+                                                                                                                                                                                                                                       'có '
+                                                                                                                                                                                                                                       'điểm '
+                                                                                                                                                                                                                                       'ở '
+                                                                                                                                                                                                                                       'một '
+                                                                                                                                                                                                                                       'cột '
+                                                                                                                                                                                                                                       'đã '
+                                                                                                                                                                                                                                       'đánh '
+                                                                                                                                                                                                                                       'dấu '
+                                                                                                                                                                                                                                       'hoàn '
+                                                                                                                                                                                                                                       'thành. '
+                                                                                                                                                                                                                                       'Điểm '
+                                                                                                                                                                                                                                       'trung '
+                                                                                                                                                                                                                                       'bình '
+                                                                                                                                                                                                                                       'được '
+                                                                                                                                                                                                                                       'tính '
+                                                                                                                                                                                                                                       'như '
+                                                                                                                                                                                                                                       'trong '
+                                                                                                                                                                                                                                       'Sổ '
+                                                                                                                                                                                                                                       'điểm '
+                                                                                                                                                                                                                                       'của '
+                                                                                                                                                                                                                                       'Gibbon: '
+                                                                                                                                                                                                                                       'thang '
+                                                                                                                                                                                                                                       'đánh '
+                                                                                                                                                                                                                                       'giá '
+                                                                                                                                                                                                                                       'mặc '
+                                                                                                                                                                                                                                       'định, '
+                                                                                                                                                                                                                                       'điểm '
+                                                                                                                                                                                                                                       'dạng '
+                                                                                                                                                                                                                                       'số '
+                                                                                                                                                                                                                                       'và '
+                                                                                                                                                                                                                                       'trọng '
+                                                                                                                                                                                                                                       'số '
+                                                                                                                                                                                                                                       'của '
+                                                                                                                                                                                                                                       'từng '
+                                                                                                                                                                                                                                       'cột.'}
 
 P = {'All {count} class done for today': ('Đã xong cả {count} tiết học hôm nay',),
  'At least {count} character': ('Ít nhất {count} ký tự',),
@@ -866,7 +927,11 @@ P = {'All {count} class done for today': ('Đã xong cả {count} tiết học h
  'Absent {absent} of {count} day ({rate})': ('Vắng {absent}/{count} ngày ({rate})',),
  'Late {late} of {count} day': ('Đi muộn {late}/{count} ngày',),
  '{count} day in a row': ('{count} ngày liên tiếp',),
- '{count} absence': ('{count} lần vắng',)}
+ '{count} absence': ('{count} lần vắng',),
+ '{count} class with nothing marked': ('{count} lớp chưa chấm điểm',),
+ '{count} missing mark': ('{count} điểm còn thiếu',),
+ '{done} of {count} class fully marked': ('{done}/{count} lớp đã chấm đủ',),
+ '{marked} of {count} column marked': ('Đã chấm {marked}/{count} cột',)}
 
 EXTRA = {'Present - Late': 'Có mặt - Đi muộn', 'Present - Offsite': 'Có mặt - Ngoài trường',
          'Formative': 'Thường xuyên', 'Summative': 'Định kỳ', 'Not Classified': 'Chưa phân loại'}

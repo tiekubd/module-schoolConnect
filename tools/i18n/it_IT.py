@@ -783,7 +783,62 @@ T = {'A punctuation mark or space': 'Un segno di punteggiatura o uno spazio',
                                                                                                                                                                                               'scuola '
                                                                                                                                                                                               'non '
                                                                                                                                                                                               'sono '
-                                                                                                                                                                                              'conteggiati.'}
+                                                                                                                                                                                              'conteggiati.',
+ 'Nothing marked': 'Niente valutato',
+ 'Missing marks': 'Voti mancanti',
+ 'Nothing marked yet': 'Ancora niente valutato',
+ 'No columns this term': 'Nessuna colonna in questo periodo',
+ 'Last marked': 'Ultima valutazione',
+ 'Marked {date}': 'Valutato il {date}',
+ 'Class average': 'Media della classe',
+ 'Students missing marks': 'Studenti con voti mancanti',
+ 'No classes to show.': 'Nessuna classe da mostrare.',
+ 'No classes match this filter.': 'Nessuna classe corrisponde a questo filtro.',
+ 'All marks are entered in the marked columns.': 'Tutti i voti sono inseriti nelle colonne completate.',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'Colonne '
+                                                                                                                                                                                                                                       'di '
+                                                                                                                                                                                                                                       'questo '
+                                                                                                                                                                                                                                       'periodo. '
+                                                                                                                                                                                                                                       'Un '
+                                                                                                                                                                                                                                       'voto '
+                                                                                                                                                                                                                                       'mancante '
+                                                                                                                                                                                                                                       'è '
+                                                                                                                                                                                                                                       'uno '
+                                                                                                                                                                                                                                       'studente '
+                                                                                                                                                                                                                                       'della '
+                                                                                                                                                                                                                                       'classe '
+                                                                                                                                                                                                                                       'senza '
+                                                                                                                                                                                                                                       'voto '
+                                                                                                                                                                                                                                       'in '
+                                                                                                                                                                                                                                       'una '
+                                                                                                                                                                                                                                       'colonna '
+                                                                                                                                                                                                                                       'segnata '
+                                                                                                                                                                                                                                       'come '
+                                                                                                                                                                                                                                       'completa. '
+                                                                                                                                                                                                                                       'Le '
+                                                                                                                                                                                                                                       'medie '
+                                                                                                                                                                                                                                       'sono '
+                                                                                                                                                                                                                                       'calcolate '
+                                                                                                                                                                                                                                       'come '
+                                                                                                                                                                                                                                       'nel '
+                                                                                                                                                                                                                                       'Registro '
+                                                                                                                                                                                                                                       'Voti '
+                                                                                                                                                                                                                                       'di '
+                                                                                                                                                                                                                                       'Gibbon: '
+                                                                                                                                                                                                                                       'la '
+                                                                                                                                                                                                                                       'scala '
+                                                                                                                                                                                                                                       'di '
+                                                                                                                                                                                                                                       'valutazione '
+                                                                                                                                                                                                                                       'predefinita, '
+                                                                                                                                                                                                                                       'i '
+                                                                                                                                                                                                                                       'voti '
+                                                                                                                                                                                                                                       'numerici '
+                                                                                                                                                                                                                                       'e '
+                                                                                                                                                                                                                                       'la '
+                                                                                                                                                                                                                                       'ponderazione '
+                                                                                                                                                                                                                                       'di '
+                                                                                                                                                                                                                                       'ogni '
+                                                                                                                                                                                                                                       'colonna.'}
 
 P = {'At least {count} character': ('Almeno {count} carattere', 'Almeno {count} caratteri'),
  'Behaviour records saved for {count} student!': ('Nota di comportamento salvata per {count} studente!', 'Note di comportamento salvate per {count} studenti!'),
@@ -820,7 +875,11 @@ P = {'At least {count} character': ('Almeno {count} carattere', 'Almeno {count} 
  'Absent {absent} of {count} day ({rate})': ('Assente {absent} su {count} giorno ({rate})', 'Assente {absent} su {count} giorni ({rate})'),
  'Late {late} of {count} day': ('In ritardo {late} su {count} giorno', 'In ritardo {late} su {count} giorni'),
  '{count} day in a row': ('{count} giorno di fila', '{count} giorni di fila'),
- '{count} absence': ('{count} assenza', '{count} assenze')}
+ '{count} absence': ('{count} assenza', '{count} assenze'),
+ '{count} class with nothing marked': ('{count} classe senza valutazioni', '{count} classi senza valutazioni'),
+ '{count} missing mark': ('{count} voto mancante', '{count} voti mancanti'),
+ '{done} of {count} class fully marked': ('{done} di {count} classe valutata del tutto', '{done} di {count} classi valutate del tutto'),
+ '{marked} of {count} column marked': ('{marked} di {count} colonna valutata', '{marked} di {count} colonne valutate')}
 
 EXTRA = {'Present - Late': 'Presente - In Ritardo', 'Present - Offsite': 'Presente - Fuori Sede',
          'Formative': 'Formativa', 'Summative': 'Sommativa', 'Not Classified': 'Non Classificata'}

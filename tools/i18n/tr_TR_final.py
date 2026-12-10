@@ -438,4 +438,6 @@ FINAL = {
     'Tutors': 'Rehber Öğretmenler',   # Insights (app 1.16.27)
     'Students Not Present': 'Mevcut Olmayan Öğrenciler',   # Insights (app 1.16.27)
     'Absences': 'Devamsızlıklar',   # Insights Students (app 1.16.28)
+    'Columns': 'Sütunlar',   # Insights Markbook (app 1.16.29)
+    'Weighting': 'Ağırlık',   # Insights Markbook (app 1.16.29)
 }

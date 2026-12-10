@@ -800,7 +800,61 @@ T = {'A punctuation mark or space': 'Një shenjë pikësimi ose hapësirë',
                                                                                                                                                                                               'është e '
                                                                                                                                                                                               'mbyllur '
                                                                                                                                                                                               'nuk '
-                                                                                                                                                                                              'llogariten.'}
+                                                                                                                                                                                              'llogariten.',
+ 'Nothing marked': 'Asgjë e vlerësuar',
+ 'Missing marks': 'Nota që mungojnë',
+ 'Nothing marked yet': 'Ende asgjë e vlerësuar',
+ 'No columns this term': 'Asnjë kolonë këtë periudhë',
+ 'Last marked': 'Vlerësimi i fundit',
+ 'Marked {date}': 'Vlerësuar më {date}',
+ 'Class average': 'Mesatarja e klasës',
+ 'Students missing marks': 'Nxënës me nota që mungojnë',
+ 'No classes to show.': 'Nuk ka klasa për të shfaqur.',
+ 'No classes match this filter.': 'Asnjë klasë nuk përputhet me këtë filtër.',
+ 'All marks are entered in the marked columns.': 'Të gjitha notat janë vendosur në kolonat e kryera.',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'Kolonat '
+                                                                                                                                                                                                                                       'e '
+                                                                                                                                                                                                                                       'kësaj '
+                                                                                                                                                                                                                                       'periudhe. '
+                                                                                                                                                                                                                                       'Një '
+                                                                                                                                                                                                                                       'notë '
+                                                                                                                                                                                                                                       'që '
+                                                                                                                                                                                                                                       'mungon '
+                                                                                                                                                                                                                                       'është '
+                                                                                                                                                                                                                                       'një '
+                                                                                                                                                                                                                                       'nxënës '
+                                                                                                                                                                                                                                       'i '
+                                                                                                                                                                                                                                       'klasës '
+                                                                                                                                                                                                                                       'pa '
+                                                                                                                                                                                                                                       'notë '
+                                                                                                                                                                                                                                       'në '
+                                                                                                                                                                                                                                       'një '
+                                                                                                                                                                                                                                       'kolonë '
+                                                                                                                                                                                                                                       'të '
+                                                                                                                                                                                                                                       'shënuar '
+                                                                                                                                                                                                                                       'si '
+                                                                                                                                                                                                                                       'e '
+                                                                                                                                                                                                                                       'kryer. '
+                                                                                                                                                                                                                                       'Mesataret '
+                                                                                                                                                                                                                                       'llogariten '
+                                                                                                                                                                                                                                       'si '
+                                                                                                                                                                                                                                       'në '
+                                                                                                                                                                                                                                       'Regjistrin '
+                                                                                                                                                                                                                                       'e '
+                                                                                                                                                                                                                                       'notave '
+                                                                                                                                                                                                                                       'të '
+                                                                                                                                                                                                                                       'Gibbon: '
+                                                                                                                                                                                                                                       'shkalla '
+                                                                                                                                                                                                                                       'standarde '
+                                                                                                                                                                                                                                       'e '
+                                                                                                                                                                                                                                       'vlerësimit, '
+                                                                                                                                                                                                                                       'notat '
+                                                                                                                                                                                                                                       'numerike '
+                                                                                                                                                                                                                                       'dhe '
+                                                                                                                                                                                                                                       'ponderimi '
+                                                                                                                                                                                                                                       'i '
+                                                                                                                                                                                                                                       'çdo '
+                                                                                                                                                                                                                                       'kolone.'}
 
 P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count} orët e sotme përfunduan'),
  'At least {count} character': ('Të paktën {count} karakter', 'Të paktën {count} karaktere'),
@@ -837,7 +891,11 @@ P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count}
  'Absent {absent} of {count} day ({rate})': ('Mungon {absent} nga {count} ditë ({rate})', 'Mungon {absent} nga {count} ditë ({rate})'),
  'Late {late} of {count} day': ('Me vonesë {late} nga {count} ditë', 'Me vonesë {late} nga {count} ditë'),
  '{count} day in a row': ('{count} ditë rresht', '{count} ditë rresht'),
- '{count} absence': ('{count} mungesë', '{count} mungesa')}
+ '{count} absence': ('{count} mungesë', '{count} mungesa'),
+ '{count} class with nothing marked': ('{count} klasë pa asgjë të vlerësuar', '{count} klasa pa asgjë të vlerësuar'),
+ '{count} missing mark': ('{count} notë që mungon', '{count} nota që mungojnë'),
+ '{done} of {count} class fully marked': ('{done} nga {count} klasë e vlerësuar plotësisht', '{done} nga {count} klasa të vlerësuara plotësisht'),
+ '{marked} of {count} column marked': ('{marked} nga {count} kolonë e vlerësuar', '{marked} nga {count} kolona të vlerësuara')}
 
 EXTRA = {'Present - Late': 'I pranishëm - Vonesë', 'Present - Offsite': 'I pranishëm - Jashtë shkollës',
          'Formative': 'Formuese', 'Summative': 'Përmbledhëse', 'Not Classified': 'E paklasifikuar'}

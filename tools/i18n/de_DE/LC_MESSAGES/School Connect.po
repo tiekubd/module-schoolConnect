@@ -14,11 +14,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: lib/screens/insights_screen.dart:1273
+#: lib/screens/insights_screen.dart:1308
 msgid "4 Weeks"
 msgstr "4 Wochen"
 
-#: lib/screens/insights_screen.dart:1345
+#: lib/screens/insights_screen.dart:1380
 msgid ""
 "A day counts as absent when the last mark that day is absent; Left counts as"
 " present. A late day is counted once, however many late marks it has. Days "
@@ -48,7 +48,7 @@ msgid "About & Privacy"
 msgstr "Info & Datenschutz"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1380
+#: lib/screens/insights_screen.dart:1415
 msgid "Absent {absent} of {count} day ({rate})"
 msgid_plural "Absent {absent} of {count} days ({rate})"
 msgstr[0] "Abwesend an {absent} von {count} Tag ({rate})"
@@ -102,6 +102,10 @@ msgstr "Alle Arten"
 msgid "All Year Groups"
 msgstr "Alle Jahrgangsstufen"
 
+#: lib/screens/insights_screen.dart:1792
+msgid "All marks are entered in the marked columns."
+msgstr "Alle Noten in den abgeschlossenen Spalten sind eingetragen."
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/dashboard_screen.dart:1105
 msgid "All {count} class done for today"
@@ -152,7 +156,7 @@ msgstr[1] "Mindestens {count} Zeichen"
 msgid "Attendance This Year"
 msgstr "Anwesenheit in diesem Jahr"
 
-#: lib/screens/insights_screen.dart:359
+#: lib/screens/insights_screen.dart:369
 msgid "Attendance not taken"
 msgstr "Anwesenheit nicht erfasst"
 
@@ -160,7 +164,7 @@ msgstr "Anwesenheit nicht erfasst"
 msgid "Attendance not taken yet today"
 msgstr "Anwesenheit heute noch nicht erfasst"
 
-#: lib/screens/insights_screen.dart:643
+#: lib/screens/insights_screen.dart:653
 msgid "Attendance rate"
 msgstr "Anwesenheitsquote"
 
@@ -169,11 +173,11 @@ msgstr "Anwesenheitsquote"
 msgid "Attendance saved!"
 msgstr "Anwesenheit gespeichert!"
 
-#: lib/screens/insights_screen.dart:359
+#: lib/screens/insights_screen.dart:369
 msgid "Attendance taken"
 msgstr "Anwesenheit erfasst"
 
-#: lib/screens/insights_screen.dart:1167
+#: lib/screens/insights_screen.dart:1202
 msgid "Average"
 msgstr "Durchschnitt"
 
@@ -286,6 +290,10 @@ msgstr "Einschreibungen in Lerngruppen"
 msgid "Class Roster"
 msgstr "Lerngruppenliste"
 
+#: lib/screens/insights_screen.dart:1734
+msgid "Class average"
+msgstr "Klassendurchschnitt"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:151
 msgid "Class now: {class}"
@@ -394,8 +402,8 @@ msgstr "Benutzername konnte nicht erzeugt werden"
 msgid "Could not load Form Groups"
 msgstr "Klassen konnten nicht geladen werden"
 
-#: lib/screens/insights_screen.dart:1237 lib/screens/insights_screen.dart:147
-#: lib/screens/insights_screen.dart:331
+#: lib/screens/insights_screen.dart:1272 lib/screens/insights_screen.dart:1501
+#: lib/screens/insights_screen.dart:157
 msgid "Could not load Insights"
 msgstr "Auswertungen konnten nicht geladen werden"
 
@@ -830,7 +838,7 @@ msgstr "Förmlicher Name für die Anrede der Eltern"
 msgid "From a class register"
 msgstr "Aus einer Lerngruppen-Anwesenheit"
 
-#: lib/screens/insights_screen.dart:1154
+#: lib/screens/insights_screen.dart:1189
 msgid "From class registers: each lesson counts once."
 msgstr "Aus Lerngruppen-Anwesenheitslisten: Jede Stunde zählt einmal."
 
@@ -942,7 +950,7 @@ msgstr ""
 "Die Anmeldung als anderer Benutzer erfordert das School-Connect-Modul "
 "1.16.09 oder neuer auf dem Schulserver."
 
-#: lib/screens/dashboard_screen.dart:798 lib/screens/insights_screen.dart:109
+#: lib/screens/dashboard_screen.dart:798 lib/screens/insights_screen.dart:115
 msgid "Insights"
 msgstr "Auswertungen"
 
@@ -992,7 +1000,7 @@ msgstr "Letzte 10 Schultage — pro Stunde"
 msgid "Last 20 school days"
 msgstr "Letzte 20 Schultage"
 
-#: lib/screens/insights_screen.dart:1385
+#: lib/screens/insights_screen.dart:1420
 msgid "Last absent"
 msgstr "Zuletzt abwesend"
 
@@ -1000,18 +1008,22 @@ msgstr "Zuletzt abwesend"
 msgid "Last class of the day"
 msgstr "Letzte Stunde des Tages"
 
+#: lib/screens/insights_screen.dart:1670
+msgid "Last marked"
+msgstr "Zuletzt bewertet"
+
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1378
+#: lib/screens/insights_screen.dart:1413
 msgid "Late {late} of {count} day"
 msgid_plural "Late {late} of {count} days"
 msgstr[0] "Verspätet an {late} von {count} Tag"
 msgstr[1] "Verspätet an {late} von {count} Tagen"
 
-#: lib/screens/insights_screen.dart:1311
+#: lib/screens/insights_screen.dart:1346
 msgid "Lates"
 msgstr "Verspätungen"
 
-#: lib/screens/insights_screen.dart:1168
+#: lib/screens/insights_screen.dart:1203
 msgid "Latest week"
 msgstr "Letzte Woche"
 
@@ -1070,10 +1082,19 @@ msgstr "Anwesenheit für heute erfassen"
 msgid "Mark read"
 msgstr "Als gelesen markieren"
 
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1773
+msgid "Marked {date}"
+msgstr "Bewertet am {date}"
+
 #: lib/screens/dashboard_screen.dart:808
 #: lib/screens/master_timetable_screen.dart:116
 msgid "Master Timetable"
 msgstr "Gesamtstundenplan"
+
+#: lib/screens/insights_screen.dart:1567
+msgid "Missing marks"
+msgstr "Fehlende Noten"
 
 #: lib/screens/about_screen.dart:110 lib/screens/about_screen.dart:123
 msgid "Module update needed"
@@ -1133,7 +1154,7 @@ msgstr ""
 " Push-Benachrichtigungsdienste. Die App verkauft oder teilt Ihre Daten "
 "niemals."
 
-#: lib/screens/insights_screen.dart:906
+#: lib/screens/insights_screen.dart:917
 msgid "No attendance has been recorded in this period yet."
 msgstr "In diesem Zeitraum wurde noch keine Anwesenheit erfasst."
 
@@ -1153,7 +1174,7 @@ msgstr "Mit diesem Konto sind keine Kinder verknüpft"
 msgid "No class"
 msgstr "Kein Unterricht"
 
-#: lib/screens/insights_screen.dart:407
+#: lib/screens/insights_screen.dart:417
 msgid "No classes are timetabled on this day."
 msgstr "An diesem Tag stehen keine Lerngruppen im Stundenplan."
 
@@ -1167,6 +1188,10 @@ msgstr "Keine Lerngruppen gefunden"
 msgid "No classes in this room today"
 msgstr "Heute kein Unterricht in diesem Raum"
 
+#: lib/screens/insights_screen.dart:1584
+msgid "No classes match this filter."
+msgstr "Keine Klassen passen zu diesem Filter."
+
 #: lib/screens/master_timetable_screen.dart:290
 msgid "No classes scheduled"
 msgstr "Kein Unterricht geplant"
@@ -1175,6 +1200,10 @@ msgstr "Kein Unterricht geplant"
 msgid "No classes scheduled today"
 msgstr "Heute kein Unterricht geplant"
 
+#: lib/screens/insights_screen.dart:1584
+msgid "No classes to show."
+msgstr "Keine Klassen anzuzeigen."
+
 #: lib/screens/course_detail_screen.dart:185
 msgid "No classes yet"
 msgstr "Noch keine Lerngruppen"
@@ -1182,6 +1211,10 @@ msgstr "Noch keine Lerngruppen"
 #: lib/screens/student_marks_screen.dart:388
 msgid "No columns in this term."
 msgstr "Keine Spalten in diesem Zeitraum."
+
+#: lib/screens/insights_screen.dart:1460 lib/screens/insights_screen.dart:1754
+msgid "No columns this term"
+msgstr "Keine Spalten in diesem Halbjahr"
 
 #: lib/screens/course_manage_list_screen.dart:133
 msgid "No courses found"
@@ -1263,7 +1296,7 @@ msgstr "Keine Personen gefunden"
 msgid "No phone on record"
 msgstr "Kein Telefon hinterlegt"
 
-#: lib/screens/insights_screen.dart:649 lib/screens/insights_screen.dart:730
+#: lib/screens/insights_screen.dart:659 lib/screens/insights_screen.dart:740
 #: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "Kein Eintrag"
@@ -1291,11 +1324,11 @@ msgstr "In diesem Jahr keine Schüler/innen eingeschrieben"
 msgid "No students found"
 msgstr "Keine Schüler/innen gefunden"
 
-#: lib/screens/insights_screen.dart:1321
+#: lib/screens/insights_screen.dart:1356
 msgid "No students were absent in this period."
 msgstr "In diesem Zeitraum hat niemand gefehlt."
 
-#: lib/screens/insights_screen.dart:1321
+#: lib/screens/insights_screen.dart:1356
 msgid "No students were late in this period."
 msgstr "In diesem Zeitraum war niemand verspätet."
 
@@ -1349,7 +1382,8 @@ msgstr "Derzeit nicht eingeschrieben"
 msgid "Not enrolled in any classes yet"
 msgstr "Noch in keiner Lerngruppe eingeschrieben"
 
-#: lib/screens/insights_screen.dart:366 lib/screens/insights_screen.dart:464
+#: lib/screens/insights_screen.dart:1773 lib/screens/insights_screen.dart:376
+#: lib/screens/insights_screen.dart:474
 msgid "Not marked"
 msgstr "Ohne Eintrag"
 
@@ -1382,6 +1416,14 @@ msgstr ""
 "Hier noch nicht verfügbar — eine Einschreibung hier fügt keine Kurse "
 "automatisch hinzu. Schließen Sie die Kurseinschreibung bei Bedarf auf der "
 "Website ab."
+
+#: lib/screens/insights_screen.dart:1566
+msgid "Nothing marked"
+msgstr "Nichts bewertet"
+
+#: lib/screens/insights_screen.dart:1461
+msgid "Nothing marked yet"
+msgstr "Noch nichts bewertet"
 
 #: lib/screens/my_timetable_screen.dart:440
 msgid "Nothing scheduled"
@@ -1588,11 +1630,11 @@ msgstr "Letzte Anwesenheit"
 msgid "Recorded earlier today"
 msgstr "Heute schon erfasst"
 
-#: lib/screens/insights_screen.dart:100
+#: lib/screens/insights_screen.dart:104
 msgid "Registers"
 msgstr "Anwesenheitslisten"
 
-#: lib/screens/insights_screen.dart:456
+#: lib/screens/insights_screen.dart:466
 msgid "Registers taken"
 msgstr "Erfasste Anwesenheitslisten"
 
@@ -1826,6 +1868,10 @@ msgstr ""
 "Schüler/innen sehen diese Noten (sichtbar seit {date}). Für Eltern "
 "verborgen."
 
+#: lib/screens/insights_screen.dart:1789
+msgid "Students missing marks"
+msgstr "Schüler/innen mit fehlenden Noten"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/markbook_entry_screen.dart:557
 msgid "Students will see these grades from {date}. Hidden from parents."
@@ -1972,6 +2018,18 @@ msgstr ""
 "Dabei werden alle Einschreibungs- und Stundenplandaten dieser Lerngruppe "
 "entfernt. Das kann nicht rückgängig gemacht werden."
 
+#: lib/screens/insights_screen.dart:1607
+msgid ""
+"This term's columns. A missing mark is a student in the class with no mark "
+"in a column marked complete. Averages are worked out as in Gibbon's "
+"Markbook: the default assessment scale, numeric marks, and each column's "
+"weighting."
+msgstr ""
+"Spalten dieses Halbjahres. Eine fehlende Note ist ein/e Schüler/in der "
+"Klasse ohne Note in einer als abgeschlossen markierten Spalte. Die "
+"Durchschnitte werden wie im Notenbuch von Gibbon berechnet: Standard-"
+"Bewertungsskala, numerische Noten und die Gewichtung jeder Spalte."
+
 #: lib/screens/dashboard_screen.dart:817
 #: lib/screens/facility_list_screen.dart:118
 msgid "Timetable by Facility"
@@ -1981,7 +2039,7 @@ msgstr "Stundenplan nach Raum"
 msgid "Today's Timetable"
 msgstr "Heutiger Stundenplan"
 
-#: lib/screens/insights_screen.dart:104
+#: lib/screens/insights_screen.dart:108
 msgid "Trends"
 msgstr "Trends"
 
@@ -2000,7 +2058,7 @@ msgstr[1] "Testphase — noch {count} Tage"
 msgid "Troubleshoot by seeing the app as another user"
 msgstr "Fehlersuche durch Ansicht der App als anderer Benutzer"
 
-#: lib/screens/insights_screen.dart:168
+#: lib/screens/insights_screen.dart:178
 msgid "Try Again"
 msgstr "Erneut versuchen"
 
@@ -2173,7 +2231,7 @@ msgstr "Ansicht als {name}"
 msgid "Virtual Classroom"
 msgstr "Virtuelles Klassenzimmer"
 
-#: lib/screens/insights_screen.dart:921
+#: lib/screens/insights_screen.dart:933
 msgid ""
 "Weekly attendance rate: present out of students marked present or absent. "
 "Days the school is closed are left out."
@@ -2195,7 +2253,7 @@ msgstr "Was die App nicht tut"
 msgid "What the app keeps on this device"
 msgstr "Was die App auf diesem Gerät speichert"
 
-#: lib/screens/insights_screen.dart:901 lib/screens/insights_screen.dart:912
+#: lib/screens/insights_screen.dart:912 lib/screens/insights_screen.dart:923
 msgid "Whole School"
 msgstr "Ganze Schule"
 
@@ -2231,7 +2289,7 @@ msgstr ""
 msgid "You can use this section to record your own homework."
 msgstr "Hier können Sie Ihre eigenen Hausaufgaben eintragen."
 
-#: lib/screens/insights_screen.dart:113
+#: lib/screens/insights_screen.dart:119
 msgid "You don't have access to Insights."
 msgstr "Sie haben keinen Zugriff auf Auswertungen."
 
@@ -2311,7 +2369,7 @@ msgid "primary"
 msgstr "primär"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1383
+#: lib/screens/insights_screen.dart:1418
 msgid "since {date}"
 msgstr "seit {date}"
 
@@ -2326,14 +2384,14 @@ msgid "{absent} absent of {total} sessions recorded"
 msgstr "{absent} abwesend von {total} erfassten Stunden"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1387
+#: lib/screens/insights_screen.dart:1422
 msgid "{count} absence"
 msgid_plural "{count} absences"
 msgstr[0] "{count} Abwesenheit"
 msgstr[1] "{count} Abwesenheiten"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1163 lib/screens/insights_screen.dart:691
+#: lib/screens/dashboard_screen.dart:1163 lib/screens/insights_screen.dart:701
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} abwesend"
@@ -2377,6 +2435,13 @@ msgstr[0] "{count} Stunde heute"
 msgstr[1] "{count} Stunden heute"
 
 #. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1553
+msgid "{count} class with nothing marked"
+msgid_plural "{count} classes with nothing marked"
+msgstr[0] "{count} Klasse ohne Bewertung"
+msgstr[1] "{count} Klassen ohne Bewertung"
+
+#. Keep {placeholders} exactly as they are.
 #: lib/screens/student_attendance_screen.dart:363
 #: lib/screens/student_attendance_screen.dart:366
 #: lib/screens/student_attendance_screen.dart:370
@@ -2386,7 +2451,7 @@ msgstr[0] "{count} Tag"
 msgstr[1] "{count} Tage"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1383
+#: lib/screens/insights_screen.dart:1418
 msgid "{count} day in a row"
 msgid_plural "{count} days in a row"
 msgstr[0] "{count} Tag in Folge"
@@ -2435,6 +2500,14 @@ msgstr[0] "{count} verspätet"
 msgstr[1] "{count} verspätet"
 
 #. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1464 lib/screens/insights_screen.dart:1554
+#: lib/screens/insights_screen.dart:1774
+msgid "{count} missing mark"
+msgid_plural "{count} missing marks"
+msgstr[0] "{count} fehlende Note"
+msgstr[1] "{count} fehlende Noten"
+
+#. Keep {placeholders} exactly as they are.
 #: lib/screens/dashboard_screen.dart:1097
 msgid "{count} more class after this · {total} today"
 msgid_plural "{count} more classes after this · {total} today"
@@ -2451,7 +2524,7 @@ msgstr[0] "{count} noch nicht gespeichert"
 msgstr[1] "{count} noch nicht gespeichert"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:416
+#: lib/screens/insights_screen.dart:426
 msgid "{count} not taken"
 msgid_plural "{count} not taken"
 msgstr[0] "{count} nicht erfasst"
@@ -2514,7 +2587,7 @@ msgstr[0] "{count} Schüler/in eingeschrieben"
 msgstr[1] "{count} Schüler/innen eingeschrieben"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:468
+#: lib/screens/insights_screen.dart:478
 msgid "{count} student in registers not taken"
 msgid_plural "{count} students in registers not taken"
 msgstr[0] "{count} Schüler/in in nicht erfassten Listen"
@@ -2550,12 +2623,26 @@ msgid "{count}m ago"
 msgstr "vor {count} Min."
 
 #. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1534
+msgid "{done} of {count} class fully marked"
+msgid_plural "{done} of {count} classes fully marked"
+msgstr[0] "{done} von {count} Klasse vollständig bewertet"
+msgstr[1] "{done} von {count} Klassen vollständig bewertet"
+
+#. Keep {placeholders} exactly as they are.
 #: lib/screens/string_store.dart
 msgid "{label}: "
 msgstr "{label}: "
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:458
+#: lib/screens/insights_screen.dart:1463
+msgid "{marked} of {count} column marked"
+msgid_plural "{marked} of {count} columns marked"
+msgstr[0] "{marked} von {count} Spalte bewertet"
+msgstr[1] "{marked} von {count} Spalten bewertet"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:468
 msgid "{taken} of {total}"
 msgstr "{taken} von {total}"
 

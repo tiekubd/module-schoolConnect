@@ -722,7 +722,51 @@ T = {'A punctuation mark or space': 'علامة ترقيم أو مسافة',
                                                                                                                                                                                               'تكون '
                                                                                                                                                                                               'فيها '
                                                                                                                                                                                               'المدرسة '
-                                                                                                                                                                                              'مغلقة.'}
+                                                                                                                                                                                              'مغلقة.',
+ 'Nothing marked': 'لم يُرصد شيء',
+ 'Missing marks': 'درجات ناقصة',
+ 'Nothing marked yet': 'لم يُرصد شيء بعد',
+ 'No columns this term': 'لا أعمدة في هذا الفصل الدراسي',
+ 'Last marked': 'آخر رصد',
+ 'Marked {date}': 'رُصد في {date}',
+ 'Class average': 'متوسط الصف',
+ 'Students missing marks': 'طلاب لديهم درجات ناقصة',
+ 'No classes to show.': 'لا توجد صفوف لعرضها.',
+ 'No classes match this filter.': 'لا توجد صفوف تطابق هذا التصفية.',
+ 'All marks are entered in the marked columns.': 'كل الدرجات مُدخلة في الأعمدة المكتملة.',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'أعمدة '
+                                                                                                                                                                                                                                       'هذا '
+                                                                                                                                                                                                                                       'الفصل '
+                                                                                                                                                                                                                                       'الدراسي. '
+                                                                                                                                                                                                                                       'الدرجة '
+                                                                                                                                                                                                                                       'الناقصة '
+                                                                                                                                                                                                                                       'هي '
+                                                                                                                                                                                                                                       'طالب '
+                                                                                                                                                                                                                                       'في '
+                                                                                                                                                                                                                                       'الصف '
+                                                                                                                                                                                                                                       'ليس '
+                                                                                                                                                                                                                                       'له '
+                                                                                                                                                                                                                                       'درجة '
+                                                                                                                                                                                                                                       'في '
+                                                                                                                                                                                                                                       'عمود '
+                                                                                                                                                                                                                                       'مُعلَّم '
+                                                                                                                                                                                                                                       'كمكتمل. '
+                                                                                                                                                                                                                                       'تُحسب '
+                                                                                                                                                                                                                                       'المتوسطات '
+                                                                                                                                                                                                                                       'كما '
+                                                                                                                                                                                                                                       'في '
+                                                                                                                                                                                                                                       'سجل '
+                                                                                                                                                                                                                                       'الدرجات '
+                                                                                                                                                                                                                                       'في '
+                                                                                                                                                                                                                                       'Gibbon: '
+                                                                                                                                                                                                                                       'مقياس '
+                                                                                                                                                                                                                                       'التقييم '
+                                                                                                                                                                                                                                       'الافتراضي، '
+                                                                                                                                                                                                                                       'والدرجات '
+                                                                                                                                                                                                                                       'الرقمية، '
+                                                                                                                                                                                                                                       'ووزن '
+                                                                                                                                                                                                                                       'كل '
+                                                                                                                                                                                                                                       'عمود.'}
 
 P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف واحد على الأقل', 'حرفان على الأقل', '{count} أحرف على الأقل', '{count} حرفًا على الأقل', '{count} حرف على الأقل'),
  'Behaviour records saved for {count} student!': ('تم حفظ سجلات السلوك لـ {count} طالب!',
@@ -819,7 +863,26 @@ P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف 
                           'أيام غياب متتالية: {count}',
                           'أيام غياب متتالية: {count}',
                           'أيام غياب متتالية: {count}'),
- '{count} absence': ('الغيابات: {count}', 'الغيابات: {count}', 'الغيابات: {count}', 'الغيابات: {count}', 'الغيابات: {count}', 'الغيابات: {count}')}
+ '{count} absence': ('الغيابات: {count}', 'الغيابات: {count}', 'الغيابات: {count}', 'الغيابات: {count}', 'الغيابات: {count}', 'الغيابات: {count}'),
+ '{count} class with nothing marked': ('صفوف لم يُرصد فيها شيء: {count}',
+                                       'صفوف لم يُرصد فيها شيء: {count}',
+                                       'صفوف لم يُرصد فيها شيء: {count}',
+                                       'صفوف لم يُرصد فيها شيء: {count}',
+                                       'صفوف لم يُرصد فيها شيء: {count}',
+                                       'صفوف لم يُرصد فيها شيء: {count}'),
+ '{count} missing mark': ('درجات ناقصة: {count}', 'درجات ناقصة: {count}', 'درجات ناقصة: {count}', 'درجات ناقصة: {count}', 'درجات ناقصة: {count}', 'درجات ناقصة: {count}'),
+ '{done} of {count} class fully marked': ('صفوف مكتملة الرصد: {done} من {count}',
+                                          'صفوف مكتملة الرصد: {done} من {count}',
+                                          'صفوف مكتملة الرصد: {done} من {count}',
+                                          'صفوف مكتملة الرصد: {done} من {count}',
+                                          'صفوف مكتملة الرصد: {done} من {count}',
+                                          'صفوف مكتملة الرصد: {done} من {count}'),
+ '{marked} of {count} column marked': ('أعمدة مرصودة: {marked} من {count}',
+                                       'أعمدة مرصودة: {marked} من {count}',
+                                       'أعمدة مرصودة: {marked} من {count}',
+                                       'أعمدة مرصودة: {marked} من {count}',
+                                       'أعمدة مرصودة: {marked} من {count}',
+                                       'أعمدة مرصودة: {marked} من {count}')}
 
 GAPS = {'Auto-Enrol Courses?': 'التسجيل التلقائي في المناهج؟',
  'Data Updates': 'تحديثات البيانات',
@@ -843,6 +906,7 @@ GAPS = {'Auto-Enrol Courses?': 'التسجيل التلقائي في المنا�
  'Teacher': 'معلم/معلمة',
  'Up to date': 'محدّث',
  'Update Staff Data': 'تحديث بيانات الموظف',
+ 'Weighting': 'الوزن',
  'Your active session will be switched to the selected user.': 'سيتم تبديل جلستك النشطة إلى المستخدم المحدد.',
  '{count} min': '{count} د'}
 

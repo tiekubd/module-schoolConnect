@@ -796,7 +796,65 @@ T = {'A punctuation mark or space': 'Un signe de ponctuation ou une espace',
                                                                                                                                                                                               'fermé '
                                                                                                                                                                                               'ne sont '
                                                                                                                                                                                               'pas '
-                                                                                                                                                                                              'comptés.'}
+                                                                                                                                                                                              'comptés.',
+ 'Nothing marked': 'Rien de noté',
+ 'Missing marks': 'Notes manquantes',
+ 'Nothing marked yet': 'Rien de noté pour l’instant',
+ 'No columns this term': 'Aucune colonne ce trimestre',
+ 'Last marked': 'Dernière notation',
+ 'Marked {date}': 'Noté le {date}',
+ 'Class average': 'Moyenne de la classe',
+ 'Students missing marks': 'Élèves avec des notes manquantes',
+ 'No classes to show.': 'Aucune classe à afficher.',
+ 'No classes match this filter.': 'Aucune classe ne correspond à ce filtre.',
+ 'All marks are entered in the marked columns.': 'Toutes les notes sont saisies dans les colonnes terminées.',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'Colonnes '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'ce '
+                                                                                                                                                                                                                                       'trimestre. '
+                                                                                                                                                                                                                                       'Une '
+                                                                                                                                                                                                                                       'note '
+                                                                                                                                                                                                                                       'manquante '
+                                                                                                                                                                                                                                       'est '
+                                                                                                                                                                                                                                       'un '
+                                                                                                                                                                                                                                       'élève '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'la '
+                                                                                                                                                                                                                                       'classe '
+                                                                                                                                                                                                                                       'sans '
+                                                                                                                                                                                                                                       'note '
+                                                                                                                                                                                                                                       'dans '
+                                                                                                                                                                                                                                       'une '
+                                                                                                                                                                                                                                       'colonne '
+                                                                                                                                                                                                                                       'marquée '
+                                                                                                                                                                                                                                       'comme '
+                                                                                                                                                                                                                                       'terminée. '
+                                                                                                                                                                                                                                       'Les '
+                                                                                                                                                                                                                                       'moyennes '
+                                                                                                                                                                                                                                       'sont '
+                                                                                                                                                                                                                                       'calculées '
+                                                                                                                                                                                                                                       'comme '
+                                                                                                                                                                                                                                       'dans '
+                                                                                                                                                                                                                                       'le '
+                                                                                                                                                                                                                                       'Carnet '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'notes '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'Gibbon '
+                                                                                                                                                                                                                                       ': '
+                                                                                                                                                                                                                                       'l’échelle '
+                                                                                                                                                                                                                                       'd’évaluation '
+                                                                                                                                                                                                                                       'par '
+                                                                                                                                                                                                                                       'défaut, '
+                                                                                                                                                                                                                                       'les '
+                                                                                                                                                                                                                                       'notes '
+                                                                                                                                                                                                                                       'numériques '
+                                                                                                                                                                                                                                       'et '
+                                                                                                                                                                                                                                       'la '
+                                                                                                                                                                                                                                       'pondération '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'chaque '
+                                                                                                                                                                                                                                       'colonne.'}
 
 P = {'At least {count} character': ('Au moins {count} caractère', 'Au moins {count} caractères'),
  'Behaviour records saved for {count} student!': ('Fiche de comportement enregistrée pour {count} élève\xa0!', 'Fiches de comportement enregistrées pour {count} élèves\xa0!'),
@@ -833,7 +891,11 @@ P = {'At least {count} character': ('Au moins {count} caractère', 'Au moins {co
  'Absent {absent} of {count} day ({rate})': ('Absent {absent} sur {count} jour ({rate})', 'Absent {absent} sur {count} jours ({rate})'),
  'Late {late} of {count} day': ('En retard {late} sur {count} jour', 'En retard {late} sur {count} jours'),
  '{count} day in a row': ('{count} jour d’affilée', '{count} jours d’affilée'),
- '{count} absence': ('{count} absence', '{count} absences')}
+ '{count} absence': ('{count} absence', '{count} absences'),
+ '{count} class with nothing marked': ('{count} classe sans aucune note', '{count} classes sans aucune note'),
+ '{count} missing mark': ('{count} note manquante', '{count} notes manquantes'),
+ '{done} of {count} class fully marked': ('{done} classe sur {count} entièrement notée', '{done} classes sur {count} entièrement notées'),
+ '{marked} of {count} column marked': ('{marked} colonne notée sur {count}', '{marked} colonnes notées sur {count}')}
 
 GAPS = {'By Form Group': 'Par classe',
  'Course': 'Matière',

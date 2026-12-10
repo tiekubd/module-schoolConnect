@@ -764,7 +764,54 @@ T = {'A punctuation mark or space': 'Interpunkcijski znak ili razmak',
                                                                                                                                                                                               'škola '
                                                                                                                                                                                               'ne radi '
                                                                                                                                                                                               'nisu '
-                                                                                                                                                                                              'uključeni.'}
+                                                                                                                                                                                              'uključeni.',
+ 'Nothing marked': 'Ništa ocijenjeno',
+ 'Missing marks': 'Ocjene koje nedostaju',
+ 'Nothing marked yet': 'Još ništa ocijenjeno',
+ 'No columns this term': 'Nema stupaca u ovom polugodištu',
+ 'Last marked': 'Zadnje ocjenjivanje',
+ 'Marked {date}': 'Ocijenjeno {date}',
+ 'Class average': 'Prosjek razreda',
+ 'Students missing marks': 'Učenici kojima nedostaju ocjene',
+ 'No classes to show.': 'Nema razreda za prikaz.',
+ 'No classes match this filter.': 'Nijedan razred ne odgovara ovom filtru.',
+ 'All marks are entered in the marked columns.': 'Sve ocjene su unesene u dovršene stupce.',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'Stupci '
+                                                                                                                                                                                                                                       'ovog '
+                                                                                                                                                                                                                                       'polugodišta. '
+                                                                                                                                                                                                                                       'Ocjena '
+                                                                                                                                                                                                                                       'koja '
+                                                                                                                                                                                                                                       'nedostaje '
+                                                                                                                                                                                                                                       'je '
+                                                                                                                                                                                                                                       'učenik '
+                                                                                                                                                                                                                                       'u '
+                                                                                                                                                                                                                                       'razredu '
+                                                                                                                                                                                                                                       'bez '
+                                                                                                                                                                                                                                       'ocjene '
+                                                                                                                                                                                                                                       'u '
+                                                                                                                                                                                                                                       'stupcu '
+                                                                                                                                                                                                                                       'označenom '
+                                                                                                                                                                                                                                       'kao '
+                                                                                                                                                                                                                                       'dovršen. '
+                                                                                                                                                                                                                                       'Prosjeci '
+                                                                                                                                                                                                                                       'se '
+                                                                                                                                                                                                                                       'računaju '
+                                                                                                                                                                                                                                       'kao '
+                                                                                                                                                                                                                                       'u '
+                                                                                                                                                                                                                                       'Imeniku '
+                                                                                                                                                                                                                                       'ocjena '
+                                                                                                                                                                                                                                       'u '
+                                                                                                                                                                                                                                       'Gibbonu: '
+                                                                                                                                                                                                                                       'zadana '
+                                                                                                                                                                                                                                       'skala '
+                                                                                                                                                                                                                                       'za '
+                                                                                                                                                                                                                                       'procjenu, '
+                                                                                                                                                                                                                                       'brojčane '
+                                                                                                                                                                                                                                       'ocjene '
+                                                                                                                                                                                                                                       'i '
+                                                                                                                                                                                                                                       'težina '
+                                                                                                                                                                                                                                       'svakog '
+                                                                                                                                                                                                                                       'stupca.'}
 
 P = {'All {count} class done for today': ('Današnja nastava je završena ({count} sat)', 'Današnja nastava je završena ({count} sata)', 'Današnja nastava je završena ({count} sati)'),
  'At least {count} character': ('Barem {count} znak', 'Barem {count} znaka', 'Barem {count} znakova'),
@@ -807,7 +854,11 @@ P = {'All {count} class done for today': ('Današnja nastava je završena ({coun
  'Absent {absent} of {count} day ({rate})': ('Dani izostanka: {absent} od {count} ({rate})', 'Dani izostanka: {absent} od {count} ({rate})', 'Dani izostanka: {absent} od {count} ({rate})'),
  'Late {late} of {count} day': ('Dani kašnjenja: {late} od {count}', 'Dani kašnjenja: {late} od {count}', 'Dani kašnjenja: {late} od {count}'),
  '{count} day in a row': ('Uzastopni dani: {count}', 'Uzastopni dani: {count}', 'Uzastopni dani: {count}'),
- '{count} absence': ('Izostanci: {count}', 'Izostanci: {count}', 'Izostanci: {count}')}
+ '{count} absence': ('Izostanci: {count}', 'Izostanci: {count}', 'Izostanci: {count}'),
+ '{count} class with nothing marked': ('Razredi bez ocjena: {count}', 'Razredi bez ocjena: {count}', 'Razredi bez ocjena: {count}'),
+ '{count} missing mark': ('Ocjene koje nedostaju: {count}', 'Ocjene koje nedostaju: {count}', 'Ocjene koje nedostaju: {count}'),
+ '{done} of {count} class fully marked': ('Potpuno ocijenjeni razredi: {done} od {count}', 'Potpuno ocijenjeni razredi: {done} od {count}', 'Potpuno ocijenjeni razredi: {done} od {count}'),
+ '{marked} of {count} column marked': ('Ocijenjeni stupci: {marked} od {count}', 'Ocijenjeni stupci: {marked} od {count}', 'Ocijenjeni stupci: {marked} od {count}')}
 
 EXTRA = {'Present - Late': 'Prisutan - kasni', 'Present - Offsite': 'Prisutan - izvan škole',
          'Formative': 'Formativno', 'Summative': 'Sumativno', 'Not Classified': 'Nerazvrstano'}

@@ -14,11 +14,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
-#: lib/screens/insights_screen.dart:1273
+#: lib/screens/insights_screen.dart:1308
 msgid "4 Weeks"
 msgstr "4 savaitės"
 
-#: lib/screens/insights_screen.dart:1345
+#: lib/screens/insights_screen.dart:1380
 msgid ""
 "A day counts as absent when the last mark that day is absent; Left counts as"
 " present. A late day is counted once, however many late marks it has. Days "
@@ -47,7 +47,7 @@ msgid "About & Privacy"
 msgstr "Apie programėlę ir privatumas"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1380
+#: lib/screens/insights_screen.dart:1415
 msgid "Absent {absent} of {count} day ({rate})"
 msgid_plural "Absent {absent} of {count} days ({rate})"
 msgstr[0] "Praleistos dienos: {absent} iš {count} ({rate})"
@@ -102,6 +102,10 @@ msgstr "Visi tipai"
 msgid "All Year Groups"
 msgstr "Visi klasių srautai"
 
+#: lib/screens/insights_screen.dart:1792
+msgid "All marks are entered in the marked columns."
+msgstr "Visi pažymiai užbaigtuose stulpeliuose įrašyti."
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/dashboard_screen.dart:1105
 msgid "All {count} class done for today"
@@ -154,7 +158,7 @@ msgstr[2] "Bent {count} simbolių"
 msgid "Attendance This Year"
 msgstr "Lankomumas šiais metais"
 
-#: lib/screens/insights_screen.dart:359
+#: lib/screens/insights_screen.dart:369
 msgid "Attendance not taken"
 msgstr "Lankomumas nepažymėtas"
 
@@ -162,7 +166,7 @@ msgstr "Lankomumas nepažymėtas"
 msgid "Attendance not taken yet today"
 msgstr "Šiandien lankomumas dar nepažymėtas"
 
-#: lib/screens/insights_screen.dart:643
+#: lib/screens/insights_screen.dart:653
 msgid "Attendance rate"
 msgstr "Lankomumo rodiklis"
 
@@ -171,11 +175,11 @@ msgstr "Lankomumo rodiklis"
 msgid "Attendance saved!"
 msgstr "Lankomumas išsaugotas!"
 
-#: lib/screens/insights_screen.dart:359
+#: lib/screens/insights_screen.dart:369
 msgid "Attendance taken"
 msgstr "Lankomumas pažymėtas"
 
-#: lib/screens/insights_screen.dart:1167
+#: lib/screens/insights_screen.dart:1202
 msgid "Average"
 msgstr "Vidurkis"
 
@@ -288,6 +292,10 @@ msgstr "Registracijos į grupes"
 msgid "Class Roster"
 msgstr "Grupės sąrašas"
 
+#: lib/screens/insights_screen.dart:1734
+msgid "Class average"
+msgstr "Klasės vidurkis"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:151
 msgid "Class now: {class}"
@@ -397,8 +405,8 @@ msgstr "Nepavyko sukurti prisijungimo vardo"
 msgid "Could not load Form Groups"
 msgstr "Nepavyko įkelti klasių"
 
-#: lib/screens/insights_screen.dart:1237 lib/screens/insights_screen.dart:147
-#: lib/screens/insights_screen.dart:331
+#: lib/screens/insights_screen.dart:1272 lib/screens/insights_screen.dart:1501
+#: lib/screens/insights_screen.dart:157
 msgid "Could not load Insights"
 msgstr "Nepavyko įkelti įžvalgų"
 
@@ -835,7 +843,7 @@ msgstr "Oficialus kreipinys į tėvus"
 msgid "From a class register"
 msgstr "Iš grupės lankomumo"
 
-#: lib/screens/insights_screen.dart:1154
+#: lib/screens/insights_screen.dart:1189
 msgid "From class registers: each lesson counts once."
 msgstr "Iš grupių žiniaraščių: kiekviena pamoka skaičiuojama vieną kartą."
 
@@ -943,7 +951,7 @@ msgstr ""
 "Funkcijai „Prisijungti kaip naudotojas“ mokyklos serveryje reikia School "
 "Connect modulio 1.16.09 ar naujesnės versijos."
 
-#: lib/screens/dashboard_screen.dart:798 lib/screens/insights_screen.dart:109
+#: lib/screens/dashboard_screen.dart:798 lib/screens/insights_screen.dart:115
 msgid "Insights"
 msgstr "Įžvalgos"
 
@@ -994,7 +1002,7 @@ msgstr "Paskutinės 10 mokslo dienų — pagal pamokas"
 msgid "Last 20 school days"
 msgstr "Paskutinės 20 mokslo dienų"
 
-#: lib/screens/insights_screen.dart:1385
+#: lib/screens/insights_screen.dart:1420
 msgid "Last absent"
 msgstr "Paskutinį kartą neatvyko"
 
@@ -1002,19 +1010,23 @@ msgstr "Paskutinį kartą neatvyko"
 msgid "Last class of the day"
 msgstr "Paskutinė dienos pamoka"
 
+#: lib/screens/insights_screen.dart:1670
+msgid "Last marked"
+msgstr "Paskutinį kartą vertinta"
+
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1378
+#: lib/screens/insights_screen.dart:1413
 msgid "Late {late} of {count} day"
 msgid_plural "Late {late} of {count} days"
 msgstr[0] "Dienos su vėlavimu: {late} iš {count}"
 msgstr[1] "Dienos su vėlavimu: {late} iš {count}"
 msgstr[2] "Dienos su vėlavimu: {late} iš {count}"
 
-#: lib/screens/insights_screen.dart:1311
+#: lib/screens/insights_screen.dart:1346
 msgid "Lates"
 msgstr "Vėlavimai"
 
-#: lib/screens/insights_screen.dart:1168
+#: lib/screens/insights_screen.dart:1203
 msgid "Latest week"
 msgstr "Paskutinė savaitė"
 
@@ -1073,10 +1085,19 @@ msgstr "Pažymėti šiandienos lankomumą"
 msgid "Mark read"
 msgstr "Pažymėti kaip perskaitytą"
 
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1773
+msgid "Marked {date}"
+msgstr "Įvertinta {date}"
+
 #: lib/screens/dashboard_screen.dart:808
 #: lib/screens/master_timetable_screen.dart:116
 msgid "Master Timetable"
 msgstr "Bendras tvarkaraštis"
+
+#: lib/screens/insights_screen.dart:1567
+msgid "Missing marks"
+msgstr "Trūkstami pažymiai"
 
 #: lib/screens/about_screen.dart:110 lib/screens/about_screen.dart:123
 msgid "Module update needed"
@@ -1135,7 +1156,7 @@ msgstr ""
 "Jokių reklamų, analitikos, sekimo, klaidų ataskaitų ir tiesioginių pranešimų"
 " paslaugų. Programėlė niekada neparduoda ir nesidalija Jūsų duomenimis."
 
-#: lib/screens/insights_screen.dart:906
+#: lib/screens/insights_screen.dart:917
 msgid "No attendance has been recorded in this period yet."
 msgstr "Šiuo laikotarpiu lankomumas dar nepažymėtas."
 
@@ -1155,7 +1176,7 @@ msgstr "Su šia paskyra nesusietas joks vaikas"
 msgid "No class"
 msgstr "Pamokos nėra"
 
-#: lib/screens/insights_screen.dart:407
+#: lib/screens/insights_screen.dart:417
 msgid "No classes are timetabled on this day."
 msgstr "Šią dieną tvarkaraštyje nėra grupių."
 
@@ -1169,6 +1190,10 @@ msgstr "Grupių nerasta"
 msgid "No classes in this room today"
 msgstr "Šiandien šiame kabinete pamokų nėra"
 
+#: lib/screens/insights_screen.dart:1584
+msgid "No classes match this filter."
+msgstr "Nė viena klasė neatitinka šio filtro."
+
 #: lib/screens/master_timetable_screen.dart:290
 msgid "No classes scheduled"
 msgstr "Suplanuotų pamokų nėra"
@@ -1177,6 +1202,10 @@ msgstr "Suplanuotų pamokų nėra"
 msgid "No classes scheduled today"
 msgstr "Šiandien suplanuotų pamokų nėra"
 
+#: lib/screens/insights_screen.dart:1584
+msgid "No classes to show."
+msgstr "Nėra klasių, kurias būtų galima rodyti."
+
 #: lib/screens/course_detail_screen.dart:185
 msgid "No classes yet"
 msgstr "Grupių dar nėra"
@@ -1184,6 +1213,10 @@ msgstr "Grupių dar nėra"
 #: lib/screens/student_marks_screen.dart:388
 msgid "No columns in this term."
 msgstr "Šiame pusmetyje stulpelių nėra."
+
+#: lib/screens/insights_screen.dart:1460 lib/screens/insights_screen.dart:1754
+msgid "No columns this term"
+msgstr "Šį trimestrą stulpelių nėra"
 
 #: lib/screens/course_manage_list_screen.dart:133
 msgid "No courses found"
@@ -1264,7 +1297,7 @@ msgstr "Asmenų nerasta"
 msgid "No phone on record"
 msgstr "Telefono numerio nėra"
 
-#: lib/screens/insights_screen.dart:649 lib/screens/insights_screen.dart:730
+#: lib/screens/insights_screen.dart:659 lib/screens/insights_screen.dart:740
 #: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "Įrašo nėra"
@@ -1292,11 +1325,11 @@ msgstr "Šiais metais užregistruotų mokinių nėra"
 msgid "No students found"
 msgstr "Mokinių nerasta"
 
-#: lib/screens/insights_screen.dart:1321
+#: lib/screens/insights_screen.dart:1356
 msgid "No students were absent in this period."
 msgstr "Šiuo laikotarpiu nė vienas mokinys nepraleido pamokų."
 
-#: lib/screens/insights_screen.dart:1321
+#: lib/screens/insights_screen.dart:1356
 msgid "No students were late in this period."
 msgstr "Šiuo laikotarpiu nė vienas mokinys nevėlavo."
 
@@ -1349,7 +1382,8 @@ msgstr "Šiuo metu neužregistruotas"
 msgid "Not enrolled in any classes yet"
 msgstr "Dar neužregistruotas jokioje grupėje"
 
-#: lib/screens/insights_screen.dart:366 lib/screens/insights_screen.dart:464
+#: lib/screens/insights_screen.dart:1773 lib/screens/insights_screen.dart:376
+#: lib/screens/insights_screen.dart:474
 msgid "Not marked"
 msgstr "Be žymos"
 
@@ -1381,6 +1415,14 @@ msgid ""
 msgstr ""
 "Čia dar neprieinama — registruojant čia dalykai automatiškai nepridedami. "
 "Jei reikia, užbaikite registraciją į dalykus svetainėje."
+
+#: lib/screens/insights_screen.dart:1566
+msgid "Nothing marked"
+msgstr "Nieko neįvertinta"
+
+#: lib/screens/insights_screen.dart:1461
+msgid "Nothing marked yet"
+msgstr "Dar nieko neįvertinta"
 
 #: lib/screens/my_timetable_screen.dart:440
 msgid "Nothing scheduled"
@@ -1582,11 +1624,11 @@ msgstr "Naujausias lankomumas"
 msgid "Recorded earlier today"
 msgstr "Pažymėta anksčiau šiandien"
 
-#: lib/screens/insights_screen.dart:100
+#: lib/screens/insights_screen.dart:104
 msgid "Registers"
 msgstr "Žiniaraščiai"
 
-#: lib/screens/insights_screen.dart:456
+#: lib/screens/insights_screen.dart:466
 msgid "Registers taken"
 msgstr "Pažymėti žiniaraščiai"
 
@@ -1818,6 +1860,10 @@ msgid ""
 "Students can see these grades (live since {date}). Hidden from parents."
 msgstr "Mokiniai mato šiuos pažymius (matomi nuo {date}). Paslėpta nuo tėvų."
 
+#: lib/screens/insights_screen.dart:1789
+msgid "Students missing marks"
+msgstr "Mokiniai, kuriems trūksta pažymių"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/markbook_entry_screen.dart:557
 msgid "Students will see these grades from {date}. Hidden from parents."
@@ -1964,6 +2010,18 @@ msgstr ""
 "Bus pašalinti visi šios grupės registracijos ir tvarkaraščio duomenys. To "
 "atšaukti negalima."
 
+#: lib/screens/insights_screen.dart:1607
+msgid ""
+"This term's columns. A missing mark is a student in the class with no mark "
+"in a column marked complete. Averages are worked out as in Gibbon's "
+"Markbook: the default assessment scale, numeric marks, and each column's "
+"weighting."
+msgstr ""
+"Šio trimestro stulpeliai. Trūkstamas pažymys – klasės mokinys be pažymio "
+"stulpelyje, pažymėtame kaip atliktas. Vidurkiai skaičiuojami kaip Gibbon "
+"Pažymių dienyne: numatytoji vertinimo skalė, skaitiniai pažymiai ir "
+"kiekvieno stulpelio svoris."
+
 #: lib/screens/dashboard_screen.dart:817
 #: lib/screens/facility_list_screen.dart:118
 msgid "Timetable by Facility"
@@ -1973,7 +2031,7 @@ msgstr "Tvarkaraštis pagal kabinetą"
 msgid "Today's Timetable"
 msgstr "Šiandienos tvarkaraštis"
 
-#: lib/screens/insights_screen.dart:104
+#: lib/screens/insights_screen.dart:108
 msgid "Trends"
 msgstr "Tendencijos"
 
@@ -1993,7 +2051,7 @@ msgstr[2] "Bandomasis laikotarpis — liko {count} dienų"
 msgid "Troubleshoot by seeing the app as another user"
 msgstr "Spręskite problemas matydami programėlę kito naudotojo akimis"
 
-#: lib/screens/insights_screen.dart:168
+#: lib/screens/insights_screen.dart:178
 msgid "Try Again"
 msgstr "Bandyti dar kartą"
 
@@ -2164,7 +2222,7 @@ msgstr "Peržiūrima kaip {name}"
 msgid "Virtual Classroom"
 msgstr "Virtuali klasė"
 
-#: lib/screens/insights_screen.dart:921
+#: lib/screens/insights_screen.dart:933
 msgid ""
 "Weekly attendance rate: present out of students marked present or absent. "
 "Days the school is closed are left out."
@@ -2185,7 +2243,7 @@ msgstr "Ko programėlė nedaro"
 msgid "What the app keeps on this device"
 msgstr "Ką programėlė saugo šiame įrenginyje"
 
-#: lib/screens/insights_screen.dart:901 lib/screens/insights_screen.dart:912
+#: lib/screens/insights_screen.dart:912 lib/screens/insights_screen.dart:923
 msgid "Whole School"
 msgstr "Visa mokykla"
 
@@ -2221,7 +2279,7 @@ msgstr ""
 msgid "You can use this section to record your own homework."
 msgstr "Šioje skiltyje galite įrašyti savo namų darbus."
 
-#: lib/screens/insights_screen.dart:113
+#: lib/screens/insights_screen.dart:119
 msgid "You don't have access to Insights."
 msgstr "Neturite prieigos prie įžvalgų."
 
@@ -2300,7 +2358,7 @@ msgid "primary"
 msgstr "pagrindinis"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1383
+#: lib/screens/insights_screen.dart:1418
 msgid "since {date}"
 msgstr "nuo {date}"
 
@@ -2315,7 +2373,7 @@ msgid "{absent} absent of {total} sessions recorded"
 msgstr "Praleista {absent} iš {total} pažymėtų pamokų"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1387
+#: lib/screens/insights_screen.dart:1422
 msgid "{count} absence"
 msgid_plural "{count} absences"
 msgstr[0] "Neatvykimai: {count}"
@@ -2323,7 +2381,7 @@ msgstr[1] "Neatvykimai: {count}"
 msgstr[2] "Neatvykimai: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1163 lib/screens/insights_screen.dart:691
+#: lib/screens/dashboard_screen.dart:1163 lib/screens/insights_screen.dart:701
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} nedalyvauja"
@@ -2373,6 +2431,14 @@ msgstr[1] "Šiandien {count} pamokos"
 msgstr[2] "Šiandien {count} pamokų"
 
 #. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1553
+msgid "{count} class with nothing marked"
+msgid_plural "{count} classes with nothing marked"
+msgstr[0] "Klasės be pažymių: {count}"
+msgstr[1] "Klasės be pažymių: {count}"
+msgstr[2] "Klasės be pažymių: {count}"
+
+#. Keep {placeholders} exactly as they are.
 #: lib/screens/student_attendance_screen.dart:363
 #: lib/screens/student_attendance_screen.dart:366
 #: lib/screens/student_attendance_screen.dart:370
@@ -2383,7 +2449,7 @@ msgstr[1] "{count} dienos"
 msgstr[2] "{count} dienų"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1383
+#: lib/screens/insights_screen.dart:1418
 msgid "{count} day in a row"
 msgid_plural "{count} days in a row"
 msgstr[0] "Dienos iš eilės: {count}"
@@ -2439,6 +2505,15 @@ msgstr[1] "{count} vėluoja"
 msgstr[2] "{count} vėluoja"
 
 #. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1464 lib/screens/insights_screen.dart:1554
+#: lib/screens/insights_screen.dart:1774
+msgid "{count} missing mark"
+msgid_plural "{count} missing marks"
+msgstr[0] "Trūkstami pažymiai: {count}"
+msgstr[1] "Trūkstami pažymiai: {count}"
+msgstr[2] "Trūkstami pažymiai: {count}"
+
+#. Keep {placeholders} exactly as they are.
 #: lib/screens/dashboard_screen.dart:1097
 msgid "{count} more class after this · {total} today"
 msgid_plural "{count} more classes after this · {total} today"
@@ -2457,7 +2532,7 @@ msgstr[1] "Neišsaugota: {count}"
 msgstr[2] "Neišsaugota: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:416
+#: lib/screens/insights_screen.dart:426
 msgid "{count} not taken"
 msgid_plural "{count} not taken"
 msgstr[0] "Nepažymėta: {count}"
@@ -2527,7 +2602,7 @@ msgstr[1] "{count} užregistruoti mokiniai"
 msgstr[2] "{count} užregistruotų mokinių"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:468
+#: lib/screens/insights_screen.dart:478
 msgid "{count} student in registers not taken"
 msgid_plural "{count} students in registers not taken"
 msgstr[0] "Mokiniai nepažymėtuose žiniaraščiuose: {count}"
@@ -2566,12 +2641,28 @@ msgid "{count}m ago"
 msgstr "prieš {count} min."
 
 #. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1534
+msgid "{done} of {count} class fully marked"
+msgid_plural "{done} of {count} classes fully marked"
+msgstr[0] "Visiškai įvertintos klasės: {done} iš {count}"
+msgstr[1] "Visiškai įvertintos klasės: {done} iš {count}"
+msgstr[2] "Visiškai įvertintos klasės: {done} iš {count}"
+
+#. Keep {placeholders} exactly as they are.
 #: lib/screens/string_store.dart
 msgid "{label}: "
 msgstr "{label}: "
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:458
+#: lib/screens/insights_screen.dart:1463
+msgid "{marked} of {count} column marked"
+msgid_plural "{marked} of {count} columns marked"
+msgstr[0] "Įvertinti stulpeliai: {marked} iš {count}"
+msgstr[1] "Įvertinti stulpeliai: {marked} iš {count}"
+msgstr[2] "Įvertinti stulpeliai: {marked} iš {count}"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:468
 msgid "{taken} of {total}"
 msgstr "{taken} iš {total}"
 

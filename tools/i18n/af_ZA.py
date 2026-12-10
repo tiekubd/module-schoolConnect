@@ -762,7 +762,60 @@ T = {'A punctuation mark or space': "'n Leesteken of spasie",
                                                                                                                                                                                               'gesluit '
                                                                                                                                                                                               'is, '
                                                                                                                                                                                               'word '
-                                                                                                                                                                                              'uitgelaat.'}
+                                                                                                                                                                                              'uitgelaat.',
+ 'Nothing marked': 'Niks gemerk nie',
+ 'Missing marks': 'Ontbrekende punte',
+ 'Nothing marked yet': 'Nog niks gemerk nie',
+ 'No columns this term': 'Geen kolomme hierdie kwartaal nie',
+ 'Last marked': 'Laas gemerk',
+ 'Marked {date}': 'Gemerk {date}',
+ 'Class average': 'Klasgemiddeld',
+ 'Students missing marks': 'Leerders met ontbrekende punte',
+ 'No classes to show.': 'Geen klasse om te wys nie.',
+ 'No classes match this filter.': 'Geen klasse pas by hierdie filter nie.',
+ 'All marks are entered in the marked columns.': 'Alle punte is in die gemerkte kolomme ingevul.',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'Hierdie '
+                                                                                                                                                                                                                                       'kwartaal '
+                                                                                                                                                                                                                                       'se '
+                                                                                                                                                                                                                                       'kolomme. '
+                                                                                                                                                                                                                                       "'n "
+                                                                                                                                                                                                                                       'Ontbrekende '
+                                                                                                                                                                                                                                       'punt '
+                                                                                                                                                                                                                                       'is '
+                                                                                                                                                                                                                                       "'n "
+                                                                                                                                                                                                                                       'leerder '
+                                                                                                                                                                                                                                       'in '
+                                                                                                                                                                                                                                       'die '
+                                                                                                                                                                                                                                       'klas '
+                                                                                                                                                                                                                                       'sonder '
+                                                                                                                                                                                                                                       "'n "
+                                                                                                                                                                                                                                       'punt '
+                                                                                                                                                                                                                                       'in '
+                                                                                                                                                                                                                                       "'n "
+                                                                                                                                                                                                                                       'kolom '
+                                                                                                                                                                                                                                       'wat '
+                                                                                                                                                                                                                                       'as '
+                                                                                                                                                                                                                                       'voltooi '
+                                                                                                                                                                                                                                       'gemerk '
+                                                                                                                                                                                                                                       'is. '
+                                                                                                                                                                                                                                       'Gemiddeldes '
+                                                                                                                                                                                                                                       'word '
+                                                                                                                                                                                                                                       'bereken '
+                                                                                                                                                                                                                                       'soos '
+                                                                                                                                                                                                                                       'in '
+                                                                                                                                                                                                                                       'Gibbon '
+                                                                                                                                                                                                                                       'se '
+                                                                                                                                                                                                                                       'Puntestaat: '
+                                                                                                                                                                                                                                       'die '
+                                                                                                                                                                                                                                       'standaard '
+                                                                                                                                                                                                                                       'assesseringskaal, '
+                                                                                                                                                                                                                                       'numeriese '
+                                                                                                                                                                                                                                       'punte '
+                                                                                                                                                                                                                                       'en '
+                                                                                                                                                                                                                                       'elke '
+                                                                                                                                                                                                                                       'kolom '
+                                                                                                                                                                                                                                       'se '
+                                                                                                                                                                                                                                       'gewig.'}
 
 P = {'All {count} class done for today': ('Vandag se klas is klaar', 'Al {count} klasse vir vandag is klaar'),
  'At least {count} character': ('Minstens {count} karakter', 'Minstens {count} karakters'),
@@ -799,7 +852,11 @@ P = {'All {count} class done for today': ('Vandag se klas is klaar', 'Al {count}
  'Absent {absent} of {count} day ({rate})': ('Afwesig {absent} van {count} dag ({rate})', 'Afwesig {absent} van {count} dae ({rate})'),
  'Late {late} of {count} day': ('Laat {late} van {count} dag', 'Laat {late} van {count} dae'),
  '{count} day in a row': ('{count} dag aaneen', '{count} dae aaneen'),
- '{count} absence': ('{count} afwesigheid', '{count} afwesighede')}
+ '{count} absence': ('{count} afwesigheid', '{count} afwesighede'),
+ '{count} class with nothing marked': ('{count} klas met niks gemerk nie', '{count} klasse met niks gemerk nie'),
+ '{count} missing mark': ('{count} ontbrekende punt', '{count} ontbrekende punte'),
+ '{done} of {count} class fully marked': ('{done} van {count} klas volledig gemerk', '{done} van {count} klasse volledig gemerk'),
+ '{marked} of {count} column marked': ('{marked} van {count} kolom gemerk', '{marked} van {count} kolomme gemerk')}
 
 EXTRA = {'Present - Late': 'Aanwesig - Laat', 'Present - Offsite': 'Aanwesig - Buite die skool',
          'Formative': 'Formatief', 'Summative': 'Summatief', 'Not Classified': 'Ongeklassifiseer'}

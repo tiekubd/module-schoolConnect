@@ -15,7 +15,7 @@ $description = "Mobile app API for School Connect, an app for Gibbon — provide
 $entryURL    = "index.php";
 $type        = "Additional";
 $category    = "Other";
-$version     = "1.16.28"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
+$version     = "1.16.29"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
                           // bump this whenever a change on the PHP side ships, matching
                           // whichever app version it was released alongside. Not every
                           // Flutter build number needs a bump here, just PHP module
@@ -303,6 +303,14 @@ $version     = "1.16.28"; // Tracks the Flutter app's marketing version (pubspec
                           // in the last 4 weeks or this term, with days absent in
                           // a row. Whole school with Attendance > Consecutive
                           // Absences, else a tutor's own groups. No schema change.
+                          //
+                          // 1.16.29: Insights "markbook big picture" (insights.php
+                          // actions markbook, markbookClass): this term's columns
+                          // marked, missing marks and class averages per class,
+                          // following Gibbon core's Markbook. Whole school with
+                          // View Markbook_allClassesAllData, own classes with
+                          // View Markbook_myClasses. Trends also send the number
+                          // of students marked each week. No schema change.
 $author      = "Tieku Bortei-Doku / High Point Education";
 $url         = "https://highpointedu.com";
 
