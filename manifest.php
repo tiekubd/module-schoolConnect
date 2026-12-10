@@ -15,7 +15,7 @@ $description = "Mobile app API for School Connect, an app for Gibbon — provide
 $entryURL    = "index.php";
 $type        = "Additional";
 $category    = "Other";
-$version     = "1.16.29"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
+$version     = "1.16.30"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
                           // bump this whenever a change on the PHP side ships, matching
                           // whichever app version it was released alongside. Not every
                           // Flutter build number needs a bump here, just PHP module
@@ -311,6 +311,20 @@ $version     = "1.16.29"; // Tracks the Flutter app's marketing version (pubspec
                           // View Markbook_allClassesAllData, own classes with
                           // View Markbook_myClasses. Trends also send the number
                           // of students marked each week. No schema change.
+                          //
+                          // 1.16.30: Insights "behaviour" and "lesson planning"
+                          // (insights.php actions behaviour, planning). Behaviour:
+                          // records of current students in the last 4 weeks or
+                          // this term, by type, week, year group and student, as
+                          // core's Find Behaviour Patterns; whole school with
+                          // View Behaviour Records_all, else the records they
+                          // created. Planning: timetabled lessons with an
+                          // overlapping lesson plan, this week and next (in a
+                          // holiday the last school week), the term by week, by
+                          // class and by teacher; all classes with Lesson
+                          // Planner_viewEditAllClasses or _viewOnly, else the
+                          // classes they teach. Translations for both in all
+                          // languages. No schema change.
 $author      = "Tieku Bortei-Doku / High Point Education";
 $url         = "https://highpointedu.com";
 
