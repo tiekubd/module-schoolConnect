@@ -708,7 +708,48 @@ T = {'A punctuation mark or space': 'סימן פיסוק או רווח',
                                                                                                                                                                                               'סגור '
                                                                                                                                                                                               'בהם '
                                                                                                                                                                                               'אינם '
-                                                                                                                                                                                              'נכללים.'}
+                                                                                                                                                                                              'נכללים.',
+ 'Nothing marked': 'לא נוזנו ציונים',
+ 'Missing marks': 'ציונים חסרים',
+ 'Nothing marked yet': 'עדיין לא נוזנו ציונים',
+ 'No columns this term': 'אין עמודות במחצית זו',
+ 'Last marked': 'הוזנו לאחרונה',
+ 'Marked {date}': 'הוזנו ב-{date}',
+ 'Class average': 'ממוצע כיתה',
+ 'Students missing marks': 'תלמידים עם ציונים חסרים',
+ 'No classes to show.': 'אין כיתות להצגה.',
+ 'No classes match this filter.': 'אין כיתות שמתאימות למסנן זה.',
+ 'All marks are entered in the marked columns.': 'כל הציונים הוזנו בעמודות שהושלמו.',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'עמודות '
+                                                                                                                                                                                                                                       'המחצית '
+                                                                                                                                                                                                                                       'הזו. '
+                                                                                                                                                                                                                                       'ציון '
+                                                                                                                                                                                                                                       'חסר '
+                                                                                                                                                                                                                                       'הוא '
+                                                                                                                                                                                                                                       'תלמיד '
+                                                                                                                                                                                                                                       'בכיתה '
+                                                                                                                                                                                                                                       'ללא '
+                                                                                                                                                                                                                                       'ציון '
+                                                                                                                                                                                                                                       'בעמודה '
+                                                                                                                                                                                                                                       'שסומנה '
+                                                                                                                                                                                                                                       'כהושלמה. '
+                                                                                                                                                                                                                                       'הממוצעים '
+                                                                                                                                                                                                                                       'מחושבים '
+                                                                                                                                                                                                                                       'כמו '
+                                                                                                                                                                                                                                       'ביומן '
+                                                                                                                                                                                                                                       'הציונים '
+                                                                                                                                                                                                                                       'של '
+                                                                                                                                                                                                                                       'Gibbon: '
+                                                                                                                                                                                                                                       'סולם '
+                                                                                                                                                                                                                                       'ההערכה '
+                                                                                                                                                                                                                                       'ברירת '
+                                                                                                                                                                                                                                       'המחדל, '
+                                                                                                                                                                                                                                       'ציונים '
+                                                                                                                                                                                                                                       'מספריים '
+                                                                                                                                                                                                                                       'והשקילה '
+                                                                                                                                                                                                                                       'של '
+                                                                                                                                                                                                                                       'כל '
+                                                                                                                                                                                                                                       'עמודה.'}
 
 P = {'All {count} class done for today': ('השיעור של היום הסתיים', 'כל {count} השיעורים של היום הסתיימו'),
  'At least {count} character': ('לפחות תו אחד', 'לפחות {count} תווים'),
@@ -745,7 +786,11 @@ P = {'All {count} class done for today': ('השיעור של היום הסתיי
  'Absent {absent} of {count} day ({rate})': ('ימי היעדרות: {absent} מתוך {count} ({rate})', 'ימי היעדרות: {absent} מתוך {count} ({rate})'),
  'Late {late} of {count} day': ('ימי איחור: {late} מתוך {count}', 'ימי איחור: {late} מתוך {count}'),
  '{count} day in a row': ('ימים ברצף: {count}', 'ימים ברצף: {count}'),
- '{count} absence': ('היעדרויות: {count}', 'היעדרויות: {count}')}
+ '{count} absence': ('היעדרויות: {count}', 'היעדרויות: {count}'),
+ '{count} class with nothing marked': ('כיתות ללא ציונים: {count}', 'כיתות ללא ציונים: {count}'),
+ '{count} missing mark': ('ציונים חסרים: {count}', 'ציונים חסרים: {count}'),
+ '{done} of {count} class fully marked': ('כיתות שהוזנו במלואן: {done} מתוך {count}', 'כיתות שהוזנו במלואן: {done} מתוך {count}'),
+ '{marked} of {count} column marked': ('עמודות שהוזנו: {marked} מתוך {count}', 'עמודות שהוזנו: {marked} מתוך {count}')}
 
 EXTRA = {'Present - Late': 'נוכחות - איחור', 'Present - Offsite': 'נוכחות - מחוץ לבית הספר',
          'Formative': 'מעצבת', 'Summative': 'מסכמת', 'Not Classified': 'לא מסווג'}

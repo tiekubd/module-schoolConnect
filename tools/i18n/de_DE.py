@@ -774,7 +774,54 @@ T = {'A punctuation mark or space': 'Ein Satzzeichen oder ein Leerzeichen',
                                                                                                                                                                                               'ist, '
                                                                                                                                                                                               'werden '
                                                                                                                                                                                               'nicht '
-                                                                                                                                                                                              'berücksichtigt.'}
+                                                                                                                                                                                              'berücksichtigt.',
+ 'Nothing marked': 'Nichts bewertet',
+ 'Missing marks': 'Fehlende Noten',
+ 'Nothing marked yet': 'Noch nichts bewertet',
+ 'No columns this term': 'Keine Spalten in diesem Halbjahr',
+ 'Last marked': 'Zuletzt bewertet',
+ 'Marked {date}': 'Bewertet am {date}',
+ 'Class average': 'Klassendurchschnitt',
+ 'Students missing marks': 'Schüler/innen mit fehlenden Noten',
+ 'No classes to show.': 'Keine Klassen anzuzeigen.',
+ 'No classes match this filter.': 'Keine Klassen passen zu diesem Filter.',
+ 'All marks are entered in the marked columns.': 'Alle Noten in den abgeschlossenen Spalten sind eingetragen.',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'Spalten '
+                                                                                                                                                                                                                                       'dieses '
+                                                                                                                                                                                                                                       'Halbjahres. '
+                                                                                                                                                                                                                                       'Eine '
+                                                                                                                                                                                                                                       'fehlende '
+                                                                                                                                                                                                                                       'Note '
+                                                                                                                                                                                                                                       'ist '
+                                                                                                                                                                                                                                       'ein/e '
+                                                                                                                                                                                                                                       'Schüler/in '
+                                                                                                                                                                                                                                       'der '
+                                                                                                                                                                                                                                       'Klasse '
+                                                                                                                                                                                                                                       'ohne '
+                                                                                                                                                                                                                                       'Note '
+                                                                                                                                                                                                                                       'in '
+                                                                                                                                                                                                                                       'einer '
+                                                                                                                                                                                                                                       'als '
+                                                                                                                                                                                                                                       'abgeschlossen '
+                                                                                                                                                                                                                                       'markierten '
+                                                                                                                                                                                                                                       'Spalte. '
+                                                                                                                                                                                                                                       'Die '
+                                                                                                                                                                                                                                       'Durchschnitte '
+                                                                                                                                                                                                                                       'werden '
+                                                                                                                                                                                                                                       'wie '
+                                                                                                                                                                                                                                       'im '
+                                                                                                                                                                                                                                       'Notenbuch '
+                                                                                                                                                                                                                                       'von '
+                                                                                                                                                                                                                                       'Gibbon '
+                                                                                                                                                                                                                                       'berechnet: '
+                                                                                                                                                                                                                                       'Standard-Bewertungsskala, '
+                                                                                                                                                                                                                                       'numerische '
+                                                                                                                                                                                                                                       'Noten '
+                                                                                                                                                                                                                                       'und '
+                                                                                                                                                                                                                                       'die '
+                                                                                                                                                                                                                                       'Gewichtung '
+                                                                                                                                                                                                                                       'jeder '
+                                                                                                                                                                                                                                       'Spalte.'}
 
 P = {'At least {count} character': ('Mindestens {count} Zeichen', 'Mindestens {count} Zeichen'),
  'Behaviour records saved for {count} student!': ('Verhaltenseintrag für {count} Schüler/in gespeichert!', 'Verhaltenseinträge für {count} Schüler/innen gespeichert!'),
@@ -811,7 +858,11 @@ P = {'At least {count} character': ('Mindestens {count} Zeichen', 'Mindestens {c
  'Absent {absent} of {count} day ({rate})': ('Abwesend an {absent} von {count} Tag ({rate})', 'Abwesend an {absent} von {count} Tagen ({rate})'),
  'Late {late} of {count} day': ('Verspätet an {late} von {count} Tag', 'Verspätet an {late} von {count} Tagen'),
  '{count} day in a row': ('{count} Tag in Folge', '{count} Tage in Folge'),
- '{count} absence': ('{count} Abwesenheit', '{count} Abwesenheiten')}
+ '{count} absence': ('{count} Abwesenheit', '{count} Abwesenheiten'),
+ '{count} class with nothing marked': ('{count} Klasse ohne Bewertung', '{count} Klassen ohne Bewertung'),
+ '{count} missing mark': ('{count} fehlende Note', '{count} fehlende Noten'),
+ '{done} of {count} class fully marked': ('{done} von {count} Klasse vollständig bewertet', '{done} von {count} Klassen vollständig bewertet'),
+ '{marked} of {count} column marked': ('{marked} von {count} Spalte bewertet', '{marked} von {count} Spalten bewertet')}
 
 EXTRA = {'Formative': 'Formativ', 'Not Classified': 'Nicht klassifiziert', 'Present - Late': 'Anwesend - Verspätet', 'Present - Offsite': 'Anwesend - Außer Haus', 'Summative': 'Summativ'}
 

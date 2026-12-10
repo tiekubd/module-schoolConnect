@@ -763,7 +763,52 @@ T = {'A punctuation mark or space': 'Znak interpunkcyjny lub spacja',
                                                                                                                                                                                               'jest '
                                                                                                                                                                                               'zamknięta, '
                                                                                                                                                                                               'są '
-                                                                                                                                                                                              'pomijane.'}
+                                                                                                                                                                                              'pomijane.',
+ 'Nothing marked': 'Nic nie ocenione',
+ 'Missing marks': 'Brakujące oceny',
+ 'Nothing marked yet': 'Jeszcze nic nie ocenione',
+ 'No columns this term': 'Brak kolumn w tym semestrze',
+ 'Last marked': 'Ostatnio oceniono',
+ 'Marked {date}': 'Ocenione {date}',
+ 'Class average': 'Średnia klasy',
+ 'Students missing marks': 'Uczniowie z brakującymi ocenami',
+ 'No classes to show.': 'Brak klas do wyświetlenia.',
+ 'No classes match this filter.': 'Żadna klasa nie pasuje do tego filtra.',
+ 'All marks are entered in the marked columns.': 'Wszystkie oceny w ukończonych kolumnach są wpisane.',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'Kolumny '
+                                                                                                                                                                                                                                       'z '
+                                                                                                                                                                                                                                       'tego '
+                                                                                                                                                                                                                                       'semestru. '
+                                                                                                                                                                                                                                       'Brakująca '
+                                                                                                                                                                                                                                       'ocena '
+                                                                                                                                                                                                                                       'to '
+                                                                                                                                                                                                                                       'uczeń '
+                                                                                                                                                                                                                                       'klasy '
+                                                                                                                                                                                                                                       'bez '
+                                                                                                                                                                                                                                       'oceny '
+                                                                                                                                                                                                                                       'w '
+                                                                                                                                                                                                                                       'kolumnie '
+                                                                                                                                                                                                                                       'oznaczonej '
+                                                                                                                                                                                                                                       'jako '
+                                                                                                                                                                                                                                       'wykonana. '
+                                                                                                                                                                                                                                       'Średnie '
+                                                                                                                                                                                                                                       'są '
+                                                                                                                                                                                                                                       'liczone '
+                                                                                                                                                                                                                                       'jak '
+                                                                                                                                                                                                                                       'w '
+                                                                                                                                                                                                                                       'Dzienniku '
+                                                                                                                                                                                                                                       'ocen '
+                                                                                                                                                                                                                                       'w '
+                                                                                                                                                                                                                                       'Gibbonie: '
+                                                                                                                                                                                                                                       'domyślna '
+                                                                                                                                                                                                                                       'skala '
+                                                                                                                                                                                                                                       'oceny, '
+                                                                                                                                                                                                                                       'oceny '
+                                                                                                                                                                                                                                       'liczbowe '
+                                                                                                                                                                                                                                       'i '
+                                                                                                                                                                                                                                       'waga '
+                                                                                                                                                                                                                                       'każdej '
+                                                                                                                                                                                                                                       'kolumny.'}
 
 P = {'All {count} class done for today': ('Zakończono dzisiejszą lekcję',
                                       'Zakończono wszystkie dzisiejsze lekcje ({count})',
@@ -821,7 +866,14 @@ P = {'All {count} class done for today': ('Zakończono dzisiejszą lekcję',
                                              'Dni nieobecności: {absent} z {count} ({rate})'),
  'Late {late} of {count} day': ('Dni ze spóźnieniem: {late} z {count}', 'Dni ze spóźnieniem: {late} z {count}', 'Dni ze spóźnieniem: {late} z {count}', 'Dni ze spóźnieniem: {late} z {count}'),
  '{count} day in a row': ('Dni z rzędu: {count}', 'Dni z rzędu: {count}', 'Dni z rzędu: {count}', 'Dni z rzędu: {count}'),
- '{count} absence': ('Nieobecności: {count}', 'Nieobecności: {count}', 'Nieobecności: {count}', 'Nieobecności: {count}')}
+ '{count} absence': ('Nieobecności: {count}', 'Nieobecności: {count}', 'Nieobecności: {count}', 'Nieobecności: {count}'),
+ '{count} class with nothing marked': ('Klasy bez ocen: {count}', 'Klasy bez ocen: {count}', 'Klasy bez ocen: {count}', 'Klasy bez ocen: {count}'),
+ '{count} missing mark': ('Brakujące oceny: {count}', 'Brakujące oceny: {count}', 'Brakujące oceny: {count}', 'Brakujące oceny: {count}'),
+ '{done} of {count} class fully marked': ('Klasy w pełni ocenione: {done} z {count}',
+                                          'Klasy w pełni ocenione: {done} z {count}',
+                                          'Klasy w pełni ocenione: {done} z {count}',
+                                          'Klasy w pełni ocenione: {done} z {count}'),
+ '{marked} of {count} column marked': ('Ocenione kolumny: {marked} z {count}', 'Ocenione kolumny: {marked} z {count}', 'Ocenione kolumny: {marked} z {count}', 'Ocenione kolumny: {marked} z {count}')}
 
 EXTRA = {'Present - Late': 'Obecność - spóźnienie', 'Present - Offsite': 'Obecność - poza szkołą',
          'Formative': 'Kształtujące', 'Summative': 'Podsumowujące', 'Not Classified': 'Niesklasyfikowane'}

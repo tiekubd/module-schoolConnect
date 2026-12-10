@@ -746,7 +746,51 @@ T = {'A punctuation mark or space': 'Розділовий знак або про
                                                                                                                                                                                               'школа '
                                                                                                                                                                                               'зачинена, '
                                                                                                                                                                                               'не '
-                                                                                                                                                                                              'враховуються.'}
+                                                                                                                                                                                              'враховуються.',
+ 'Nothing marked': 'Нічого не оцінено',
+ 'Missing marks': 'Пропущені оцінки',
+ 'Nothing marked yet': 'Ще нічого не оцінено',
+ 'No columns this term': 'Немає стовпців у цьому семестрі',
+ 'Last marked': 'Востаннє оцінено',
+ 'Marked {date}': 'Оцінено {date}',
+ 'Class average': 'Середнє класу',
+ 'Students missing marks': 'Учні з пропущеними оцінками',
+ 'No classes to show.': 'Немає класів для показу.',
+ 'No classes match this filter.': 'Жоден клас не відповідає цьому фільтру.',
+ 'All marks are entered in the marked columns.': 'Усі оцінки у виконаних стовпцях внесено.',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'Стовпці '
+                                                                                                                                                                                                                                       'цього '
+                                                                                                                                                                                                                                       'семестру. '
+                                                                                                                                                                                                                                       'Пропущена '
+                                                                                                                                                                                                                                       'оцінка '
+                                                                                                                                                                                                                                       '— '
+                                                                                                                                                                                                                                       'це '
+                                                                                                                                                                                                                                       'учень '
+                                                                                                                                                                                                                                       'класу '
+                                                                                                                                                                                                                                       'без '
+                                                                                                                                                                                                                                       'оцінки '
+                                                                                                                                                                                                                                       'у '
+                                                                                                                                                                                                                                       'стовпці, '
+                                                                                                                                                                                                                                       'позначеному '
+                                                                                                                                                                                                                                       'як '
+                                                                                                                                                                                                                                       'виконаний. '
+                                                                                                                                                                                                                                       'Середні '
+                                                                                                                                                                                                                                       'обчислюються '
+                                                                                                                                                                                                                                       'як '
+                                                                                                                                                                                                                                       'у '
+                                                                                                                                                                                                                                       'Журналі '
+                                                                                                                                                                                                                                       'оцінок '
+                                                                                                                                                                                                                                       'Gibbon: '
+                                                                                                                                                                                                                                       'шкала '
+                                                                                                                                                                                                                                       'оцінки '
+                                                                                                                                                                                                                                       'за '
+                                                                                                                                                                                                                                       'замовчуванням, '
+                                                                                                                                                                                                                                       'числові '
+                                                                                                                                                                                                                                       'оцінки '
+                                                                                                                                                                                                                                       'та '
+                                                                                                                                                                                                                                       'вага '
+                                                                                                                                                                                                                                       'кожного '
+                                                                                                                                                                                                                                       'стовпця.'}
 
 P = {'All {count} class done for today': ('Усі уроки на сьогодні завершено ({count})',
                                       'Усі уроки на сьогодні завершено ({count})',
@@ -810,7 +854,14 @@ P = {'All {count} class done for today': ('Усі уроки на сьогодн
                                              'Дні відсутності: {absent} з {count} ({rate})'),
  'Late {late} of {count} day': ('Дні із запізненням: {late} з {count}', 'Дні із запізненням: {late} з {count}', 'Дні із запізненням: {late} з {count}', 'Дні із запізненням: {late} з {count}'),
  '{count} day in a row': ('Днів поспіль: {count}', 'Днів поспіль: {count}', 'Днів поспіль: {count}', 'Днів поспіль: {count}'),
- '{count} absence': ('Пропуски: {count}', 'Пропуски: {count}', 'Пропуски: {count}', 'Пропуски: {count}')}
+ '{count} absence': ('Пропуски: {count}', 'Пропуски: {count}', 'Пропуски: {count}', 'Пропуски: {count}'),
+ '{count} class with nothing marked': ('Класи без оцінок: {count}', 'Класи без оцінок: {count}', 'Класи без оцінок: {count}', 'Класи без оцінок: {count}'),
+ '{count} missing mark': ('Пропущені оцінки: {count}', 'Пропущені оцінки: {count}', 'Пропущені оцінки: {count}', 'Пропущені оцінки: {count}'),
+ '{done} of {count} class fully marked': ('Повністю оцінені класи: {done} з {count}',
+                                          'Повністю оцінені класи: {done} з {count}',
+                                          'Повністю оцінені класи: {done} з {count}',
+                                          'Повністю оцінені класи: {done} з {count}'),
+ '{marked} of {count} column marked': ('Оцінені стовпці: {marked} з {count}', 'Оцінені стовпці: {marked} з {count}', 'Оцінені стовпці: {marked} з {count}', 'Оцінені стовпці: {marked} з {count}')}
 
 EXTRA = {'Present - Late': 'Присутність - запізнення', 'Present - Offsite': 'Присутність - поза школою',
          'Formative': 'Формувальне', 'Summative': 'Підсумкове', 'Not Classified': 'Не класифіковано'}

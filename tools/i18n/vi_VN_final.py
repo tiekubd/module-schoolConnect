@@ -432,4 +432,6 @@ FINAL = {
     'Tutors': 'Giáo viên chủ nhiệm',   # Insights (app 1.16.27)
     'Students Not Present': 'Học sinh vắng mặt',   # Insights (app 1.16.27)
     'Absences': 'Vắng mặt',   # Insights Students (app 1.16.28)
+    'Columns': 'Các cột',   # Insights Markbook (app 1.16.29)
+    'Weighting': 'Trọng số',   # Insights Markbook (app 1.16.29)
 }

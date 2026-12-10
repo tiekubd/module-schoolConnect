@@ -14,11 +14,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: lib/screens/insights_screen.dart:1273
+#: lib/screens/insights_screen.dart:1308
 msgid "4 Weeks"
 msgstr "4 tuần"
 
-#: lib/screens/insights_screen.dart:1345
+#: lib/screens/insights_screen.dart:1380
 msgid ""
 "A day counts as absent when the last mark that day is absent; Left counts as"
 " present. A late day is counted once, however many late marks it has. Days "
@@ -47,7 +47,7 @@ msgid "About & Privacy"
 msgstr "Giới thiệu và quyền riêng tư"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1380
+#: lib/screens/insights_screen.dart:1415
 msgid "Absent {absent} of {count} day ({rate})"
 msgid_plural "Absent {absent} of {count} days ({rate})"
 msgstr[0] "Vắng {absent}/{count} ngày ({rate})"
@@ -100,6 +100,10 @@ msgstr "Tất cả các loại"
 msgid "All Year Groups"
 msgstr "Tất cả các khối"
 
+#: lib/screens/insights_screen.dart:1792
+msgid "All marks are entered in the marked columns."
+msgstr "Đã nhập đủ điểm trong các cột đã hoàn thành."
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/dashboard_screen.dart:1105
 msgid "All {count} class done for today"
@@ -148,7 +152,7 @@ msgstr[0] "Ít nhất {count} ký tự"
 msgid "Attendance This Year"
 msgstr "Điểm danh năm nay"
 
-#: lib/screens/insights_screen.dart:359
+#: lib/screens/insights_screen.dart:369
 msgid "Attendance not taken"
 msgstr "Chưa điểm danh"
 
@@ -156,7 +160,7 @@ msgstr "Chưa điểm danh"
 msgid "Attendance not taken yet today"
 msgstr "Hôm nay chưa điểm danh"
 
-#: lib/screens/insights_screen.dart:643
+#: lib/screens/insights_screen.dart:653
 msgid "Attendance rate"
 msgstr "Tỷ lệ chuyên cần"
 
@@ -165,11 +169,11 @@ msgstr "Tỷ lệ chuyên cần"
 msgid "Attendance saved!"
 msgstr "Đã lưu điểm danh!"
 
-#: lib/screens/insights_screen.dart:359
+#: lib/screens/insights_screen.dart:369
 msgid "Attendance taken"
 msgstr "Đã điểm danh"
 
-#: lib/screens/insights_screen.dart:1167
+#: lib/screens/insights_screen.dart:1202
 msgid "Average"
 msgstr "Trung bình"
 
@@ -280,6 +284,10 @@ msgstr "Ghi danh lớp học"
 msgid "Class Roster"
 msgstr "Danh sách lớp"
 
+#: lib/screens/insights_screen.dart:1734
+msgid "Class average"
+msgstr "Điểm trung bình lớp"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:151
 msgid "Class now: {class}"
@@ -387,8 +395,8 @@ msgstr "Không thể tạo tên đăng nhập"
 msgid "Could not load Form Groups"
 msgstr "Không thể tải các lớp chủ nhiệm"
 
-#: lib/screens/insights_screen.dart:1237 lib/screens/insights_screen.dart:147
-#: lib/screens/insights_screen.dart:331
+#: lib/screens/insights_screen.dart:1272 lib/screens/insights_screen.dart:1501
+#: lib/screens/insights_screen.dart:157
 msgid "Could not load Insights"
 msgstr "Không thể tải thống kê"
 
@@ -820,7 +828,7 @@ msgstr "Cách xưng hô trang trọng với phụ huynh"
 msgid "From a class register"
 msgstr "Từ điểm danh lớp học"
 
-#: lib/screens/insights_screen.dart:1154
+#: lib/screens/insights_screen.dart:1189
 msgid "From class registers: each lesson counts once."
 msgstr "Từ điểm danh lớp học: mỗi tiết được tính một lần."
 
@@ -927,7 +935,7 @@ msgstr ""
 "Tính năng \"Đăng nhập với tư cách người dùng\" cần mô-đun School Connect "
 "phiên bản 1.16.09 trở lên trên máy chủ của trường."
 
-#: lib/screens/dashboard_screen.dart:798 lib/screens/insights_screen.dart:109
+#: lib/screens/dashboard_screen.dart:798 lib/screens/insights_screen.dart:115
 msgid "Insights"
 msgstr "Thống kê"
 
@@ -977,7 +985,7 @@ msgstr "10 ngày học gần nhất — theo tiết"
 msgid "Last 20 school days"
 msgstr "20 ngày học gần nhất"
 
-#: lib/screens/insights_screen.dart:1385
+#: lib/screens/insights_screen.dart:1420
 msgid "Last absent"
 msgstr "Vắng gần nhất"
 
@@ -985,17 +993,21 @@ msgstr "Vắng gần nhất"
 msgid "Last class of the day"
 msgstr "Tiết cuối của ngày"
 
+#: lib/screens/insights_screen.dart:1670
+msgid "Last marked"
+msgstr "Chấm lần cuối"
+
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1378
+#: lib/screens/insights_screen.dart:1413
 msgid "Late {late} of {count} day"
 msgid_plural "Late {late} of {count} days"
 msgstr[0] "Đi muộn {late}/{count} ngày"
 
-#: lib/screens/insights_screen.dart:1311
+#: lib/screens/insights_screen.dart:1346
 msgid "Lates"
 msgstr "Đi muộn"
 
-#: lib/screens/insights_screen.dart:1168
+#: lib/screens/insights_screen.dart:1203
 msgid "Latest week"
 msgstr "Tuần gần nhất"
 
@@ -1054,10 +1066,19 @@ msgstr "Điểm danh hôm nay"
 msgid "Mark read"
 msgstr "Đánh dấu đã đọc"
 
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1773
+msgid "Marked {date}"
+msgstr "Đã chấm {date}"
+
 #: lib/screens/dashboard_screen.dart:808
 #: lib/screens/master_timetable_screen.dart:116
 msgid "Master Timetable"
 msgstr "Thời khóa biểu chung"
+
+#: lib/screens/insights_screen.dart:1567
+msgid "Missing marks"
+msgstr "Điểm còn thiếu"
 
 #: lib/screens/about_screen.dart:110 lib/screens/about_screen.dart:123
 msgid "Module update needed"
@@ -1117,7 +1138,7 @@ msgstr ""
 " dịch vụ thông báo đẩy. Ứng dụng không bao giờ bán hay chia sẻ dữ liệu của "
 "bạn."
 
-#: lib/screens/insights_screen.dart:906
+#: lib/screens/insights_screen.dart:917
 msgid "No attendance has been recorded in this period yet."
 msgstr "Chưa có dữ liệu điểm danh trong khoảng thời gian này."
 
@@ -1137,7 +1158,7 @@ msgstr "Chưa có con nào liên kết với tài khoản này"
 msgid "No class"
 msgstr "Không có tiết học"
 
-#: lib/screens/insights_screen.dart:407
+#: lib/screens/insights_screen.dart:417
 msgid "No classes are timetabled on this day."
 msgstr "Không có lớp học nào trong thời khóa biểu vào ngày này."
 
@@ -1151,6 +1172,10 @@ msgstr "Không tìm thấy lớp học"
 msgid "No classes in this room today"
 msgstr "Hôm nay phòng này không có tiết học"
 
+#: lib/screens/insights_screen.dart:1584
+msgid "No classes match this filter."
+msgstr "Không có lớp nào khớp với bộ lọc này."
+
 #: lib/screens/master_timetable_screen.dart:290
 msgid "No classes scheduled"
 msgstr "Không có tiết học nào theo lịch"
@@ -1159,6 +1184,10 @@ msgstr "Không có tiết học nào theo lịch"
 msgid "No classes scheduled today"
 msgstr "Hôm nay không có tiết học nào"
 
+#: lib/screens/insights_screen.dart:1584
+msgid "No classes to show."
+msgstr "Không có lớp nào để hiển thị."
+
 #: lib/screens/course_detail_screen.dart:185
 msgid "No classes yet"
 msgstr "Chưa có lớp học"
@@ -1166,6 +1195,10 @@ msgstr "Chưa có lớp học"
 #: lib/screens/student_marks_screen.dart:388
 msgid "No columns in this term."
 msgstr "Không có cột nào trong học kỳ này."
+
+#: lib/screens/insights_screen.dart:1460 lib/screens/insights_screen.dart:1754
+msgid "No columns this term"
+msgstr "Không có cột nào trong học kỳ này"
 
 #: lib/screens/course_manage_list_screen.dart:133
 msgid "No courses found"
@@ -1246,7 +1279,7 @@ msgstr "Không tìm thấy ai"
 msgid "No phone on record"
 msgstr "Chưa có số điện thoại"
 
-#: lib/screens/insights_screen.dart:649 lib/screens/insights_screen.dart:730
+#: lib/screens/insights_screen.dart:659 lib/screens/insights_screen.dart:740
 #: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "Chưa có dữ liệu"
@@ -1274,11 +1307,11 @@ msgstr "Năm nay chưa có học sinh ghi danh"
 msgid "No students found"
 msgstr "Không tìm thấy học sinh"
 
-#: lib/screens/insights_screen.dart:1321
+#: lib/screens/insights_screen.dart:1356
 msgid "No students were absent in this period."
 msgstr "Không có học sinh nào vắng mặt trong khoảng thời gian này."
 
-#: lib/screens/insights_screen.dart:1321
+#: lib/screens/insights_screen.dart:1356
 msgid "No students were late in this period."
 msgstr "Không có học sinh nào đi muộn trong khoảng thời gian này."
 
@@ -1331,7 +1364,8 @@ msgstr "Hiện chưa ghi danh"
 msgid "Not enrolled in any classes yet"
 msgstr "Chưa ghi danh vào lớp học nào"
 
-#: lib/screens/insights_screen.dart:366 lib/screens/insights_screen.dart:464
+#: lib/screens/insights_screen.dart:1773 lib/screens/insights_screen.dart:376
+#: lib/screens/insights_screen.dart:474
 msgid "Not marked"
 msgstr "Chưa đánh dấu"
 
@@ -1363,6 +1397,14 @@ msgid ""
 msgstr ""
 "Chưa hỗ trợ ở đây — ghi danh tại đây không tự động thêm môn học. Nếu cần, "
 "hãy hoàn tất ghi danh môn học trên trang web."
+
+#: lib/screens/insights_screen.dart:1566
+msgid "Nothing marked"
+msgstr "Chưa chấm điểm"
+
+#: lib/screens/insights_screen.dart:1461
+msgid "Nothing marked yet"
+msgstr "Chưa chấm điểm gì"
 
 #: lib/screens/my_timetable_screen.dart:440
 msgid "Nothing scheduled"
@@ -1563,11 +1605,11 @@ msgstr "Điểm danh gần đây"
 msgid "Recorded earlier today"
 msgstr "Đã ghi nhận trước đó hôm nay"
 
-#: lib/screens/insights_screen.dart:100
+#: lib/screens/insights_screen.dart:104
 msgid "Registers"
 msgstr "Sổ điểm danh"
 
-#: lib/screens/insights_screen.dart:456
+#: lib/screens/insights_screen.dart:466
 msgid "Registers taken"
 msgstr "Đã điểm danh"
 
@@ -1798,6 +1840,10 @@ msgid ""
 msgstr ""
 "Học sinh xem được các điểm này (hiển thị từ {date}). Ẩn với phụ huynh."
 
+#: lib/screens/insights_screen.dart:1789
+msgid "Students missing marks"
+msgstr "Học sinh còn thiếu điểm"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/markbook_entry_screen.dart:557
 msgid "Students will see these grades from {date}. Hidden from parents."
@@ -1942,6 +1988,17 @@ msgstr ""
 "Thao tác này xóa toàn bộ dữ liệu ghi danh và thời khóa biểu của lớp học này."
 " Không thể hoàn tác."
 
+#: lib/screens/insights_screen.dart:1607
+msgid ""
+"This term's columns. A missing mark is a student in the class with no mark "
+"in a column marked complete. Averages are worked out as in Gibbon's "
+"Markbook: the default assessment scale, numeric marks, and each column's "
+"weighting."
+msgstr ""
+"Các cột của học kỳ này. Điểm còn thiếu là học sinh trong lớp chưa có điểm ở "
+"một cột đã đánh dấu hoàn thành. Điểm trung bình được tính như trong Sổ điểm "
+"của Gibbon: thang đánh giá mặc định, điểm dạng số và trọng số của từng cột."
+
 #: lib/screens/dashboard_screen.dart:817
 #: lib/screens/facility_list_screen.dart:118
 msgid "Timetable by Facility"
@@ -1951,7 +2008,7 @@ msgstr "Thời khóa biểu theo phòng"
 msgid "Today's Timetable"
 msgstr "Thời khóa biểu hôm nay"
 
-#: lib/screens/insights_screen.dart:104
+#: lib/screens/insights_screen.dart:108
 msgid "Trends"
 msgstr "Xu hướng"
 
@@ -1969,7 +2026,7 @@ msgstr[0] "Dùng thử — còn {count} ngày"
 msgid "Troubleshoot by seeing the app as another user"
 msgstr "Xử lý sự cố bằng cách xem ứng dụng như người dùng khác"
 
-#: lib/screens/insights_screen.dart:168
+#: lib/screens/insights_screen.dart:178
 msgid "Try Again"
 msgstr "Thử lại"
 
@@ -2139,7 +2196,7 @@ msgstr "Đang xem với tư cách {name}"
 msgid "Virtual Classroom"
 msgstr "Lớp học trực tuyến"
 
-#: lib/screens/insights_screen.dart:921
+#: lib/screens/insights_screen.dart:933
 msgid ""
 "Weekly attendance rate: present out of students marked present or absent. "
 "Days the school is closed are left out."
@@ -2160,7 +2217,7 @@ msgstr "Những gì ứng dụng không làm"
 msgid "What the app keeps on this device"
 msgstr "Những gì ứng dụng lưu trên thiết bị này"
 
-#: lib/screens/insights_screen.dart:901 lib/screens/insights_screen.dart:912
+#: lib/screens/insights_screen.dart:912 lib/screens/insights_screen.dart:923
 msgid "Whole School"
 msgstr "Toàn trường"
 
@@ -2196,7 +2253,7 @@ msgstr ""
 msgid "You can use this section to record your own homework."
 msgstr "Bạn có thể dùng mục này để tự ghi bài tập về nhà."
 
-#: lib/screens/insights_screen.dart:113
+#: lib/screens/insights_screen.dart:119
 msgid "You don't have access to Insights."
 msgstr "Bạn không có quyền xem thống kê."
 
@@ -2275,7 +2332,7 @@ msgid "primary"
 msgstr "chính"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1383
+#: lib/screens/insights_screen.dart:1418
 msgid "since {date}"
 msgstr "từ {date}"
 
@@ -2290,13 +2347,13 @@ msgid "{absent} absent of {total} sessions recorded"
 msgstr "Vắng {absent} trên {total} tiết đã ghi"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1387
+#: lib/screens/insights_screen.dart:1422
 msgid "{count} absence"
 msgid_plural "{count} absences"
 msgstr[0] "{count} lần vắng"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1163 lib/screens/insights_screen.dart:691
+#: lib/screens/dashboard_screen.dart:1163 lib/screens/insights_screen.dart:701
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} vắng"
@@ -2334,6 +2391,12 @@ msgid_plural "{count} classes today"
 msgstr[0] "{count} tiết học hôm nay"
 
 #. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1553
+msgid "{count} class with nothing marked"
+msgid_plural "{count} classes with nothing marked"
+msgstr[0] "{count} lớp chưa chấm điểm"
+
+#. Keep {placeholders} exactly as they are.
 #: lib/screens/student_attendance_screen.dart:363
 #: lib/screens/student_attendance_screen.dart:366
 #: lib/screens/student_attendance_screen.dart:370
@@ -2342,7 +2405,7 @@ msgid_plural "{count} days"
 msgstr[0] "{count} ngày"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1383
+#: lib/screens/insights_screen.dart:1418
 msgid "{count} day in a row"
 msgid_plural "{count} days in a row"
 msgstr[0] "{count} ngày liên tiếp"
@@ -2384,6 +2447,13 @@ msgid_plural "{count} late"
 msgstr[0] "{count} đi muộn"
 
 #. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1464 lib/screens/insights_screen.dart:1554
+#: lib/screens/insights_screen.dart:1774
+msgid "{count} missing mark"
+msgid_plural "{count} missing marks"
+msgstr[0] "{count} điểm còn thiếu"
+
+#. Keep {placeholders} exactly as they are.
 #: lib/screens/dashboard_screen.dart:1097
 msgid "{count} more class after this · {total} today"
 msgid_plural "{count} more classes after this · {total} today"
@@ -2398,7 +2468,7 @@ msgid_plural "{count} not saved yet"
 msgstr[0] "{count} chưa lưu"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:416
+#: lib/screens/insights_screen.dart:426
 msgid "{count} not taken"
 msgid_plural "{count} not taken"
 msgstr[0] "{count} chưa điểm danh"
@@ -2454,7 +2524,7 @@ msgid_plural "{count} students enrolled"
 msgstr[0] "{count} học sinh đã ghi danh"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:468
+#: lib/screens/insights_screen.dart:478
 msgid "{count} student in registers not taken"
 msgid_plural "{count} students in registers not taken"
 msgstr[0] "{count} học sinh thuộc sổ chưa điểm danh"
@@ -2487,12 +2557,24 @@ msgid "{count}m ago"
 msgstr "{count} phút trước"
 
 #. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1534
+msgid "{done} of {count} class fully marked"
+msgid_plural "{done} of {count} classes fully marked"
+msgstr[0] "{done}/{count} lớp đã chấm đủ"
+
+#. Keep {placeholders} exactly as they are.
 #: lib/screens/string_store.dart
 msgid "{label}: "
 msgstr "{label}: "
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:458
+#: lib/screens/insights_screen.dart:1463
+msgid "{marked} of {count} column marked"
+msgid_plural "{marked} of {count} columns marked"
+msgstr[0] "Đã chấm {marked}/{count} cột"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:468
 msgid "{taken} of {total}"
 msgstr "{taken}/{total}"
 
@@ -3856,6 +3938,10 @@ msgstr "T4"
 # Gibbon core string: corrects Gibbon's translation for the app
 msgid "Wednesday"
 msgstr "Thứ Tư"
+
+# Gibbon core string: corrects Gibbon's translation for the app
+msgid "Weighting"
+msgstr "Trọng số"
 
 # Gibbon core string: corrects Gibbon's translation for the app
 msgid "Work"

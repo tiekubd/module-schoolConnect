@@ -791,7 +791,62 @@ T = {'A punctuation mark or space': 'Um sinal de pontuação ou um espaço',
                                                                                                                                                                                               'está '
                                                                                                                                                                                               'fechada '
                                                                                                                                                                                               'não são '
-                                                                                                                                                                                              'contados.'}
+                                                                                                                                                                                              'contados.',
+ 'Nothing marked': 'Nada classificado',
+ 'Missing marks': 'Classificações em falta',
+ 'Nothing marked yet': 'Ainda nada classificado',
+ 'No columns this term': 'Nenhuma coluna neste período',
+ 'Last marked': 'Última classificação',
+ 'Marked {date}': 'Classificado a {date}',
+ 'Class average': 'Média da turma',
+ 'Students missing marks': 'Estudantes com classificações em falta',
+ 'No classes to show.': 'Nenhuma turma para mostrar.',
+ 'No classes match this filter.': 'Nenhuma turma corresponde a este filtro.',
+ 'All marks are entered in the marked columns.': 'Todas as classificações estão lançadas nas colunas concluídas.',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'Colunas '
+                                                                                                                                                                                                                                       'deste '
+                                                                                                                                                                                                                                       'período. '
+                                                                                                                                                                                                                                       'Uma '
+                                                                                                                                                                                                                                       'classificação '
+                                                                                                                                                                                                                                       'em '
+                                                                                                                                                                                                                                       'falta '
+                                                                                                                                                                                                                                       'é '
+                                                                                                                                                                                                                                       'um '
+                                                                                                                                                                                                                                       'estudante '
+                                                                                                                                                                                                                                       'da '
+                                                                                                                                                                                                                                       'turma '
+                                                                                                                                                                                                                                       'sem '
+                                                                                                                                                                                                                                       'classificação '
+                                                                                                                                                                                                                                       'numa '
+                                                                                                                                                                                                                                       'coluna '
+                                                                                                                                                                                                                                       'marcada '
+                                                                                                                                                                                                                                       'como '
+                                                                                                                                                                                                                                       'concluída. '
+                                                                                                                                                                                                                                       'As '
+                                                                                                                                                                                                                                       'médias '
+                                                                                                                                                                                                                                       'são '
+                                                                                                                                                                                                                                       'calculadas '
+                                                                                                                                                                                                                                       'como '
+                                                                                                                                                                                                                                       'no '
+                                                                                                                                                                                                                                       'Livro '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'Classificações '
+                                                                                                                                                                                                                                       'do '
+                                                                                                                                                                                                                                       'Gibbon: '
+                                                                                                                                                                                                                                       'a '
+                                                                                                                                                                                                                                       'escala '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'avaliação '
+                                                                                                                                                                                                                                       'padrão, '
+                                                                                                                                                                                                                                       'as '
+                                                                                                                                                                                                                                       'classificações '
+                                                                                                                                                                                                                                       'numéricas '
+                                                                                                                                                                                                                                       'e '
+                                                                                                                                                                                                                                       'a '
+                                                                                                                                                                                                                                       'ponderação '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'cada '
+                                                                                                                                                                                                                                       'coluna.'}
 
 P = {'At least {count} character': ('Pelo menos {count} caráter', 'Pelo menos {count} carateres'),
  'Behaviour records saved for {count} student!': ('Registo de comportamento guardado para {count} estudante!', 'Registos de comportamento guardados para {count} estudantes!'),
@@ -828,7 +883,11 @@ P = {'At least {count} character': ('Pelo menos {count} caráter', 'Pelo menos {
  'Absent {absent} of {count} day ({rate})': ('Ausente {absent} de {count} dia ({rate})', 'Ausente {absent} de {count} dias ({rate})'),
  'Late {late} of {count} day': ('Atrasado {late} de {count} dia', 'Atrasado {late} de {count} dias'),
  '{count} day in a row': ('{count} dia seguido', '{count} dias seguidos'),
- '{count} absence': ('{count} falta', '{count} faltas')}
+ '{count} absence': ('{count} falta', '{count} faltas'),
+ '{count} class with nothing marked': ('{count} turma sem classificações', '{count} turmas sem classificações'),
+ '{count} missing mark': ('{count} classificação em falta', '{count} classificações em falta'),
+ '{done} of {count} class fully marked': ('{done} de {count} turma totalmente classificada', '{done} de {count} turmas totalmente classificadas'),
+ '{marked} of {count} column marked': ('{marked} de {count} coluna classificada', '{marked} de {count} colunas classificadas')}
 
 EXTRA = {'Present - Late': 'Presente - Atrasado', 'Present - Offsite': 'Presente - Fora da Escola',
          'Formative': 'Formativa', 'Summative': 'Sumativa', 'Not Classified': 'Não Classificada'}
@@ -854,6 +913,7 @@ GAPS = {'Absent': 'Ausente',
  'Class': 'Aula',
  'Class Of': 'Ano de Conclusão',
  'Clear Filters': 'Limpar Filtros',
+ 'Columns': 'Colunas',
  'Company Fee Categories': 'Categorias de Taxas da Empresa',
  'Condition': 'Condição',
  'Confirm Password': 'Confirmar Palavra-passe',

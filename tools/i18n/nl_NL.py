@@ -785,7 +785,61 @@ T = {'A punctuation mark or space': 'Een leesteken of een spatie',
                                                                                                                                                                                               'is, '
                                                                                                                                                                                               'tellen '
                                                                                                                                                                                               'niet '
-                                                                                                                                                                                              'mee.'}
+                                                                                                                                                                                              'mee.',
+ 'Nothing marked': 'Niets beoordeeld',
+ 'Missing marks': 'Ontbrekende cijfers',
+ 'Nothing marked yet': 'Nog niets beoordeeld',
+ 'No columns this term': 'Geen kolommen deze periode',
+ 'Last marked': 'Laatst beoordeeld',
+ 'Marked {date}': 'Beoordeeld op {date}',
+ 'Class average': 'Klasgemiddelde',
+ 'Students missing marks': 'Leerlingen met ontbrekende cijfers',
+ 'No classes to show.': 'Geen klassen om te tonen.',
+ 'No classes match this filter.': 'Geen klassen voldoen aan dit filter.',
+ 'All marks are entered in the marked columns.': 'Alle cijfers in de voltooide kolommen zijn ingevuld.',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'Kolommen '
+                                                                                                                                                                                                                                       'van '
+                                                                                                                                                                                                                                       'deze '
+                                                                                                                                                                                                                                       'periode. '
+                                                                                                                                                                                                                                       'Een '
+                                                                                                                                                                                                                                       'ontbrekend '
+                                                                                                                                                                                                                                       'cijfer '
+                                                                                                                                                                                                                                       'is '
+                                                                                                                                                                                                                                       'een '
+                                                                                                                                                                                                                                       'leerling '
+                                                                                                                                                                                                                                       'van '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'klas '
+                                                                                                                                                                                                                                       'zonder '
+                                                                                                                                                                                                                                       'cijfer '
+                                                                                                                                                                                                                                       'in '
+                                                                                                                                                                                                                                       'een '
+                                                                                                                                                                                                                                       'kolom '
+                                                                                                                                                                                                                                       'die '
+                                                                                                                                                                                                                                       'als '
+                                                                                                                                                                                                                                       'voltooid '
+                                                                                                                                                                                                                                       'is '
+                                                                                                                                                                                                                                       'gemarkeerd. '
+                                                                                                                                                                                                                                       'Gemiddelden '
+                                                                                                                                                                                                                                       'worden '
+                                                                                                                                                                                                                                       'berekend '
+                                                                                                                                                                                                                                       'zoals '
+                                                                                                                                                                                                                                       'in '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'Cijferlijst '
+                                                                                                                                                                                                                                       'van '
+                                                                                                                                                                                                                                       'Gibbon: '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'standaard '
+                                                                                                                                                                                                                                       'beoordelingsschaal, '
+                                                                                                                                                                                                                                       'numerieke '
+                                                                                                                                                                                                                                       'cijfers '
+                                                                                                                                                                                                                                       'en '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'weging '
+                                                                                                                                                                                                                                       'van '
+                                                                                                                                                                                                                                       'elke '
+                                                                                                                                                                                                                                       'kolom.'}
 
 P = {'At least {count} character': ('Minstens {count} teken', 'Minstens {count} tekens'),
  'Behaviour records saved for {count} student!': ('Gedragsnotitie opgeslagen voor {count} leerling!', 'Gedragsnotities opgeslagen voor {count} leerlingen!'),
@@ -822,7 +876,11 @@ P = {'At least {count} character': ('Minstens {count} teken', 'Minstens {count} 
  'Absent {absent} of {count} day ({rate})': ('Afwezig {absent} van {count} dag ({rate})', 'Afwezig {absent} van {count} dagen ({rate})'),
  'Late {late} of {count} day': ('Te laat {late} van {count} dag', 'Te laat {late} van {count} dagen'),
  '{count} day in a row': ('{count} dag op rij', '{count} dagen op rij'),
- '{count} absence': ('{count} keer afwezig', '{count} keer afwezig')}
+ '{count} absence': ('{count} keer afwezig', '{count} keer afwezig'),
+ '{count} class with nothing marked': ('{count} klas zonder cijfers', '{count} klassen zonder cijfers'),
+ '{count} missing mark': ('{count} ontbrekend cijfer', '{count} ontbrekende cijfers'),
+ '{done} of {count} class fully marked': ('{done} van {count} klas volledig beoordeeld', '{done} van {count} klassen volledig beoordeeld'),
+ '{marked} of {count} column marked': ('{marked} van {count} kolom beoordeeld', '{marked} van {count} kolommen beoordeeld')}
 
 EXTRA = {'Present - Late': 'Aanwezig - te laat', 'Present - Offsite': 'Aanwezig - buiten school',
          'Formative': 'Formatief', 'Summative': 'Summatief', 'Not Classified': 'Niet ingedeeld'}

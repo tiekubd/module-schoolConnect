@@ -92,6 +92,41 @@ function gibbonInsightsCan(PDO $pdo, $roleID, string $module, string $file): boo
     return $cache[$key] = (bool) $stmt->fetchColumn();
 }
 
+/** As gibbonInsightsCan, for a grouped action named in core (e.g. "View
+ *  Markbook_allClassesAllData"), where several actions share one file. */
+function gibbonInsightsCanAction(PDO $pdo, $roleID, string $module, string $action): bool
+{
+    static $cache = [];
+    $key = "$roleID|$module|$action";
+    if (isset($cache[$key])) return $cache[$key];
+    $stmt = $pdo->prepare("SELECT 1 FROM gibbonAction
+        JOIN gibbonModule ON (gibbonModule.gibbonModuleID = gibbonAction.gibbonModuleID)
+        JOIN gibbonPermission ON (gibbonPermission.gibbonActionID = gibbonAction.gibbonActionID)
+        WHERE gibbonAction.name = :action AND gibbonPermission.gibbonRoleID = :role
+        AND gibbonModule.name = :module AND gibbonModule.active = 'Y' LIMIT 1");
+    $stmt->execute(['action' => $action, 'role' => $roleID, 'module' => $module]);
+    return $cache[$key] = (bool) $stmt->fetchColumn();
+}
+
+/** Markbook access (1.16.29+): 'all' with View Markbook_allClassesAllData,
+ *  'own' with View Markbook_myClasses for someone who teaches classes this
+ *  year, else ''. Also the classes they teach. */
+function gibbonInsightsMarkbookAccess(PDO $pdo, array $u): array
+{
+    $role = $u['roleID'] ?? '';
+    $stmt = $pdo->prepare("SELECT DISTINCT cc.gibbonCourseClassID
+        FROM gibbonCourseClassPerson ccp
+        JOIN gibbonCourseClass cc ON (cc.gibbonCourseClassID = ccp.gibbonCourseClassID)
+        JOIN gibbonCourse c ON (c.gibbonCourseID = cc.gibbonCourseID)
+        WHERE ccp.gibbonPersonID = :p AND ccp.role = 'Teacher' AND c.gibbonSchoolYearID = :year");
+    $stmt->execute(['p' => $u['personID'], 'year' => $u['schoolYearID']]);
+    $mine = array_map('intval', $stmt->fetchAll(PDO::FETCH_COLUMN));
+    if (gibbonInsightsCanAction($pdo, $role, 'Markbook', 'View Markbook_allClassesAllData')) $scope = 'all';
+    elseif ($mine && gibbonInsightsCanAction($pdo, $role, 'Markbook', 'View Markbook_myClasses')) $scope = 'own';
+    else $scope = '';
+    return [$scope, $mine];
+}
+
 function gibbonInsightsIDs(array $ids): string
 {
     $ids = array_map('intval', $ids);
@@ -107,11 +142,14 @@ function gibbonInsightsAccess(PDO $pdo, array $u): array
         'mix'       => '',
         'trends'    => ['school' => false, 'formGroups' => false, 'classes' => false],
         'students'  => '',
-        'myFormGroupIDs' => [], 'myClassIDs' => [],
+        'markbook'  => '',
+        'myFormGroupIDs' => [], 'myClassIDs' => [], 'myMarkbookClassIDs' => [],
     ];
     if (($u['category'] ?? '') !== 'Staff' || empty($u['schoolYearID'])) return $none;
+    [$none['markbook'], $none['myMarkbookClassIDs']] = gibbonInsightsMarkbookAccess($pdo, $u);
+    $none['available'] = $none['markbook'] !== '';
     $active = $pdo->query("SELECT 1 FROM gibbonModule WHERE name = 'Attendance' AND active = 'Y'")->fetchColumn();
-    if (!$active) return $none;
+    if (!$active) return $none;  // Markbook may still be available
 
     $pid = $u['personID'];
     $year = $u['schoolYearID'];
@@ -146,19 +184,235 @@ function gibbonInsightsAccess(PDO $pdo, array $u): array
         'mix'    => $mixAll ? 'all' : ($myFG ? 'own' : ''),
         'trends' => ['school' => $trendAll, 'formGroups' => (bool) $myFG, 'classes' => (bool) $myCL],
         'students' => $watchAll ? 'all' : ($myFG ? 'own' : ''),
+        'markbook' => $none['markbook'],
         'myFormGroupIDs' => $myFG,
         'myClassIDs'     => $myCL,
+        'myMarkbookClassIDs' => $none['myMarkbookClassIDs'],
     ];
     $out['available'] = $out['registers']['formGroups'] !== '' || $out['registers']['classes'] !== ''
-        || $out['mix'] !== '' || in_array(true, $out['trends'], true) || $out['students'] !== '';
+        || $out['mix'] !== '' || in_array(true, $out['trends'], true) || $out['students'] !== ''
+        || $out['markbook'] !== '';
     return $out;
 }
 
 /** The access answer the app sees (without the ID lists). */
 function gibbonInsightsPublicAccess(array $a): array
 {
-    unset($a['myFormGroupIDs'], $a['myClassIDs']);
+    unset($a['myFormGroupIDs'], $a['myClassIDs'], $a['myMarkbookClassIDs']);
     return $a;
+}
+
+/**
+ * A column's name for the app: [full, short]. Column names hold 40
+ * characters; when a name is exactly that long and its description starts
+ * with it, the name was cut off from the description (e.g. long learning
+ * objectives), so the full text is the description and the short form ends
+ * with "…". Any other name is shown as it is.
+ */
+function gibbonInsightsColumnName(string $name, ?string $description): array
+{
+    $desc = trim(preg_replace('/\s+/u', ' ', strip_tags((string) $description)));
+    if (mb_strlen($name) === 40 && $desc !== '' && mb_strlen($desc) > 40 && mb_substr($desc, 0, 40) === $name) {
+        return [mb_strimwidth($desc, 0, 200, '…'), rtrim($name) . '…'];
+    }
+    return [$name, $name];
+}
+
+/** The Markbook term: the latest term that has started (as Trends). */
+function gibbonInsightsMarkbookTerm(PDO $pdo, $yearID, string $today): ?array
+{
+    $stmt = $pdo->prepare("SELECT gibbonSchoolYearTermID AS id, name, firstDay, lastDay FROM gibbonSchoolYearTerm
+        WHERE gibbonSchoolYearID = ? AND firstDay <= ? ORDER BY firstDay DESC LIMIT 1");
+    $stmt->execute([$yearID, $today]);
+    $t = $stmt->fetch(PDO::FETCH_ASSOC);
+    if (!$t) {  // before the first term: the first one
+        $stmt = $pdo->prepare("SELECT gibbonSchoolYearTermID AS id, name, firstDay, lastDay FROM gibbonSchoolYearTerm
+            WHERE gibbonSchoolYearID = ? ORDER BY firstDay LIMIT 1");
+        $stmt->execute([$yearID]);
+        $t = $stmt->fetch(PDO::FETCH_ASSOC);
+    }
+    return $t ?: null;
+}
+
+/**
+ * Markbook big picture for this term (module 1.16.29+), following Gibbon core's
+ * Markbook (modules/Markbook/src/MarkbookView.php and markbook_view):
+ *  - this term's columns: assigned to the term, or dated inside it;
+ *  - MARKED column: complete = 'Y';
+ *  - students: role Student, status Full, started and not left (core's class
+ *    list), so marks of students who left the class don't count;
+ *  - MISSING mark: a marked column and a student with no mark in it (no
+ *    comment for a comment-only column), unless they joined the class after
+ *    the complete date. Unlike core's red cell, the complete date need not
+ *    have passed (teachers often set it to the last day of term);
+ *  - AVERAGE by type: as core, marked columns on the default assessment scale
+ *    if numeric, numeric marks only (raw marks / max when Use Raw Attainment
+ *    is on), each column by its weighting when column weighting is on, else
+ *    all the same; one average per student, then the mean over students.
+ * Classes with no students, and classes not reportable, are left out.
+ */
+function gibbonInsightsMarkbookData(PDO $pdo, $yearID, ?array $term, ?array $ids, string $today): array
+{
+    $only = $ids === null ? '' : 'AND cc.gibbonCourseClassID IN (' . gibbonInsightsIDs($ids) . ')';
+    $stmt = $pdo->prepare("SELECT cc.gibbonCourseClassID AS id, CONCAT(c.nameShort, '.', cc.nameShort) AS nameShort,
+            c.name AS course
+        FROM gibbonCourseClass cc JOIN gibbonCourse c ON (c.gibbonCourseID = cc.gibbonCourseID)
+        WHERE c.gibbonSchoolYearID = ? AND cc.reportable = 'Y' $only");
+    $stmt->execute([$yearID]);
+    $classes = [];
+    foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $r) $classes[(int) $r['id']] = $r;
+    if (!$classes) return ['classes' => [], 'detail' => [], 'percent' => false];
+    $in = gibbonInsightsIDs(array_keys($classes));
+
+    $teachers = [];
+    $stmt = $pdo->query("SELECT DISTINCT ccp.gibbonCourseClassID, p.title, p.preferredName, p.surname
+        FROM gibbonCourseClassPerson ccp JOIN gibbonPerson p ON (p.gibbonPersonID = ccp.gibbonPersonID)
+        WHERE ccp.gibbonCourseClassID IN ($in) AND ccp.role = 'Teacher' AND p.status = 'Full'
+        ORDER BY p.surname, p.preferredName");
+    foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $r) {
+        $teachers[(int) $r['gibbonCourseClassID']][] = trim($r['preferredName'] . ' ' . $r['surname']);
+    }
+
+    $students = [];  // classID => personID => [dateEnrolled, person]
+    $stmt = $pdo->prepare("SELECT ccp.gibbonCourseClassID, ccp.dateEnrolled, p.gibbonPersonID, p.firstName,
+            p.preferredName, p.surname, p.image_240
+        FROM gibbonCourseClassPerson ccp JOIN gibbonPerson p ON (p.gibbonPersonID = ccp.gibbonPersonID)
+        WHERE ccp.gibbonCourseClassID IN ($in) AND ccp.role = 'Student' AND p.status = 'Full'
+        AND (p.dateStart IS NULL OR p.dateStart <= :today) AND (p.dateEnd IS NULL OR p.dateEnd >= :today)");
+    $stmt->execute(['today' => $today]);
+    foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $r) {
+        $students[(int) $r['gibbonCourseClassID']][(int) $r['gibbonPersonID']] = [$r['dateEnrolled'], $r];
+    }
+
+    $columns = [];  // classID => [column]
+    if ($term) {
+        $stmt = $pdo->prepare("SELECT m.gibbonMarkbookColumnID AS id, m.gibbonCourseClassID, m.name, m.description, m.type, m.date,
+                m.complete, m.completeDate, m.attainment, m.gibbonScaleIDAttainment AS scaleID,
+                m.attainmentWeighting AS weighting, m.attainmentRaw, m.attainmentRawMax
+            FROM gibbonMarkbookColumn m
+            WHERE m.gibbonCourseClassID IN ($in)
+            AND (m.gibbonSchoolYearTermID = :term OR (m.date IS NOT NULL AND m.date BETWEEN :first AND :last))
+            ORDER BY m.sequenceNumber, m.date, m.gibbonMarkbookColumnID");
+        $stmt->execute(['term' => $term['id'], 'first' => $term['firstDay'], 'last' => $term['lastDay']]);
+        foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $r) $columns[(int) $r['gibbonCourseClassID']][] = $r;
+    }
+
+    $entries = [];  // columnID => personID => [value, raw, hasComment]
+    $colIDs = [];
+    foreach ($columns as $list) foreach ($list as $col) if ($col['complete'] === 'Y') $colIDs[] = (int) $col['id'];
+    if ($colIDs) {
+        $stmt = $pdo->query("SELECT gibbonMarkbookColumnID, gibbonPersonIDStudent, attainmentValue, attainmentValueRaw,
+                (comment IS NOT NULL AND comment <> '') AS hasComment
+            FROM gibbonMarkbookEntry WHERE gibbonMarkbookColumnID IN (" . gibbonInsightsIDs($colIDs) . ")");
+        foreach ($stmt->fetchAll(PDO::FETCH_NUM) as [$cid, $pid, $v, $raw, $hasComment]) {
+            $entries[(int) $cid][(int) $pid] = [(string) $v, $raw, (bool) $hasComment];
+        }
+    }
+
+    $settings = [];
+    foreach ($pdo->query("SELECT scope, name, value FROM gibbonSetting WHERE (scope = 'System' AND name = 'defaultAssessmentScale')
+            OR (scope = 'Markbook' AND name IN ('enableColumnWeighting', 'enableRawAttainment'))")->fetchAll(PDO::FETCH_ASSOC) as $r) {
+        $settings[$r['name']] = $r['value'];
+    }
+    $defaultScale = (int) ($settings['defaultAssessmentScale'] ?? 0);
+    $scale = $defaultScale ? $pdo->query("SELECT name, nameShort, `numeric` FROM gibbonScale WHERE gibbonScaleID = $defaultScale")->fetch(PDO::FETCH_ASSOC) : null;
+    $numericScale = $scale && $scale['numeric'] === 'Y';
+    // As core: averages show a % sign when the default scale is a percentage.
+    $percent = $scale && (stripos($scale['name'], 'percent') !== false || $scale['nameShort'] === '%');
+    $weighting = ($settings['enableColumnWeighting'] ?? 'N') === 'Y';
+    $useRaw = ($settings['enableRawAttainment'] ?? 'N') === 'Y';
+
+    $out = [];
+    $detail = [];
+    foreach ($classes as $id => $c) {
+        $list = $students[$id] ?? [];
+        if (!$list) continue;  // no students
+        $cols = $columns[$id] ?? [];
+        $marked = 0; $lastMarked = null; $due = 0; $missing = 0;
+        $sums = [];  // type => personID => [weighted sum, weight]
+        $colOut = [];
+        $missingBy = [];  // personID => [column names]
+        foreach ($cols as $col) {
+            $cid = (int) $col['id'];
+            [$fullName, $shortName] = gibbonInsightsColumnName($col['name'], $col['description']);
+            $col['name'] = $shortName;
+            $isMarked = $col['complete'] === 'Y';
+            $colDue = 0; $colMissing = 0; $colSum = 0; $colN = 0;
+            if ($isMarked) {
+                $marked++;
+                if ($col['completeDate'] && $col['completeDate'] > (string) $lastMarked) $lastMarked = $col['completeDate'];
+                $averageable = $numericScale && (int) $col['scaleID'] === $defaultScale;
+                $w = $weighting ? (float) $col['weighting'] : 1.0;
+                foreach ($list as $pid => [$enrolled]) {
+                    if ($enrolled && $col['completeDate'] && $enrolled > $col['completeDate']) continue;  // joined later
+                    $colDue++;
+                    [$v, $raw, $hasComment] = $entries[$cid][$pid] ?? ['', null, false];
+                    $filled = $col['attainment'] === 'Y' ? $v !== '' : $hasComment;
+                    if (!$filled) {
+                        $colMissing++;
+                        $missingBy[$pid][] = $col['name'];
+                        continue;
+                    }
+                    if (!$averageable || !is_numeric(rtrim($v, '%'))) continue;
+                    $value = (float) rtrim($v, '%');
+                    if ($useRaw && strpos($v, '%') !== false && $col['attainmentRaw'] === 'Y'
+                        && (float) $raw > 0 && (float) $col['attainmentRawMax'] > 0) {
+                        $value = 100 * (float) $raw / (float) $col['attainmentRawMax'];
+                    }
+                    $colSum += $value; $colN++;
+                    if ($w > 0) {
+                        $sums[$col['type']][$pid][0] = ($sums[$col['type']][$pid][0] ?? 0) + $value * $w;
+                        $sums[$col['type']][$pid][1] = ($sums[$col['type']][$pid][1] ?? 0) + $w;
+                    }
+                }
+            }
+            $due += $colDue; $missing += $colMissing;
+            $colOut[] = [
+                'id' => (string) $col['id'], 'name' => $fullName, 'type' => $col['type'], 'date' => $col['date'],
+                'marked' => $isMarked, 'completeDate' => $isMarked ? $col['completeDate'] : null,
+                'weighting' => $weighting && $col['weighting'] !== null ? (float) $col['weighting'] : null,
+                'due' => $colDue, 'missing' => $colMissing,
+                'average' => $colN ? round($colSum / $colN, 1) : null,
+            ];
+        }
+        $averages = [];
+        ksort($sums);
+        foreach ($sums as $type => $byStudent) {
+            $per = array_map(fn($x) => $x[0] / $x[1], array_filter($byStudent, fn($x) => $x[1] > 0));
+            if ($per) $averages[] = ['type' => $type, 'average' => round(array_sum($per) / count($per), 1), 'students' => count($per)];
+        }
+        $out[] = [
+            'id'         => (string) $id,
+            'nameShort'  => $c['nameShort'],
+            'course'     => $c['course'],
+            'teachers'   => $teachers[$id] ?? [],
+            'students'   => count($list),
+            'columns'    => count($cols),
+            'marked'     => $marked,
+            'lastMarked' => $lastMarked,
+            'due'        => $due,
+            'missing'    => $missing,
+            'averages'   => $averages,  // [{type, average, students}], numeric default scale only
+        ];
+        $miss = [];
+        foreach ($missingBy as $pid => $names) {
+            $p = $list[$pid][1];
+            $miss[] = ['personID' => (string) $p['gibbonPersonID'], 'firstName' => $p['firstName'],
+                'preferredName' => $p['preferredName'], 'surname' => $p['surname'], 'image_240' => $p['image_240'],
+                'columns' => $names];
+        }
+        usort($miss, fn($a, $b) => [count($b['columns']), $a['surname'], $a['preferredName']]
+            <=> [count($a['columns']), $b['surname'], $b['preferredName']]);
+        $detail[$id] = ['columns' => $colOut, 'missingStudents' => $miss];
+    }
+    // Least complete first: classes with columns, by share marked, then most
+    // missing marks; classes with no columns this term last.
+    usort($out, function ($a, $b) {
+        $ka = [$a['columns'] === 0 ? 1 : 0, $a['columns'] ? $a['marked'] / $a['columns'] : 0, -$a['missing'], $a['nameShort']];
+        $kb = [$b['columns'] === 0 ? 1 : 0, $b['columns'] ? $b['marked'] / $b['columns'] : 0, -$b['missing'], $b['nameShort']];
+        return $ka <=> $kb;
+    });
+    return ['classes' => $out, 'detail' => $detail, 'percent' => $percent];
 }
 
 /** First and last day of the selected school year. */
@@ -289,19 +543,36 @@ function gibbonInsightsWeekly(array $series, array $weeks, array $weekOf): array
             $byWeek[$weekOf[$date]][0] += $present;
             $byWeek[$weekOf[$date]][1] += $absent;
         }
+        $students = gibbonInsightsWeeklyStudents([$s], $weeks, $weekOf);
         $rates = [];
+        $i = 0;
         foreach ($byWeek as [$present, $absent]) {
             $rates[] = [
-                'present' => $present,
-                'absent'  => $absent,
-                'rate'    => ($present + $absent) > 0 ? round(100 * $present / ($present + $absent), 1) : null,
+                'present'  => $present,
+                'absent'   => $absent,
+                'rate'     => ($present + $absent) > 0 ? round(100 * $present / ($present + $absent), 1) : null,
+                'students' => $students[$i++],  // different students marked that week (1.16.29+)
             ];
         }
-        unset($s['days'], $s['seq']);
+        unset($s['days'], $s['seq'], $s['people']);
         $s['weeks'] = $rates;
         $out[] = $s;
     }
     return $out;
+}
+
+/** Different students marked each week across the given series: their
+ *  'people' [date => [personID => true]], one count per week. */
+function gibbonInsightsWeeklyStudents(array $series, array $weeks, array $weekOf): array
+{
+    $byWeek = array_fill_keys(array_keys($weeks), []);
+    foreach ($series as $s) {
+        foreach ($s['people'] ?? [] as $date => $ids) {
+            if (!isset($weekOf[$date])) continue;  // closed day
+            $byWeek[$weekOf[$date]] += $ids;
+        }
+    }
+    return array_values(array_map('count', $byWeek));
 }
 
 // ── Request ─────────────────────────────────────────────────────────────────
@@ -626,14 +897,17 @@ try {
         ksort($weeks);
         $params = ['year' => $yearID, 'rangeStart' => $start, 'rangeEnd' => $until];
         $series = ['school' => [], 'formGroups' => [], 'classes' => []];
+        $students = ['school' => [], 'formGroups' => [], 'classes' => []];  // all lines together, per week
 
         $collect = function (PDOStatement $stmt) {
             $out = [];
             foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $r) {
                 $id = (string) $r['id'];
                 if (!isset($out[$id])) $out[$id] = ['id' => $id, 'nameShort' => $r['nameShort'], 'name' => $r['name'],
-                    'seq' => $r['seq'], 'days' => []];
-                $out[$id]['days'][$r['date']] = [(int) $r['present'], (int) $r['absent']];
+                    'seq' => $r['seq'], 'days' => [], 'people' => []];
+                $day = $out[$id]['days'][$r['date']] ?? [0, 0];
+                $out[$id]['days'][$r['date']] = [$day[0] + (int) $r['present'], $day[1] + (int) $r['absent']];
+                $out[$id]['people'][$r['date']][(int) $r['gibbonPersonID']] = true;
             }
             uasort($out, fn($a, $b) => [$a['seq'], $a['name']] <=> [$b['seq'], $b['name']]);
             return $out;
@@ -661,18 +935,19 @@ try {
             $mine = array_flip($access['myFormGroupIDs']);
             $school = [];
             $tutor = [];
-            $add = function (array &$list, string $id, string $short, string $name, $seq, string $date, int $wasIn) {
-                if (!isset($list[$id])) $list[$id] = ['id' => $id, 'nameShort' => $short, 'name' => $name, 'seq' => $seq, 'days' => []];
+            $add = function (array &$list, string $id, string $short, string $name, $seq, string $date, int $wasIn, int $pid) {
+                if (!isset($list[$id])) $list[$id] = ['id' => $id, 'nameShort' => $short, 'name' => $name, 'seq' => $seq, 'days' => [], 'people' => []];
                 $list[$id]['days'][$date][$wasIn ? 0 : 1] = ($list[$id]['days'][$date][$wasIn ? 0 : 1] ?? 0) + 1;
+                $list[$id]['people'][$date][$pid] = true;
             };
             foreach ($marks as [$pid, $date, $wasIn]) {
                 $e = $enrol[(int) $pid] ?? null;
                 if (!$e) continue;  // not enrolled this year
                 if ($access['trends']['school']) {
-                    $add($school, (string) $e['gibbonYearGroupID'], $e['ygShort'], $e['ygName'], (int) $e['sequenceNumber'], $date, (int) $wasIn);
+                    $add($school, (string) $e['gibbonYearGroupID'], $e['ygShort'], $e['ygName'], (int) $e['sequenceNumber'], $date, (int) $wasIn, (int) $pid);
                 }
                 if ($access['trends']['formGroups'] && isset($mine[(int) $e['gibbonFormGroupID']])) {
-                    $add($tutor, (string) $e['gibbonFormGroupID'], $e['fgShort'], $e['fgName'], strlen($e['fgName']), $date, (int) $wasIn);
+                    $add($tutor, (string) $e['gibbonFormGroupID'], $e['fgShort'], $e['fgName'], strlen($e['fgName']), $date, (int) $wasIn, (int) $pid);
                 }
             }
             foreach ([&$school, &$tutor] as &$list) {
@@ -684,13 +959,15 @@ try {
                 uasort($list, fn($a, $b) => [$a['seq'], $a['name']] <=> [$b['seq'], $b['name']]);
             }
             unset($list);
+            $students['school'] = gibbonInsightsWeeklyStudents($school, $weeks, $weekOf);
+            $students['formGroups'] = gibbonInsightsWeeklyStudents($tutor, $weeks, $weekOf);
             $series['school'] = gibbonInsightsWeekly($school, $weeks, $weekOf);
             $series['formGroups'] = gibbonInsightsWeekly($tutor, $weeks, $weekOf);
         }
 
         if ($access['trends']['classes']) {
             // The class register marks themselves (one per student per lesson).
-            $stmt = $pdo->prepare("SELECT l.date, cc.gibbonCourseClassID AS id,
+            $stmt = $pdo->prepare("SELECT l.date, l.gibbonPersonID, cc.gibbonCourseClassID AS id,
                     CONCAT(c.nameShort, '.', cc.nameShort) AS nameShort, c.name, CONCAT(c.nameShort, '.', cc.nameShort) AS seq,
                     SUM(l.direction = 'In') AS present, SUM(l.direction = 'Out') AS absent
                 FROM gibbonAttendanceLogPerson l
@@ -699,9 +976,11 @@ try {
                 WHERE l.context = 'Class' AND c.gibbonSchoolYearID = :year
                 AND l.date BETWEEN :rangeStart AND :rangeEnd
                 AND cc.gibbonCourseClassID IN (" . gibbonInsightsIDs($access['myClassIDs']) . ")
-                GROUP BY l.date, cc.gibbonCourseClassID, c.nameShort, cc.nameShort, c.name");
+                GROUP BY l.date, l.gibbonPersonID, cc.gibbonCourseClassID, c.nameShort, cc.nameShort, c.name");
             $stmt->execute($params);
-            $series['classes'] = gibbonInsightsWeekly($collect($stmt), $weeks, $weekOf);
+            $classes = $collect($stmt);
+            $students['classes'] = gibbonInsightsWeeklyStudents($classes, $weeks, $weekOf);
+            $series['classes'] = gibbonInsightsWeekly($classes, $weeks, $weekOf);
         }
 
         echo json_encode([
@@ -712,7 +991,8 @@ try {
             'end'      => $until,
             'firstDayOfTheWeek' => $firstDay,
             'weeks'    => array_values($weeks),
-            'series'   => $series,   // each: [{id, nameShort, name, weeks: [{present, absent, rate|null}]}]
+            'series'   => $series,   // each: [{id, nameShort, name, weeks: [{present, absent, rate|null, students}]}]
+            'students' => $students, // per scope: different students marked each week, all lines together (1.16.29+)
             'scope'    => $access['trends'],
         ]);
         exit;
@@ -827,6 +1107,56 @@ try {
             'studentsMarked' => count($days),
             'scope'    => $scope,      // 'all': whole school; 'own': the person's form groups
             'students' => $students,   // absent or late at least once, most absences first
+        ]);
+        exit;
+    }
+
+    // ── MARKBOOK (Insight 7) ──────────────────────────────────────────────
+    if ($action === 'markbook' || $action === 'markbookClass') {
+        $scope = $access['markbook'];
+        if ($scope === '') {
+            echo json_encode(['success' => false, 'message' => "You don't have access to this insight."]);
+            exit;
+        }
+        $today = date('Y-m-d');
+        $term = gibbonInsightsMarkbookTerm($pdo, $yearID, $today);
+        $ids = null;  // null: all this year's classes
+        if ($action === 'markbookClass') {
+            $id = (int) ($input['classID'] ?? 0);
+            if ($scope === 'own' && !in_array($id, $access['myMarkbookClassIDs'], true)) {
+                echo json_encode(['success' => false, 'message' => "You don't have access to this class."]);
+                exit;
+            }
+            $ids = [$id];
+        } elseif ($scope === 'own') {
+            $ids = $access['myMarkbookClassIDs'];
+        }
+        $mb = gibbonInsightsMarkbookData($pdo, $yearID, $term, $ids, $today);
+
+        if ($action === 'markbookClass') {
+            $c = $mb['classes'][0] ?? null;
+            if (!$c) {
+                echo json_encode(['success' => false, 'message' => 'Class not found.']);
+                exit;
+            }
+            echo json_encode(['success' => true, 'term' => $term, 'percent' => $mb['percent'], 'class' => $c] + $mb['detail'][$c['id']]);
+            exit;
+        }
+        $classes = $mb['classes'];
+        echo json_encode([
+            'success' => true,
+            'term'    => $term,    // {id, name, firstDay, lastDay} or null
+            'percent' => $mb['percent'],  // averages are percentages (show a % sign)
+            'scope'   => $scope,   // 'all': whole school; 'own': the classes they teach
+            'summary' => [
+                'classes'       => count($classes),
+                'withColumns'   => count(array_filter($classes, fn($c) => $c['columns'] > 0)),
+                'nothingMarked' => count(array_filter($classes, fn($c) => $c['columns'] > 0 && $c['marked'] === 0)),
+                'allMarked'     => count(array_filter($classes, fn($c) => $c['columns'] > 0 && $c['marked'] === $c['columns'] && $c['missing'] === 0)),
+                'withMissing'   => count(array_filter($classes, fn($c) => $c['missing'] > 0)),
+                'missing'       => array_sum(array_column($classes, 'missing')),
+            ],
+            'classes' => $classes,  // least complete first
         ]);
         exit;
     }

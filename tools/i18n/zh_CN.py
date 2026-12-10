@@ -511,7 +511,21 @@ T = {'A punctuation mark or space': '一个标点符号或空格',
  'since {date}': '自 {date} 起',
  'No students were absent in this period.': '这段时间没有学生缺勤。',
  'No students were late in this period.': '这段时间没有学生迟到。',
- 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': '当天最后一次记录为缺勤时，该日计为缺勤；离校计为出勤。迟到的日子只计一次，无论有几条迟到记录。学校关闭的日子不计入。'}
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': '当天最后一次记录为缺勤时，该日计为缺勤；离校计为出勤。迟到的日子只计一次，无论有几条迟到记录。学校关闭的日子不计入。',
+ 'Nothing marked': '未评分',
+ 'Missing marks': '缺少的成绩',
+ 'Nothing marked yet': '尚未评分',
+ 'No columns this term': '本学期没有列',
+ 'Last marked': '最近评分',
+ 'Marked {date}': '评分于 {date}',
+ 'Class average': '班级平均',
+ 'Students missing marks': '缺少成绩的学生',
+ 'No classes to show.': '没有可显示的班级。',
+ 'No classes match this filter.': '没有符合此筛选条件的班级。',
+ 'All marks are entered in the marked columns.': '已完成的列中所有成绩都已录入。',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": '本学期的列。缺少的成绩指班级中某学生在标记为完成的列中没有成绩。平均分按 '
+                                                                                                                                                                                                                                       'Gibbon '
+                                                                                                                                                                                                                                       '成绩册的方式计算：默认评估量表、数字成绩以及每列的权重。'}
 
 P = {'All {count} class done for today': ('今天全部 {count} 节已完成',),
  'At least {count} character': ('至少 {count} 个字符',),
@@ -548,7 +562,11 @@ P = {'All {count} class done for today': ('今天全部 {count} 节已完成',),
  'Absent {absent} of {count} day ({rate})': ('缺勤 {absent}/{count} 天（{rate}）',),
  'Late {late} of {count} day': ('迟到 {late}/{count} 天',),
  '{count} day in a row': ('连续 {count} 天',),
- '{count} absence': ('缺勤 {count} 次',)}
+ '{count} absence': ('缺勤 {count} 次',),
+ '{count} class with nothing marked': ('{count} 个班级未评分',),
+ '{count} missing mark': ('缺少 {count} 个成绩',),
+ '{done} of {count} class fully marked': ('{done}/{count} 个班级已全部评分',),
+ '{marked} of {count} column marked': ('已评分 {marked}/{count} 列',)}
 
 EXTRA = {'Formative': '进展性', 'Not Classified': '未分类', 'Present - Late': '出勤 - 迟到', 'Present - Offsite': '出勤 - 校外', 'Summative': '总结性'}
 

@@ -438,4 +438,6 @@ FINAL = {
     'Tutors': 'رواد الفصول',   # Insights (app 1.16.27)
     'Students Not Present': 'الطلاب غير الحاضرين',   # Insights (app 1.16.27)
     'Absences': 'الغيابات',   # Insights Students (app 1.16.28)
+    'Columns': 'الأعمدة',   # Insights Markbook (app 1.16.29)
+    'Weighting': 'الوزن',   # Insights Markbook (app 1.16.29)
 }

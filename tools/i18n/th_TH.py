@@ -575,7 +575,25 @@ T = {'A punctuation mark or space': 'เครื่องหมายวรร�
                                                                                                                                                                                               'นับเป็นมาเรียน '
                                                                                                                                                                                               'วันที่มาสายนับเพียงครั้งเดียว '
                                                                                                                                                                                               'ไม่ว่าจะมีการบันทึกมาสายกี่ครั้ง '
-                                                                                                                                                                                              'ไม่นับวันที่โรงเรียนปิด'}
+                                                                                                                                                                                              'ไม่นับวันที่โรงเรียนปิด',
+ 'Nothing marked': 'ยังไม่ได้ให้คะแนน',
+ 'Missing marks': 'คะแนนที่ขาด',
+ 'Nothing marked yet': 'ยังไม่ได้ให้คะแนนเลย',
+ 'No columns this term': 'ไม่มีคอลัมน์ในภาคเรียนนี้',
+ 'Last marked': 'ให้คะแนนล่าสุด',
+ 'Marked {date}': 'ให้คะแนนเมื่อ {date}',
+ 'Class average': 'คะแนนเฉลี่ยของชั้น',
+ 'Students missing marks': 'นักเรียนที่ขาดคะแนน',
+ 'No classes to show.': 'ไม่มีชั้นเรียนที่จะแสดง',
+ 'No classes match this filter.': 'ไม่มีชั้นเรียนที่ตรงกับตัวกรองนี้',
+ 'All marks are entered in the marked columns.': 'ใส่คะแนนครบในคอลัมน์ที่เสร็จแล้ว',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'คอลัมน์ของภาคเรียนนี้ '
+                                                                                                                                                                                                                                       'คะแนนที่ขาดคือนักเรียนในชั้นที่ไม่มีคะแนนในคอลัมน์ที่ทำเครื่องหมายว่าเสร็จแล้ว '
+                                                                                                                                                                                                                                       'คะแนนเฉลี่ยคำนวณเหมือนในสมุดบันทึกคะแนนของ '
+                                                                                                                                                                                                                                       'Gibbon: '
+                                                                                                                                                                                                                                       'ใช้ระดับการประเมินค่าเริ่มต้น '
+                                                                                                                                                                                                                                       'คะแนนที่เป็นตัวเลข '
+                                                                                                                                                                                                                                       'และน้ำหนักของแต่ละคอลัมน์'}
 
 P = {'All {count} class done for today': ('วันนี้เรียนครบทั้ง {count} คาบแล้ว',),
  'At least {count} character': ('อย่างน้อย {count} ตัวอักษร',),
@@ -612,7 +630,11 @@ P = {'All {count} class done for today': ('วันนี้เรียนค�
  'Absent {absent} of {count} day ({rate})': ('ขาดเรียน {absent} จาก {count} วัน ({rate})',),
  'Late {late} of {count} day': ('มาสาย {late} จาก {count} วัน',),
  '{count} day in a row': ('ติดต่อกัน {count} วัน',),
- '{count} absence': ('ขาดเรียน {count} ครั้ง',)}
+ '{count} absence': ('ขาดเรียน {count} ครั้ง',),
+ '{count} class with nothing marked': ('ชั้นเรียนที่ยังไม่ได้ให้คะแนน {count} ชั้น',),
+ '{count} missing mark': ('คะแนนที่ขาด {count} รายการ',),
+ '{done} of {count} class fully marked': ('ให้คะแนนครบ {done} จาก {count} ชั้น',),
+ '{marked} of {count} column marked': ('ให้คะแนนแล้ว {marked} จาก {count} คอลัมน์',)}
 
 EXTRA = {'Present - Late': 'มาสาย', 'Present - Offsite': 'มาเรียน - นอกสถานที่',
          'Formative': 'ระหว่างเรียน', 'Summative': 'ปลายภาค', 'Not Classified': 'ไม่ได้จัดประเภท'}

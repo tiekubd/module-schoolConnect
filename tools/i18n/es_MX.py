@@ -777,7 +777,65 @@ T = {'A punctuation mark or space': 'Un signo de puntuación o un espacio',
                                                                                                                                                                                               'que la '
                                                                                                                                                                                               'escuela '
                                                                                                                                                                                               'está '
-                                                                                                                                                                                              'cerrada.'}
+                                                                                                                                                                                              'cerrada.',
+ 'Nothing marked': 'Sin calificar',
+ 'Missing marks': 'Calificaciones faltantes',
+ 'Nothing marked yet': 'Aún sin calificar',
+ 'No columns this term': 'Sin columnas este trimestre',
+ 'Last marked': 'Última calificación',
+ 'Marked {date}': 'Calificado el {date}',
+ 'Class average': 'Promedio de la clase',
+ 'Students missing marks': 'Estudiantes con calificaciones faltantes',
+ 'No classes to show.': 'No hay clases para mostrar.',
+ 'No classes match this filter.': 'Ninguna clase coincide con este filtro.',
+ 'All marks are entered in the marked columns.': 'Todas las calificaciones están ingresadas en las columnas completadas.',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'Columnas '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'este '
+                                                                                                                                                                                                                                       'trimestre. '
+                                                                                                                                                                                                                                       'Una '
+                                                                                                                                                                                                                                       'calificación '
+                                                                                                                                                                                                                                       'faltante '
+                                                                                                                                                                                                                                       'es '
+                                                                                                                                                                                                                                       'un '
+                                                                                                                                                                                                                                       'estudiante '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'la '
+                                                                                                                                                                                                                                       'clase '
+                                                                                                                                                                                                                                       'sin '
+                                                                                                                                                                                                                                       'calificación '
+                                                                                                                                                                                                                                       'en '
+                                                                                                                                                                                                                                       'una '
+                                                                                                                                                                                                                                       'columna '
+                                                                                                                                                                                                                                       'marcada '
+                                                                                                                                                                                                                                       'como '
+                                                                                                                                                                                                                                       'completa. '
+                                                                                                                                                                                                                                       'Los '
+                                                                                                                                                                                                                                       'promedios '
+                                                                                                                                                                                                                                       'se '
+                                                                                                                                                                                                                                       'calculan '
+                                                                                                                                                                                                                                       'como '
+                                                                                                                                                                                                                                       'en '
+                                                                                                                                                                                                                                       'el '
+                                                                                                                                                                                                                                       'Libro '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'Calificaciones '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'Gibbon: '
+                                                                                                                                                                                                                                       'la '
+                                                                                                                                                                                                                                       'escala '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'evaluación '
+                                                                                                                                                                                                                                       'predeterminada, '
+                                                                                                                                                                                                                                       'las '
+                                                                                                                                                                                                                                       'calificaciones '
+                                                                                                                                                                                                                                       'numéricas '
+                                                                                                                                                                                                                                       'y '
+                                                                                                                                                                                                                                       'la '
+                                                                                                                                                                                                                                       'ponderación '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'cada '
+                                                                                                                                                                                                                                       'columna.'}
 
 P = {'All {count} class done for today': ('{count} clase terminada por hoy', 'Las {count} clases han terminado por hoy'),
  'At least {count} character': ('Al menos {count} carácter', 'Al menos {count} caracteres'),
@@ -814,7 +872,11 @@ P = {'All {count} class done for today': ('{count} clase terminada por hoy', 'La
  'Absent {absent} of {count} day ({rate})': ('Ausente {absent} de {count} día ({rate})', 'Ausente {absent} de {count} días ({rate})'),
  'Late {late} of {count} day': ('Tarde {late} de {count} día', 'Tarde {late} de {count} días'),
  '{count} day in a row': ('{count} día seguido', '{count} días seguidos'),
- '{count} absence': ('{count} ausencia', '{count} ausencias')}
+ '{count} absence': ('{count} ausencia', '{count} ausencias'),
+ '{count} class with nothing marked': ('{count} clase sin calificar', '{count} clases sin calificar'),
+ '{count} missing mark': ('{count} calificación faltante', '{count} calificaciones faltantes'),
+ '{done} of {count} class fully marked': ('{done} de {count} clase completamente calificada', '{done} de {count} clases completamente calificadas'),
+ '{marked} of {count} column marked': ('{marked} de {count} columna calificada', '{marked} de {count} columnas calificadas')}
 
 EXTRA = {'Formative': 'Formativa', 'Not Classified': 'Sin clasificar', 'Present - Late': 'Presente - Atrasado', 'Present - Offsite': 'Presente - Fuera de la escuela', 'Summative': 'Sumativa'}
 

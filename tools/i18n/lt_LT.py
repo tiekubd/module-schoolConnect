@@ -730,7 +730,47 @@ T = {'A punctuation mark or space': 'Skyrybos ženklas arba tarpas',
                                                                                                                                                                                               'kai '
                                                                                                                                                                                               'mokykla '
                                                                                                                                                                                               'uždaryta, '
-                                                                                                                                                                                              'neįskaičiuojamos.'}
+                                                                                                                                                                                              'neįskaičiuojamos.',
+ 'Nothing marked': 'Nieko neįvertinta',
+ 'Missing marks': 'Trūkstami pažymiai',
+ 'Nothing marked yet': 'Dar nieko neįvertinta',
+ 'No columns this term': 'Šį trimestrą stulpelių nėra',
+ 'Last marked': 'Paskutinį kartą vertinta',
+ 'Marked {date}': 'Įvertinta {date}',
+ 'Class average': 'Klasės vidurkis',
+ 'Students missing marks': 'Mokiniai, kuriems trūksta pažymių',
+ 'No classes to show.': 'Nėra klasių, kurias būtų galima rodyti.',
+ 'No classes match this filter.': 'Nė viena klasė neatitinka šio filtro.',
+ 'All marks are entered in the marked columns.': 'Visi pažymiai užbaigtuose stulpeliuose įrašyti.',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'Šio '
+                                                                                                                                                                                                                                       'trimestro '
+                                                                                                                                                                                                                                       'stulpeliai. '
+                                                                                                                                                                                                                                       'Trūkstamas '
+                                                                                                                                                                                                                                       'pažymys '
+                                                                                                                                                                                                                                       '– '
+                                                                                                                                                                                                                                       'klasės '
+                                                                                                                                                                                                                                       'mokinys '
+                                                                                                                                                                                                                                       'be '
+                                                                                                                                                                                                                                       'pažymio '
+                                                                                                                                                                                                                                       'stulpelyje, '
+                                                                                                                                                                                                                                       'pažymėtame '
+                                                                                                                                                                                                                                       'kaip '
+                                                                                                                                                                                                                                       'atliktas. '
+                                                                                                                                                                                                                                       'Vidurkiai '
+                                                                                                                                                                                                                                       'skaičiuojami '
+                                                                                                                                                                                                                                       'kaip '
+                                                                                                                                                                                                                                       'Gibbon '
+                                                                                                                                                                                                                                       'Pažymių '
+                                                                                                                                                                                                                                       'dienyne: '
+                                                                                                                                                                                                                                       'numatytoji '
+                                                                                                                                                                                                                                       'vertinimo '
+                                                                                                                                                                                                                                       'skalė, '
+                                                                                                                                                                                                                                       'skaitiniai '
+                                                                                                                                                                                                                                       'pažymiai '
+                                                                                                                                                                                                                                       'ir '
+                                                                                                                                                                                                                                       'kiekvieno '
+                                                                                                                                                                                                                                       'stulpelio '
+                                                                                                                                                                                                                                       'svoris.'}
 
 P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})'),
  'At least {count} character': ('Bent {count} simbolis', 'Bent {count} simboliai', 'Bent {count} simbolių'),
@@ -769,7 +809,11 @@ P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({c
  'Absent {absent} of {count} day ({rate})': ('Praleistos dienos: {absent} iš {count} ({rate})', 'Praleistos dienos: {absent} iš {count} ({rate})', 'Praleistos dienos: {absent} iš {count} ({rate})'),
  'Late {late} of {count} day': ('Dienos su vėlavimu: {late} iš {count}', 'Dienos su vėlavimu: {late} iš {count}', 'Dienos su vėlavimu: {late} iš {count}'),
  '{count} day in a row': ('Dienos iš eilės: {count}', 'Dienos iš eilės: {count}', 'Dienos iš eilės: {count}'),
- '{count} absence': ('Neatvykimai: {count}', 'Neatvykimai: {count}', 'Neatvykimai: {count}')}
+ '{count} absence': ('Neatvykimai: {count}', 'Neatvykimai: {count}', 'Neatvykimai: {count}'),
+ '{count} class with nothing marked': ('Klasės be pažymių: {count}', 'Klasės be pažymių: {count}', 'Klasės be pažymių: {count}'),
+ '{count} missing mark': ('Trūkstami pažymiai: {count}', 'Trūkstami pažymiai: {count}', 'Trūkstami pažymiai: {count}'),
+ '{done} of {count} class fully marked': ('Visiškai įvertintos klasės: {done} iš {count}', 'Visiškai įvertintos klasės: {done} iš {count}', 'Visiškai įvertintos klasės: {done} iš {count}'),
+ '{marked} of {count} column marked': ('Įvertinti stulpeliai: {marked} iš {count}', 'Įvertinti stulpeliai: {marked} iš {count}', 'Įvertinti stulpeliai: {marked} iš {count}')}
 
 EXTRA = {'Present - Late': 'Atvyko - pavėlavo', 'Present - Offsite': 'Atvyko - ne mokykloje',
          'Formative': 'Formuojamasis', 'Summative': 'Apibendrinamasis', 'Not Classified': 'Neklasifikuota'}

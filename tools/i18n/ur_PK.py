@@ -827,7 +827,63 @@ T = {'A punctuation mark or space': 'کوئی رموزِ اوقاف کا نشا�
                                                                                                                                                                                               'دن شامل '
                                                                                                                                                                                               'نہیں '
                                                                                                                                                                                               'کیے '
-                                                                                                                                                                                              'جاتے۔'}
+                                                                                                                                                                                              'جاتے۔',
+ 'Nothing marked': 'کچھ نمبر نہیں لگے',
+ 'Missing marks': 'غائب نمبر',
+ 'Nothing marked yet': 'ابھی تک کچھ نمبر نہیں لگے',
+ 'No columns this term': 'اس ٹرم میں کوئی کالم نہیں',
+ 'Last marked': 'آخری بار نمبر لگے',
+ 'Marked {date}': '{date} کو نمبر لگے',
+ 'Class average': 'کلاس کی اوسط',
+ 'Students missing marks': 'غائب نمبروں والے طلبہ',
+ 'No classes to show.': 'دکھانے کے لیے کوئی کلاس نہیں۔',
+ 'No classes match this filter.': 'کوئی کلاس اس فلٹر سے میل نہیں کھاتی۔',
+ 'All marks are entered in the marked columns.': 'مکمل کالموں میں تمام نمبر درج ہیں۔',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'اس '
+                                                                                                                                                                                                                                       'ٹرم '
+                                                                                                                                                                                                                                       'کے '
+                                                                                                                                                                                                                                       'کالم۔ '
+                                                                                                                                                                                                                                       'غائب '
+                                                                                                                                                                                                                                       'نمبر '
+                                                                                                                                                                                                                                       'کلاس '
+                                                                                                                                                                                                                                       'کا '
+                                                                                                                                                                                                                                       'وہ '
+                                                                                                                                                                                                                                       'طالب '
+                                                                                                                                                                                                                                       'علم '
+                                                                                                                                                                                                                                       'ہے '
+                                                                                                                                                                                                                                       'جس '
+                                                                                                                                                                                                                                       'کا '
+                                                                                                                                                                                                                                       'مکمل '
+                                                                                                                                                                                                                                       'نشان '
+                                                                                                                                                                                                                                       'زد '
+                                                                                                                                                                                                                                       'کالم '
+                                                                                                                                                                                                                                       'میں '
+                                                                                                                                                                                                                                       'کوئی '
+                                                                                                                                                                                                                                       'نمبر '
+                                                                                                                                                                                                                                       'نہیں۔ '
+                                                                                                                                                                                                                                       'اوسط '
+                                                                                                                                                                                                                                       'Gibbon '
+                                                                                                                                                                                                                                       'کی '
+                                                                                                                                                                                                                                       'مارک '
+                                                                                                                                                                                                                                       'بک '
+                                                                                                                                                                                                                                       'کی '
+                                                                                                                                                                                                                                       'طرح '
+                                                                                                                                                                                                                                       'نکالی '
+                                                                                                                                                                                                                                       'جاتی '
+                                                                                                                                                                                                                                       'ہے: '
+                                                                                                                                                                                                                                       'پہلے '
+                                                                                                                                                                                                                                       'سے '
+                                                                                                                                                                                                                                       'طے '
+                                                                                                                                                                                                                                       'شدہ '
+                                                                                                                                                                                                                                       'تشخیصی '
+                                                                                                                                                                                                                                       'پیمانہ، '
+                                                                                                                                                                                                                                       'عددی '
+                                                                                                                                                                                                                                       'نمبر، '
+                                                                                                                                                                                                                                       'اور '
+                                                                                                                                                                                                                                       'ہر '
+                                                                                                                                                                                                                                       'کالم '
+                                                                                                                                                                                                                                       'کا '
+                                                                                                                                                                                                                                       'وزن۔'}
 
 P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل ہو گیا', 'آج کے تمام {count} پیریڈ مکمل ہو گئے'),
  'At least {count} character': ('کم از کم {count} حرف', 'کم از کم {count} حروف'),
@@ -864,7 +920,11 @@ P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل
  'Absent {absent} of {count} day ({rate})': ('{count} دن میں سے {absent} دن غیر حاضر ({rate})', '{count} دنوں میں سے {absent} دن غیر حاضر ({rate})'),
  'Late {late} of {count} day': ('{count} دن میں سے {late} دن تاخیر', '{count} دنوں میں سے {late} دن تاخیر'),
  '{count} day in a row': ('مسلسل {count} دن', 'مسلسل {count} دن'),
- '{count} absence': ('{count} غیر حاضری', '{count} غیر حاضریاں')}
+ '{count} absence': ('{count} غیر حاضری', '{count} غیر حاضریاں'),
+ '{count} class with nothing marked': ('{count} کلاس جس میں کچھ نمبر نہیں لگے', '{count} کلاسیں جن میں کچھ نمبر نہیں لگے'),
+ '{count} missing mark': ('{count} غائب نمبر', '{count} غائب نمبر'),
+ '{done} of {count} class fully marked': ('{count} میں سے {done} کلاس کے مکمل نمبر لگے', '{count} میں سے {done} کلاسوں کے مکمل نمبر لگے'),
+ '{marked} of {count} column marked': ('{count} میں سے {marked} کالم کے نمبر لگے', '{count} میں سے {marked} کالموں کے نمبر لگے')}
 
 EXTRA = {'Present - Late': 'حاضر - دیر سے', 'Present - Offsite': 'حاضر - اسکول سے باہر',
          'Formative': 'تشکیلی', 'Summative': 'مجموعی', 'Not Classified': 'غیر درجہ بند'}
@@ -942,6 +1002,7 @@ GAPS = {'Absences': 'غیر حاضریاں',
  'User Photo': 'صارف کی تصویر',
  'View Invoices': 'انوائسز دیکھیں',
  'View Reports': 'رپورٹس دیکھیں',
+ 'Weighting': 'وزن',
  'Your active session will be switched to the selected user.': 'آپ کا موجودہ سیشن منتخب صارف پر منتقل ہو جائے گا۔',
  'students': 'طلبہ',
  '{count} min': '{count} منٹ'}

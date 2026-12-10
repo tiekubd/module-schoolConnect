@@ -427,4 +427,6 @@ FINAL = {
     'Tutors': 'מחנכים',   # Insights (app 1.16.27)
     'Students Not Present': 'תלמידים לא נוכחים',   # Insights (app 1.16.27)
     'Absences': 'היעדרויות',   # Insights Students (app 1.16.28)
+    'Columns': 'עמודות',   # Insights Markbook (app 1.16.29)
+    'Weighting': 'שקילה',   # Insights Markbook (app 1.16.29)
 }

@@ -521,7 +521,21 @@ T = {'A punctuation mark or space': '一個標點符號或空格',
  'since {date}': '自 {date} 起',
  'No students were absent in this period.': '這段期間沒有學生缺席。',
  'No students were late in this period.': '這段期間沒有學生遲到。',
- 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': '當天最後一次紀錄為缺席時，該日計為缺席；離校計為出席。遲到的日子只計算一次，無論有幾條遲到紀錄。學校關閉的日子不計算在內。'}
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': '當天最後一次紀錄為缺席時，該日計為缺席；離校計為出席。遲到的日子只計算一次，無論有幾條遲到紀錄。學校關閉的日子不計算在內。',
+ 'Nothing marked': '未評分',
+ 'Missing marks': '缺少的成績',
+ 'Nothing marked yet': '尚未評分',
+ 'No columns this term': '本學期沒有欄',
+ 'Last marked': '最近評分',
+ 'Marked {date}': '評分於 {date}',
+ 'Class average': '班級平均',
+ 'Students missing marks': '缺少成績的學生',
+ 'No classes to show.': '沒有可顯示的班級。',
+ 'No classes match this filter.': '沒有符合此篩選條件的班級。',
+ 'All marks are entered in the marked columns.': '已完成的欄中所有成績都已輸入。',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": '本學期的欄。缺少的成績指班級中某學生在標記為完成的欄中沒有成績。平均分按 '
+                                                                                                                                                                                                                                       'Gibbon '
+                                                                                                                                                                                                                                       '成績冊的方式計算：預設評估量表、數字成績以及每欄的比重。'}
 
 P = {'All {count} class done for today': ('今天全部 {count} 節已完成',),
  'At least {count} character': ('最少 {count} 個字元',),
@@ -558,7 +572,11 @@ P = {'All {count} class done for today': ('今天全部 {count} 節已完成',),
  'Absent {absent} of {count} day ({rate})': ('缺席 {absent}/{count} 天（{rate}）',),
  'Late {late} of {count} day': ('遲到 {late}/{count} 天',),
  '{count} day in a row': ('連續 {count} 天',),
- '{count} absence': ('缺席 {count} 次',)}
+ '{count} absence': ('缺席 {count} 次',),
+ '{count} class with nothing marked': ('{count} 個班級未評分',),
+ '{count} missing mark': ('缺少 {count} 個成績',),
+ '{done} of {count} class fully marked': ('{done}/{count} 個班級已全部評分',),
+ '{marked} of {count} column marked': ('已評分 {marked}/{count} 欄',)}
 
 EXTRA = {'Present - Late': '出席 - 遲到', 'Present - Offsite': '出席 - 校外',
          'Formative': '進展性', 'Summative': '總結性', 'Not Classified': '未分類'}
@@ -634,6 +652,7 @@ GAPS = {'Absences': '缺席',
  'Update Required': '需要更新',
  'Update Staff Data': '更新教職員資料',
  'View Reports': '查看成績報告',
+ 'Weighting': '比重',
  'Your active session will be switched to the selected user.': '你目前的工作階段將切換至所選用戶。',
  '{count} min': '{count} 分鐘'}
 

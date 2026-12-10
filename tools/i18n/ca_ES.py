@@ -782,7 +782,64 @@ T = {'A punctuation mark or space': 'Un signe de puntuació o un espai',
                                                                                                                                                                                               'que '
                                                                                                                                                                                               "l'escola "
                                                                                                                                                                                               'és '
-                                                                                                                                                                                              'tancada.'}
+                                                                                                                                                                                              'tancada.',
+ 'Nothing marked': 'Res qualificat',
+ 'Missing marks': 'Notes que falten',
+ 'Nothing marked yet': 'Encara res qualificat',
+ 'No columns this term': 'Cap columna aquest trimestre',
+ 'Last marked': 'Última qualificació',
+ 'Marked {date}': 'Qualificat el {date}',
+ 'Class average': 'Mitjana de la classe',
+ 'Students missing marks': 'Alumnes amb notes que falten',
+ 'No classes to show.': 'No hi ha classes per mostrar.',
+ 'No classes match this filter.': 'Cap classe coincideix amb aquest filtre.',
+ 'All marks are entered in the marked columns.': 'Totes les notes estan introduïdes a les columnes completades.',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'Columnes '
+                                                                                                                                                                                                                                       "d'aquest "
+                                                                                                                                                                                                                                       'trimestre. '
+                                                                                                                                                                                                                                       'Una '
+                                                                                                                                                                                                                                       'nota '
+                                                                                                                                                                                                                                       'que '
+                                                                                                                                                                                                                                       'falta '
+                                                                                                                                                                                                                                       'és '
+                                                                                                                                                                                                                                       'un '
+                                                                                                                                                                                                                                       'alumne '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'la '
+                                                                                                                                                                                                                                       'classe '
+                                                                                                                                                                                                                                       'sense '
+                                                                                                                                                                                                                                       'nota '
+                                                                                                                                                                                                                                       'en '
+                                                                                                                                                                                                                                       'una '
+                                                                                                                                                                                                                                       'columna '
+                                                                                                                                                                                                                                       'marcada '
+                                                                                                                                                                                                                                       'com '
+                                                                                                                                                                                                                                       'a '
+                                                                                                                                                                                                                                       'feta. '
+                                                                                                                                                                                                                                       'Les '
+                                                                                                                                                                                                                                       'mitjanes '
+                                                                                                                                                                                                                                       'es '
+                                                                                                                                                                                                                                       'calculen '
+                                                                                                                                                                                                                                       'com '
+                                                                                                                                                                                                                                       'al '
+                                                                                                                                                                                                                                       'Quadern '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'notes '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'Gibbon: '
+                                                                                                                                                                                                                                       "l'escala "
+                                                                                                                                                                                                                                       "d'avaluació "
+                                                                                                                                                                                                                                       'per '
+                                                                                                                                                                                                                                       'defecte, '
+                                                                                                                                                                                                                                       'les '
+                                                                                                                                                                                                                                       'notes '
+                                                                                                                                                                                                                                       'numèriques '
+                                                                                                                                                                                                                                       'i '
+                                                                                                                                                                                                                                       'el '
+                                                                                                                                                                                                                                       'pes '
+                                                                                                                                                                                                                                       'de '
+                                                                                                                                                                                                                                       'cada '
+                                                                                                                                                                                                                                       'columna.'}
 
 P = {'All {count} class done for today': ("S'ha acabat la classe d'avui", "S'han acabat les {count} classes d'avui"),
  'At least {count} character': ('Com a mínim {count} caràcter', 'Com a mínim {count} caràcters'),
@@ -819,7 +876,11 @@ P = {'All {count} class done for today': ("S'ha acabat la classe d'avui", "S'han
  'Absent {absent} of {count} day ({rate})': ('Absent {absent} de {count} dia ({rate})', 'Absent {absent} de {count} dies ({rate})'),
  'Late {late} of {count} day': ('Retard {late} de {count} dia', 'Retard {late} de {count} dies'),
  '{count} day in a row': ('{count} dia seguit', '{count} dies seguits'),
- '{count} absence': ('{count} absència', '{count} absències')}
+ '{count} absence': ('{count} absència', '{count} absències'),
+ '{count} class with nothing marked': ('{count} classe sense res qualificat', '{count} classes sense res qualificat'),
+ '{count} missing mark': ('{count} nota que falta', '{count} notes que falten'),
+ '{done} of {count} class fully marked': ('{done} de {count} classe totalment qualificada', '{done} de {count} classes totalment qualificades'),
+ '{marked} of {count} column marked': ('{marked} de {count} columna qualificada', '{marked} de {count} columnes qualificades')}
 
 EXTRA = {'Present - Late': 'Present - Retard', 'Present - Offsite': 'Present - Fora del centre',
          'Formative': 'Formativa', 'Summative': 'Sumativa', 'Not Classified': 'Sense classificar'}

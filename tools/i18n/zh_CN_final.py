@@ -439,4 +439,6 @@ FINAL = {
     'Tutors': '班主任',   # Insights (app 1.16.27)
     'Students Not Present': '缺勤学生',   # Insights (app 1.16.27)
     'Absences': '缺勤',   # Insights Students (app 1.16.28)
+    'Columns': '列',   # Insights Markbook (app 1.16.29)
+    'Weighting': '权重',   # Insights Markbook (app 1.16.29)
 }

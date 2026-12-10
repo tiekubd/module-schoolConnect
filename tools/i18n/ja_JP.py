@@ -514,7 +514,19 @@ T = {'A punctuation mark or space': '句読点またはスペース',
  'since {date}': '{date}から',
  'No students were absent in this period.': 'この期間に欠席した生徒はいません。',
  'No students were late in this period.': 'この期間に遅刻した生徒はいません。',
- 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'その日の最後の記録が欠席の場合、その日を欠席として数えます。退出は出席として数えます。遅刻の記録が複数あっても、遅刻の日は1日として数えます。学校が休みの日は含みません。'}
+ 'A day counts as absent when the last mark that day is absent; Left counts as present. A late day is counted once, however many late marks it has. Days the school is closed are left out.': 'その日の最後の記録が欠席の場合、その日を欠席として数えます。退出は出席として数えます。遅刻の記録が複数あっても、遅刻の日は1日として数えます。学校が休みの日は含みません。',
+ 'Nothing marked': '評価なし',
+ 'Missing marks': '未入力の評価',
+ 'Nothing marked yet': 'まだ評価なし',
+ 'No columns this term': '今学期の列なし',
+ 'Last marked': '最終評価日',
+ 'Marked {date}': '{date}に評価',
+ 'Class average': 'クラス平均',
+ 'Students missing marks': '評価が未入力の生徒',
+ 'No classes to show.': '表示するクラスはありません。',
+ 'No classes match this filter.': 'このフィルターに一致するクラスはありません。',
+ 'All marks are entered in the marked columns.': '完了した列の評価はすべて入力済みです。',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": '今学期の列です。未入力の評価とは、完了とした列に評価がないクラスの生徒です。平均はGibbonの成績簿と同じ方法で計算します：デフォルトの評価尺度、数値の評価、各列の重み付け。'}
 
 P = {'At least {count} character': ('{count}文字以上',),
  'Behaviour records saved for {count} student!': ('{count}人の生徒の行動記録を保存しました！',),
@@ -551,7 +563,11 @@ P = {'At least {count} character': ('{count}文字以上',),
  'Absent {absent} of {count} day ({rate})': ('欠席 {absent}日 / {count}日 ({rate})',),
  'Late {late} of {count} day': ('遅刻 {late}日 / {count}日',),
  '{count} day in a row': ('{count}日連続',),
- '{count} absence': ('欠席 {count}日',)}
+ '{count} absence': ('欠席 {count}日',),
+ '{count} class with nothing marked': ('評価なしのクラス {count}',),
+ '{count} missing mark': ('未入力の評価 {count}件',),
+ '{done} of {count} class fully marked': ('全評価済みのクラス {done} / {count}',),
+ '{marked} of {count} column marked': ('評価済みの列 {marked} / {count}',)}
 
 EXTRA = {'Present - Late': '出席 - 遅刻', 'Present - Offsite': '出席 - 校外',
          'Formative': '形成的評価', 'Summative': '総括的評価', 'Not Classified': '未分類'}

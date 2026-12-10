@@ -795,7 +795,59 @@ T = {'A punctuation mark or space': 'Ένα σημείο στίξης ή κεν�
                                                                                                                                                                                               'είναι '
                                                                                                                                                                                               'κλειστό '
                                                                                                                                                                                               'δεν '
-                                                                                                                                                                                              'υπολογίζονται.'}
+                                                                                                                                                                                              'υπολογίζονται.',
+ 'Nothing marked': 'Τίποτα βαθμολογημένο',
+ 'Missing marks': 'Βαθμοί που λείπουν',
+ 'Nothing marked yet': 'Τίποτα βαθμολογημένο ακόμα',
+ 'No columns this term': 'Καμία στήλη αυτό το τρίμηνο',
+ 'Last marked': 'Τελευταία βαθμολόγηση',
+ 'Marked {date}': 'Βαθμολογήθηκε {date}',
+ 'Class average': 'Μέσος όρος τάξης',
+ 'Students missing marks': 'Μαθητές με βαθμούς που λείπουν',
+ 'No classes to show.': 'Δεν υπάρχουν τάξεις για εμφάνιση.',
+ 'No classes match this filter.': 'Καμία τάξη δεν ταιριάζει με αυτό το φίλτρο.',
+ 'All marks are entered in the marked columns.': 'Όλοι οι βαθμοί έχουν καταχωριστεί στις ολοκληρωμένες στήλες.',
+ "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'Οι '
+                                                                                                                                                                                                                                       'στήλες '
+                                                                                                                                                                                                                                       'αυτού '
+                                                                                                                                                                                                                                       'του '
+                                                                                                                                                                                                                                       'τριμήνου. '
+                                                                                                                                                                                                                                       'Βαθμός '
+                                                                                                                                                                                                                                       'που '
+                                                                                                                                                                                                                                       'λείπει '
+                                                                                                                                                                                                                                       'είναι '
+                                                                                                                                                                                                                                       'ένας '
+                                                                                                                                                                                                                                       'μαθητής '
+                                                                                                                                                                                                                                       'της '
+                                                                                                                                                                                                                                       'τάξης '
+                                                                                                                                                                                                                                       'χωρίς '
+                                                                                                                                                                                                                                       'βαθμό '
+                                                                                                                                                                                                                                       'σε '
+                                                                                                                                                                                                                                       'στήλη '
+                                                                                                                                                                                                                                       'σημειωμένη '
+                                                                                                                                                                                                                                       'ως '
+                                                                                                                                                                                                                                       'ολοκληρωμένη. '
+                                                                                                                                                                                                                                       'Οι '
+                                                                                                                                                                                                                                       'μέσοι '
+                                                                                                                                                                                                                                       'όροι '
+                                                                                                                                                                                                                                       'υπολογίζονται '
+                                                                                                                                                                                                                                       'όπως '
+                                                                                                                                                                                                                                       'στο '
+                                                                                                                                                                                                                                       'Βαθμολόγιο '
+                                                                                                                                                                                                                                       'του '
+                                                                                                                                                                                                                                       'Gibbon: '
+                                                                                                                                                                                                                                       'η '
+                                                                                                                                                                                                                                       'προεπιλεγμένη '
+                                                                                                                                                                                                                                       'κλίμακα '
+                                                                                                                                                                                                                                       'αξιολόγησης, '
+                                                                                                                                                                                                                                       'οι '
+                                                                                                                                                                                                                                       'αριθμητικοί '
+                                                                                                                                                                                                                                       'βαθμοί '
+                                                                                                                                                                                                                                       'και '
+                                                                                                                                                                                                                                       'η '
+                                                                                                                                                                                                                                       'βαρύτητα '
+                                                                                                                                                                                                                                       'κάθε '
+                                                                                                                                                                                                                                       'στήλης.'}
 
 P = {'All {count} class done for today': ('Το σημερινό μάθημα ολοκληρώθηκε', 'Και τα {count} σημερινά μαθήματα ολοκληρώθηκαν'),
  'At least {count} character': ('Τουλάχιστον {count} χαρακτήρας', 'Τουλάχιστον {count} χαρακτήρες'),
@@ -832,7 +884,11 @@ P = {'All {count} class done for today': ('Το σημερινό μάθημα ο
  'Absent {absent} of {count} day ({rate})': ('Απών {absent} από {count} μέρα ({rate})', 'Απών {absent} από {count} μέρες ({rate})'),
  'Late {late} of {count} day': ('Καθυστέρηση {late} από {count} μέρα', 'Καθυστέρηση {late} από {count} μέρες'),
  '{count} day in a row': ('{count} μέρα συνεχόμενα', '{count} μέρες συνεχόμενα'),
- '{count} absence': ('{count} απουσία', '{count} απουσίες')}
+ '{count} absence': ('{count} απουσία', '{count} απουσίες'),
+ '{count} class with nothing marked': ('{count} τάξη χωρίς βαθμολόγηση', '{count} τάξεις χωρίς βαθμολόγηση'),
+ '{count} missing mark': ('{count} βαθμός που λείπει', '{count} βαθμοί που λείπουν'),
+ '{done} of {count} class fully marked': ('{done} από {count} τάξη πλήρως βαθμολογημένη', '{done} από {count} τάξεις πλήρως βαθμολογημένες'),
+ '{marked} of {count} column marked': ('{marked} από {count} στήλη βαθμολογημένη', '{marked} από {count} στήλες βαθμολογημένες')}
 
 EXTRA = {'Present - Late': 'Παρών/ούσα - Καθυστέρηση', 'Present - Offsite': 'Παρών/ούσα - Εκτός σχολείου',
          'Formative': 'Διαμορφωτική', 'Summative': 'Τελική', 'Not Classified': 'Χωρίς κατάταξη'}
