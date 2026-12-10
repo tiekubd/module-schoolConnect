@@ -835,7 +835,78 @@ T = {'A punctuation mark or space': 'Un signo de puntuación o un espacio',
                                                                                                                                                                                                                                        'ponderación '
                                                                                                                                                                                                                                        'de '
                                                                                                                                                                                                                                        'cada '
-                                                                                                                                                                                                                                       'columna.'}
+                                                                                                                                                                                                                                       'columna.',
+ 'A lesson on the timetable is planned when its class has a lesson plan in the Planner that day at an overlapping time, so one plan can cover a double lesson. Closed days and classes off timetable are left out. A lesson taught by two teachers counts for each of them.': 'Una '
+                                                                                                                                                                                                                                                                              'clase '
+                                                                                                                                                                                                                                                                              'del '
+                                                                                                                                                                                                                                                                              'horario '
+                                                                                                                                                                                                                                                                              'está '
+                                                                                                                                                                                                                                                                              'planificada '
+                                                                                                                                                                                                                                                                              'cuando '
+                                                                                                                                                                                                                                                                              'su '
+                                                                                                                                                                                                                                                                              'grupo '
+                                                                                                                                                                                                                                                                              'tiene '
+                                                                                                                                                                                                                                                                              'un '
+                                                                                                                                                                                                                                                                              'plan '
+                                                                                                                                                                                                                                                                              'de '
+                                                                                                                                                                                                                                                                              'clase '
+                                                                                                                                                                                                                                                                              'en '
+                                                                                                                                                                                                                                                                              'el '
+                                                                                                                                                                                                                                                                              'Planificador '
+                                                                                                                                                                                                                                                                              'ese '
+                                                                                                                                                                                                                                                                              'día '
+                                                                                                                                                                                                                                                                              'a '
+                                                                                                                                                                                                                                                                              'una '
+                                                                                                                                                                                                                                                                              'hora '
+                                                                                                                                                                                                                                                                              'que '
+                                                                                                                                                                                                                                                                              'se '
+                                                                                                                                                                                                                                                                              'superpone, '
+                                                                                                                                                                                                                                                                              'así '
+                                                                                                                                                                                                                                                                              'que '
+                                                                                                                                                                                                                                                                              'un '
+                                                                                                                                                                                                                                                                              'plan '
+                                                                                                                                                                                                                                                                              'puede '
+                                                                                                                                                                                                                                                                              'cubrir '
+                                                                                                                                                                                                                                                                              'una '
+                                                                                                                                                                                                                                                                              'clase '
+                                                                                                                                                                                                                                                                              'doble. '
+                                                                                                                                                                                                                                                                              'Se '
+                                                                                                                                                                                                                                                                              'excluyen '
+                                                                                                                                                                                                                                                                              'los '
+                                                                                                                                                                                                                                                                              'días '
+                                                                                                                                                                                                                                                                              'sin '
+                                                                                                                                                                                                                                                                              'clases '
+                                                                                                                                                                                                                                                                              'y '
+                                                                                                                                                                                                                                                                              'los '
+                                                                                                                                                                                                                                                                              'grupos '
+                                                                                                                                                                                                                                                                              'fuera '
+                                                                                                                                                                                                                                                                              'de '
+                                                                                                                                                                                                                                                                              'horario. '
+                                                                                                                                                                                                                                                                              'Una '
+                                                                                                                                                                                                                                                                              'clase '
+                                                                                                                                                                                                                                                                              'con '
+                                                                                                                                                                                                                                                                              'dos '
+                                                                                                                                                                                                                                                                              'docentes '
+                                                                                                                                                                                                                                                                              'cuenta '
+                                                                                                                                                                                                                                                                              'para '
+                                                                                                                                                                                                                                                                              'cada '
+                                                                                                                                                                                                                                                                              'uno.',
+ "Behaviour records of current students, as in Gibbon's Find Behaviour Patterns.": 'Registros de comportamiento de los estudiantes actuales, como en Encontrar Patrones de Comportamiento de Gibbon.',
+ "Behaviour records you created for current students, as in Gibbon's Behaviour module.": 'Registros de comportamiento que usted creó para los estudiantes actuales, como en el módulo Comportamiento '
+                                                                                         'de Gibbon.',
+ 'Lessons planned each week': 'Clases planificadas cada semana',
+ 'Next lesson without a plan': 'Próxima clase sin plan',
+ 'No behaviour records in this period.': 'No hay registros de comportamiento en este período.',
+ 'No negative records in this period.': 'No hay registros negativos en este período.',
+ 'No positive records in this period.': 'No hay registros positivos en este período.',
+ 'No records: {list}': 'Sin registros: {list}',
+ 'No timetabled lessons this term.': 'No hay clases en el horario este trimestre.',
+ 'Records each week': 'Registros por semana',
+ 'This term': 'Este trimestre',
+ 'This term so far': 'Este trimestre hasta hoy',
+ 'This week': 'Esta semana',
+ 'Next week': 'La próxima semana',
+ 'Last school week': 'Última semana de clases'}
 
 P = {'All {count} class done for today': ('{count} clase terminada por hoy', 'Las {count} clases han terminado por hoy'),
  'At least {count} character': ('Al menos {count} carácter', 'Al menos {count} caracteres'),
@@ -876,7 +947,14 @@ P = {'All {count} class done for today': ('{count} clase terminada por hoy', 'La
  '{count} class with nothing marked': ('{count} clase sin calificar', '{count} clases sin calificar'),
  '{count} missing mark': ('{count} calificación faltante', '{count} calificaciones faltantes'),
  '{done} of {count} class fully marked': ('{done} de {count} clase completamente calificada', '{done} de {count} clases completamente calificadas'),
- '{marked} of {count} column marked': ('{marked} de {count} columna calificada', '{marked} de {count} columnas calificadas')}
+ '{marked} of {count} column marked': ('{marked} de {count} columna calificada', '{marked} de {count} columnas calificadas'),
+ '{planned} of {count} lesson planned': ('{planned} de {count} clase planificada', '{planned} de {count} clases planificadas'),
+ '{count} with homework': ('{count} con tarea', '{count} con tarea'),
+ '{count} record': ('{count} registro', '{count} registros'),
+ '{count} negative record': ('{count} registro negativo', '{count} registros negativos'),
+ '{count} positive record': ('{count} registro positivo', '{count} registros positivos'),
+ 'recorded by {count} staff member': ('registrado por {count} miembro del personal', 'registrados por {count} miembros del personal'),
+ '{done} of {count} student with a negative record': ('{done} de {count} estudiante con un registro negativo', '{done} de {count} estudiantes con un registro negativo')}
 
 EXTRA = {'Formative': 'Formativa', 'Not Classified': 'Sin clasificar', 'Present - Late': 'Presente - Atrasado', 'Present - Offsite': 'Presente - Fuera de la escuela', 'Summative': 'Sumativa'}
 
@@ -903,6 +981,7 @@ GAPS = {'Apply': 'Aplicar',
  'My Students': 'Mis Estudiantes',
  'No upcoming due dates!': '¡No hay entregas próximas!',
  'Not Reportable': 'Fuera de Boletas',
+ 'Observation': 'Observación',
  'Off Timetable': 'Fuera de Horario',
  'Over Enrolled': 'Sobrecupo',
  'Select Students': 'Seleccionar Estudiantes',

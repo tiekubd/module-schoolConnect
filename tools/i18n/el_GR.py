@@ -847,7 +847,77 @@ T = {'A punctuation mark or space': 'Ένα σημείο στίξης ή κεν�
                                                                                                                                                                                                                                        'η '
                                                                                                                                                                                                                                        'βαρύτητα '
                                                                                                                                                                                                                                        'κάθε '
-                                                                                                                                                                                                                                       'στήλης.'}
+                                                                                                                                                                                                                                       'στήλης.',
+ 'A lesson on the timetable is planned when its class has a lesson plan in the Planner that day at an overlapping time, so one plan can cover a double lesson. Closed days and classes off timetable are left out. A lesson taught by two teachers counts for each of them.': 'Ένα '
+                                                                                                                                                                                                                                                                              'μάθημα '
+                                                                                                                                                                                                                                                                              'του '
+                                                                                                                                                                                                                                                                              'ωρολογίου '
+                                                                                                                                                                                                                                                                              'προγράμματος '
+                                                                                                                                                                                                                                                                              'θεωρείται '
+                                                                                                                                                                                                                                                                              'προγραμματισμένο '
+                                                                                                                                                                                                                                                                              'όταν '
+                                                                                                                                                                                                                                                                              'η '
+                                                                                                                                                                                                                                                                              'ομάδα '
+                                                                                                                                                                                                                                                                              'του '
+                                                                                                                                                                                                                                                                              'έχει '
+                                                                                                                                                                                                                                                                              'σχέδιο '
+                                                                                                                                                                                                                                                                              'μαθήματος '
+                                                                                                                                                                                                                                                                              'στον '
+                                                                                                                                                                                                                                                                              'Προγραμματισμό '
+                                                                                                                                                                                                                                                                              'μαθημάτων '
+                                                                                                                                                                                                                                                                              'εκείνη '
+                                                                                                                                                                                                                                                                              'την '
+                                                                                                                                                                                                                                                                              'ημέρα '
+                                                                                                                                                                                                                                                                              'σε '
+                                                                                                                                                                                                                                                                              'ώρα '
+                                                                                                                                                                                                                                                                              'που '
+                                                                                                                                                                                                                                                                              'επικαλύπτεται, '
+                                                                                                                                                                                                                                                                              'οπότε '
+                                                                                                                                                                                                                                                                              'ένα '
+                                                                                                                                                                                                                                                                              'σχέδιο '
+                                                                                                                                                                                                                                                                              'μπορεί '
+                                                                                                                                                                                                                                                                              'να '
+                                                                                                                                                                                                                                                                              'καλύψει '
+                                                                                                                                                                                                                                                                              'ένα '
+                                                                                                                                                                                                                                                                              'διπλό '
+                                                                                                                                                                                                                                                                              'μάθημα. '
+                                                                                                                                                                                                                                                                              'Οι '
+                                                                                                                                                                                                                                                                              'ημέρες '
+                                                                                                                                                                                                                                                                              'που '
+                                                                                                                                                                                                                                                                              'το '
+                                                                                                                                                                                                                                                                              'σχολείο '
+                                                                                                                                                                                                                                                                              'είναι '
+                                                                                                                                                                                                                                                                              'κλειστό '
+                                                                                                                                                                                                                                                                              'και '
+                                                                                                                                                                                                                                                                              'οι '
+                                                                                                                                                                                                                                                                              'ομάδες '
+                                                                                                                                                                                                                                                                              'εκτός '
+                                                                                                                                                                                                                                                                              'προγράμματος '
+                                                                                                                                                                                                                                                                              'εξαιρούνται. '
+                                                                                                                                                                                                                                                                              'Ένα '
+                                                                                                                                                                                                                                                                              'μάθημα '
+                                                                                                                                                                                                                                                                              'με '
+                                                                                                                                                                                                                                                                              'δύο '
+                                                                                                                                                                                                                                                                              'εκπαιδευτικούς '
+                                                                                                                                                                                                                                                                              'μετράει '
+                                                                                                                                                                                                                                                                              'για '
+                                                                                                                                                                                                                                                                              'τον '
+                                                                                                                                                                                                                                                                              'καθένα.',
+ "Behaviour records of current students, as in Gibbon's Find Behaviour Patterns.": 'Εγγραφές συμπεριφοράς των τρεχόντων μαθητών, όπως στην Εύρεση μοτίβων συμπεριφοράς του Gibbon.',
+ "Behaviour records you created for current students, as in Gibbon's Behaviour module.": 'Εγγραφές συμπεριφοράς που δημιουργήσατε για τρέχοντες μαθητές, όπως στην ενότητα Συμπεριφορά του Gibbon.',
+ 'Lessons planned each week': 'Προγραμματισμένα μαθήματα κάθε εβδομάδα',
+ 'Next lesson without a plan': 'Επόμενο μάθημα χωρίς σχέδιο',
+ 'No behaviour records in this period.': 'Καμία εγγραφή συμπεριφοράς σε αυτό το διάστημα.',
+ 'No negative records in this period.': 'Καμία αρνητική εγγραφή σε αυτό το διάστημα.',
+ 'No positive records in this period.': 'Καμία θετική εγγραφή σε αυτό το διάστημα.',
+ 'No records: {list}': 'Χωρίς εγγραφές: {list}',
+ 'No timetabled lessons this term.': 'Κανένα μάθημα στο πρόγραμμα αυτό το τρίμηνο.',
+ 'Records each week': 'Εγγραφές ανά εβδομάδα',
+ 'This term': 'Αυτό το τρίμηνο',
+ 'This term so far': 'Αυτό το τρίμηνο μέχρι τώρα',
+ 'This week': 'Αυτή την εβδομάδα',
+ 'Next week': 'Την επόμενη εβδομάδα',
+ 'Last school week': 'Τελευταία σχολική εβδομάδα'}
 
 P = {'All {count} class done for today': ('Το σημερινό μάθημα ολοκληρώθηκε', 'Και τα {count} σημερινά μαθήματα ολοκληρώθηκαν'),
  'At least {count} character': ('Τουλάχιστον {count} χαρακτήρας', 'Τουλάχιστον {count} χαρακτήρες'),
@@ -888,7 +958,14 @@ P = {'All {count} class done for today': ('Το σημερινό μάθημα ο
  '{count} class with nothing marked': ('{count} τάξη χωρίς βαθμολόγηση', '{count} τάξεις χωρίς βαθμολόγηση'),
  '{count} missing mark': ('{count} βαθμός που λείπει', '{count} βαθμοί που λείπουν'),
  '{done} of {count} class fully marked': ('{done} από {count} τάξη πλήρως βαθμολογημένη', '{done} από {count} τάξεις πλήρως βαθμολογημένες'),
- '{marked} of {count} column marked': ('{marked} από {count} στήλη βαθμολογημένη', '{marked} από {count} στήλες βαθμολογημένες')}
+ '{marked} of {count} column marked': ('{marked} από {count} στήλη βαθμολογημένη', '{marked} από {count} στήλες βαθμολογημένες'),
+ '{planned} of {count} lesson planned': ('{planned} από {count} μάθημα προγραμματισμένο', '{planned} από {count} μαθήματα προγραμματισμένα'),
+ '{count} with homework': ('{count} με εργασία για το σπίτι', '{count} με εργασία για το σπίτι'),
+ '{count} record': ('{count} εγγραφή', '{count} εγγραφές'),
+ '{count} negative record': ('{count} αρνητική εγγραφή', '{count} αρνητικές εγγραφές'),
+ '{count} positive record': ('{count} θετική εγγραφή', '{count} θετικές εγγραφές'),
+ 'recorded by {count} staff member': ('καταχωρίστηκε από {count} μέλος του προσωπικού', 'καταχωρίστηκαν από {count} μέλη του προσωπικού'),
+ '{done} of {count} student with a negative record': ('{done} από {count} μαθητής με αρνητική εγγραφή', '{done} από {count} μαθητές με αρνητική εγγραφή')}
 
 EXTRA = {'Present - Late': 'Παρών/ούσα - Καθυστέρηση', 'Present - Offsite': 'Παρών/ούσα - Εκτός σχολείου',
          'Formative': 'Διαμορφωτική', 'Summative': 'Τελική', 'Not Classified': 'Χωρίς κατάταξη'}
@@ -897,6 +974,7 @@ GAPS = {'Exclude from coverage?': 'Εξαίρεση από αναπληρώσε�
  'Impersonate User': 'Σύνδεση ως χρήστης',
  'Layers': 'Επίπεδα',
  'Not Reportable': 'Εκτός ελέγχων προόδου',
+ 'Observation': 'Παρατήρηση',
  'Teacher': 'Εκπαιδευτικός',
  'There are no lessons for this class.': 'Δεν υπάρχουν μαθήματα για αυτή την ομάδα.',
  'There are no lessons on this date.': 'Δεν υπάρχουν μαθήματα αυτή την ημερομηνία.',

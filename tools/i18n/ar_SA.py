@@ -766,7 +766,64 @@ T = {'A punctuation mark or space': 'علامة ترقيم أو مسافة',
                                                                                                                                                                                                                                        'الرقمية، '
                                                                                                                                                                                                                                        'ووزن '
                                                                                                                                                                                                                                        'كل '
-                                                                                                                                                                                                                                       'عمود.'}
+                                                                                                                                                                                                                                       'عمود.',
+ 'A lesson on the timetable is planned when its class has a lesson plan in the Planner that day at an overlapping time, so one plan can cover a double lesson. Closed days and classes off timetable are left out. A lesson taught by two teachers counts for each of them.': 'تُعدّ '
+                                                                                                                                                                                                                                                                              'الحصة '
+                                                                                                                                                                                                                                                                              'في '
+                                                                                                                                                                                                                                                                              'الجدول '
+                                                                                                                                                                                                                                                                              'مُخطَّطة '
+                                                                                                                                                                                                                                                                              'عندما '
+                                                                                                                                                                                                                                                                              'يكون '
+                                                                                                                                                                                                                                                                              'لشعبتها '
+                                                                                                                                                                                                                                                                              'خطة '
+                                                                                                                                                                                                                                                                              'درس '
+                                                                                                                                                                                                                                                                              'في '
+                                                                                                                                                                                                                                                                              'المُخطِط '
+                                                                                                                                                                                                                                                                              'في '
+                                                                                                                                                                                                                                                                              'ذلك '
+                                                                                                                                                                                                                                                                              'اليوم '
+                                                                                                                                                                                                                                                                              'في '
+                                                                                                                                                                                                                                                                              'وقت '
+                                                                                                                                                                                                                                                                              'يتداخل '
+                                                                                                                                                                                                                                                                              'معها، '
+                                                                                                                                                                                                                                                                              'لذا '
+                                                                                                                                                                                                                                                                              'يمكن '
+                                                                                                                                                                                                                                                                              'لخطة '
+                                                                                                                                                                                                                                                                              'واحدة '
+                                                                                                                                                                                                                                                                              'أن '
+                                                                                                                                                                                                                                                                              'تغطي '
+                                                                                                                                                                                                                                                                              'حصة '
+                                                                                                                                                                                                                                                                              'مزدوجة. '
+                                                                                                                                                                                                                                                                              'تُستبعد '
+                                                                                                                                                                                                                                                                              'أيام '
+                                                                                                                                                                                                                                                                              'إغلاق '
+                                                                                                                                                                                                                                                                              'المدرسة '
+                                                                                                                                                                                                                                                                              'والشعب '
+                                                                                                                                                                                                                                                                              'الخارجة '
+                                                                                                                                                                                                                                                                              'عن '
+                                                                                                                                                                                                                                                                              'الجدول. '
+                                                                                                                                                                                                                                                                              'الحصة '
+                                                                                                                                                                                                                                                                              'التي '
+                                                                                                                                                                                                                                                                              'يدرّسها '
+                                                                                                                                                                                                                                                                              'معلمان '
+                                                                                                                                                                                                                                                                              'تُحتسب '
+                                                                                                                                                                                                                                                                              'لكل '
+                                                                                                                                                                                                                                                                              'منهما.',
+ "Behaviour records of current students, as in Gibbon's Find Behaviour Patterns.": 'سجلات السلوك للطلاب الحاليين، كما في «البحث عن أنماط السلوك» في Gibbon.',
+ "Behaviour records you created for current students, as in Gibbon's Behaviour module.": 'سجلات السلوك التي أنشأتها للطلاب الحاليين، كما في وحدة السلوك في Gibbon.',
+ 'Lessons planned each week': 'الحصص المُخطَّطة كل أسبوع',
+ 'Next lesson without a plan': 'الحصة التالية بلا خطة',
+ 'No behaviour records in this period.': 'لا توجد سجلات سلوك في هذه الفترة.',
+ 'No negative records in this period.': 'لا توجد سجلات سلبية في هذه الفترة.',
+ 'No positive records in this period.': 'لا توجد سجلات إيجابية في هذه الفترة.',
+ 'No records: {list}': 'بلا سجلات: {list}',
+ 'No timetabled lessons this term.': 'لا توجد حصص في الجدول في هذا الفصل الدراسي.',
+ 'Records each week': 'السجلات كل أسبوع',
+ 'This term': 'هذا الفصل الدراسي',
+ 'This term so far': 'هذا الفصل الدراسي حتى الآن',
+ 'This week': 'هذا الأسبوع',
+ 'Next week': 'الأسبوع القادم',
+ 'Last school week': 'آخر أسبوع دراسي'}
 
 P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف واحد على الأقل', 'حرفان على الأقل', '{count} أحرف على الأقل', '{count} حرفًا على الأقل', '{count} حرف على الأقل'),
  'Behaviour records saved for {count} student!': ('تم حفظ سجلات السلوك لـ {count} طالب!',
@@ -882,7 +939,29 @@ P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف 
                                        'أعمدة مرصودة: {marked} من {count}',
                                        'أعمدة مرصودة: {marked} من {count}',
                                        'أعمدة مرصودة: {marked} من {count}',
-                                       'أعمدة مرصودة: {marked} من {count}')}
+                                       'أعمدة مرصودة: {marked} من {count}'),
+ '{planned} of {count} lesson planned': ('حصص مُخطَّطة: {planned} من {count}',
+                                         'حصص مُخطَّطة: {planned} من {count}',
+                                         'حصص مُخطَّطة: {planned} من {count}',
+                                         'حصص مُخطَّطة: {planned} من {count}',
+                                         'حصص مُخطَّطة: {planned} من {count}',
+                                         'حصص مُخطَّطة: {planned} من {count}'),
+ '{count} with homework': ('مع واجب منزلي: {count}', 'مع واجب منزلي: {count}', 'مع واجب منزلي: {count}', 'مع واجب منزلي: {count}', 'مع واجب منزلي: {count}', 'مع واجب منزلي: {count}'),
+ '{count} record': ('السجلات: {count}', 'السجلات: {count}', 'السجلات: {count}', 'السجلات: {count}', 'السجلات: {count}', 'السجلات: {count}'),
+ '{count} negative record': ('سجلات سلبية: {count}', 'سجلات سلبية: {count}', 'سجلات سلبية: {count}', 'سجلات سلبية: {count}', 'سجلات سلبية: {count}', 'سجلات سلبية: {count}'),
+ '{count} positive record': ('سجلات إيجابية: {count}', 'سجلات إيجابية: {count}', 'سجلات إيجابية: {count}', 'سجلات إيجابية: {count}', 'سجلات إيجابية: {count}', 'سجلات إيجابية: {count}'),
+ 'recorded by {count} staff member': ('عدد الموظفين المسجِّلين: {count}',
+                                      'عدد الموظفين المسجِّلين: {count}',
+                                      'عدد الموظفين المسجِّلين: {count}',
+                                      'عدد الموظفين المسجِّلين: {count}',
+                                      'عدد الموظفين المسجِّلين: {count}',
+                                      'عدد الموظفين المسجِّلين: {count}'),
+ '{done} of {count} student with a negative record': ('طلاب لديهم سجل سلبي: {done} من {count}',
+                                                      'طلاب لديهم سجل سلبي: {done} من {count}',
+                                                      'طلاب لديهم سجل سلبي: {done} من {count}',
+                                                      'طلاب لديهم سجل سلبي: {done} من {count}',
+                                                      'طلاب لديهم سجل سلبي: {done} من {count}',
+                                                      'طلاب لديهم سجل سلبي: {done} من {count}')}
 
 GAPS = {'Auto-Enrol Courses?': 'التسجيل التلقائي في المناهج؟',
  'Data Updates': 'تحديثات البيانات',

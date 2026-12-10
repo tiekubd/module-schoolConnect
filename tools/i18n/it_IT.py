@@ -838,7 +838,73 @@ T = {'A punctuation mark or space': 'Un segno di punteggiatura o uno spazio',
                                                                                                                                                                                                                                        'ponderazione '
                                                                                                                                                                                                                                        'di '
                                                                                                                                                                                                                                        'ogni '
-                                                                                                                                                                                                                                       'colonna.'}
+                                                                                                                                                                                                                                       'colonna.',
+ 'A lesson on the timetable is planned when its class has a lesson plan in the Planner that day at an overlapping time, so one plan can cover a double lesson. Closed days and classes off timetable are left out. A lesson taught by two teachers counts for each of them.': 'Una '
+                                                                                                                                                                                                                                                                              'lezione '
+                                                                                                                                                                                                                                                                              "dell'orario "
+                                                                                                                                                                                                                                                                              'è '
+                                                                                                                                                                                                                                                                              'pianificata '
+                                                                                                                                                                                                                                                                              'quando '
+                                                                                                                                                                                                                                                                              'la '
+                                                                                                                                                                                                                                                                              'sua '
+                                                                                                                                                                                                                                                                              'classe '
+                                                                                                                                                                                                                                                                              'ha '
+                                                                                                                                                                                                                                                                              'un '
+                                                                                                                                                                                                                                                                              'piano '
+                                                                                                                                                                                                                                                                              'di '
+                                                                                                                                                                                                                                                                              'lezione '
+                                                                                                                                                                                                                                                                              'nel '
+                                                                                                                                                                                                                                                                              'Planner '
+                                                                                                                                                                                                                                                                              'quel '
+                                                                                                                                                                                                                                                                              'giorno '
+                                                                                                                                                                                                                                                                              'in '
+                                                                                                                                                                                                                                                                              'un '
+                                                                                                                                                                                                                                                                              'orario '
+                                                                                                                                                                                                                                                                              'che '
+                                                                                                                                                                                                                                                                              'si '
+                                                                                                                                                                                                                                                                              'sovrappone, '
+                                                                                                                                                                                                                                                                              'così '
+                                                                                                                                                                                                                                                                              'un '
+                                                                                                                                                                                                                                                                              'piano '
+                                                                                                                                                                                                                                                                              'può '
+                                                                                                                                                                                                                                                                              'coprire '
+                                                                                                                                                                                                                                                                              'una '
+                                                                                                                                                                                                                                                                              'lezione '
+                                                                                                                                                                                                                                                                              'doppia. '
+                                                                                                                                                                                                                                                                              'I '
+                                                                                                                                                                                                                                                                              'giorni '
+                                                                                                                                                                                                                                                                              'di '
+                                                                                                                                                                                                                                                                              'chiusura '
+                                                                                                                                                                                                                                                                              'e '
+                                                                                                                                                                                                                                                                              'le '
+                                                                                                                                                                                                                                                                              'classi '
+                                                                                                                                                                                                                                                                              'fuori '
+                                                                                                                                                                                                                                                                              'orario '
+                                                                                                                                                                                                                                                                              'sono '
+                                                                                                                                                                                                                                                                              'esclusi. '
+                                                                                                                                                                                                                                                                              'Una '
+                                                                                                                                                                                                                                                                              'lezione '
+                                                                                                                                                                                                                                                                              'con '
+                                                                                                                                                                                                                                                                              'due '
+                                                                                                                                                                                                                                                                              'docenti '
+                                                                                                                                                                                                                                                                              'conta '
+                                                                                                                                                                                                                                                                              'per '
+                                                                                                                                                                                                                                                                              'ciascuno.',
+ "Behaviour records of current students, as in Gibbon's Find Behaviour Patterns.": 'Note di comportamento degli studenti attuali, come in Trovare modelli di comportamento di Gibbon.',
+ "Behaviour records you created for current students, as in Gibbon's Behaviour module.": 'Note di comportamento che hai creato per gli studenti attuali, come nel modulo Comportamento di Gibbon.',
+ 'Lessons planned each week': 'Lezioni pianificate ogni settimana',
+ 'Next lesson without a plan': 'Prossima lezione senza piano',
+ 'No behaviour records in this period.': 'Nessuna nota di comportamento in questo periodo.',
+ 'No negative records in this period.': 'Nessuna nota negativa in questo periodo.',
+ 'No positive records in this period.': 'Nessuna nota positiva in questo periodo.',
+ 'No records: {list}': 'Nessuna nota: {list}',
+ 'No timetabled lessons this term.': "Nessuna lezione nell'orario in questo periodo.",
+ 'Records each week': 'Note ogni settimana',
+ 'This term': 'Questo periodo',
+ 'This term so far': 'Questo periodo finora',
+ 'This week': 'Questa settimana',
+ 'Next week': 'La prossima settimana',
+ 'Last school week': 'Ultima settimana di scuola'}
 
 P = {'At least {count} character': ('Almeno {count} carattere', 'Almeno {count} caratteri'),
  'Behaviour records saved for {count} student!': ('Nota di comportamento salvata per {count} studente!', 'Note di comportamento salvate per {count} studenti!'),
@@ -879,7 +945,14 @@ P = {'At least {count} character': ('Almeno {count} carattere', 'Almeno {count} 
  '{count} class with nothing marked': ('{count} classe senza valutazioni', '{count} classi senza valutazioni'),
  '{count} missing mark': ('{count} voto mancante', '{count} voti mancanti'),
  '{done} of {count} class fully marked': ('{done} di {count} classe valutata del tutto', '{done} di {count} classi valutate del tutto'),
- '{marked} of {count} column marked': ('{marked} di {count} colonna valutata', '{marked} di {count} colonne valutate')}
+ '{marked} of {count} column marked': ('{marked} di {count} colonna valutata', '{marked} di {count} colonne valutate'),
+ '{planned} of {count} lesson planned': ('{planned} di {count} lezione pianificata', '{planned} di {count} lezioni pianificate'),
+ '{count} with homework': ('{count} con compiti', '{count} con compiti'),
+ '{count} record': ('{count} nota', '{count} note'),
+ '{count} negative record': ('{count} nota negativa', '{count} note negative'),
+ '{count} positive record': ('{count} nota positiva', '{count} note positive'),
+ 'recorded by {count} staff member': ('registrata da {count} membro del personale', 'registrate da {count} membri del personale'),
+ '{done} of {count} student with a negative record': ('{done} di {count} studente con una nota negativa', '{done} di {count} studenti con una nota negativa')}
 
 EXTRA = {'Present - Late': 'Presente - In Ritardo', 'Present - Offsite': 'Presente - Fuori Sede',
          'Formative': 'Formativa', 'Summative': 'Sommativa', 'Not Classified': 'Non Classificata'}
@@ -911,6 +984,7 @@ GAPS = {'Apply': 'Applica',
  'No upcoming due dates!': 'Nessuna consegna in arrivo!',
  'Not Reportable': 'Escluso dalle Pagelle',
  'Not Taken': 'Non Rilevate',
+ 'Observation': 'Osservazione',
  'Off Timetable': "Fuori dall'Orario",
  'Over Enrolled': 'Troppi Iscritti',
  'Save': 'Salva',

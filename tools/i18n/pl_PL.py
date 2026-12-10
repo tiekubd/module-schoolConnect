@@ -808,7 +808,67 @@ T = {'A punctuation mark or space': 'Znak interpunkcyjny lub spacja',
                                                                                                                                                                                                                                        'i '
                                                                                                                                                                                                                                        'waga '
                                                                                                                                                                                                                                        'każdej '
-                                                                                                                                                                                                                                       'kolumny.'}
+                                                                                                                                                                                                                                       'kolumny.',
+ 'A lesson on the timetable is planned when its class has a lesson plan in the Planner that day at an overlapping time, so one plan can cover a double lesson. Closed days and classes off timetable are left out. A lesson taught by two teachers counts for each of them.': 'Lekcja '
+                                                                                                                                                                                                                                                                              'w '
+                                                                                                                                                                                                                                                                              'planie '
+                                                                                                                                                                                                                                                                              'zajęć '
+                                                                                                                                                                                                                                                                              'jest '
+                                                                                                                                                                                                                                                                              'zaplanowana, '
+                                                                                                                                                                                                                                                                              'gdy '
+                                                                                                                                                                                                                                                                              'jej '
+                                                                                                                                                                                                                                                                              'zajęcia '
+                                                                                                                                                                                                                                                                              'mają '
+                                                                                                                                                                                                                                                                              'tego '
+                                                                                                                                                                                                                                                                              'dnia '
+                                                                                                                                                                                                                                                                              'w '
+                                                                                                                                                                                                                                                                              'Planerze '
+                                                                                                                                                                                                                                                                              'lekcji '
+                                                                                                                                                                                                                                                                              'konspekt '
+                                                                                                                                                                                                                                                                              'w '
+                                                                                                                                                                                                                                                                              'nakładającym '
+                                                                                                                                                                                                                                                                              'się '
+                                                                                                                                                                                                                                                                              'czasie, '
+                                                                                                                                                                                                                                                                              'więc '
+                                                                                                                                                                                                                                                                              'jeden '
+                                                                                                                                                                                                                                                                              'konspekt '
+                                                                                                                                                                                                                                                                              'może '
+                                                                                                                                                                                                                                                                              'objąć '
+                                                                                                                                                                                                                                                                              'lekcję '
+                                                                                                                                                                                                                                                                              'podwójną. '
+                                                                                                                                                                                                                                                                              'Dni '
+                                                                                                                                                                                                                                                                              'wolne '
+                                                                                                                                                                                                                                                                              'i '
+                                                                                                                                                                                                                                                                              'zajęcia '
+                                                                                                                                                                                                                                                                              'poza '
+                                                                                                                                                                                                                                                                              'planem '
+                                                                                                                                                                                                                                                                              'są '
+                                                                                                                                                                                                                                                                              'pomijane. '
+                                                                                                                                                                                                                                                                              'Lekcja '
+                                                                                                                                                                                                                                                                              'prowadzona '
+                                                                                                                                                                                                                                                                              'przez '
+                                                                                                                                                                                                                                                                              'dwóch '
+                                                                                                                                                                                                                                                                              'nauczycieli '
+                                                                                                                                                                                                                                                                              'liczy '
+                                                                                                                                                                                                                                                                              'się '
+                                                                                                                                                                                                                                                                              'każdemu '
+                                                                                                                                                                                                                                                                              'z '
+                                                                                                                                                                                                                                                                              'nich.',
+ "Behaviour records of current students, as in Gibbon's Find Behaviour Patterns.": 'Wpisy o zachowaniu obecnych uczniów, jak w „Znajdź wzorce zachowań” w Gibbon.',
+ "Behaviour records you created for current students, as in Gibbon's Behaviour module.": 'Wpisy o zachowaniu, które utworzyłeś dla obecnych uczniów, jak w module Zachowanie w Gibbon.',
+ 'Lessons planned each week': 'Zaplanowane lekcje w każdym tygodniu',
+ 'Next lesson without a plan': 'Następna lekcja bez konspektu',
+ 'No behaviour records in this period.': 'Brak wpisów o zachowaniu w tym okresie.',
+ 'No negative records in this period.': 'Brak negatywnych wpisów w tym okresie.',
+ 'No positive records in this period.': 'Brak pozytywnych wpisów w tym okresie.',
+ 'No records: {list}': 'Bez wpisów: {list}',
+ 'No timetabled lessons this term.': 'Brak lekcji w planie w tym semestrze.',
+ 'Records each week': 'Wpisy w każdym tygodniu',
+ 'This term': 'Ten semestr',
+ 'This term so far': 'Ten semestr do tej pory',
+ 'This week': 'Ten tydzień',
+ 'Next week': 'Następny tydzień',
+ 'Last school week': 'Ostatni tydzień nauki'}
 
 P = {'All {count} class done for today': ('Zakończono dzisiejszą lekcję',
                                       'Zakończono wszystkie dzisiejsze lekcje ({count})',
@@ -873,7 +933,20 @@ P = {'All {count} class done for today': ('Zakończono dzisiejszą lekcję',
                                           'Klasy w pełni ocenione: {done} z {count}',
                                           'Klasy w pełni ocenione: {done} z {count}',
                                           'Klasy w pełni ocenione: {done} z {count}'),
- '{marked} of {count} column marked': ('Ocenione kolumny: {marked} z {count}', 'Ocenione kolumny: {marked} z {count}', 'Ocenione kolumny: {marked} z {count}', 'Ocenione kolumny: {marked} z {count}')}
+ '{marked} of {count} column marked': ('Ocenione kolumny: {marked} z {count}', 'Ocenione kolumny: {marked} z {count}', 'Ocenione kolumny: {marked} z {count}', 'Ocenione kolumny: {marked} z {count}'),
+ '{planned} of {count} lesson planned': ('Zaplanowane lekcje: {planned} z {count}',
+                                         'Zaplanowane lekcje: {planned} z {count}',
+                                         'Zaplanowane lekcje: {planned} z {count}',
+                                         'Zaplanowane lekcje: {planned} z {count}'),
+ '{count} with homework': ('Z zadaniem domowym: {count}', 'Z zadaniem domowym: {count}', 'Z zadaniem domowym: {count}', 'Z zadaniem domowym: {count}'),
+ '{count} record': ('Wpisy: {count}', 'Wpisy: {count}', 'Wpisy: {count}', 'Wpisy: {count}'),
+ '{count} negative record': ('Wpisy negatywne: {count}', 'Wpisy negatywne: {count}', 'Wpisy negatywne: {count}', 'Wpisy negatywne: {count}'),
+ '{count} positive record': ('Wpisy pozytywne: {count}', 'Wpisy pozytywne: {count}', 'Wpisy pozytywne: {count}', 'Wpisy pozytywne: {count}'),
+ 'recorded by {count} staff member': ('Wpisujący pracownicy: {count}', 'Wpisujący pracownicy: {count}', 'Wpisujący pracownicy: {count}', 'Wpisujący pracownicy: {count}'),
+ '{done} of {count} student with a negative record': ('Uczniowie z negatywnym wpisem: {done} z {count}',
+                                                      'Uczniowie z negatywnym wpisem: {done} z {count}',
+                                                      'Uczniowie z negatywnym wpisem: {done} z {count}',
+                                                      'Uczniowie z negatywnym wpisem: {done} z {count}')}
 
 EXTRA = {'Present - Late': 'Obecność - spóźnienie', 'Present - Offsite': 'Obecność - poza szkołą',
          'Formative': 'Kształtujące', 'Summative': 'Podsumowujące', 'Not Classified': 'Niesklasyfikowane'}
@@ -902,6 +975,7 @@ GAPS = {'Apply': 'Zastosuj',
  'My Students': 'Moi uczniowie',
  'No upcoming due dates!': 'Brak nadchodzących terminów!',
  'Not Reportable': 'Wyłączony z raportów',
+ 'Observation': 'Obserwacja',
  'Off Timetable': 'Poza planem lekcji',
  'Over Enrolled': 'Za dużo zapisanych',
  'Select Students': 'Wybierz uczniów',

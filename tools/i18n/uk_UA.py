@@ -790,7 +790,65 @@ T = {'A punctuation mark or space': 'Розділовий знак або про
                                                                                                                                                                                                                                        'та '
                                                                                                                                                                                                                                        'вага '
                                                                                                                                                                                                                                        'кожного '
-                                                                                                                                                                                                                                       'стовпця.'}
+                                                                                                                                                                                                                                       'стовпця.',
+ 'A lesson on the timetable is planned when its class has a lesson plan in the Planner that day at an overlapping time, so one plan can cover a double lesson. Closed days and classes off timetable are left out. A lesson taught by two teachers counts for each of them.': 'Урок '
+                                                                                                                                                                                                                                                                              'у '
+                                                                                                                                                                                                                                                                              'розкладі '
+                                                                                                                                                                                                                                                                              'вважається '
+                                                                                                                                                                                                                                                                              'запланованим, '
+                                                                                                                                                                                                                                                                              'коли '
+                                                                                                                                                                                                                                                                              'його '
+                                                                                                                                                                                                                                                                              'заняття '
+                                                                                                                                                                                                                                                                              'того '
+                                                                                                                                                                                                                                                                              'дня '
+                                                                                                                                                                                                                                                                              'має '
+                                                                                                                                                                                                                                                                              'план '
+                                                                                                                                                                                                                                                                              'уроку '
+                                                                                                                                                                                                                                                                              'в '
+                                                                                                                                                                                                                                                                              'Планувальнику '
+                                                                                                                                                                                                                                                                              'уроків '
+                                                                                                                                                                                                                                                                              'на '
+                                                                                                                                                                                                                                                                              'час, '
+                                                                                                                                                                                                                                                                              'що '
+                                                                                                                                                                                                                                                                              'перетинається, '
+                                                                                                                                                                                                                                                                              'тож '
+                                                                                                                                                                                                                                                                              'один '
+                                                                                                                                                                                                                                                                              'план '
+                                                                                                                                                                                                                                                                              'може '
+                                                                                                                                                                                                                                                                              'охопити '
+                                                                                                                                                                                                                                                                              'здвоєний '
+                                                                                                                                                                                                                                                                              'урок. '
+                                                                                                                                                                                                                                                                              'Неробочі '
+                                                                                                                                                                                                                                                                              'дні '
+                                                                                                                                                                                                                                                                              'та '
+                                                                                                                                                                                                                                                                              'заняття '
+                                                                                                                                                                                                                                                                              'поза '
+                                                                                                                                                                                                                                                                              'розкладом '
+                                                                                                                                                                                                                                                                              'не '
+                                                                                                                                                                                                                                                                              'враховуються. '
+                                                                                                                                                                                                                                                                              'Урок '
+                                                                                                                                                                                                                                                                              'із '
+                                                                                                                                                                                                                                                                              'двома '
+                                                                                                                                                                                                                                                                              'вчителями '
+                                                                                                                                                                                                                                                                              'рахується '
+                                                                                                                                                                                                                                                                              'кожному '
+                                                                                                                                                                                                                                                                              'з '
+                                                                                                                                                                                                                                                                              'них.',
+ "Behaviour records of current students, as in Gibbon's Find Behaviour Patterns.": 'Записи про поведінку поточних учнів, як у розділі Gibbon «Знайдіть схеми поведінки».',
+ "Behaviour records you created for current students, as in Gibbon's Behaviour module.": 'Записи про поведінку, які ви створили для поточних учнів, як у модулі Gibbon «Поведінка».',
+ 'Lessons planned each week': 'Заплановані уроки щотижня',
+ 'Next lesson without a plan': 'Наступний урок без плану',
+ 'No behaviour records in this period.': 'У цей період немає записів про поведінку.',
+ 'No negative records in this period.': 'У цей період немає негативних записів.',
+ 'No positive records in this period.': 'У цей період немає позитивних записів.',
+ 'No records: {list}': 'Без записів: {list}',
+ 'No timetabled lessons this term.': 'У цьому семестрі в розкладі немає уроків.',
+ 'Records each week': 'Записи щотижня',
+ 'This term': 'Цей семестр',
+ 'This term so far': 'Цей семестр досі',
+ 'This week': 'Цього тижня',
+ 'Next week': 'Наступного тижня',
+ 'Last school week': 'Останній навчальний тиждень'}
 
 P = {'All {count} class done for today': ('Усі уроки на сьогодні завершено ({count})',
                                       'Усі уроки на сьогодні завершено ({count})',
@@ -861,7 +919,20 @@ P = {'All {count} class done for today': ('Усі уроки на сьогодн
                                           'Повністю оцінені класи: {done} з {count}',
                                           'Повністю оцінені класи: {done} з {count}',
                                           'Повністю оцінені класи: {done} з {count}'),
- '{marked} of {count} column marked': ('Оцінені стовпці: {marked} з {count}', 'Оцінені стовпці: {marked} з {count}', 'Оцінені стовпці: {marked} з {count}', 'Оцінені стовпці: {marked} з {count}')}
+ '{marked} of {count} column marked': ('Оцінені стовпці: {marked} з {count}', 'Оцінені стовпці: {marked} з {count}', 'Оцінені стовпці: {marked} з {count}', 'Оцінені стовпці: {marked} з {count}'),
+ '{planned} of {count} lesson planned': ('Заплановано уроків: {planned} з {count}',
+                                         'Заплановано уроків: {planned} з {count}',
+                                         'Заплановано уроків: {planned} з {count}',
+                                         'Заплановано уроків: {planned} з {count}'),
+ '{count} with homework': ('З домашнім завданням: {count}', 'З домашнім завданням: {count}', 'З домашнім завданням: {count}', 'З домашнім завданням: {count}'),
+ '{count} record': ('Записи: {count}', 'Записи: {count}', 'Записи: {count}', 'Записи: {count}'),
+ '{count} negative record': ('Негативні записи: {count}', 'Негативні записи: {count}', 'Негативні записи: {count}', 'Негативні записи: {count}'),
+ '{count} positive record': ('Позитивні записи: {count}', 'Позитивні записи: {count}', 'Позитивні записи: {count}', 'Позитивні записи: {count}'),
+ 'recorded by {count} staff member': ('Записали працівники: {count}', 'Записали працівники: {count}', 'Записали працівники: {count}', 'Записали працівники: {count}'),
+ '{done} of {count} student with a negative record': ('Учні з негативним записом: {done} з {count}',
+                                                      'Учні з негативним записом: {done} з {count}',
+                                                      'Учні з негативним записом: {done} з {count}',
+                                                      'Учні з негативним записом: {done} з {count}')}
 
 EXTRA = {'Present - Late': 'Присутність - запізнення', 'Present - Offsite': 'Присутність - поза школою',
          'Formative': 'Формувальне', 'Summative': 'Підсумкове', 'Not Classified': 'Не класифіковано'}
@@ -888,6 +959,7 @@ GAPS = {'Apply': 'Застосувати',
  'My Students': 'Мої учні',
  'No upcoming due dates!': 'Найближчих термінів немає!',
  'Not Reportable': 'Не включається до звітів',
+ 'Observation': 'Спостереження',
  'Off Timetable': 'Поза розкладом',
  'Over Enrolled': 'Забагато учнів',
  'Select Students': 'Виберіть учнів',

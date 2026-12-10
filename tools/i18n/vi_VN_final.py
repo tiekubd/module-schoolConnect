@@ -434,4 +434,5 @@ FINAL = {
     'Absences': 'Vắng mặt',   # Insights Students (app 1.16.28)
     'Columns': 'Các cột',   # Insights Markbook (app 1.16.29)
     'Weighting': 'Trọng số',   # Insights Markbook (app 1.16.29)
+    'Observation': 'Quan sát',   # Insights Behaviour (app 1.16.30)
 }
