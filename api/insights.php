@@ -1636,8 +1636,12 @@ try {
             if (!isset($formGroups[$fg])) {
                 $formGroups[$fg] = ['id' => (string) $fg, 'nameShort' => $r['fgShort'], 'name' => $r['fgName'],
                     'yearGroup' => $r['ygShort'],
-                    'tutor' => trim(($r['tutorPreferred'] ?? '') . ' ' . ($r['tutorSurname'] ?? ''))] + $zero;
+                    'tutor' => trim(($r['tutorPreferred'] ?? '') . ' ' . ($r['tutorSurname'] ?? '')),
+                    '_yg' => []] + $zero;
             }
+            // a form group's place: the year group most of its students are in
+            $formGroups[$fg]['_yg'][$r['ygShort']] = ($formGroups[$fg]['_yg'][$r['ygShort']] ?? [(int) $r['ygSeq'], 0]);
+            $formGroups[$fg]['_yg'][$r['ygShort']][1]++;
             foreach ([&$summary, &$yearGroups[$yg], &$formGroups[$fg]] as &$t) {
                 if ($current) {
                     $t['current']++;
@@ -1656,6 +1660,18 @@ try {
             if ($isNew && $canNew) $newStudents[] = $person + ['dateStart' => $r['dateStart']];
             if ($isLeft && $canLeft) $leftStudents[] = $person + ['dateEnd' => $r['dateEnd']];
         }
+
+        foreach ($formGroups as &$f) {
+            uasort($f['_yg'], fn($a, $b) => $b[1] <=> $a[1] ?: $a[0] <=> $b[0]);
+            $f['yearGroup'] = array_key_first($f['_yg']);
+            $f['_seq'] = reset($f['_yg'])[0];
+            unset($f['_yg']);
+        }
+        unset($f);
+        $formGroups = array_values($formGroups);
+        usort($formGroups, fn($a, $b) => [$a['_seq'], $a['nameShort']] <=> [$b['_seq'], $b['nameShort']]);
+        foreach ($formGroups as &$f) unset($f['_seq']);
+        unset($f);
 
         $lastYear = 0;
         $notReturned = 0;
@@ -1677,7 +1693,7 @@ try {
             'previousYear' => $prev['name'] ?? null,
             'summary'      => $summary + ['lastYear' => $lastYear, 'notReturned' => $notReturned],
             'yearGroups'   => array_values($yearGroups),  // in year group order
-            'formGroups'   => array_values($formGroups),  // in year group, then form group order
+            'formGroups'   => $formGroups,  // by their main year group, then name
             'newStudents'  => $canNew ? $newStudents : null,    // null: no access to New Students
             'leftStudents' => $canLeft ? $leftStudents : null,  // null: no access to Left Students
         ]);
