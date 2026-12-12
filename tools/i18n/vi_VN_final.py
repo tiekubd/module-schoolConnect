@@ -435,4 +435,5 @@ FINAL = {
     'Columns': 'Các cột',   # Insights Markbook (app 1.16.29)
     'Weighting': 'Trọng số',   # Insights Markbook (app 1.16.29)
     'Observation': 'Quan sát',   # Insights Behaviour (app 1.16.30)
+    'Enrolment': 'Sĩ số',   # Insights Enrolment (app 1.16.31)
 }

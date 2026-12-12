@@ -908,7 +908,46 @@ T = {'A punctuation mark or space': 'Un signe de puntuació o un espai',
  'This term so far': 'Aquest trimestre fins ara',
  'This week': 'Aquesta setmana',
  'Next week': 'La setmana vinent',
- 'Last school week': 'Última setmana lectiva'}
+ 'Last school week': 'Última setmana lectiva',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'Comptat '
+                                                                                                                                                                                                 'com '
+                                                                                                                                                                                                 'als '
+                                                                                                                                                                                                 'informes '
+                                                                                                                                                                                                 'de '
+                                                                                                                                                                                                 'Gibbon: '
+                                                                                                                                                                                                 'els '
+                                                                                                                                                                                                 'alumnes '
+                                                                                                                                                                                                 "d'avui "
+                                                                                                                                                                                                 'estan '
+                                                                                                                                                                                                 'matriculats '
+                                                                                                                                                                                                 'aquest '
+                                                                                                                                                                                                 'curs '
+                                                                                                                                                                                                 'i '
+                                                                                                                                                                                                 'actius; '
+                                                                                                                                                                                                 'els '
+                                                                                                                                                                                                 'nous '
+                                                                                                                                                                                                 'no '
+                                                                                                                                                                                                 'estaven '
+                                                                                                                                                                                                 'matriculats '
+                                                                                                                                                                                                 'el '
+                                                                                                                                                                                                 'curs '
+                                                                                                                                                                                                 'passat; '
+                                                                                                                                                                                                 'els '
+                                                                                                                                                                                                 'que '
+                                                                                                                                                                                                 'han '
+                                                                                                                                                                                                 'marxat '
+                                                                                                                                                                                                 'estan '
+                                                                                                                                                                                                 'matriculats '
+                                                                                                                                                                                                 'aquest '
+                                                                                                                                                                                                 'curs '
+                                                                                                                                                                                                 'però '
+                                                                                                                                                                                                 'marcats '
+                                                                                                                                                                                                 'com '
+                                                                                                                                                                                                 'a '
+                                                                                                                                                                                                 'retirats.',
+ 'Did not return from {year}': 'No han tornat de {year}',
+ 'Left this year': 'Han marxat aquest curs',
+ 'New this year': 'Nous aquest curs'}
 
 P = {'All {count} class done for today': ("S'ha acabat la classe d'avui", "S'han acabat les {count} classes d'avui"),
  'At least {count} character': ('Com a mínim {count} caràcter', 'Com a mínim {count} caràcters'),
@@ -956,7 +995,10 @@ P = {'All {count} class done for today': ("S'ha acabat la classe d'avui", "S'han
  '{count} negative record': ('{count} registre negatiu', '{count} registres negatius'),
  '{count} positive record': ('{count} registre positiu', '{count} registres positius'),
  'recorded by {count} staff member': ('registrat per {count} membre del personal', 'registrats per {count} membres del personal'),
- '{done} of {count} student with a negative record': ('{done} de {count} alumne amb un registre negatiu', '{done} de {count} alumnes amb un registre negatiu')}
+ '{done} of {count} student with a negative record': ('{done} de {count} alumne amb un registre negatiu', '{done} de {count} alumnes amb un registre negatiu'),
+ '{count} left': ('{count} ha marxat', '{count} han marxat'),
+ '{count} new': ('{count} nou', '{count} nous'),
+ '{count} student enrolled in {year}': ('{count} alumne matriculat el {year}', '{count} alumnes matriculats el {year}')}
 
 EXTRA = {'Present - Late': 'Present - Retard', 'Present - Offsite': 'Present - Fora del centre',
          'Formative': 'Formativa', 'Summative': 'Sumativa', 'Not Classified': 'Sense classificar'}

@@ -868,7 +868,43 @@ T = {'A punctuation mark or space': 'Znak interpunkcyjny lub spacja',
  'This term so far': 'Ten semestr do tej pory',
  'This week': 'Ten tydzień',
  'Next week': 'Następny tydzień',
- 'Last school week': 'Ostatni tydzień nauki'}
+ 'Last school week': 'Ostatni tydzień nauki',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'Liczone '
+                                                                                                                                                                                                 'jak '
+                                                                                                                                                                                                 'w '
+                                                                                                                                                                                                 'raportach '
+                                                                                                                                                                                                 'Gibbon: '
+                                                                                                                                                                                                 'dzisiejsi '
+                                                                                                                                                                                                 'uczniowie '
+                                                                                                                                                                                                 'są '
+                                                                                                                                                                                                 'zapisani '
+                                                                                                                                                                                                 'w '
+                                                                                                                                                                                                 'tym '
+                                                                                                                                                                                                 'roku '
+                                                                                                                                                                                                 'i '
+                                                                                                                                                                                                 'aktywni; '
+                                                                                                                                                                                                 'nowi '
+                                                                                                                                                                                                 'nie '
+                                                                                                                                                                                                 'byli '
+                                                                                                                                                                                                 'zapisani '
+                                                                                                                                                                                                 'w '
+                                                                                                                                                                                                 'zeszłym '
+                                                                                                                                                                                                 'roku; '
+                                                                                                                                                                                                 'ci, '
+                                                                                                                                                                                                 'którzy '
+                                                                                                                                                                                                 'odeszli, '
+                                                                                                                                                                                                 'są '
+                                                                                                                                                                                                 'zapisani '
+                                                                                                                                                                                                 'w '
+                                                                                                                                                                                                 'tym '
+                                                                                                                                                                                                 'roku, '
+                                                                                                                                                                                                 'ale '
+                                                                                                                                                                                                 'oznaczeni '
+                                                                                                                                                                                                 'jako '
+                                                                                                                                                                                                 'skreśleni.',
+ 'Did not return from {year}': 'Nie wrócili z {year}',
+ 'Left this year': 'Odeszli w tym roku',
+ 'New this year': 'Nowi w tym roku'}
 
 P = {'All {count} class done for today': ('Zakończono dzisiejszą lekcję',
                                       'Zakończono wszystkie dzisiejsze lekcje ({count})',
@@ -946,7 +982,10 @@ P = {'All {count} class done for today': ('Zakończono dzisiejszą lekcję',
  '{done} of {count} student with a negative record': ('Uczniowie z negatywnym wpisem: {done} z {count}',
                                                       'Uczniowie z negatywnym wpisem: {done} z {count}',
                                                       'Uczniowie z negatywnym wpisem: {done} z {count}',
-                                                      'Uczniowie z negatywnym wpisem: {done} z {count}')}
+                                                      'Uczniowie z negatywnym wpisem: {done} z {count}'),
+ '{count} left': ('Odeszli: {count}', 'Odeszli: {count}', 'Odeszli: {count}', 'Odeszli: {count}'),
+ '{count} new': ('Nowi: {count}', 'Nowi: {count}', 'Nowi: {count}', 'Nowi: {count}'),
+ '{count} student enrolled in {year}': ('Zapisani w {year}: {count}', 'Zapisani w {year}: {count}', 'Zapisani w {year}: {count}', 'Zapisani w {year}: {count}')}
 
 EXTRA = {'Present - Late': 'Obecność - spóźnienie', 'Present - Offsite': 'Obecność - poza szkołą',
          'Formative': 'Kształtujące', 'Summative': 'Podsumowujące', 'Not Classified': 'Niesklasyfikowane'}

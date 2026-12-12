@@ -614,7 +614,15 @@ T = {'A punctuation mark or space': 'เครื่องหมายวรร�
  'This term so far': 'ภาคเรียนนี้จนถึงตอนนี้',
  'This week': 'สัปดาห์นี้',
  'Next week': 'สัปดาห์หน้า',
- 'Last school week': 'สัปดาห์เรียนสุดท้าย'}
+ 'Last school week': 'สัปดาห์เรียนสุดท้าย',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'นับตามรายงานของ '
+                                                                                                                                                                                                 'Gibbon: '
+                                                                                                                                                                                                 'นักเรียนวันนี้คือผู้ที่ลงทะเบียนปีนี้และยังเรียนอยู่ '
+                                                                                                                                                                                                 'นักเรียนใหม่คือผู้ที่ไม่ได้ลงทะเบียนปีที่แล้ว '
+                                                                                                                                                                                                 'ผู้ที่ออกคือผู้ที่ลงทะเบียนปีนี้แต่ถูกระบุว่าออกแล้ว',
+ 'Did not return from {year}': 'ไม่กลับมาจาก {year}',
+ 'Left this year': 'ออกในปีนี้',
+ 'New this year': 'ใหม่ในปีนี้'}
 
 P = {'All {count} class done for today': ('วันนี้เรียนครบทั้ง {count} คาบแล้ว',),
  'At least {count} character': ('อย่างน้อย {count} ตัวอักษร',),
@@ -662,7 +670,10 @@ P = {'All {count} class done for today': ('วันนี้เรียนค�
  '{count} negative record': ('เชิงลบ {count} บันทึก',),
  '{count} positive record': ('เชิงบวก {count} บันทึก',),
  'recorded by {count} staff member': ('บันทึกโดยบุคลากร {count} คน',),
- '{done} of {count} student with a negative record': ('นักเรียนที่มีบันทึกเชิงลบ {done} จาก {count} คน',)}
+ '{done} of {count} student with a negative record': ('นักเรียนที่มีบันทึกเชิงลบ {done} จาก {count} คน',),
+ '{count} left': ('ออก {count} คน',),
+ '{count} new': ('ใหม่ {count} คน',),
+ '{count} student enrolled in {year}': ('นักเรียนที่ลงทะเบียนใน {year} {count} คน',)}
 
 EXTRA = {'Present - Late': 'มาสาย', 'Present - Offsite': 'มาเรียน - นอกสถานที่',
          'Formative': 'ระหว่างเรียน', 'Summative': 'ปลายภาค', 'Not Classified': 'ไม่ได้จัดประเภท'}

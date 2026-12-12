@@ -25,6 +25,9 @@ POST, JSON body {action, ...}. Actions:
              'term'), most absences first
   markbook   Insight 7 (1.16.29+): this term's markbook columns by class
              (markbookClass: one class's columns)
+  enrolment  Insight 8 (1.16.31+): current students by year group and form
+             group, new this year, left this year, not returned from last
+             year, with lists of new students and leavers
   behaviour  Insight 6 (1.16.30+): behaviour records over `range` ('weeks',
              the default: the 4 weeks to `until`, or 'term'): totals by
              type, week by week, by year group, and the students with
@@ -75,12 +78,15 @@ Who sees what (core's permissions for the matching reports, current role):
   students   whole school with "Consecutive Absences", else their tutor groups
   markbook   all classes with View Markbook_allClassesAllData, else the
              classes they teach with View Markbook_myClasses
+  enrolment  whole school with Form Group Summary or Age & Gender Summary
+             (Students); the new-student and leaver lists also need
+             Admissions > New Students / Left Students
   behaviour  whole school with View Behaviour Records_all, else the records
              they created (View or Manage Behaviour Records_my)
   planning   all classes and teachers with Lesson Planner_viewEditAllClasses
              or _viewOnly, else the classes they teach (no teacher list)
 Staff roles only (role category Staff). The attendance insights need the
-Attendance module active; markbook, planning and behaviour do not.
+Attendance module active; markbook, planning, behaviour and enrolment do not.
 */
 
 require_once __DIR__ . '/cors.php';
@@ -161,13 +167,16 @@ function gibbonInsightsAccess(PDO $pdo, array $u): array
         'markbook'  => '',
         'planning'  => '',
         'behaviour' => '',
+        'enrolment' => '',
         'myFormGroupIDs' => [], 'myClassIDs' => [], 'myMarkbookClassIDs' => [], 'myPlanningClassIDs' => [],
     ];
     if (($u['category'] ?? '') !== 'Staff' || empty($u['schoolYearID'])) return $none;
     [$none['markbook'], $none['myMarkbookClassIDs']] = gibbonInsightsMarkbookAccess($pdo, $u);
     [$none['planning'], $none['myPlanningClassIDs']] = gibbonInsightsPlanningAccess($pdo, $u);
     $none['behaviour'] = gibbonInsightsBehaviourAccess($pdo, $u);
-    $none['available'] = $none['markbook'] !== '' || $none['planning'] !== '' || $none['behaviour'] !== '';
+    $none['enrolment'] = gibbonInsightsEnrolmentAccess($pdo, $u);
+    $none['available'] = $none['markbook'] !== '' || $none['planning'] !== '' || $none['behaviour'] !== ''
+        || $none['enrolment'] !== '';
     $active = $pdo->query("SELECT 1 FROM gibbonModule WHERE name = 'Attendance' AND active = 'Y'")->fetchColumn();
     if (!$active) return $none;  // Markbook, planning and behaviour may still be available
 
@@ -207,6 +216,7 @@ function gibbonInsightsAccess(PDO $pdo, array $u): array
         'markbook' => $none['markbook'],
         'planning' => $none['planning'],
         'behaviour' => $none['behaviour'],
+        'enrolment' => $none['enrolment'],
         'myFormGroupIDs' => $myFG,
         'myClassIDs'     => $myCL,
         'myMarkbookClassIDs' => $none['myMarkbookClassIDs'],
@@ -214,7 +224,7 @@ function gibbonInsightsAccess(PDO $pdo, array $u): array
     ];
     $out['available'] = $out['registers']['formGroups'] !== '' || $out['registers']['classes'] !== ''
         || $out['mix'] !== '' || in_array(true, $out['trends'], true) || $out['students'] !== ''
-        || $out['markbook'] !== '' || $out['planning'] !== '' || $out['behaviour'] !== '';
+        || $out['markbook'] !== '' || $out['planning'] !== '' || $out['behaviour'] !== '' || $out['enrolment'] !== '';
     return $out;
 }
 
@@ -459,6 +469,17 @@ function gibbonInsightsPlanningAccess(PDO $pdo, array $u): array
         || gibbonInsightsCanAction($pdo, $role, 'Planner', 'Lesson Planner_viewMyClasses'))) $scope = 'own';
     else $scope = '';
     return [$scope, $mine];
+}
+
+/** Enrolment access (1.16.31+), following the Students and Admissions
+ *  reports: 'all' with Form Group Summary or Age & Gender Summary (Students),
+ *  else ''. The lists of new students and leavers each also need the
+ *  Admissions report (New Students / Left Students), checked in the action. */
+function gibbonInsightsEnrolmentAccess(PDO $pdo, array $u): string
+{
+    $role = $u['roleID'] ?? '';
+    return gibbonInsightsCanAction($pdo, $role, 'Students', 'Form Group Summary')
+        || gibbonInsightsCanAction($pdo, $role, 'Students', 'Age & Gender Summary') ? 'all' : '';
 }
 
 /** Behaviour access (1.16.30+), following the Behaviour module's grouped
@@ -1547,6 +1568,134 @@ try {
             'weeks'      => $outWeeks,   // [{week, start, end, positive, negative, observation}]
             'yearGroups' => $outYG,      // year groups with current students, in order
             'students'   => $students,   // students with records, most negative first
+        ]);
+        exit;
+    }
+
+    // ── ENROLMENT (Insight 8) ─────────────────────────────────────────────
+    // Gibbon core's rules: current students = enrolled this year, status Full,
+    // dateStart empty or <= today, dateEnd empty or >= today (Age & Gender
+    // Summary); new = enrolled this year, status Full, not enrolled in the
+    // previous school year (Admissions > New Students); left = enrolled this
+    // year, status Left (Admissions > Left Students, without a date range:
+    // schools often leave dateEnd empty). Not returned = enrolled last year,
+    // not this year.
+    if ($action === 'enrolment') {
+        if ($access['enrolment'] === '') {
+            echo json_encode(['success' => false, 'message' => "You don't have access to this insight."]);
+            exit;
+        }
+        $role = $authUser['roleID'] ?? '';
+        $canNew = gibbonInsightsCanAction($pdo, $role, 'Admissions', 'New Students');
+        $canLeft = gibbonInsightsCanAction($pdo, $role, 'Admissions', 'Left Students');
+        $today = date('Y-m-d');
+
+        $stmt = $pdo->prepare("SELECT gibbonSchoolYearID, name FROM gibbonSchoolYear
+            WHERE sequenceNumber = (SELECT MAX(sequenceNumber) FROM gibbonSchoolYear
+                WHERE sequenceNumber < (SELECT sequenceNumber FROM gibbonSchoolYear WHERE gibbonSchoolYearID = ?))");
+        $stmt->execute([$yearID]);
+        $prev = $stmt->fetch(PDO::FETCH_ASSOC) ?: null;
+        $stmt = $pdo->prepare("SELECT name FROM gibbonSchoolYear WHERE gibbonSchoolYearID = ?");
+        $stmt->execute([$yearID]);
+        $yearName = (string) $stmt->fetchColumn();
+        $prevID = $prev['gibbonSchoolYearID'] ?? 0;
+
+        $stmt = $pdo->prepare("SELECT p.gibbonPersonID, p.firstName, p.preferredName, p.surname, p.image_240, p.gender,
+                p.status, p.dateStart, p.dateEnd,
+                yg.gibbonYearGroupID AS ygID, yg.nameShort AS ygShort, yg.name AS ygName, yg.sequenceNumber AS ygSeq,
+                fg.gibbonFormGroupID AS fgID, fg.nameShort AS fgShort, fg.name AS fgName,
+                t.preferredName AS tutorPreferred, t.surname AS tutorSurname,
+                (SELECT COUNT(*) FROM gibbonStudentEnrolment pe
+                    WHERE pe.gibbonPersonID = p.gibbonPersonID AND pe.gibbonSchoolYearID = :prev) AS enrolledLastYear
+            FROM gibbonStudentEnrolment se
+            JOIN gibbonPerson p ON (p.gibbonPersonID = se.gibbonPersonID)
+            JOIN gibbonYearGroup yg ON (yg.gibbonYearGroupID = se.gibbonYearGroupID)
+            JOIN gibbonFormGroup fg ON (fg.gibbonFormGroupID = se.gibbonFormGroupID)
+            LEFT JOIN gibbonPerson t ON (t.gibbonPersonID = fg.gibbonPersonIDTutor)
+            WHERE se.gibbonSchoolYearID = :year
+            ORDER BY yg.sequenceNumber, fg.nameShort, p.surname, p.preferredName");
+        $stmt->execute(['year' => $yearID, 'prev' => $prevID]);
+
+        $zero = ['current' => 0, 'female' => 0, 'male' => 0, 'new' => 0, 'left' => 0];
+        $summary = $zero;
+        $yearGroups = [];
+        $formGroups = [];
+        $newStudents = [];
+        $leftStudents = [];
+        foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $r) {
+            $current = $r['status'] === 'Full'
+                && (empty($r['dateStart']) || $r['dateStart'] <= $today)
+                && (empty($r['dateEnd']) || $r['dateEnd'] >= $today);
+            $isNew = $r['status'] === 'Full' && (int) $r['enrolledLastYear'] === 0;
+            $isLeft = $r['status'] === 'Left';
+            $yg = (int) $r['ygID'];
+            $fg = (int) $r['fgID'];
+            if (!isset($yearGroups[$yg])) {
+                $yearGroups[$yg] = ['id' => (string) $yg, 'nameShort' => $r['ygShort'], 'name' => $r['ygName']] + $zero;
+            }
+            if (!isset($formGroups[$fg])) {
+                $formGroups[$fg] = ['id' => (string) $fg, 'nameShort' => $r['fgShort'], 'name' => $r['fgName'],
+                    'yearGroup' => $r['ygShort'],
+                    'tutor' => trim(($r['tutorPreferred'] ?? '') . ' ' . ($r['tutorSurname'] ?? '')),
+                    '_yg' => []] + $zero;
+            }
+            // a form group's place: the year group most of its students are in
+            $formGroups[$fg]['_yg'][$r['ygShort']] = ($formGroups[$fg]['_yg'][$r['ygShort']] ?? [(int) $r['ygSeq'], 0]);
+            $formGroups[$fg]['_yg'][$r['ygShort']][1]++;
+            foreach ([&$summary, &$yearGroups[$yg], &$formGroups[$fg]] as &$t) {
+                if ($current) {
+                    $t['current']++;
+                    if ($r['gender'] === 'F') $t['female']++;
+                    if ($r['gender'] === 'M') $t['male']++;
+                }
+                if ($isNew) $t['new']++;
+                if ($isLeft) $t['left']++;
+            }
+            unset($t);
+            $person = [
+                'personID' => (string) $r['gibbonPersonID'], 'firstName' => $r['firstName'],
+                'preferredName' => $r['preferredName'], 'surname' => $r['surname'], 'image_240' => $r['image_240'],
+                'yearGroup' => $r['ygShort'], 'formGroup' => $r['fgShort'],
+            ];
+            if ($isNew && $canNew) $newStudents[] = $person + ['dateStart' => $r['dateStart']];
+            if ($isLeft && $canLeft) $leftStudents[] = $person + ['dateEnd' => $r['dateEnd']];
+        }
+
+        foreach ($formGroups as &$f) {
+            uasort($f['_yg'], fn($a, $b) => $b[1] <=> $a[1] ?: $a[0] <=> $b[0]);
+            $f['yearGroup'] = array_key_first($f['_yg']);
+            $f['_seq'] = reset($f['_yg'])[0];
+            unset($f['_yg']);
+        }
+        unset($f);
+        $formGroups = array_values($formGroups);
+        usort($formGroups, fn($a, $b) => [$a['_seq'], $a['nameShort']] <=> [$b['_seq'], $b['nameShort']]);
+        foreach ($formGroups as &$f) unset($f['_seq']);
+        unset($f);
+
+        $lastYear = 0;
+        $notReturned = 0;
+        if ($prevID) {
+            $stmt = $pdo->prepare("SELECT COUNT(*) AS enrolled,
+                    SUM(NOT EXISTS (SELECT 1 FROM gibbonStudentEnrolment se
+                        WHERE se.gibbonPersonID = pe.gibbonPersonID AND se.gibbonSchoolYearID = :year)) AS notReturned
+                FROM gibbonStudentEnrolment pe WHERE pe.gibbonSchoolYearID = :prev");
+            $stmt->execute(['year' => $yearID, 'prev' => $prevID]);
+            $c = $stmt->fetch(PDO::FETCH_ASSOC);
+            $lastYear = (int) ($c['enrolled'] ?? 0);
+            $notReturned = (int) ($c['notReturned'] ?? 0);
+        }
+
+        echo json_encode([
+            'success'      => true,
+            'today'        => $today,
+            'year'         => $yearName,
+            'previousYear' => $prev['name'] ?? null,
+            'summary'      => $summary + ['lastYear' => $lastYear, 'notReturned' => $notReturned],
+            'yearGroups'   => array_values($yearGroups),  // in year group order
+            'formGroups'   => $formGroups,  // by their main year group, then name
+            'newStudents'  => $canNew ? $newStudents : null,    // null: no access to New Students
+            'leftStudents' => $canLeft ? $leftStudents : null,  // null: no access to Left Students
         ]);
         exit;
     }

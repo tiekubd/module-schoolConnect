@@ -14,18 +14,18 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: lib/screens/insights_screen.dart:1322 lib/screens/insights_screen.dart:1529
+#: lib/screens/insights_screen.dart:1327 lib/screens/insights_screen.dart:1534
 msgid "4 Weeks"
 msgstr "4 周"
 
-#: lib/screens/insights_screen.dart:1394
+#: lib/screens/insights_screen.dart:1399
 msgid ""
 "A day counts as absent when the last mark that day is absent; Left counts as"
 " present. A late day is counted once, however many late marks it has. Days "
 "the school is closed are left out."
 msgstr "当天最后一次记录为缺勤时，该日计为缺勤；离校计为出勤。迟到的日子只计一次，无论有几条迟到记录。学校关闭的日子不计入。"
 
-#: lib/screens/insights_screen.dart:1996
+#: lib/screens/insights_screen.dart:2283
 msgid ""
 "A lesson on the timetable is planned when its class has a lesson plan in the"
 " Planner that day at an overlapping time, so one plan can cover a double "
@@ -51,7 +51,7 @@ msgid "About & Privacy"
 msgstr "关于与隐私"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1429
+#: lib/screens/insights_screen.dart:1434
 msgid "Absent {absent} of {count} day ({rate})"
 msgid_plural "Absent {absent} of {count} days ({rate})"
 msgstr[0] "缺勤 {absent}/{count} 天（{rate}）"
@@ -104,7 +104,7 @@ msgstr "所有类型"
 msgid "All Year Groups"
 msgstr "所有年级"
 
-#: lib/screens/insights_screen.dart:2528
+#: lib/screens/insights_screen.dart:2815
 msgid "All marks are entered in the marked columns."
 msgstr "已完成的列中所有成绩都已录入。"
 
@@ -154,7 +154,7 @@ msgstr[0] "至少 {count} 个字符"
 msgid "Attendance This Year"
 msgstr "本年考勤"
 
-#: lib/screens/insights_screen.dart:379
+#: lib/screens/insights_screen.dart:384
 msgid "Attendance not taken"
 msgstr "未考勤"
 
@@ -162,7 +162,7 @@ msgstr "未考勤"
 msgid "Attendance not taken yet today"
 msgstr "今天尚未考勤"
 
-#: lib/screens/insights_screen.dart:663
+#: lib/screens/insights_screen.dart:668
 msgid "Attendance rate"
 msgstr "出勤率"
 
@@ -171,11 +171,11 @@ msgstr "出勤率"
 msgid "Attendance saved!"
 msgstr "考勤已保存！"
 
-#: lib/screens/insights_screen.dart:379
+#: lib/screens/insights_screen.dart:384
 msgid "Attendance taken"
 msgstr "已考勤"
 
-#: lib/screens/insights_screen.dart:1216
+#: lib/screens/insights_screen.dart:1221
 msgid "Average"
 msgstr "平均"
 
@@ -183,7 +183,7 @@ msgstr "平均"
 msgid "Behaviour record saved!"
 msgstr "已保存表现记录！"
 
-#: lib/screens/insights_screen.dart:1647
+#: lib/screens/insights_screen.dart:1652
 msgid ""
 "Behaviour records of current students, as in Gibbon's Find Behaviour "
 "Patterns."
@@ -195,7 +195,7 @@ msgid "Behaviour records saved for {count} student!"
 msgid_plural "Behaviour records saved for {count} students!"
 msgstr[0] "已为 {count} 名学生保存表现记录！"
 
-#: lib/screens/insights_screen.dart:1646
+#: lib/screens/insights_screen.dart:1651
 msgid ""
 "Behaviour records you created for current students, as in Gibbon's Behaviour"
 " module."
@@ -294,7 +294,7 @@ msgstr "教学班注册"
 msgid "Class Roster"
 msgstr "教学班名单"
 
-#: lib/screens/insights_screen.dart:2470
+#: lib/screens/insights_screen.dart:2757
 msgid "Class average"
 msgstr "班级平均"
 
@@ -398,8 +398,8 @@ msgstr "无法生成用户名"
 msgid "Could not load Form Groups"
 msgstr "无法加载班级"
 
-#: lib/screens/insights_screen.dart:1286 lib/screens/insights_screen.dart:1510
-#: lib/screens/insights_screen.dart:167
+#: lib/screens/insights_screen.dart:1291 lib/screens/insights_screen.dart:1515
+#: lib/screens/insights_screen.dart:172
 msgid "Could not load Insights"
 msgstr "无法加载统计"
 
@@ -695,6 +695,13 @@ msgstr "无法切换学年"
 msgid "Could not update"
 msgstr "无法更新"
 
+#: lib/screens/insights_screen.dart:2003
+msgid ""
+"Counted as in Gibbon's reports: students today are enrolled this year with "
+"status Full; new students were not enrolled last year; students who left are"
+" enrolled this year with status Left."
+msgstr "按 Gibbon 报告的方式统计：今日学生为本学年注册且在读的学生；新生为上学年未注册的学生；离校学生为本学年注册但已标记离校的学生。"
+
 #: lib/screens/staff_edit_screen.dart:288
 msgid "Country of Origin"
 msgstr "原籍国"
@@ -749,6 +756,11 @@ msgstr "删除用户"
 #: lib/screens/about_screen.dart:214
 msgid "Developed by High Point Education"
 msgstr "由 High Point Education 开发"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1956
+msgid "Did not return from {year}"
+msgstr "{year} 未返校"
 
 #: lib/screens/markbook_entry_screen.dart:311
 #: lib/screens/student_marks_screen.dart:162
@@ -829,7 +841,7 @@ msgstr "称呼家长时使用的正式名称"
 msgid "From a class register"
 msgstr "来自教学班考勤"
 
-#: lib/screens/insights_screen.dart:1203
+#: lib/screens/insights_screen.dart:1208
 msgid "From class registers: each lesson counts once."
 msgstr "来自教学班考勤：每节课计一次。"
 
@@ -927,7 +939,7 @@ msgid ""
 "server."
 msgstr "以其他用户身份登录需要学校服务器安装 School Connect 模块 1.16.09 或更高版本。"
 
-#: lib/screens/dashboard_screen.dart:798 lib/screens/insights_screen.dart:125
+#: lib/screens/dashboard_screen.dart:798 lib/screens/insights_screen.dart:130
 msgid "Insights"
 msgstr "统计"
 
@@ -974,7 +986,7 @@ msgstr "最近 10 个上课日 — 按节数"
 msgid "Last 20 school days"
 msgstr "最近 20 个上课日"
 
-#: lib/screens/insights_screen.dart:1434
+#: lib/screens/insights_screen.dart:1439
 msgid "Last absent"
 msgstr "最近缺勤"
 
@@ -982,25 +994,25 @@ msgstr "最近缺勤"
 msgid "Last class of the day"
 msgstr "今天最后一节"
 
-#: lib/screens/insights_screen.dart:2406
+#: lib/screens/insights_screen.dart:2693
 msgid "Last marked"
 msgstr "最近评分"
 
-#: lib/screens/insights_screen.dart:1873
+#: lib/screens/insights_screen.dart:2160
 msgid "Last school week"
 msgstr "最后一个教学周"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1427
+#: lib/screens/insights_screen.dart:1432
 msgid "Late {late} of {count} day"
 msgid_plural "Late {late} of {count} days"
 msgstr[0] "迟到 {late}/{count} 天"
 
-#: lib/screens/insights_screen.dart:1360
+#: lib/screens/insights_screen.dart:1365
 msgid "Lates"
 msgstr "迟到"
 
-#: lib/screens/insights_screen.dart:1217
+#: lib/screens/insights_screen.dart:1222
 msgid "Latest week"
 msgstr "最近一周"
 
@@ -1008,11 +1020,15 @@ msgstr "最近一周"
 msgid "Left (user status)"
 msgstr "离校"
 
+#: lib/screens/insights_screen.dart:1950 lib/screens/insights_screen.dart:1951
+msgid "Left this year"
+msgstr "本学年离校"
+
 #: lib/screens/my_timetable_screen.dart:601
 msgid "Lesson planning is coming soon"
 msgstr "教学计划功能即将推出"
 
-#: lib/screens/insights_screen.dart:2124
+#: lib/screens/insights_screen.dart:2411
 msgid "Lessons planned each week"
 msgstr "每周已备课节数"
 
@@ -1064,7 +1080,7 @@ msgid "Mark read"
 msgstr "标记为已读"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2509
+#: lib/screens/insights_screen.dart:2796
 msgid "Marked {date}"
 msgstr "评分于 {date}"
 
@@ -1073,7 +1089,7 @@ msgstr "评分于 {date}"
 msgid "Master Timetable"
 msgstr "总课程表"
 
-#: lib/screens/insights_screen.dart:2303
+#: lib/screens/insights_screen.dart:2590
 msgid "Missing marks"
 msgstr "缺少的成绩"
 
@@ -1104,17 +1120,21 @@ msgstr "我的教学班"
 msgid "Name and Short Name are required"
 msgstr "必须填写名称和简称"
 
+#: lib/screens/insights_screen.dart:1946 lib/screens/insights_screen.dart:1947
+msgid "New this year"
+msgstr "本学年新生"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:152
 #: lib/screens/dashboard_screen.dart:766
 msgid "Next class: {class}"
 msgstr "下一节课：{class}"
 
-#: lib/screens/insights_screen.dart:2151
+#: lib/screens/insights_screen.dart:2438
 msgid "Next lesson without a plan"
 msgstr "下一节未备课的课"
 
-#: lib/screens/insights_screen.dart:1872
+#: lib/screens/insights_screen.dart:2159
 msgid "Next week"
 msgstr "下周"
 
@@ -1140,11 +1160,11 @@ msgid ""
 "notification services. The app never sells or shares your data."
 msgstr "没有广告、没有分析、没有追踪、没有崩溃报告，也没有推送通知服务。App 绝不会出售或分享您的数据。"
 
-#: lib/screens/insights_screen.dart:927
+#: lib/screens/insights_screen.dart:932
 msgid "No attendance has been recorded in this period yet."
 msgstr "这段时间还没有考勤记录。"
 
-#: lib/screens/insights_screen.dart:1575
+#: lib/screens/insights_screen.dart:1580
 msgid "No behaviour records in this period."
 msgstr "这段时间没有表现记录。"
 
@@ -1164,7 +1184,7 @@ msgstr "此账户没有关联的子女"
 msgid "No class"
 msgstr "没有课"
 
-#: lib/screens/insights_screen.dart:427
+#: lib/screens/insights_screen.dart:432
 msgid "No classes are timetabled on this day."
 msgstr "这一天的课表中没有教学班。"
 
@@ -1178,7 +1198,7 @@ msgstr "找不到教学班"
 msgid "No classes in this room today"
 msgstr "今天此教室没有课"
 
-#: lib/screens/insights_screen.dart:2320
+#: lib/screens/insights_screen.dart:2607
 msgid "No classes match this filter."
 msgstr "没有符合此筛选条件的班级。"
 
@@ -1190,7 +1210,7 @@ msgstr "没有安排课堂"
 msgid "No classes scheduled today"
 msgstr "今天没有安排课堂"
 
-#: lib/screens/insights_screen.dart:1964 lib/screens/insights_screen.dart:2320
+#: lib/screens/insights_screen.dart:2251 lib/screens/insights_screen.dart:2607
 msgid "No classes to show."
 msgstr "没有可显示的班级。"
 
@@ -1202,7 +1222,7 @@ msgstr "暂没有教学班"
 msgid "No columns in this term."
 msgstr "本学期没有专栏。"
 
-#: lib/screens/insights_screen.dart:2196 lib/screens/insights_screen.dart:2490
+#: lib/screens/insights_screen.dart:2483 lib/screens/insights_screen.dart:2777
 msgid "No columns this term"
 msgstr "本学期没有列"
 
@@ -1265,7 +1285,7 @@ msgstr "成绩册暂没有记录"
 msgid "No matches found"
 msgstr "找不到相符结果"
 
-#: lib/screens/insights_screen.dart:1623
+#: lib/screens/insights_screen.dart:1628
 msgid "No negative records in this period."
 msgstr "这段时间没有负面记录。"
 
@@ -1289,17 +1309,17 @@ msgstr "找不到人员"
 msgid "No phone on record"
 msgstr "没有电话记录"
 
-#: lib/screens/insights_screen.dart:1623
+#: lib/screens/insights_screen.dart:1628
 msgid "No positive records in this period."
 msgstr "这段时间没有正面记录。"
 
-#: lib/screens/insights_screen.dart:669 lib/screens/insights_screen.dart:750
+#: lib/screens/insights_screen.dart:674 lib/screens/insights_screen.dart:755
 #: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "没有记录"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1788
+#: lib/screens/insights_screen.dart:1793
 msgid "No records: {list}"
 msgstr "无记录：{list}"
 
@@ -1326,11 +1346,11 @@ msgstr "本学年没有学生注册"
 msgid "No students found"
 msgstr "找不到学生"
 
-#: lib/screens/insights_screen.dart:1370
+#: lib/screens/insights_screen.dart:1375
 msgid "No students were absent in this period."
 msgstr "这段时间没有学生缺勤。"
 
-#: lib/screens/insights_screen.dart:1370
+#: lib/screens/insights_screen.dart:1375
 msgid "No students were late in this period."
 msgstr "这段时间没有学生迟到。"
 
@@ -1350,7 +1370,7 @@ msgstr "当天没有课程表"
 msgid "No timetable for today"
 msgstr "今天没有课程表"
 
-#: lib/screens/insights_screen.dart:1942
+#: lib/screens/insights_screen.dart:2229
 msgid "No timetabled lessons this term."
 msgstr "本学期课表上没有课。"
 
@@ -1385,8 +1405,8 @@ msgstr "目前未注册"
 msgid "Not enrolled in any classes yet"
 msgstr "尚未注册任何教学班"
 
-#: lib/screens/insights_screen.dart:2509 lib/screens/insights_screen.dart:386
-#: lib/screens/insights_screen.dart:484
+#: lib/screens/insights_screen.dart:2796 lib/screens/insights_screen.dart:391
+#: lib/screens/insights_screen.dart:489
 msgid "Not marked"
 msgstr "未标记"
 
@@ -1415,11 +1435,11 @@ msgid ""
 "course enrolment on the website if this student needs it."
 msgstr "此处尚未支持 — 在这里注册不会自动加入课程。如学生需要，请在网站完成课程注册。"
 
-#: lib/screens/insights_screen.dart:2302
+#: lib/screens/insights_screen.dart:2589
 msgid "Nothing marked"
 msgstr "未评分"
 
-#: lib/screens/insights_screen.dart:2197
+#: lib/screens/insights_screen.dart:2484
 msgid "Nothing marked yet"
 msgstr "尚未评分"
 
@@ -1612,15 +1632,15 @@ msgstr "最近考勤"
 msgid "Recorded earlier today"
 msgstr "今天早些时候已记录"
 
-#: lib/screens/insights_screen.dart:1677
+#: lib/screens/insights_screen.dart:1682
 msgid "Records each week"
 msgstr "每周记录"
 
-#: lib/screens/insights_screen.dart:110
+#: lib/screens/insights_screen.dart:113
 msgid "Registers"
 msgstr "考勤登记"
 
-#: lib/screens/insights_screen.dart:476
+#: lib/screens/insights_screen.dart:481
 msgid "Registers taken"
 msgstr "已完成考勤"
 
@@ -1841,7 +1861,7 @@ msgid ""
 "Students can see these grades (live since {date}). Hidden from parents."
 msgstr "学生可以查看这些成绩（自{date}起可见）。对家长隐藏。"
 
-#: lib/screens/insights_screen.dart:2525
+#: lib/screens/insights_screen.dart:2812
 msgid "Students missing marks"
 msgstr "缺少成绩的学生"
 
@@ -1977,15 +1997,15 @@ msgid ""
 " undone."
 msgstr "这会删除此教学班的所有注册和课程表数据。此操作无法复原。"
 
-#: lib/screens/insights_screen.dart:2148
+#: lib/screens/insights_screen.dart:2435
 msgid "This term"
 msgstr "本学期"
 
-#: lib/screens/insights_screen.dart:2075
+#: lib/screens/insights_screen.dart:2362
 msgid "This term so far"
 msgstr "本学期至今"
 
-#: lib/screens/insights_screen.dart:2343
+#: lib/screens/insights_screen.dart:2630
 msgid ""
 "This term's columns. A missing mark is a student in the class with no mark "
 "in a column marked complete. Averages are worked out as in Gibbon's "
@@ -1994,7 +2014,7 @@ msgid ""
 msgstr ""
 "本学期的列。缺少的成绩指班级中某学生在标记为完成的列中没有成绩。平均分按 Gibbon 成绩册的方式计算：默认评估量表、数字成绩以及每列的权重。"
 
-#: lib/screens/insights_screen.dart:1874
+#: lib/screens/insights_screen.dart:2161
 msgid "This week"
 msgstr "本周"
 
@@ -2007,7 +2027,7 @@ msgstr "教室课程表"
 msgid "Today's Timetable"
 msgstr "今天的课程表"
 
-#: lib/screens/insights_screen.dart:114
+#: lib/screens/insights_screen.dart:117
 msgid "Trends"
 msgstr "趋势"
 
@@ -2025,7 +2045,7 @@ msgstr[0] "试用期 — 剩余 {count} 天"
 msgid "Troubleshoot by seeing the app as another user"
 msgstr "以其他用户身份查看 App，以作故障排除"
 
-#: lib/screens/insights_screen.dart:188
+#: lib/screens/insights_screen.dart:193
 msgid "Try Again"
 msgstr "重试"
 
@@ -2192,7 +2212,7 @@ msgstr "正以 {name} 身份查看"
 msgid "Virtual Classroom"
 msgstr "在线教室"
 
-#: lib/screens/insights_screen.dart:943
+#: lib/screens/insights_screen.dart:948
 msgid ""
 "Weekly attendance rate: present out of students marked present or absent. "
 "Days the school is closed are left out."
@@ -2211,7 +2231,7 @@ msgstr "App 不会做的事"
 msgid "What the app keeps on this device"
 msgstr "App 在此设备上保存的数据"
 
-#: lib/screens/insights_screen.dart:922 lib/screens/insights_screen.dart:933
+#: lib/screens/insights_screen.dart:927 lib/screens/insights_screen.dart:938
 msgid "Whole School"
 msgstr "全校"
 
@@ -2242,7 +2262,7 @@ msgstr "您正在查看 {year} 学年，并非本学年。部分数据可能不�
 msgid "You can use this section to record your own homework."
 msgstr "您可以在此记录自己的作业。"
 
-#: lib/screens/insights_screen.dart:129
+#: lib/screens/insights_screen.dart:134
 msgid "You don't have access to Insights."
 msgstr "您没有权限查看统计。"
 
@@ -2312,13 +2332,13 @@ msgid "primary"
 msgstr "主要"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1589
+#: lib/screens/insights_screen.dart:1594
 msgid "recorded by {count} staff member"
 msgid_plural "recorded by {count} staff members"
 msgstr[0] "由 {count} 名教职员记录"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1432
+#: lib/screens/insights_screen.dart:1437
 msgid "since {date}"
 msgstr "自 {date} 起"
 
@@ -2333,13 +2353,13 @@ msgid "{absent} absent of {total} sessions recorded"
 msgstr "已记录 {total} 节中缺席 {absent} 节"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1436
+#: lib/screens/insights_screen.dart:1441
 msgid "{count} absence"
 msgid_plural "{count} absences"
 msgstr[0] "缺勤 {count} 次"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1163 lib/screens/insights_screen.dart:711
+#: lib/screens/dashboard_screen.dart:1163 lib/screens/insights_screen.dart:716
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} 人缺勤"
@@ -2377,7 +2397,7 @@ msgid_plural "{count} classes today"
 msgstr[0] "今天 {count} 节"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2289
+#: lib/screens/insights_screen.dart:2576
 msgid "{count} class with nothing marked"
 msgid_plural "{count} classes with nothing marked"
 msgstr[0] "{count} 个班级未评分"
@@ -2391,7 +2411,7 @@ msgid_plural "{count} days"
 msgstr[0] "{count} 天"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1432
+#: lib/screens/insights_screen.dart:1437
 msgid "{count} day in a row"
 msgid_plural "{count} days in a row"
 msgstr[0] "连续 {count} 天"
@@ -2433,8 +2453,14 @@ msgid_plural "{count} late"
 msgstr[0] "{count} 人迟到"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2200 lib/screens/insights_screen.dart:2290
-#: lib/screens/insights_screen.dart:2510
+#: lib/screens/insights_screen.dart:2103
+msgid "{count} left"
+msgid_plural "{count} left"
+msgstr[0] "{count} 名离校"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:2487 lib/screens/insights_screen.dart:2577
+#: lib/screens/insights_screen.dart:2797
 msgid "{count} missing mark"
 msgid_plural "{count} missing marks"
 msgstr[0] "缺少 {count} 个成绩"
@@ -2446,10 +2472,16 @@ msgid_plural "{count} more classes after this · {total} today"
 msgstr[0] "之后还有 {count} 节 · 今天共 {total} 节"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1822
+#: lib/screens/insights_screen.dart:1827
 msgid "{count} negative record"
 msgid_plural "{count} negative records"
 msgstr[0] "{count} 条负面记录"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:2102
+msgid "{count} new"
+msgid_plural "{count} new"
+msgstr[0] "{count} 名新生"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/markbook_entry_screen.dart:376
@@ -2460,7 +2492,7 @@ msgid_plural "{count} not saved yet"
 msgstr[0] "{count} 项未保存"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:436
+#: lib/screens/insights_screen.dart:441
 msgid "{count} not taken"
 msgid_plural "{count} not taken"
 msgstr[0] "{count} 个未考勤"
@@ -2477,13 +2509,13 @@ msgid "{count} of {total} students saved"
 msgstr "已保存 {count}/{total} 名学生"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1823
+#: lib/screens/insights_screen.dart:1828
 msgid "{count} positive record"
 msgid_plural "{count} positive records"
 msgstr[0] "{count} 条正面记录"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1575
+#: lib/screens/insights_screen.dart:1580
 msgid "{count} record"
 msgid_plural "{count} records"
 msgstr[0] "{count} 条记录"
@@ -2528,7 +2560,13 @@ msgid_plural "{count} students enrolled"
 msgstr[0] "{count} 名学生已注册"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:488
+#: lib/screens/insights_screen.dart:1962
+msgid "{count} student enrolled in {year}"
+msgid_plural "{count} students enrolled in {year}"
+msgstr[0] "{year} 注册学生 {count} 名"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:493
 msgid "{count} student in registers not taken"
 msgid_plural "{count} students in registers not taken"
 msgstr[0] "未考勤的登记中有 {count} 名学生"
@@ -2546,7 +2584,7 @@ msgid_plural "{count} users"
 msgstr[0] "{count} 名用户"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2044 lib/screens/insights_screen.dart:2083
+#: lib/screens/insights_screen.dart:2331 lib/screens/insights_screen.dart:2370
 msgid "{count} with homework"
 msgid_plural "{count} with homework"
 msgstr[0] "{count} 节有作业"
@@ -2567,36 +2605,36 @@ msgid "{count}m ago"
 msgstr "{count} 分钟前"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2270
+#: lib/screens/insights_screen.dart:2557
 msgid "{done} of {count} class fully marked"
 msgid_plural "{done} of {count} classes fully marked"
 msgstr[0] "{done}/{count} 个班级已全部评分"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1777
+#: lib/screens/insights_screen.dart:1782
 msgid "{done} of {count} student with a negative record"
 msgid_plural "{done} of {count} students with a negative record"
 msgstr[0] "{count} 名学生中 {done} 名有负面记录"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2150 lib/screens/string_store.dart
+#: lib/screens/insights_screen.dart:2437 lib/screens/string_store.dart
 msgid "{label}: "
 msgstr "{label}："
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2199
+#: lib/screens/insights_screen.dart:2486
 msgid "{marked} of {count} column marked"
 msgid_plural "{marked} of {count} columns marked"
 msgstr[0] "已评分 {marked}/{count} 列"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1854
+#: lib/screens/insights_screen.dart:2141
 msgid "{planned} of {count} lesson planned"
 msgid_plural "{planned} of {count} lessons planned"
 msgstr[0] "{count} 节课中 {planned} 节已备课"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:478
+#: lib/screens/insights_screen.dart:483
 msgid "{taken} of {total}"
 msgstr "{taken}/{total}"
 
@@ -2872,6 +2910,10 @@ msgstr "编辑教职工"
 # Gibbon core string: corrects Gibbon's translation for the app
 msgid "Employer"
 msgstr "工作单位"
+
+# Gibbon core string: corrects Gibbon's translation for the app
+msgid "Enrolment"
+msgstr "学生人数"
 
 # Gibbon core string: corrects Gibbon's translation for the app
 msgid "Enrolment should not exceed this number of students."

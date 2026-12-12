@@ -542,7 +542,11 @@ T = {'A punctuation mark or space': '句読点またはスペース',
  'This term so far': '今学期これまで',
  'This week': '今週',
  'Next week': '来週',
- 'Last school week': '最後の授業週'}
+ 'Last school week': '最後の授業週',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'Gibbonのレポートと同じ数え方です：現在の生徒は今年度在籍中の生徒、新入生は前年度に在籍していなかった生徒、退学者は今年度在籍し退学済みとされた生徒です。',
+ 'Did not return from {year}': '{year}から戻らなかった生徒',
+ 'Left this year': '今年度の退学者',
+ 'New this year': '今年度の新入生'}
 
 P = {'At least {count} character': ('{count}文字以上',),
  'Behaviour records saved for {count} student!': ('{count}人の生徒の行動記録を保存しました！',),
@@ -590,7 +594,10 @@ P = {'At least {count} character': ('{count}文字以上',),
  '{count} negative record': ('ネガティブ {count}件',),
  '{count} positive record': ('ポジティブ {count}件',),
  'recorded by {count} staff member': ('記録した職員 {count}人',),
- '{done} of {count} student with a negative record': ('ネガティブな記録のある生徒 {count}人中{done}人',)}
+ '{done} of {count} student with a negative record': ('ネガティブな記録のある生徒 {count}人中{done}人',),
+ '{count} left': ('退学 {count}人',),
+ '{count} new': ('新入 {count}人',),
+ '{count} student enrolled in {year}': ('{year}の在籍者 {count}人',)}
 
 EXTRA = {'Present - Late': '出席 - 遅刻', 'Present - Offsite': '出席 - 校外',
          'Formative': '形成的評価', 'Summative': '総括的評価', 'Not Classified': '未分類'}

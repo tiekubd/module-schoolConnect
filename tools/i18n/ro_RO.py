@@ -893,7 +893,41 @@ T = {'A punctuation mark or space': 'Un semn de punctuație sau un spațiu',
  'This term so far': 'Acest semestru până acum',
  'This week': 'Săptămâna aceasta',
  'Next week': 'Săptămâna viitoare',
- 'Last school week': 'Ultima săptămână de școală'}
+ 'Last school week': 'Ultima săptămână de școală',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'Numărat '
+                                                                                                                                                                                                 'ca '
+                                                                                                                                                                                                 'în '
+                                                                                                                                                                                                 'rapoartele '
+                                                                                                                                                                                                 'Gibbon: '
+                                                                                                                                                                                                 'elevii '
+                                                                                                                                                                                                 'de '
+                                                                                                                                                                                                 'azi '
+                                                                                                                                                                                                 'sunt '
+                                                                                                                                                                                                 'înscriși '
+                                                                                                                                                                                                 'anul '
+                                                                                                                                                                                                 'acesta '
+                                                                                                                                                                                                 'și '
+                                                                                                                                                                                                 'activi; '
+                                                                                                                                                                                                 'elevii '
+                                                                                                                                                                                                 'noi '
+                                                                                                                                                                                                 'nu '
+                                                                                                                                                                                                 'erau '
+                                                                                                                                                                                                 'înscriși '
+                                                                                                                                                                                                 'anul '
+                                                                                                                                                                                                 'trecut; '
+                                                                                                                                                                                                 'cei '
+                                                                                                                                                                                                 'plecați '
+                                                                                                                                                                                                 'sunt '
+                                                                                                                                                                                                 'înscriși '
+                                                                                                                                                                                                 'anul '
+                                                                                                                                                                                                 'acesta, '
+                                                                                                                                                                                                 'dar '
+                                                                                                                                                                                                 'marcați '
+                                                                                                                                                                                                 'ca '
+                                                                                                                                                                                                 'plecați.',
+ 'Did not return from {year}': 'Nu s-au întors din {year}',
+ 'Left this year': 'Plecați anul acesta',
+ 'New this year': 'Noi anul acesta'}
 
 P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cele {count} ore de azi s-au încheiat', 'Toate cele {count} de ore de azi s-au încheiat'),
  'At least {count} character': ('Cel puțin {count} caracter', 'Cel puțin {count} caractere', 'Cel puțin {count} de caractere'),
@@ -947,7 +981,10 @@ P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cel
  'recorded by {count} staff member': ('Înregistrate de personal: {count}', 'Înregistrate de personal: {count}', 'Înregistrate de personal: {count}'),
  '{done} of {count} student with a negative record': ('Elevi cu o înregistrare negativă: {done} din {count}',
                                                       'Elevi cu o înregistrare negativă: {done} din {count}',
-                                                      'Elevi cu o înregistrare negativă: {done} din {count}')}
+                                                      'Elevi cu o înregistrare negativă: {done} din {count}'),
+ '{count} left': ('Plecați: {count}', 'Plecați: {count}', 'Plecați: {count}'),
+ '{count} new': ('Noi: {count}', 'Noi: {count}', 'Noi: {count}'),
+ '{count} student enrolled in {year}': ('Înscriși în {year}: {count}', 'Înscriși în {year}: {count}', 'Înscriși în {year}: {count}')}
 
 EXTRA = {'Present - Late': 'Prezent - Întârziat', 'Present - Offsite': 'Prezent - În afara școlii',
          'Formative': 'Formativă', 'Summative': 'Sumativă', 'Not Classified': 'Neclasificat'}

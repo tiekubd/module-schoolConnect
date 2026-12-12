@@ -887,7 +887,44 @@ T = {'A punctuation mark or space': "'n Leesteken of spasie",
  'This term so far': 'Hierdie kwartaal tot dusver',
  'This week': 'Hierdie week',
  'Next week': 'Volgende week',
- 'Last school week': 'Laaste skoolweek'}
+ 'Last school week': 'Laaste skoolweek',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'Getel '
+                                                                                                                                                                                                 'soos '
+                                                                                                                                                                                                 'in '
+                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                 'se '
+                                                                                                                                                                                                 'verslae: '
+                                                                                                                                                                                                 'leerders '
+                                                                                                                                                                                                 'vandag '
+                                                                                                                                                                                                 'is '
+                                                                                                                                                                                                 'hierdie '
+                                                                                                                                                                                                 'jaar '
+                                                                                                                                                                                                 'ingeskryf '
+                                                                                                                                                                                                 'en '
+                                                                                                                                                                                                 'aktief; '
+                                                                                                                                                                                                 'nuwe '
+                                                                                                                                                                                                 'leerders '
+                                                                                                                                                                                                 'was '
+                                                                                                                                                                                                 'verlede '
+                                                                                                                                                                                                 'jaar '
+                                                                                                                                                                                                 'nie '
+                                                                                                                                                                                                 'ingeskryf '
+                                                                                                                                                                                                 'nie; '
+                                                                                                                                                                                                 'leerders '
+                                                                                                                                                                                                 'wat '
+                                                                                                                                                                                                 'vertrek '
+                                                                                                                                                                                                 'het, '
+                                                                                                                                                                                                 'is '
+                                                                                                                                                                                                 'hierdie '
+                                                                                                                                                                                                 'jaar '
+                                                                                                                                                                                                 'ingeskryf '
+                                                                                                                                                                                                 'maar '
+                                                                                                                                                                                                 'gemerk '
+                                                                                                                                                                                                 'as '
+                                                                                                                                                                                                 'vertrek.',
+ 'Did not return from {year}': 'Nie teruggekeer van {year} nie',
+ 'Left this year': 'Hierdie jaar vertrek',
+ 'New this year': 'Nuut hierdie jaar'}
 
 P = {'All {count} class done for today': ('Vandag se klas is klaar', 'Al {count} klasse vir vandag is klaar'),
  'At least {count} character': ('Minstens {count} karakter', 'Minstens {count} karakters'),
@@ -935,7 +972,10 @@ P = {'All {count} class done for today': ('Vandag se klas is klaar', 'Al {count}
  '{count} negative record': ('{count} negatiewe rekord', '{count} negatiewe rekords'),
  '{count} positive record': ('{count} positiewe rekord', '{count} positiewe rekords'),
  'recorded by {count} staff member': ('aangeteken deur {count} personeellid', 'aangeteken deur {count} personeellede'),
- '{done} of {count} student with a negative record': ('{done} van {count} leerder met ’n negatiewe rekord', '{done} van {count} leerders met ’n negatiewe rekord')}
+ '{done} of {count} student with a negative record': ('{done} van {count} leerder met ’n negatiewe rekord', '{done} van {count} leerders met ’n negatiewe rekord'),
+ '{count} left': ('{count} vertrek', '{count} vertrek'),
+ '{count} new': ('{count} nuut', '{count} nuut'),
+ '{count} student enrolled in {year}': ('{count} leerder ingeskryf in {year}', '{count} leerders ingeskryf in {year}')}
 
 EXTRA = {'Present - Late': 'Aanwesig - Laat', 'Present - Offsite': 'Aanwesig - Buite die skool',
          'Formative': 'Formatief', 'Summative': 'Summatief', 'Not Classified': 'Ongeklassifiseer'}

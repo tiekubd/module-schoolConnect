@@ -965,7 +965,47 @@ T = {'A punctuation mark or space': 'کوئی رموزِ اوقاف کا نشا�
  'This term so far': 'یہ ٹرم اب تک',
  'This week': 'اس ہفتے',
  'Next week': 'اگلے ہفتے',
- 'Last school week': 'اسکول کا آخری ہفتہ'}
+ 'Last school week': 'اسکول کا آخری ہفتہ',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'Gibbon '
+                                                                                                                                                                                                 'کی '
+                                                                                                                                                                                                 'رپورٹس '
+                                                                                                                                                                                                 'کی '
+                                                                                                                                                                                                 'طرح '
+                                                                                                                                                                                                 'گنا '
+                                                                                                                                                                                                 'گیا: '
+                                                                                                                                                                                                 'آج '
+                                                                                                                                                                                                 'کے '
+                                                                                                                                                                                                 'طلبہ '
+                                                                                                                                                                                                 'اس '
+                                                                                                                                                                                                 'سال '
+                                                                                                                                                                                                 'داخل '
+                                                                                                                                                                                                 'اور '
+                                                                                                                                                                                                 'موجود '
+                                                                                                                                                                                                 'ہیں؛ '
+                                                                                                                                                                                                 'نئے '
+                                                                                                                                                                                                 'طلبہ '
+                                                                                                                                                                                                 'پچھلے '
+                                                                                                                                                                                                 'سال '
+                                                                                                                                                                                                 'داخل '
+                                                                                                                                                                                                 'نہیں '
+                                                                                                                                                                                                 'تھے؛ '
+                                                                                                                                                                                                 'جو '
+                                                                                                                                                                                                 'چھوڑ '
+                                                                                                                                                                                                 'گئے '
+                                                                                                                                                                                                 'وہ '
+                                                                                                                                                                                                 'اس '
+                                                                                                                                                                                                 'سال '
+                                                                                                                                                                                                 'داخل '
+                                                                                                                                                                                                 'ہیں '
+                                                                                                                                                                                                 'مگر '
+                                                                                                                                                                                                 'چھوڑ '
+                                                                                                                                                                                                 'جانے '
+                                                                                                                                                                                                 'والے '
+                                                                                                                                                                                                 'درج '
+                                                                                                                                                                                                 'ہیں۔',
+ 'Did not return from {year}': '{year} سے واپس نہیں آئے',
+ 'Left this year': 'اس سال چھوڑ گئے',
+ 'New this year': 'اس سال نئے'}
 
 P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل ہو گیا', 'آج کے تمام {count} پیریڈ مکمل ہو گئے'),
  'At least {count} character': ('کم از کم {count} حرف', 'کم از کم {count} حروف'),
@@ -1013,7 +1053,10 @@ P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل
  '{count} negative record': ('{count} منفی ریکارڈ', '{count} منفی ریکارڈز'),
  '{count} positive record': ('{count} مثبت ریکارڈ', '{count} مثبت ریکارڈز'),
  'recorded by {count} staff member': ('{count} عملہ رکن نے درج کیا', '{count} عملہ ارکان نے درج کیے'),
- '{done} of {count} student with a negative record': ('{count} میں سے {done} طالب علم کا منفی ریکارڈ', '{count} میں سے {done} طلبہ کا منفی ریکارڈ')}
+ '{done} of {count} student with a negative record': ('{count} میں سے {done} طالب علم کا منفی ریکارڈ', '{count} میں سے {done} طلبہ کا منفی ریکارڈ'),
+ '{count} left': ('{count} چھوڑ گیا', '{count} چھوڑ گئے'),
+ '{count} new': ('{count} نیا', '{count} نئے'),
+ '{count} student enrolled in {year}': ('{year} میں {count} طالب علم داخل', '{year} میں {count} طلبہ داخل')}
 
 EXTRA = {'Present - Late': 'حاضر - دیر سے', 'Present - Offsite': 'حاضر - اسکول سے باہر',
          'Formative': 'تشکیلی', 'Summative': 'مجموعی', 'Not Classified': 'غیر درجہ بند'}

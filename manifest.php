@@ -15,7 +15,7 @@ $description = "Mobile app API for School Connect, an app for Gibbon — provide
 $entryURL    = "index.php";
 $type        = "Additional";
 $category    = "Other";
-$version     = "1.16.30"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
+$version     = "1.16.31"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
                           // bump this whenever a change on the PHP side ships, matching
                           // whichever app version it was released alongside. Not every
                           // Flutter build number needs a bump here, just PHP module
@@ -325,6 +325,15 @@ $version     = "1.16.30"; // Tracks the Flutter app's marketing version (pubspec
                           // Planner_viewEditAllClasses or _viewOnly, else the
                           // classes they teach. Translations for both in all
                           // languages. No schema change.
+                          //
+                          // 1.16.31: Insights "enrolment" (insights.php action
+                          // enrolment): students today by year group and form
+                          // group, new this year, left this year and not returned
+                          // from last year, as Gibbon's Age & Gender Summary and
+                          // Admissions New/Left Students reports count them;
+                          // whole school with Form Group Summary or Age & Gender
+                          // Summary, lists with New Students / Left Students.
+                          // Translations in all languages. No schema change.
 $author      = "Tieku Bortei-Doku / High Point Education";
 $url         = "https://highpointedu.com";
 

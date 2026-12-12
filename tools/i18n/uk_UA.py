@@ -848,7 +848,38 @@ T = {'A punctuation mark or space': 'Розділовий знак або про
  'This term so far': 'Цей семестр досі',
  'This week': 'Цього тижня',
  'Next week': 'Наступного тижня',
- 'Last school week': 'Останній навчальний тиждень'}
+ 'Last school week': 'Останній навчальний тиждень',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'Пораховано '
+                                                                                                                                                                                                 'як у '
+                                                                                                                                                                                                 'звітах '
+                                                                                                                                                                                                 'Gibbon: '
+                                                                                                                                                                                                 'сьогоднішні '
+                                                                                                                                                                                                 'учні '
+                                                                                                                                                                                                 'зараховані '
+                                                                                                                                                                                                 'цього '
+                                                                                                                                                                                                 'року '
+                                                                                                                                                                                                 'й '
+                                                                                                                                                                                                 'навчаються; '
+                                                                                                                                                                                                 'нові '
+                                                                                                                                                                                                 'учні '
+                                                                                                                                                                                                 'не '
+                                                                                                                                                                                                 'були '
+                                                                                                                                                                                                 'зараховані '
+                                                                                                                                                                                                 'минулого '
+                                                                                                                                                                                                 'року; '
+                                                                                                                                                                                                 'ті, '
+                                                                                                                                                                                                 'хто '
+                                                                                                                                                                                                 'вибув, '
+                                                                                                                                                                                                 'зараховані '
+                                                                                                                                                                                                 'цього '
+                                                                                                                                                                                                 'року, '
+                                                                                                                                                                                                 'але '
+                                                                                                                                                                                                 'позначені '
+                                                                                                                                                                                                 'як '
+                                                                                                                                                                                                 'вибулі.',
+ 'Did not return from {year}': 'Не повернулися з {year}',
+ 'Left this year': 'Вибули цього року',
+ 'New this year': 'Нові цього року'}
 
 P = {'All {count} class done for today': ('Усі уроки на сьогодні завершено ({count})',
                                       'Усі уроки на сьогодні завершено ({count})',
@@ -932,7 +963,10 @@ P = {'All {count} class done for today': ('Усі уроки на сьогодн
  '{done} of {count} student with a negative record': ('Учні з негативним записом: {done} з {count}',
                                                       'Учні з негативним записом: {done} з {count}',
                                                       'Учні з негативним записом: {done} з {count}',
-                                                      'Учні з негативним записом: {done} з {count}')}
+                                                      'Учні з негативним записом: {done} з {count}'),
+ '{count} left': ('Вибули: {count}', 'Вибули: {count}', 'Вибули: {count}', 'Вибули: {count}'),
+ '{count} new': ('Нові: {count}', 'Нові: {count}', 'Нові: {count}', 'Нові: {count}'),
+ '{count} student enrolled in {year}': ('Зараховані у {year}: {count}', 'Зараховані у {year}: {count}', 'Зараховані у {year}: {count}', 'Зараховані у {year}: {count}')}
 
 EXTRA = {'Present - Late': 'Присутність - запізнення', 'Present - Offsite': 'Присутність - поза школою',
          'Formative': 'Формувальне', 'Summative': 'Підсумкове', 'Not Classified': 'Не класифіковано'}

@@ -869,7 +869,41 @@ T = {'A punctuation mark or space': 'Interpunkcijski znak ili razmak',
  'This term so far': 'Ovo polugodište do sada',
  'This week': 'Ovaj tjedan',
  'Next week': 'Sljedeći tjedan',
- 'Last school week': 'Posljednji školski tjedan'}
+ 'Last school week': 'Posljednji školski tjedan',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'Brojano '
+                                                                                                                                                                                                 'kao '
+                                                                                                                                                                                                 'u '
+                                                                                                                                                                                                 'Gibbonovim '
+                                                                                                                                                                                                 'izvješćima: '
+                                                                                                                                                                                                 'današnji '
+                                                                                                                                                                                                 'učenici '
+                                                                                                                                                                                                 'upisani '
+                                                                                                                                                                                                 'su '
+                                                                                                                                                                                                 'ove '
+                                                                                                                                                                                                 'godine '
+                                                                                                                                                                                                 'i '
+                                                                                                                                                                                                 'aktivni; '
+                                                                                                                                                                                                 'novi '
+                                                                                                                                                                                                 'nisu '
+                                                                                                                                                                                                 'bili '
+                                                                                                                                                                                                 'upisani '
+                                                                                                                                                                                                 'prošle '
+                                                                                                                                                                                                 'godine; '
+                                                                                                                                                                                                 'oni '
+                                                                                                                                                                                                 'koji '
+                                                                                                                                                                                                 'su '
+                                                                                                                                                                                                 'otišli '
+                                                                                                                                                                                                 'upisani '
+                                                                                                                                                                                                 'su '
+                                                                                                                                                                                                 'ove '
+                                                                                                                                                                                                 'godine, '
+                                                                                                                                                                                                 'ali '
+                                                                                                                                                                                                 'označeni '
+                                                                                                                                                                                                 'kao '
+                                                                                                                                                                                                 'ispisani.',
+ 'Did not return from {year}': 'Nisu se vratili iz {year}',
+ 'Left this year': 'Ispisani ove godine',
+ 'New this year': 'Novi ove godine'}
 
 P = {'All {count} class done for today': ('Današnja nastava je završena ({count} sat)', 'Današnja nastava je završena ({count} sata)', 'Današnja nastava je završena ({count} sati)'),
  'At least {count} character': ('Barem {count} znak', 'Barem {count} znaka', 'Barem {count} znakova'),
@@ -925,7 +959,10 @@ P = {'All {count} class done for today': ('Današnja nastava je završena ({coun
  'recorded by {count} staff member': ('Zapisali djelatnici: {count}', 'Zapisali djelatnici: {count}', 'Zapisali djelatnici: {count}'),
  '{done} of {count} student with a negative record': ('Učenici s negativnim zapisom: {done} od {count}',
                                                       'Učenici s negativnim zapisom: {done} od {count}',
-                                                      'Učenici s negativnim zapisom: {done} od {count}')}
+                                                      'Učenici s negativnim zapisom: {done} od {count}'),
+ '{count} left': ('Ispisani: {count}', 'Ispisani: {count}', 'Ispisani: {count}'),
+ '{count} new': ('Novi: {count}', 'Novi: {count}', 'Novi: {count}'),
+ '{count} student enrolled in {year}': ('Upisani {year}: {count}', 'Upisani {year}: {count}', 'Upisani {year}: {count}')}
 
 EXTRA = {'Present - Late': 'Prisutan - kasni', 'Present - Offsite': 'Prisutan - izvan škole',
          'Formative': 'Formativno', 'Summative': 'Sumativno', 'Not Classified': 'Nerazvrstano'}

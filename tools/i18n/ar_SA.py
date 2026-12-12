@@ -823,7 +823,38 @@ T = {'A punctuation mark or space': 'علامة ترقيم أو مسافة',
  'This term so far': 'هذا الفصل الدراسي حتى الآن',
  'This week': 'هذا الأسبوع',
  'Next week': 'الأسبوع القادم',
- 'Last school week': 'آخر أسبوع دراسي'}
+ 'Last school week': 'آخر أسبوع دراسي',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'محسوبة '
+                                                                                                                                                                                                 'كما '
+                                                                                                                                                                                                 'في '
+                                                                                                                                                                                                 'تقارير '
+                                                                                                                                                                                                 'Gibbon: '
+                                                                                                                                                                                                 'طلاب '
+                                                                                                                                                                                                 'اليوم '
+                                                                                                                                                                                                 'مسجلون '
+                                                                                                                                                                                                 'هذا '
+                                                                                                                                                                                                 'العام '
+                                                                                                                                                                                                 'وحاليون؛ '
+                                                                                                                                                                                                 'الطلاب '
+                                                                                                                                                                                                 'الجدد '
+                                                                                                                                                                                                 'لم '
+                                                                                                                                                                                                 'يكونوا '
+                                                                                                                                                                                                 'مسجلين '
+                                                                                                                                                                                                 'العام '
+                                                                                                                                                                                                 'الماضي؛ '
+                                                                                                                                                                                                 'الطلاب '
+                                                                                                                                                                                                 'الذين '
+                                                                                                                                                                                                 'غادروا '
+                                                                                                                                                                                                 'مسجلون '
+                                                                                                                                                                                                 'هذا '
+                                                                                                                                                                                                 'العام '
+                                                                                                                                                                                                 'لكنهم '
+                                                                                                                                                                                                 'مُعلَّمون '
+                                                                                                                                                                                                 'بأنهم '
+                                                                                                                                                                                                 'غادروا.',
+ 'Did not return from {year}': 'لم يعودوا من {year}',
+ 'Left this year': 'غادروا هذا العام',
+ 'New this year': 'جدد هذا العام'}
 
 P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف واحد على الأقل', 'حرفان على الأقل', '{count} أحرف على الأقل', '{count} حرفًا على الأقل', '{count} حرف على الأقل'),
  'Behaviour records saved for {count} student!': ('تم حفظ سجلات السلوك لـ {count} طالب!',
@@ -961,7 +992,15 @@ P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف 
                                                       'طلاب لديهم سجل سلبي: {done} من {count}',
                                                       'طلاب لديهم سجل سلبي: {done} من {count}',
                                                       'طلاب لديهم سجل سلبي: {done} من {count}',
-                                                      'طلاب لديهم سجل سلبي: {done} من {count}')}
+                                                      'طلاب لديهم سجل سلبي: {done} من {count}'),
+ '{count} left': ('غادروا: {count}', 'غادروا: {count}', 'غادروا: {count}', 'غادروا: {count}', 'غادروا: {count}', 'غادروا: {count}'),
+ '{count} new': ('جدد: {count}', 'جدد: {count}', 'جدد: {count}', 'جدد: {count}', 'جدد: {count}', 'جدد: {count}'),
+ '{count} student enrolled in {year}': ('المسجلون في {year}: {count}',
+                                        'المسجلون في {year}: {count}',
+                                        'المسجلون في {year}: {count}',
+                                        'المسجلون في {year}: {count}',
+                                        'المسجلون في {year}: {count}',
+                                        'المسجلون في {year}: {count}')}
 
 GAPS = {'Auto-Enrol Courses?': 'التسجيل التلقائي في المناهج؟',
  'Data Updates': 'تحديثات البيانات',

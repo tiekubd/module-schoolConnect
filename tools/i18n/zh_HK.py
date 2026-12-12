@@ -551,7 +551,13 @@ T = {'A punctuation mark or space': '一個標點符號或空格',
  'This term so far': '本學期至今',
  'This week': '本週',
  'Next week': '下週',
- 'Last school week': '最後一個上課週'}
+ 'Last school week': '最後一個上課週',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": '按 '
+                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                 '報告的方式計算：今日學生為本學年註冊且在讀的學生；新生為上學年未註冊的學生；離校學生為本學年註冊但已標記離校的學生。',
+ 'Did not return from {year}': '{year} 未有回校',
+ 'Left this year': '本學年離校',
+ 'New this year': '本學年新生'}
 
 P = {'All {count} class done for today': ('今天全部 {count} 節已完成',),
  'At least {count} character': ('最少 {count} 個字元',),
@@ -599,7 +605,10 @@ P = {'All {count} class done for today': ('今天全部 {count} 節已完成',),
  '{count} negative record': ('{count} 項負面記錄',),
  '{count} positive record': ('{count} 項正面記錄',),
  'recorded by {count} staff member': ('由 {count} 名教職員記錄',),
- '{done} of {count} student with a negative record': ('{count} 名學生中 {done} 名有負面記錄',)}
+ '{done} of {count} student with a negative record': ('{count} 名學生中 {done} 名有負面記錄',),
+ '{count} left': ('{count} 名離校',),
+ '{count} new': ('{count} 名新生',),
+ '{count} student enrolled in {year}': ('{year} 註冊學生 {count} 名',)}
 
 EXTRA = {'Present - Late': '出席 - 遲到', 'Present - Offsite': '出席 - 校外',
          'Formative': '進展性', 'Summative': '總結性', 'Not Classified': '未分類'}

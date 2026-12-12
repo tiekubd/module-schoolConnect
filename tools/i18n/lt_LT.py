@@ -824,7 +824,33 @@ T = {'A punctuation mark or space': 'Skyrybos ženklas arba tarpas',
  'This term so far': 'Šis trimestras iki šiol',
  'This week': 'Ši savaitė',
  'Next week': 'Kita savaitė',
- 'Last school week': 'Paskutinė mokslo savaitė'}
+ 'Last school week': 'Paskutinė mokslo savaitė',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'Skaičiuojama '
+                                                                                                                                                                                                 'kaip '
+                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                 'ataskaitose: '
+                                                                                                                                                                                                 'šiandienos '
+                                                                                                                                                                                                 'mokiniai '
+                                                                                                                                                                                                 'šiais '
+                                                                                                                                                                                                 'metais '
+                                                                                                                                                                                                 'įregistruoti '
+                                                                                                                                                                                                 'ir '
+                                                                                                                                                                                                 'aktyvūs; '
+                                                                                                                                                                                                 'nauji '
+                                                                                                                                                                                                 'pernai '
+                                                                                                                                                                                                 'nebuvo '
+                                                                                                                                                                                                 'įregistruoti; '
+                                                                                                                                                                                                 'išvykę '
+                                                                                                                                                                                                 'šiais '
+                                                                                                                                                                                                 'metais '
+                                                                                                                                                                                                 'įregistruoti, '
+                                                                                                                                                                                                 'bet '
+                                                                                                                                                                                                 'pažymėti '
+                                                                                                                                                                                                 'kaip '
+                                                                                                                                                                                                 'išvykę.',
+ 'Did not return from {year}': 'Negrįžo iš {year}',
+ 'Left this year': 'Išvyko šiais metais',
+ 'New this year': 'Nauji šiais metais'}
 
 P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})'),
  'At least {count} character': ('Bent {count} simbolis', 'Bent {count} simboliai', 'Bent {count} simbolių'),
@@ -876,7 +902,10 @@ P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({c
  'recorded by {count} staff member': ('Įrašė darbuotojų: {count}', 'Įrašė darbuotojų: {count}', 'Įrašė darbuotojų: {count}'),
  '{done} of {count} student with a negative record': ('Mokiniai su neigiamu įrašu: {done} iš {count}',
                                                       'Mokiniai su neigiamu įrašu: {done} iš {count}',
-                                                      'Mokiniai su neigiamu įrašu: {done} iš {count}')}
+                                                      'Mokiniai su neigiamu įrašu: {done} iš {count}'),
+ '{count} left': ('Išvyko: {count}', 'Išvyko: {count}', 'Išvyko: {count}'),
+ '{count} new': ('Nauji: {count}', 'Nauji: {count}', 'Nauji: {count}'),
+ '{count} student enrolled in {year}': ('Įregistruota {year}: {count}', 'Įregistruota {year}: {count}', 'Įregistruota {year}: {count}')}
 
 EXTRA = {'Present - Late': 'Atvyko - pavėlavo', 'Present - Offsite': 'Atvyko - ne mokykloje',
          'Formative': 'Formuojamasis', 'Summative': 'Apibendrinamasis', 'Not Classified': 'Neklasifikuota'}
