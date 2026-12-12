@@ -904,7 +904,42 @@ T = {'A punctuation mark or space': 'Un segno di punteggiatura o uno spazio',
  'This term so far': 'Questo periodo finora',
  'This week': 'Questa settimana',
  'Next week': 'La prossima settimana',
- 'Last school week': 'Ultima settimana di scuola'}
+ 'Last school week': 'Ultima settimana di scuola',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'Contati '
+                                                                                                                                                                                                 'come '
+                                                                                                                                                                                                 'nei '
+                                                                                                                                                                                                 'report '
+                                                                                                                                                                                                 'di '
+                                                                                                                                                                                                 'Gibbon: '
+                                                                                                                                                                                                 'gli '
+                                                                                                                                                                                                 'studenti '
+                                                                                                                                                                                                 'di '
+                                                                                                                                                                                                 'oggi '
+                                                                                                                                                                                                 'sono '
+                                                                                                                                                                                                 'iscritti '
+                                                                                                                                                                                                 "quest'anno "
+                                                                                                                                                                                                 'e '
+                                                                                                                                                                                                 'attivi; '
+                                                                                                                                                                                                 'i '
+                                                                                                                                                                                                 'nuovi '
+                                                                                                                                                                                                 'non '
+                                                                                                                                                                                                 'erano '
+                                                                                                                                                                                                 'iscritti '
+                                                                                                                                                                                                 "l'anno "
+                                                                                                                                                                                                 'scorso; '
+                                                                                                                                                                                                 'chi '
+                                                                                                                                                                                                 'è '
+                                                                                                                                                                                                 'uscito '
+                                                                                                                                                                                                 'è '
+                                                                                                                                                                                                 'iscritto '
+                                                                                                                                                                                                 "quest'anno "
+                                                                                                                                                                                                 'ma '
+                                                                                                                                                                                                 'segnato '
+                                                                                                                                                                                                 'come '
+                                                                                                                                                                                                 'ritirato.',
+ 'Did not return from {year}': 'Non rientrati da {year}',
+ 'Left this year': "Usciti quest'anno",
+ 'New this year': "Nuovi quest'anno"}
 
 P = {'At least {count} character': ('Almeno {count} carattere', 'Almeno {count} caratteri'),
  'Behaviour records saved for {count} student!': ('Nota di comportamento salvata per {count} studente!', 'Note di comportamento salvate per {count} studenti!'),
@@ -952,7 +987,10 @@ P = {'At least {count} character': ('Almeno {count} carattere', 'Almeno {count} 
  '{count} negative record': ('{count} nota negativa', '{count} note negative'),
  '{count} positive record': ('{count} nota positiva', '{count} note positive'),
  'recorded by {count} staff member': ('registrata da {count} membro del personale', 'registrate da {count} membri del personale'),
- '{done} of {count} student with a negative record': ('{done} di {count} studente con una nota negativa', '{done} di {count} studenti con una nota negativa')}
+ '{done} of {count} student with a negative record': ('{done} di {count} studente con una nota negativa', '{done} di {count} studenti con una nota negativa'),
+ '{count} left': ('{count} uscito', '{count} usciti'),
+ '{count} new': ('{count} nuovo', '{count} nuovi'),
+ '{count} student enrolled in {year}': ('{count} studente iscritto nel {year}', '{count} studenti iscritti nel {year}')}
 
 EXTRA = {'Present - Late': 'Presente - In Ritardo', 'Present - Offsite': 'Presente - Fuori Sede',
          'Formative': 'Formativa', 'Summative': 'Sommativa', 'Not Classified': 'Non Classificata'}

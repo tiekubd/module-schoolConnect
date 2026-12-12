@@ -917,7 +917,39 @@ T = {'A punctuation mark or space': 'Ένα σημείο στίξης ή κεν�
  'This term so far': 'Αυτό το τρίμηνο μέχρι τώρα',
  'This week': 'Αυτή την εβδομάδα',
  'Next week': 'Την επόμενη εβδομάδα',
- 'Last school week': 'Τελευταία σχολική εβδομάδα'}
+ 'Last school week': 'Τελευταία σχολική εβδομάδα',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'Μετρημένα '
+                                                                                                                                                                                                 'όπως '
+                                                                                                                                                                                                 'στις '
+                                                                                                                                                                                                 'αναφορές '
+                                                                                                                                                                                                 'του '
+                                                                                                                                                                                                 'Gibbon: '
+                                                                                                                                                                                                 'οι '
+                                                                                                                                                                                                 'σημερινοί '
+                                                                                                                                                                                                 'μαθητές '
+                                                                                                                                                                                                 'είναι '
+                                                                                                                                                                                                 'εγγεγραμμένοι '
+                                                                                                                                                                                                 'φέτος '
+                                                                                                                                                                                                 'και '
+                                                                                                                                                                                                 'ενεργοί· '
+                                                                                                                                                                                                 'οι '
+                                                                                                                                                                                                 'νέοι '
+                                                                                                                                                                                                 'δεν '
+                                                                                                                                                                                                 'ήταν '
+                                                                                                                                                                                                 'εγγεγραμμένοι '
+                                                                                                                                                                                                 'πέρσι· '
+                                                                                                                                                                                                 'όσοι '
+                                                                                                                                                                                                 'αποχώρησαν '
+                                                                                                                                                                                                 'είναι '
+                                                                                                                                                                                                 'εγγεγραμμένοι '
+                                                                                                                                                                                                 'φέτος '
+                                                                                                                                                                                                 'αλλά '
+                                                                                                                                                                                                 'σημειωμένοι '
+                                                                                                                                                                                                 'ως '
+                                                                                                                                                                                                 'αποχωρήσαντες.',
+ 'Did not return from {year}': 'Δεν επέστρεψαν από {year}',
+ 'Left this year': 'Αποχώρησαν φέτος',
+ 'New this year': 'Νέοι φέτος'}
 
 P = {'All {count} class done for today': ('Το σημερινό μάθημα ολοκληρώθηκε', 'Και τα {count} σημερινά μαθήματα ολοκληρώθηκαν'),
  'At least {count} character': ('Τουλάχιστον {count} χαρακτήρας', 'Τουλάχιστον {count} χαρακτήρες'),
@@ -965,7 +997,10 @@ P = {'All {count} class done for today': ('Το σημερινό μάθημα ο
  '{count} negative record': ('{count} αρνητική εγγραφή', '{count} αρνητικές εγγραφές'),
  '{count} positive record': ('{count} θετική εγγραφή', '{count} θετικές εγγραφές'),
  'recorded by {count} staff member': ('καταχωρίστηκε από {count} μέλος του προσωπικού', 'καταχωρίστηκαν από {count} μέλη του προσωπικού'),
- '{done} of {count} student with a negative record': ('{done} από {count} μαθητής με αρνητική εγγραφή', '{done} από {count} μαθητές με αρνητική εγγραφή')}
+ '{done} of {count} student with a negative record': ('{done} από {count} μαθητής με αρνητική εγγραφή', '{done} από {count} μαθητές με αρνητική εγγραφή'),
+ '{count} left': ('{count} αποχώρησε', '{count} αποχώρησαν'),
+ '{count} new': ('{count} νέος', '{count} νέοι'),
+ '{count} student enrolled in {year}': ('{count} μαθητής εγγεγραμμένος το {year}', '{count} μαθητές εγγεγραμμένοι το {year}')}
 
 EXTRA = {'Present - Late': 'Παρών/ούσα - Καθυστέρηση', 'Present - Offsite': 'Παρών/ούσα - Εκτός σχολείου',
          'Formative': 'Διαμορφωτική', 'Summative': 'Τελική', 'Not Classified': 'Χωρίς κατάταξη'}

@@ -14,11 +14,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 
-#: lib/screens/insights_screen.dart:1322 lib/screens/insights_screen.dart:1529
+#: lib/screens/insights_screen.dart:1327 lib/screens/insights_screen.dart:1534
 msgid "4 Weeks"
 msgstr "4 أسابيع"
 
-#: lib/screens/insights_screen.dart:1394
+#: lib/screens/insights_screen.dart:1399
 msgid ""
 "A day counts as absent when the last mark that day is absent; Left counts as"
 " present. A late day is counted once, however many late marks it has. Days "
@@ -28,7 +28,7 @@ msgstr ""
 "ويُحتسب يوم التأخر مرة واحدة مهما تعددت تسجيلات التأخر فيه. لا تُحتسب الأيام"
 " التي تكون فيها المدرسة مغلقة."
 
-#: lib/screens/insights_screen.dart:1996
+#: lib/screens/insights_screen.dart:2283
 msgid ""
 "A lesson on the timetable is planned when its class has a lesson plan in the"
 " Planner that day at an overlapping time, so one plan can cover a double "
@@ -59,7 +59,7 @@ msgid "About & Privacy"
 msgstr "حول التطبيق والخصوصية"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1429
+#: lib/screens/insights_screen.dart:1434
 msgid "Absent {absent} of {count} day ({rate})"
 msgid_plural "Absent {absent} of {count} days ({rate})"
 msgstr[0] "أيام الغياب: {absent} من {count} ({rate})"
@@ -117,7 +117,7 @@ msgstr "جميع الأنواع"
 msgid "All Year Groups"
 msgstr "جميع المراحل الدراسية"
 
-#: lib/screens/insights_screen.dart:2528
+#: lib/screens/insights_screen.dart:2815
 msgid "All marks are entered in the marked columns."
 msgstr "كل الدرجات مُدخلة في الأعمدة المكتملة."
 
@@ -179,7 +179,7 @@ msgstr[5] "{count} حرف على الأقل"
 msgid "Attendance This Year"
 msgstr "الحضور هذا العام"
 
-#: lib/screens/insights_screen.dart:379
+#: lib/screens/insights_screen.dart:384
 msgid "Attendance not taken"
 msgstr "لم يُسجَّل الحضور"
 
@@ -187,7 +187,7 @@ msgstr "لم يُسجَّل الحضور"
 msgid "Attendance not taken yet today"
 msgstr "لم يُسجَّل الحضور اليوم بعد"
 
-#: lib/screens/insights_screen.dart:663
+#: lib/screens/insights_screen.dart:668
 msgid "Attendance rate"
 msgstr "نسبة الحضور"
 
@@ -196,11 +196,11 @@ msgstr "نسبة الحضور"
 msgid "Attendance saved!"
 msgstr "تم حفظ الحضور!"
 
-#: lib/screens/insights_screen.dart:379
+#: lib/screens/insights_screen.dart:384
 msgid "Attendance taken"
 msgstr "تم تسجيل الحضور"
 
-#: lib/screens/insights_screen.dart:1216
+#: lib/screens/insights_screen.dart:1221
 msgid "Average"
 msgstr "المتوسط"
 
@@ -208,7 +208,7 @@ msgstr "المتوسط"
 msgid "Behaviour record saved!"
 msgstr "تم حفظ سجل السلوك!"
 
-#: lib/screens/insights_screen.dart:1647
+#: lib/screens/insights_screen.dart:1652
 msgid ""
 "Behaviour records of current students, as in Gibbon's Find Behaviour "
 "Patterns."
@@ -226,7 +226,7 @@ msgstr[3] "تم حفظ سجلات السلوك لـ {count} طلاب!"
 msgstr[4] "تم حفظ سجلات السلوك لـ {count} طالبًا!"
 msgstr[5] "تم حفظ سجلات السلوك لـ {count} طالب!"
 
-#: lib/screens/insights_screen.dart:1646
+#: lib/screens/insights_screen.dart:1651
 msgid ""
 "Behaviour records you created for current students, as in Gibbon's Behaviour"
 " module."
@@ -330,7 +330,7 @@ msgstr "التسجيل في الشعب"
 msgid "Class Roster"
 msgstr "قائمة الشعبة"
 
-#: lib/screens/insights_screen.dart:2470
+#: lib/screens/insights_screen.dart:2757
 msgid "Class average"
 msgstr "متوسط الصف"
 
@@ -440,8 +440,8 @@ msgstr "تعذّر إنشاء اسم المستخدم"
 msgid "Could not load Form Groups"
 msgstr "تعذّر تحميل الصفوف الدراسية"
 
-#: lib/screens/insights_screen.dart:1286 lib/screens/insights_screen.dart:1510
-#: lib/screens/insights_screen.dart:167
+#: lib/screens/insights_screen.dart:1291 lib/screens/insights_screen.dart:1515
+#: lib/screens/insights_screen.dart:172
 msgid "Could not load Insights"
 msgstr "تعذّر تحميل الرؤى"
 
@@ -737,6 +737,16 @@ msgstr "تعذّر تبديل السنة الدراسية"
 msgid "Could not update"
 msgstr "تعذّر التحديث"
 
+#: lib/screens/insights_screen.dart:2003
+msgid ""
+"Counted as in Gibbon's reports: students today are enrolled this year with "
+"status Full; new students were not enrolled last year; students who left are"
+" enrolled this year with status Left."
+msgstr ""
+"محسوبة كما في تقارير Gibbon: طلاب اليوم مسجلون هذا العام وحاليون؛ الطلاب "
+"الجدد لم يكونوا مسجلين العام الماضي؛ الطلاب الذين غادروا مسجلون هذا العام "
+"لكنهم مُعلَّمون بأنهم غادروا."
+
 #: lib/screens/staff_edit_screen.dart:288
 msgid "Country of Origin"
 msgstr "بلد المنشأ"
@@ -801,6 +811,11 @@ msgstr "حذف المستخدم"
 #: lib/screens/about_screen.dart:214
 msgid "Developed by High Point Education"
 msgstr "من تطوير High Point Education"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1956
+msgid "Did not return from {year}"
+msgstr "لم يعودوا من {year}"
 
 #: lib/screens/markbook_entry_screen.dart:311
 #: lib/screens/student_marks_screen.dart:162
@@ -883,7 +898,7 @@ msgstr "الاسم الرسمي لمخاطبة أولياء الأمور"
 msgid "From a class register"
 msgstr "من سجل حضور شعبة"
 
-#: lib/screens/insights_screen.dart:1203
+#: lib/screens/insights_screen.dart:1208
 msgid "From class registers: each lesson counts once."
 msgstr "من سجلات حضور الشعب: تُحتسب كل حصة مرة واحدة."
 
@@ -987,7 +1002,7 @@ msgstr ""
 "تتطلب ميزة الدخول باسم مستخدم آخر وحدة School Connect بالإصدار 1.16.09 أو "
 "أحدث على خادم المدرسة."
 
-#: lib/screens/dashboard_screen.dart:798 lib/screens/insights_screen.dart:125
+#: lib/screens/dashboard_screen.dart:798 lib/screens/insights_screen.dart:130
 msgid "Insights"
 msgstr "رؤى"
 
@@ -1034,7 +1049,7 @@ msgstr "آخر 10 أيام دراسية — حسب الحصة"
 msgid "Last 20 school days"
 msgstr "آخر 20 يومًا دراسيًا"
 
-#: lib/screens/insights_screen.dart:1434
+#: lib/screens/insights_screen.dart:1439
 msgid "Last absent"
 msgstr "آخر غياب"
 
@@ -1042,16 +1057,16 @@ msgstr "آخر غياب"
 msgid "Last class of the day"
 msgstr "آخر حصة في اليوم"
 
-#: lib/screens/insights_screen.dart:2406
+#: lib/screens/insights_screen.dart:2693
 msgid "Last marked"
 msgstr "آخر رصد"
 
-#: lib/screens/insights_screen.dart:1873
+#: lib/screens/insights_screen.dart:2160
 msgid "Last school week"
 msgstr "آخر أسبوع دراسي"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1427
+#: lib/screens/insights_screen.dart:1432
 msgid "Late {late} of {count} day"
 msgid_plural "Late {late} of {count} days"
 msgstr[0] "أيام التأخر: {late} من {count}"
@@ -1061,11 +1076,11 @@ msgstr[3] "أيام التأخر: {late} من {count}"
 msgstr[4] "أيام التأخر: {late} من {count}"
 msgstr[5] "أيام التأخر: {late} من {count}"
 
-#: lib/screens/insights_screen.dart:1360
+#: lib/screens/insights_screen.dart:1365
 msgid "Lates"
 msgstr "التأخرات"
 
-#: lib/screens/insights_screen.dart:1217
+#: lib/screens/insights_screen.dart:1222
 msgid "Latest week"
 msgstr "آخر أسبوع"
 
@@ -1073,11 +1088,15 @@ msgstr "آخر أسبوع"
 msgid "Left (user status)"
 msgstr "غادر"
 
+#: lib/screens/insights_screen.dart:1950 lib/screens/insights_screen.dart:1951
+msgid "Left this year"
+msgstr "غادروا هذا العام"
+
 #: lib/screens/my_timetable_screen.dart:601
 msgid "Lesson planning is coming soon"
 msgstr "تخطيط الدروس قادم قريبًا"
 
-#: lib/screens/insights_screen.dart:2124
+#: lib/screens/insights_screen.dart:2411
 msgid "Lessons planned each week"
 msgstr "الحصص المُخطَّطة كل أسبوع"
 
@@ -1129,7 +1148,7 @@ msgid "Mark read"
 msgstr "تحديد كمقروء"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2509
+#: lib/screens/insights_screen.dart:2796
 msgid "Marked {date}"
 msgstr "رُصد في {date}"
 
@@ -1138,7 +1157,7 @@ msgstr "رُصد في {date}"
 msgid "Master Timetable"
 msgstr "الجدول المدرسي العام"
 
-#: lib/screens/insights_screen.dart:2303
+#: lib/screens/insights_screen.dart:2590
 msgid "Missing marks"
 msgstr "درجات ناقصة"
 
@@ -1169,17 +1188,21 @@ msgstr "شعبي"
 msgid "Name and Short Name are required"
 msgstr "الاسم والاسم المختصر مطلوبان"
 
+#: lib/screens/insights_screen.dart:1946 lib/screens/insights_screen.dart:1947
+msgid "New this year"
+msgstr "جدد هذا العام"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:152
 #: lib/screens/dashboard_screen.dart:766
 msgid "Next class: {class}"
 msgstr "الحصة التالية: {class}"
 
-#: lib/screens/insights_screen.dart:2151
+#: lib/screens/insights_screen.dart:2438
 msgid "Next lesson without a plan"
 msgstr "الحصة التالية بلا خطة"
 
-#: lib/screens/insights_screen.dart:1872
+#: lib/screens/insights_screen.dart:2159
 msgid "Next week"
 msgstr "الأسبوع القادم"
 
@@ -1207,11 +1230,11 @@ msgstr ""
 "لا إعلانات، ولا تحليلات، ولا تتبع، ولا تقارير أعطال، ولا خدمات إشعارات "
 "فورية. التطبيق لا يبيع بياناتك ولا يشاركها أبدًا."
 
-#: lib/screens/insights_screen.dart:927
+#: lib/screens/insights_screen.dart:932
 msgid "No attendance has been recorded in this period yet."
 msgstr "لم يُسجَّل أي حضور في هذه الفترة بعد."
 
-#: lib/screens/insights_screen.dart:1575
+#: lib/screens/insights_screen.dart:1580
 msgid "No behaviour records in this period."
 msgstr "لا توجد سجلات سلوك في هذه الفترة."
 
@@ -1231,7 +1254,7 @@ msgstr "لا يوجد أبناء مرتبطون بهذا الحساب"
 msgid "No class"
 msgstr "لا حصة"
 
-#: lib/screens/insights_screen.dart:427
+#: lib/screens/insights_screen.dart:432
 msgid "No classes are timetabled on this day."
 msgstr "لا توجد شعب مجدولة في هذا اليوم."
 
@@ -1245,7 +1268,7 @@ msgstr "لم يُعثر على شعب"
 msgid "No classes in this room today"
 msgstr "لا توجد حصص في هذه القاعة اليوم"
 
-#: lib/screens/insights_screen.dart:2320
+#: lib/screens/insights_screen.dart:2607
 msgid "No classes match this filter."
 msgstr "لا توجد صفوف تطابق هذا التصفية."
 
@@ -1257,7 +1280,7 @@ msgstr "لا توجد حصص مجدولة"
 msgid "No classes scheduled today"
 msgstr "لا توجد حصص مجدولة اليوم"
 
-#: lib/screens/insights_screen.dart:1964 lib/screens/insights_screen.dart:2320
+#: lib/screens/insights_screen.dart:2251 lib/screens/insights_screen.dart:2607
 msgid "No classes to show."
 msgstr "لا توجد صفوف لعرضها."
 
@@ -1269,7 +1292,7 @@ msgstr "لا توجد شعب بعد"
 msgid "No columns in this term."
 msgstr "لا توجد أعمدة في هذا الفصل الدراسي."
 
-#: lib/screens/insights_screen.dart:2196 lib/screens/insights_screen.dart:2490
+#: lib/screens/insights_screen.dart:2483 lib/screens/insights_screen.dart:2777
 msgid "No columns this term"
 msgstr "لا أعمدة في هذا الفصل الدراسي"
 
@@ -1332,7 +1355,7 @@ msgstr "لا توجد إدخالات في سجل الدرجات بعد"
 msgid "No matches found"
 msgstr "لا توجد نتائج"
 
-#: lib/screens/insights_screen.dart:1623
+#: lib/screens/insights_screen.dart:1628
 msgid "No negative records in this period."
 msgstr "لا توجد سجلات سلبية في هذه الفترة."
 
@@ -1356,17 +1379,17 @@ msgstr "لم يُعثر على أشخاص"
 msgid "No phone on record"
 msgstr "لا يوجد هاتف مسجل"
 
-#: lib/screens/insights_screen.dart:1623
+#: lib/screens/insights_screen.dart:1628
 msgid "No positive records in this period."
 msgstr "لا توجد سجلات إيجابية في هذه الفترة."
 
-#: lib/screens/insights_screen.dart:669 lib/screens/insights_screen.dart:750
+#: lib/screens/insights_screen.dart:674 lib/screens/insights_screen.dart:755
 #: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "لا يوجد سجل"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1788
+#: lib/screens/insights_screen.dart:1793
 msgid "No records: {list}"
 msgstr "بلا سجلات: {list}"
 
@@ -1393,11 +1416,11 @@ msgstr "لا يوجد طلبة مسجلون هذا العام"
 msgid "No students found"
 msgstr "لم يُعثر على طلبة"
 
-#: lib/screens/insights_screen.dart:1370
+#: lib/screens/insights_screen.dart:1375
 msgid "No students were absent in this period."
 msgstr "لم يتغيب أي طالب في هذه الفترة."
 
-#: lib/screens/insights_screen.dart:1370
+#: lib/screens/insights_screen.dart:1375
 msgid "No students were late in this period."
 msgstr "لم يتأخر أي طالب في هذه الفترة."
 
@@ -1417,7 +1440,7 @@ msgstr "لا يوجد جدول مدرسي لهذا اليوم"
 msgid "No timetable for today"
 msgstr "لا يوجد جدول مدرسي اليوم"
 
-#: lib/screens/insights_screen.dart:1942
+#: lib/screens/insights_screen.dart:2229
 msgid "No timetabled lessons this term."
 msgstr "لا توجد حصص في الجدول في هذا الفصل الدراسي."
 
@@ -1452,8 +1475,8 @@ msgstr "غير مسجل حاليًا"
 msgid "Not enrolled in any classes yet"
 msgstr "غير مسجل في أي شعبة بعد"
 
-#: lib/screens/insights_screen.dart:2509 lib/screens/insights_screen.dart:386
-#: lib/screens/insights_screen.dart:484
+#: lib/screens/insights_screen.dart:2796 lib/screens/insights_screen.dart:391
+#: lib/screens/insights_screen.dart:489
 msgid "Not marked"
 msgstr "لم يُسجَّل بعد"
 
@@ -1485,11 +1508,11 @@ msgstr ""
 "غير متاح هنا بعد — التسجيل هنا لا يضيف المناهج تلقائيًا. أكمل التسجيل في "
 "المناهج عبر الموقع إذا احتاج هذا الطالب ذلك."
 
-#: lib/screens/insights_screen.dart:2302
+#: lib/screens/insights_screen.dart:2589
 msgid "Nothing marked"
 msgstr "لم يُرصد شيء"
 
-#: lib/screens/insights_screen.dart:2197
+#: lib/screens/insights_screen.dart:2484
 msgid "Nothing marked yet"
 msgstr "لم يُرصد شيء بعد"
 
@@ -1690,15 +1713,15 @@ msgstr "الحضور الأخير"
 msgid "Recorded earlier today"
 msgstr "سُجِّل في وقت سابق اليوم"
 
-#: lib/screens/insights_screen.dart:1677
+#: lib/screens/insights_screen.dart:1682
 msgid "Records each week"
 msgstr "السجلات كل أسبوع"
 
-#: lib/screens/insights_screen.dart:110
+#: lib/screens/insights_screen.dart:113
 msgid "Registers"
 msgstr "السجلات"
 
-#: lib/screens/insights_screen.dart:476
+#: lib/screens/insights_screen.dart:481
 msgid "Registers taken"
 msgstr "سجلات الحضور المُسجَّلة"
 
@@ -1932,7 +1955,7 @@ msgid ""
 "Students can see these grades (live since {date}). Hidden from parents."
 msgstr "يرى الطلبة هذه الدرجات (ظاهرة منذ {date}). مخفية عن أولياء الأمور."
 
-#: lib/screens/insights_screen.dart:2525
+#: lib/screens/insights_screen.dart:2812
 msgid "Students missing marks"
 msgstr "طلاب لديهم درجات ناقصة"
 
@@ -2086,15 +2109,15 @@ msgstr ""
 "سيؤدي هذا إلى حذف جميع بيانات التسجيل والجدول المدرسي لهذه الشعبة. لا يمكن "
 "التراجع عن ذلك."
 
-#: lib/screens/insights_screen.dart:2148
+#: lib/screens/insights_screen.dart:2435
 msgid "This term"
 msgstr "هذا الفصل الدراسي"
 
-#: lib/screens/insights_screen.dart:2075
+#: lib/screens/insights_screen.dart:2362
 msgid "This term so far"
 msgstr "هذا الفصل الدراسي حتى الآن"
 
-#: lib/screens/insights_screen.dart:2343
+#: lib/screens/insights_screen.dart:2630
 msgid ""
 "This term's columns. A missing mark is a student in the class with no mark "
 "in a column marked complete. Averages are worked out as in Gibbon's "
@@ -2105,7 +2128,7 @@ msgstr ""
 "مُعلَّم كمكتمل. تُحسب المتوسطات كما في سجل الدرجات في Gibbon: مقياس التقييم "
 "الافتراضي، والدرجات الرقمية، ووزن كل عمود."
 
-#: lib/screens/insights_screen.dart:1874
+#: lib/screens/insights_screen.dart:2161
 msgid "This week"
 msgstr "هذا الأسبوع"
 
@@ -2118,7 +2141,7 @@ msgstr "الجدول المدرسي حسب المرفق"
 msgid "Today's Timetable"
 msgstr "جدول اليوم"
 
-#: lib/screens/insights_screen.dart:114
+#: lib/screens/insights_screen.dart:117
 msgid "Trends"
 msgstr "الاتجاهات"
 
@@ -2141,7 +2164,7 @@ msgstr[5] "الفترة التجريبية — {count} يوم متبقٍ"
 msgid "Troubleshoot by seeing the app as another user"
 msgstr "حل المشكلات برؤية التطبيق كمستخدم آخر"
 
-#: lib/screens/insights_screen.dart:188
+#: lib/screens/insights_screen.dart:193
 msgid "Try Again"
 msgstr "حاول مرة أخرى"
 
@@ -2310,7 +2333,7 @@ msgstr "تعرض باسم {name}"
 msgid "Virtual Classroom"
 msgstr "الفصل الافتراضي"
 
-#: lib/screens/insights_screen.dart:943
+#: lib/screens/insights_screen.dart:948
 msgid ""
 "Weekly attendance rate: present out of students marked present or absent. "
 "Days the school is closed are left out."
@@ -2331,7 +2354,7 @@ msgstr "ما لا يفعله التطبيق"
 msgid "What the app keeps on this device"
 msgstr "ما يحتفظ به التطبيق على هذا الجهاز"
 
-#: lib/screens/insights_screen.dart:922 lib/screens/insights_screen.dart:933
+#: lib/screens/insights_screen.dart:927 lib/screens/insights_screen.dart:938
 msgid "Whole School"
 msgstr "المدرسة كلها"
 
@@ -2367,7 +2390,7 @@ msgstr ""
 msgid "You can use this section to record your own homework."
 msgstr "يمكنك استخدام هذا القسم لتسجيل واجباتك المنزلية الخاصة."
 
-#: lib/screens/insights_screen.dart:129
+#: lib/screens/insights_screen.dart:134
 msgid "You don't have access to Insights."
 msgstr "ليس لديك إذن الوصول إلى الرؤى."
 
@@ -2445,7 +2468,7 @@ msgid "primary"
 msgstr "أساسي"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1589
+#: lib/screens/insights_screen.dart:1594
 msgid "recorded by {count} staff member"
 msgid_plural "recorded by {count} staff members"
 msgstr[0] "عدد الموظفين المسجِّلين: {count}"
@@ -2456,7 +2479,7 @@ msgstr[4] "عدد الموظفين المسجِّلين: {count}"
 msgstr[5] "عدد الموظفين المسجِّلين: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1432
+#: lib/screens/insights_screen.dart:1437
 msgid "since {date}"
 msgstr "منذ {date}"
 
@@ -2471,7 +2494,7 @@ msgid "{absent} absent of {total} sessions recorded"
 msgstr "{absent} غياب من أصل {total} حصة مسجلة"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1436
+#: lib/screens/insights_screen.dart:1441
 msgid "{count} absence"
 msgid_plural "{count} absences"
 msgstr[0] "الغيابات: {count}"
@@ -2482,7 +2505,7 @@ msgstr[4] "الغيابات: {count}"
 msgstr[5] "الغيابات: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1163 lib/screens/insights_screen.dart:711
+#: lib/screens/dashboard_screen.dart:1163 lib/screens/insights_screen.dart:716
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} غائب"
@@ -2550,7 +2573,7 @@ msgstr[4] "{count} حصة اليوم"
 msgstr[5] "{count} حصة اليوم"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2289
+#: lib/screens/insights_screen.dart:2576
 msgid "{count} class with nothing marked"
 msgid_plural "{count} classes with nothing marked"
 msgstr[0] "صفوف لم يُرصد فيها شيء: {count}"
@@ -2574,7 +2597,7 @@ msgstr[4] "{count} يومًا"
 msgstr[5] "{count} يوم"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1432
+#: lib/screens/insights_screen.dart:1437
 msgid "{count} day in a row"
 msgid_plural "{count} days in a row"
 msgstr[0] "أيام غياب متتالية: {count}"
@@ -2651,8 +2674,19 @@ msgstr[4] "{count} متأخرًا"
 msgstr[5] "{count} متأخر"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2200 lib/screens/insights_screen.dart:2290
-#: lib/screens/insights_screen.dart:2510
+#: lib/screens/insights_screen.dart:2103
+msgid "{count} left"
+msgid_plural "{count} left"
+msgstr[0] "غادروا: {count}"
+msgstr[1] "غادروا: {count}"
+msgstr[2] "غادروا: {count}"
+msgstr[3] "غادروا: {count}"
+msgstr[4] "غادروا: {count}"
+msgstr[5] "غادروا: {count}"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:2487 lib/screens/insights_screen.dart:2577
+#: lib/screens/insights_screen.dart:2797
 msgid "{count} missing mark"
 msgid_plural "{count} missing marks"
 msgstr[0] "درجات ناقصة: {count}"
@@ -2674,7 +2708,7 @@ msgstr[4] "{count} حصة أخرى بعد هذه · {total} اليوم"
 msgstr[5] "{count} حصة أخرى بعد هذه · {total} اليوم"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1822
+#: lib/screens/insights_screen.dart:1827
 msgid "{count} negative record"
 msgid_plural "{count} negative records"
 msgstr[0] "سجلات سلبية: {count}"
@@ -2683,6 +2717,17 @@ msgstr[2] "سجلات سلبية: {count}"
 msgstr[3] "سجلات سلبية: {count}"
 msgstr[4] "سجلات سلبية: {count}"
 msgstr[5] "سجلات سلبية: {count}"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:2102
+msgid "{count} new"
+msgid_plural "{count} new"
+msgstr[0] "جدد: {count}"
+msgstr[1] "جدد: {count}"
+msgstr[2] "جدد: {count}"
+msgstr[3] "جدد: {count}"
+msgstr[4] "جدد: {count}"
+msgstr[5] "جدد: {count}"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/markbook_entry_screen.dart:376
@@ -2698,7 +2743,7 @@ msgstr[4] "لم يُحفظ: {count}"
 msgstr[5] "لم يُحفظ: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:436
+#: lib/screens/insights_screen.dart:441
 msgid "{count} not taken"
 msgid_plural "{count} not taken"
 msgstr[0] "غير مُسجَّل: {count}"
@@ -2720,7 +2765,7 @@ msgid "{count} of {total} students saved"
 msgstr "تم حفظ {count} من {total} طالب"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1823
+#: lib/screens/insights_screen.dart:1828
 msgid "{count} positive record"
 msgid_plural "{count} positive records"
 msgstr[0] "سجلات إيجابية: {count}"
@@ -2731,7 +2776,7 @@ msgstr[4] "سجلات إيجابية: {count}"
 msgstr[5] "سجلات إيجابية: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1575
+#: lib/screens/insights_screen.dart:1580
 msgid "{count} record"
 msgid_plural "{count} records"
 msgstr[0] "السجلات: {count}"
@@ -2811,7 +2856,18 @@ msgstr[4] "{count} طالبًا مسجلًا"
 msgstr[5] "{count} طالب مسجل"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:488
+#: lib/screens/insights_screen.dart:1962
+msgid "{count} student enrolled in {year}"
+msgid_plural "{count} students enrolled in {year}"
+msgstr[0] "المسجلون في {year}: {count}"
+msgstr[1] "المسجلون في {year}: {count}"
+msgstr[2] "المسجلون في {year}: {count}"
+msgstr[3] "المسجلون في {year}: {count}"
+msgstr[4] "المسجلون في {year}: {count}"
+msgstr[5] "المسجلون في {year}: {count}"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:493
 msgid "{count} student in registers not taken"
 msgid_plural "{count} students in registers not taken"
 msgstr[0] "الطلاب في سجلات غير مُسجَّلة: {count}"
@@ -2844,7 +2900,7 @@ msgstr[4] "{count} مستخدمًا"
 msgstr[5] "{count} مستخدم"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2044 lib/screens/insights_screen.dart:2083
+#: lib/screens/insights_screen.dart:2331 lib/screens/insights_screen.dart:2370
 msgid "{count} with homework"
 msgid_plural "{count} with homework"
 msgstr[0] "مع واجب منزلي: {count}"
@@ -2870,7 +2926,7 @@ msgid "{count}m ago"
 msgstr "منذ {count} د"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2270
+#: lib/screens/insights_screen.dart:2557
 msgid "{done} of {count} class fully marked"
 msgid_plural "{done} of {count} classes fully marked"
 msgstr[0] "صفوف مكتملة الرصد: {done} من {count}"
@@ -2881,7 +2937,7 @@ msgstr[4] "صفوف مكتملة الرصد: {done} من {count}"
 msgstr[5] "صفوف مكتملة الرصد: {done} من {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1777
+#: lib/screens/insights_screen.dart:1782
 msgid "{done} of {count} student with a negative record"
 msgid_plural "{done} of {count} students with a negative record"
 msgstr[0] "طلاب لديهم سجل سلبي: {done} من {count}"
@@ -2892,12 +2948,12 @@ msgstr[4] "طلاب لديهم سجل سلبي: {done} من {count}"
 msgstr[5] "طلاب لديهم سجل سلبي: {done} من {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2150 lib/screens/string_store.dart
+#: lib/screens/insights_screen.dart:2437 lib/screens/string_store.dart
 msgid "{label}: "
 msgstr "{label}: "
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2199
+#: lib/screens/insights_screen.dart:2486
 msgid "{marked} of {count} column marked"
 msgid_plural "{marked} of {count} columns marked"
 msgstr[0] "أعمدة مرصودة: {marked} من {count}"
@@ -2908,7 +2964,7 @@ msgstr[4] "أعمدة مرصودة: {marked} من {count}"
 msgstr[5] "أعمدة مرصودة: {marked} من {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1854
+#: lib/screens/insights_screen.dart:2141
 msgid "{planned} of {count} lesson planned"
 msgid_plural "{planned} of {count} lessons planned"
 msgstr[0] "حصص مُخطَّطة: {planned} من {count}"
@@ -2919,7 +2975,7 @@ msgstr[4] "حصص مُخطَّطة: {planned} من {count}"
 msgstr[5] "حصص مُخطَّطة: {planned} من {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:478
+#: lib/screens/insights_screen.dart:483
 msgid "{taken} of {total}"
 msgstr "{taken} من {total}"
 

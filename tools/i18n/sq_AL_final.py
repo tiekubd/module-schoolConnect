@@ -434,4 +434,7 @@ FINAL = {
     'Columns': 'Kolonat',   # Insights Markbook (app 1.16.29)
     'Weighting': 'Ponderimi',   # Insights Markbook (app 1.16.29)
     'Observation': 'Vëzhgim',   # Insights Behaviour (app 1.16.30)
+    'Enrolment': 'Regjistrimi',   # Insights Enrolment (app 1.16.31)
+    'Female': 'Femër',   # Insights Enrolment (app 1.16.31)
+    'Male': 'Mashkull',   # Insights Enrolment (app 1.16.31)
 }

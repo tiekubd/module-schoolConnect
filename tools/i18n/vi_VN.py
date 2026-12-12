@@ -972,7 +972,60 @@ T = {'A punctuation mark or space': 'Một dấu câu hoặc khoảng trắng',
  'This term so far': 'Học kỳ này đến nay',
  'This week': 'Tuần này',
  'Next week': 'Tuần sau',
- 'Last school week': 'Tuần học cuối cùng'}
+ 'Last school week': 'Tuần học cuối cùng',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'Đếm '
+                                                                                                                                                                                                 'như '
+                                                                                                                                                                                                 'trong '
+                                                                                                                                                                                                 'báo '
+                                                                                                                                                                                                 'cáo '
+                                                                                                                                                                                                 'của '
+                                                                                                                                                                                                 'Gibbon: '
+                                                                                                                                                                                                 'học '
+                                                                                                                                                                                                 'sinh '
+                                                                                                                                                                                                 'hôm '
+                                                                                                                                                                                                 'nay '
+                                                                                                                                                                                                 'là '
+                                                                                                                                                                                                 'những '
+                                                                                                                                                                                                 'em '
+                                                                                                                                                                                                 'đăng '
+                                                                                                                                                                                                 'ký '
+                                                                                                                                                                                                 'năm '
+                                                                                                                                                                                                 'nay '
+                                                                                                                                                                                                 'và '
+                                                                                                                                                                                                 'đang '
+                                                                                                                                                                                                 'học; '
+                                                                                                                                                                                                 'học '
+                                                                                                                                                                                                 'sinh '
+                                                                                                                                                                                                 'mới '
+                                                                                                                                                                                                 'là '
+                                                                                                                                                                                                 'những '
+                                                                                                                                                                                                 'em '
+                                                                                                                                                                                                 'không '
+                                                                                                                                                                                                 'đăng '
+                                                                                                                                                                                                 'ký '
+                                                                                                                                                                                                 'năm '
+                                                                                                                                                                                                 'ngoái; '
+                                                                                                                                                                                                 'học '
+                                                                                                                                                                                                 'sinh '
+                                                                                                                                                                                                 'đã '
+                                                                                                                                                                                                 'nghỉ '
+                                                                                                                                                                                                 'là '
+                                                                                                                                                                                                 'những '
+                                                                                                                                                                                                 'em '
+                                                                                                                                                                                                 'đăng '
+                                                                                                                                                                                                 'ký '
+                                                                                                                                                                                                 'năm '
+                                                                                                                                                                                                 'nay '
+                                                                                                                                                                                                 'nhưng '
+                                                                                                                                                                                                 'được '
+                                                                                                                                                                                                 'đánh '
+                                                                                                                                                                                                 'dấu '
+                                                                                                                                                                                                 'là '
+                                                                                                                                                                                                 'đã '
+                                                                                                                                                                                                 'nghỉ.',
+ 'Did not return from {year}': 'Không quay lại từ {year}',
+ 'Left this year': 'Nghỉ trong năm nay',
+ 'New this year': 'Mới trong năm nay'}
 
 P = {'All {count} class done for today': ('Đã xong cả {count} tiết học hôm nay',),
  'At least {count} character': ('Ít nhất {count} ký tự',),
@@ -1020,7 +1073,10 @@ P = {'All {count} class done for today': ('Đã xong cả {count} tiết học h
  '{count} negative record': ('{count} bản ghi tiêu cực',),
  '{count} positive record': ('{count} bản ghi tích cực',),
  'recorded by {count} staff member': ('do {count} nhân viên ghi nhận',),
- '{done} of {count} student with a negative record': ('{done}/{count} học sinh có bản ghi tiêu cực',)}
+ '{done} of {count} student with a negative record': ('{done}/{count} học sinh có bản ghi tiêu cực',),
+ '{count} left': ('{count} nghỉ',),
+ '{count} new': ('{count} mới',),
+ '{count} student enrolled in {year}': ('{count} học sinh đăng ký năm {year}',)}
 
 EXTRA = {'Present - Late': 'Có mặt - Đi muộn', 'Present - Offsite': 'Có mặt - Ngoài trường',
          'Formative': 'Thường xuyên', 'Summative': 'Định kỳ', 'Not Classified': 'Chưa phân loại'}

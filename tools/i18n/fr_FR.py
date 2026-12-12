@@ -928,7 +928,46 @@ T = {'A punctuation mark or space': 'Un signe de ponctuation ou une espace',
  'This term so far': 'Ce trimestre jusqu’ici',
  'This week': 'Cette semaine',
  'Next week': 'La semaine prochaine',
- 'Last school week': 'Dernière semaine de cours'}
+ 'Last school week': 'Dernière semaine de cours',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'Compté '
+                                                                                                                                                                                                 'comme '
+                                                                                                                                                                                                 'dans '
+                                                                                                                                                                                                 'les '
+                                                                                                                                                                                                 'rapports '
+                                                                                                                                                                                                 'de '
+                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                 ': '
+                                                                                                                                                                                                 'les '
+                                                                                                                                                                                                 'élèves '
+                                                                                                                                                                                                 'd’aujourd’hui '
+                                                                                                                                                                                                 'sont '
+                                                                                                                                                                                                 'inscrits '
+                                                                                                                                                                                                 'cette '
+                                                                                                                                                                                                 'année '
+                                                                                                                                                                                                 'et '
+                                                                                                                                                                                                 'actifs '
+                                                                                                                                                                                                 '; '
+                                                                                                                                                                                                 'les '
+                                                                                                                                                                                                 'nouveaux '
+                                                                                                                                                                                                 'n’étaient '
+                                                                                                                                                                                                 'pas '
+                                                                                                                                                                                                 'inscrits '
+                                                                                                                                                                                                 'l’an '
+                                                                                                                                                                                                 'dernier '
+                                                                                                                                                                                                 '; '
+                                                                                                                                                                                                 'les '
+                                                                                                                                                                                                 'départs '
+                                                                                                                                                                                                 'sont '
+                                                                                                                                                                                                 'inscrits '
+                                                                                                                                                                                                 'cette '
+                                                                                                                                                                                                 'année '
+                                                                                                                                                                                                 'mais '
+                                                                                                                                                                                                 'marqués '
+                                                                                                                                                                                                 'comme '
+                                                                                                                                                                                                 'partis.',
+ 'Did not return from {year}': 'Non revenus de {year}',
+ 'Left this year': 'Départs cette année',
+ 'New this year': 'Nouveaux cette année'}
 
 P = {'At least {count} character': ('Au moins {count} caractère', 'Au moins {count} caractères'),
  'Behaviour records saved for {count} student!': ('Fiche de comportement enregistrée pour {count} élève\xa0!', 'Fiches de comportement enregistrées pour {count} élèves\xa0!'),
@@ -976,7 +1015,10 @@ P = {'At least {count} character': ('Au moins {count} caractère', 'Au moins {co
  '{count} negative record': ('{count} fiche négative', '{count} fiches négatives'),
  '{count} positive record': ('{count} fiche positive', '{count} fiches positives'),
  'recorded by {count} staff member': ('saisie par {count} membre du personnel', 'saisies par {count} membres du personnel'),
- '{done} of {count} student with a negative record': ('{done} élève sur {count} avec une fiche négative', '{done} élèves sur {count} avec une fiche négative')}
+ '{done} of {count} student with a negative record': ('{done} élève sur {count} avec une fiche négative', '{done} élèves sur {count} avec une fiche négative'),
+ '{count} left': ('{count} départ', '{count} départs'),
+ '{count} new': ('{count} nouveau', '{count} nouveaux'),
+ '{count} student enrolled in {year}': ('{count} élève inscrit en {year}', '{count} élèves inscrits en {year}')}
 
 GAPS = {'By Form Group': 'Par classe',
  'Course': 'Matière',

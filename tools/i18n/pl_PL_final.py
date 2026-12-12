@@ -411,4 +411,5 @@ FINAL = {
     'Weighting': 'Ważenie',   # Insights Markbook (app 1.16.29)
     'Behaviour': 'Zachowanie',   # Insights Behaviour (app 1.16.30)
     'Observation': 'Obserwacja',   # Insights Behaviour (app 1.16.30)
+    'Enrolment': 'Liczba uczniów',   # Insights Enrolment (app 1.16.31)
 }

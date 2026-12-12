@@ -898,7 +898,45 @@ T = {'A punctuation mark or space': 'Um sinal de pontuação ou um espaço',
  'This term so far': 'Este período até agora',
  'This week': 'Esta semana',
  'Next week': 'Próxima semana',
- 'Last school week': 'Última semana de aulas'}
+ 'Last school week': 'Última semana de aulas',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'Contado '
+                                                                                                                                                                                                 'como '
+                                                                                                                                                                                                 'nos '
+                                                                                                                                                                                                 'relatórios '
+                                                                                                                                                                                                 'do '
+                                                                                                                                                                                                 'Gibbon: '
+                                                                                                                                                                                                 'os '
+                                                                                                                                                                                                 'alunos '
+                                                                                                                                                                                                 'de '
+                                                                                                                                                                                                 'hoje '
+                                                                                                                                                                                                 'estão '
+                                                                                                                                                                                                 'matriculados '
+                                                                                                                                                                                                 'este '
+                                                                                                                                                                                                 'ano '
+                                                                                                                                                                                                 'e '
+                                                                                                                                                                                                 'ativos; '
+                                                                                                                                                                                                 'os '
+                                                                                                                                                                                                 'novos '
+                                                                                                                                                                                                 'não '
+                                                                                                                                                                                                 'estavam '
+                                                                                                                                                                                                 'matriculados '
+                                                                                                                                                                                                 'no '
+                                                                                                                                                                                                 'ano '
+                                                                                                                                                                                                 'passado; '
+                                                                                                                                                                                                 'os '
+                                                                                                                                                                                                 'que '
+                                                                                                                                                                                                 'saíram '
+                                                                                                                                                                                                 'estão '
+                                                                                                                                                                                                 'matriculados '
+                                                                                                                                                                                                 'este '
+                                                                                                                                                                                                 'ano, '
+                                                                                                                                                                                                 'mas '
+                                                                                                                                                                                                 'marcados '
+                                                                                                                                                                                                 'como '
+                                                                                                                                                                                                 'desligados.',
+ 'Did not return from {year}': 'Não voltaram de {year}',
+ 'Left this year': 'Saíram este ano',
+ 'New this year': 'Novos este ano'}
 
 P = {'At least {count} character': ('Pelo menos {count} caractere', 'Pelo menos {count} caracteres'),
  'Behaviour records saved for {count} student!': ('Registro de comportamento salvo para {count} aluno!', 'Registros de comportamento salvos para {count} alunos!'),
@@ -946,7 +984,10 @@ P = {'At least {count} character': ('Pelo menos {count} caractere', 'Pelo menos 
  '{count} negative record': ('{count} registro negativo', '{count} registros negativos'),
  '{count} positive record': ('{count} registro positivo', '{count} registros positivos'),
  'recorded by {count} staff member': ('registrado por {count} membro da equipe', 'registrados por {count} membros da equipe'),
- '{done} of {count} student with a negative record': ('{done} de {count} aluno com um registro negativo', '{done} de {count} alunos com um registro negativo')}
+ '{done} of {count} student with a negative record': ('{done} de {count} aluno com um registro negativo', '{done} de {count} alunos com um registro negativo'),
+ '{count} left': ('{count} saiu', '{count} saíram'),
+ '{count} new': ('{count} novo', '{count} novos'),
+ '{count} student enrolled in {year}': ('{count} aluno matriculado em {year}', '{count} alunos matriculados em {year}')}
 
 GAPS = {'Exclude from coverage?': 'Excluir da substituição?',
  'Impersonate User': 'Acessar como usuário',

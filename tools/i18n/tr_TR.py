@@ -807,7 +807,35 @@ T = {'A punctuation mark or space': 'Bir noktalama işareti veya boşluk',
  'This term so far': 'Bu dönem şimdiye kadar',
  'This week': 'Bu hafta',
  'Next week': 'Gelecek hafta',
- 'Last school week': 'Son okul haftası'}
+ 'Last school week': 'Son okul haftası',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'Gibbon '
+                                                                                                                                                                                                 'raporlarındaki '
+                                                                                                                                                                                                 'gibi '
+                                                                                                                                                                                                 'sayılır: '
+                                                                                                                                                                                                 'bugünkü '
+                                                                                                                                                                                                 'öğrenciler '
+                                                                                                                                                                                                 'bu '
+                                                                                                                                                                                                 'yıl '
+                                                                                                                                                                                                 'kayıtlı '
+                                                                                                                                                                                                 've '
+                                                                                                                                                                                                 'etkin; '
+                                                                                                                                                                                                 'yeni '
+                                                                                                                                                                                                 'öğrenciler '
+                                                                                                                                                                                                 'geçen '
+                                                                                                                                                                                                 'yıl '
+                                                                                                                                                                                                 'kayıtlı '
+                                                                                                                                                                                                 'değildi; '
+                                                                                                                                                                                                 'ayrılanlar '
+                                                                                                                                                                                                 'bu '
+                                                                                                                                                                                                 'yıl '
+                                                                                                                                                                                                 'kayıtlı '
+                                                                                                                                                                                                 'ama '
+                                                                                                                                                                                                 'ayrıldı '
+                                                                                                                                                                                                 'olarak '
+                                                                                                                                                                                                 'işaretli.',
+ 'Did not return from {year}': '{year} yılından dönmeyenler',
+ 'Left this year': 'Bu yıl ayrılanlar',
+ 'New this year': 'Bu yıl yeni'}
 
 P = {'At least {count} character': ('En az {count} karakter', 'En az {count} karakter'),
  'Behaviour records saved for {count} student!': ('{count} öğrenci için davranış kaydı kaydedildi!', '{count} öğrenci için davranış kayıtları kaydedildi!'),
@@ -855,7 +883,10 @@ P = {'At least {count} character': ('En az {count} karakter', 'En az {count} kar
  '{count} negative record': ('{count} olumsuz kayıt', '{count} olumsuz kayıt'),
  '{count} positive record': ('{count} olumlu kayıt', '{count} olumlu kayıt'),
  'recorded by {count} staff member': ('{count} personel tarafından kaydedildi', '{count} personel tarafından kaydedildi'),
- '{done} of {count} student with a negative record': ('{count} öğrenciden {done} olumsuz kayıtlı', '{count} öğrenciden {done} olumsuz kayıtlı')}
+ '{done} of {count} student with a negative record': ('{count} öğrenciden {done} olumsuz kayıtlı', '{count} öğrenciden {done} olumsuz kayıtlı'),
+ '{count} left': ('{count} ayrıldı', '{count} ayrıldı'),
+ '{count} new': ('{count} yeni', '{count} yeni'),
+ '{count} student enrolled in {year}': ('{year} yılında {count} kayıtlı öğrenci', '{year} yılında {count} kayıtlı öğrenci')}
 
 EXTRA = {'Present - Late': 'Mevcut - Geç', 'Present - Offsite': 'Mevcut - Okul Dışında',
          'Formative': 'Biçimlendirici', 'Summative': 'Düzey Belirleyici', 'Not Classified': 'Sınıflandırılmamış'}

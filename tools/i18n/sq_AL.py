@@ -925,7 +925,50 @@ T = {'A punctuation mark or space': 'Një shenjë pikësimi ose hapësirë',
  'This term so far': 'Kjo periudhë deri tani',
  'This week': 'Kjo javë',
  'Next week': 'Java tjetër',
- 'Last school week': 'Java e fundit e mësimit'}
+ 'Last school week': 'Java e fundit e mësimit',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'Numëruar '
+                                                                                                                                                                                                 'si '
+                                                                                                                                                                                                 'në '
+                                                                                                                                                                                                 'raportet '
+                                                                                                                                                                                                 'e '
+                                                                                                                                                                                                 'Gibbon: '
+                                                                                                                                                                                                 'nxënësit '
+                                                                                                                                                                                                 'e '
+                                                                                                                                                                                                 'sotëm '
+                                                                                                                                                                                                 'janë '
+                                                                                                                                                                                                 'të '
+                                                                                                                                                                                                 'regjistruar '
+                                                                                                                                                                                                 'këtë '
+                                                                                                                                                                                                 'vit '
+                                                                                                                                                                                                 'dhe '
+                                                                                                                                                                                                 'aktivë; '
+                                                                                                                                                                                                 'të '
+                                                                                                                                                                                                 'rinjtë '
+                                                                                                                                                                                                 'nuk '
+                                                                                                                                                                                                 'ishin '
+                                                                                                                                                                                                 'të '
+                                                                                                                                                                                                 'regjistruar '
+                                                                                                                                                                                                 'vitin '
+                                                                                                                                                                                                 'e '
+                                                                                                                                                                                                 'kaluar; '
+                                                                                                                                                                                                 'ata '
+                                                                                                                                                                                                 'që '
+                                                                                                                                                                                                 'janë '
+                                                                                                                                                                                                 'larguar '
+                                                                                                                                                                                                 'janë '
+                                                                                                                                                                                                 'të '
+                                                                                                                                                                                                 'regjistruar '
+                                                                                                                                                                                                 'këtë '
+                                                                                                                                                                                                 'vit, '
+                                                                                                                                                                                                 'por '
+                                                                                                                                                                                                 'të '
+                                                                                                                                                                                                 'shënuar '
+                                                                                                                                                                                                 'si '
+                                                                                                                                                                                                 'të '
+                                                                                                                                                                                                 'larguar.',
+ 'Did not return from {year}': 'Nuk u kthyen nga {year}',
+ 'Left this year': 'Të larguar këtë vit',
+ 'New this year': 'Të rinj këtë vit'}
 
 P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count} orët e sotme përfunduan'),
  'At least {count} character': ('Të paktën {count} karakter', 'Të paktën {count} karaktere'),
@@ -973,7 +1016,10 @@ P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count}
  '{count} negative record': ('{count} e dhënë negative', '{count} të dhëna negative'),
  '{count} positive record': ('{count} e dhënë pozitive', '{count} të dhëna pozitive'),
  'recorded by {count} staff member': ('regjistruar nga {count} punonjës', 'regjistruar nga {count} punonjës'),
- '{done} of {count} student with a negative record': ('{done} nga {count} nxënës me një të dhënë negative', '{done} nga {count} nxënës me një të dhënë negative')}
+ '{done} of {count} student with a negative record': ('{done} nga {count} nxënës me një të dhënë negative', '{done} nga {count} nxënës me një të dhënë negative'),
+ '{count} left': ('{count} i larguar', '{count} të larguar'),
+ '{count} new': ('{count} i ri', '{count} të rinj'),
+ '{count} student enrolled in {year}': ('{count} nxënës i regjistruar në {year}', '{count} nxënës të regjistruar në {year}')}
 
 EXTRA = {'Present - Late': 'I pranishëm - Vonesë', 'Present - Offsite': 'I pranishëm - Jashtë shkollës',
          'Formative': 'Formuese', 'Summative': 'Përmbledhëse', 'Not Classified': 'E paklasifikuar'}

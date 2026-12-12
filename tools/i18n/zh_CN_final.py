@@ -442,4 +442,5 @@ FINAL = {
     'Columns': '列',   # Insights Markbook (app 1.16.29)
     'Weighting': '权重',   # Insights Markbook (app 1.16.29)
     'Observation': '观察',   # Insights Behaviour (app 1.16.30)
+    'Enrolment': '学生人数',   # Insights Enrolment (app 1.16.31)
 }

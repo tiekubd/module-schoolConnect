@@ -806,7 +806,34 @@ T = {'A punctuation mark or space': 'סימן פיסוק או רווח',
  'This term so far': 'המחצית הזו עד כה',
  'This week': 'השבוע',
  'Next week': 'השבוע הבא',
- 'Last school week': 'שבוע הלימודים האחרון'}
+ 'Last school week': 'שבוע הלימודים האחרון',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'נספר '
+                                                                                                                                                                                                 'כמו '
+                                                                                                                                                                                                 'בדוחות '
+                                                                                                                                                                                                 'של '
+                                                                                                                                                                                                 'Gibbon: '
+                                                                                                                                                                                                 'התלמידים '
+                                                                                                                                                                                                 'היום '
+                                                                                                                                                                                                 'רשומים '
+                                                                                                                                                                                                 'השנה '
+                                                                                                                                                                                                 'ופעילים; '
+                                                                                                                                                                                                 'תלמידים '
+                                                                                                                                                                                                 'חדשים '
+                                                                                                                                                                                                 'לא '
+                                                                                                                                                                                                 'היו '
+                                                                                                                                                                                                 'רשומים '
+                                                                                                                                                                                                 'בשנה '
+                                                                                                                                                                                                 'שעברה; '
+                                                                                                                                                                                                 'תלמידים '
+                                                                                                                                                                                                 'שעזבו '
+                                                                                                                                                                                                 'רשומים '
+                                                                                                                                                                                                 'השנה '
+                                                                                                                                                                                                 'אך '
+                                                                                                                                                                                                 'מסומנים '
+                                                                                                                                                                                                 'כעוזבים.',
+ 'Did not return from {year}': 'לא חזרו מ־{year}',
+ 'Left this year': 'עזבו השנה',
+ 'New this year': 'חדשים השנה'}
 
 P = {'All {count} class done for today': ('השיעור של היום הסתיים', 'כל {count} השיעורים של היום הסתיימו'),
  'At least {count} character': ('לפחות תו אחד', 'לפחות {count} תווים'),
@@ -854,7 +881,10 @@ P = {'All {count} class done for today': ('השיעור של היום הסתיי
  '{count} negative record': ('רשומות שליליות: {count}', 'רשומות שליליות: {count}'),
  '{count} positive record': ('רשומות חיוביות: {count}', 'רשומות חיוביות: {count}'),
  'recorded by {count} staff member': ('אנשי צוות שרשמו: {count}', 'אנשי צוות שרשמו: {count}'),
- '{done} of {count} student with a negative record': ('תלמידים עם רשומה שלילית: {done} מתוך {count}', 'תלמידים עם רשומה שלילית: {done} מתוך {count}')}
+ '{done} of {count} student with a negative record': ('תלמידים עם רשומה שלילית: {done} מתוך {count}', 'תלמידים עם רשומה שלילית: {done} מתוך {count}'),
+ '{count} left': ('עזבו: {count}', 'עזבו: {count}'),
+ '{count} new': ('חדשים: {count}', 'חדשים: {count}'),
+ '{count} student enrolled in {year}': ('רשומים ב־{year}: {count}', 'רשומים ב־{year}: {count}')}
 
 EXTRA = {'Present - Late': 'נוכחות - איחור', 'Present - Offsite': 'נוכחות - מחוץ לבית הספר',
          'Formative': 'מעצבת', 'Summative': 'מסכמת', 'Not Classified': 'לא מסווג'}

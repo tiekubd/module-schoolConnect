@@ -14,11 +14,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14)? 2 : 3);\n"
 
-#: lib/screens/insights_screen.dart:1322 lib/screens/insights_screen.dart:1529
+#: lib/screens/insights_screen.dart:1327 lib/screens/insights_screen.dart:1534
 msgid "4 Weeks"
 msgstr "4 тижні"
 
-#: lib/screens/insights_screen.dart:1394
+#: lib/screens/insights_screen.dart:1399
 msgid ""
 "A day counts as absent when the last mark that day is absent; Left counts as"
 " present. A late day is counted once, however many late marks it has. Days "
@@ -29,7 +29,7 @@ msgstr ""
 "один раз, скільки б позначень запізнення він не мав. Дні, коли школа "
 "зачинена, не враховуються."
 
-#: lib/screens/insights_screen.dart:1996
+#: lib/screens/insights_screen.dart:2283
 msgid ""
 "A lesson on the timetable is planned when its class has a lesson plan in the"
 " Planner that day at an overlapping time, so one plan can cover a double "
@@ -60,7 +60,7 @@ msgid "About & Privacy"
 msgstr "Про застосунок і конфіденційність"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1429
+#: lib/screens/insights_screen.dart:1434
 msgid "Absent {absent} of {count} day ({rate})"
 msgid_plural "Absent {absent} of {count} days ({rate})"
 msgstr[0] "Дні відсутності: {absent} з {count} ({rate})"
@@ -116,7 +116,7 @@ msgstr "Усі типи"
 msgid "All Year Groups"
 msgstr "Усі паралелі"
 
-#: lib/screens/insights_screen.dart:2528
+#: lib/screens/insights_screen.dart:2815
 msgid "All marks are entered in the marked columns."
 msgstr "Усі оцінки у виконаних стовпцях внесено."
 
@@ -174,7 +174,7 @@ msgstr[3] "Щонайменше {count} символу"
 msgid "Attendance This Year"
 msgstr "Відвідуваність цього року"
 
-#: lib/screens/insights_screen.dart:379
+#: lib/screens/insights_screen.dart:384
 msgid "Attendance not taken"
 msgstr "Присутність не відмічено"
 
@@ -182,7 +182,7 @@ msgstr "Присутність не відмічено"
 msgid "Attendance not taken yet today"
 msgstr "Сьогодні присутність ще не відмічено"
 
-#: lib/screens/insights_screen.dart:663
+#: lib/screens/insights_screen.dart:668
 msgid "Attendance rate"
 msgstr "Рівень відвідуваності"
 
@@ -191,11 +191,11 @@ msgstr "Рівень відвідуваності"
 msgid "Attendance saved!"
 msgstr "Відвідуваність збережено!"
 
-#: lib/screens/insights_screen.dart:379
+#: lib/screens/insights_screen.dart:384
 msgid "Attendance taken"
 msgstr "Присутність відмічено"
 
-#: lib/screens/insights_screen.dart:1216
+#: lib/screens/insights_screen.dart:1221
 msgid "Average"
 msgstr "Середнє"
 
@@ -203,7 +203,7 @@ msgstr "Середнє"
 msgid "Behaviour record saved!"
 msgstr "Запис про поведінку збережено!"
 
-#: lib/screens/insights_screen.dart:1647
+#: lib/screens/insights_screen.dart:1652
 msgid ""
 "Behaviour records of current students, as in Gibbon's Find Behaviour "
 "Patterns."
@@ -220,7 +220,7 @@ msgstr[1] "Записи про поведінку збережено для {cou
 msgstr[2] "Записи про поведінку збережено для {count} учнів!"
 msgstr[3] "Записи про поведінку збережено для {count} учня!"
 
-#: lib/screens/insights_screen.dart:1646
+#: lib/screens/insights_screen.dart:1651
 msgid ""
 "Behaviour records you created for current students, as in Gibbon's Behaviour"
 " module."
@@ -325,7 +325,7 @@ msgstr "Зарахування на заняття"
 msgid "Class Roster"
 msgstr "Список учнів"
 
-#: lib/screens/insights_screen.dart:2470
+#: lib/screens/insights_screen.dart:2757
 msgid "Class average"
 msgstr "Середнє класу"
 
@@ -437,8 +437,8 @@ msgstr "Не вдалося створити логін"
 msgid "Could not load Form Groups"
 msgstr "Не вдалося завантажити класи"
 
-#: lib/screens/insights_screen.dart:1286 lib/screens/insights_screen.dart:1510
-#: lib/screens/insights_screen.dart:167
+#: lib/screens/insights_screen.dart:1291 lib/screens/insights_screen.dart:1515
+#: lib/screens/insights_screen.dart:172
 msgid "Could not load Insights"
 msgstr "Не вдалося завантажити аналітику"
 
@@ -734,6 +734,16 @@ msgstr "Не вдалося змінити навчальний рік"
 msgid "Could not update"
 msgstr "Не вдалося оновити"
 
+#: lib/screens/insights_screen.dart:2003
+msgid ""
+"Counted as in Gibbon's reports: students today are enrolled this year with "
+"status Full; new students were not enrolled last year; students who left are"
+" enrolled this year with status Left."
+msgstr ""
+"Пораховано як у звітах Gibbon: сьогоднішні учні зараховані цього року й "
+"навчаються; нові учні не були зараховані минулого року; ті, хто вибув, "
+"зараховані цього року, але позначені як вибулі."
+
 #: lib/screens/staff_edit_screen.dart:288
 msgid "Country of Origin"
 msgstr "Країна походження"
@@ -794,6 +804,11 @@ msgstr "Видалити користувача"
 #: lib/screens/about_screen.dart:214
 msgid "Developed by High Point Education"
 msgstr "Розроблено High Point Education"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1956
+msgid "Did not return from {year}"
+msgstr "Не повернулися з {year}"
 
 #: lib/screens/markbook_entry_screen.dart:311
 #: lib/screens/student_marks_screen.dart:162
@@ -876,7 +891,7 @@ msgstr "Офіційне звертання до батьків"
 msgid "From a class register"
 msgstr "Із відвідуваності заняття"
 
-#: lib/screens/insights_screen.dart:1203
+#: lib/screens/insights_screen.dart:1208
 msgid "From class registers: each lesson counts once."
 msgstr "Із журналів занять: кожен урок рахується один раз."
 
@@ -984,7 +999,7 @@ msgstr ""
 "Функції «Увійти як користувач» потрібен модуль School Connect версії 1.16.09"
 " або новішої на сервері школи."
 
-#: lib/screens/dashboard_screen.dart:798 lib/screens/insights_screen.dart:125
+#: lib/screens/dashboard_screen.dart:798 lib/screens/insights_screen.dart:130
 msgid "Insights"
 msgstr "Аналітика"
 
@@ -1035,7 +1050,7 @@ msgstr "Останні 10 навчальних днів — за уроками"
 msgid "Last 20 school days"
 msgstr "Останні 20 навчальних днів"
 
-#: lib/screens/insights_screen.dart:1434
+#: lib/screens/insights_screen.dart:1439
 msgid "Last absent"
 msgstr "Остання відсутність"
 
@@ -1043,16 +1058,16 @@ msgstr "Остання відсутність"
 msgid "Last class of the day"
 msgstr "Останній урок дня"
 
-#: lib/screens/insights_screen.dart:2406
+#: lib/screens/insights_screen.dart:2693
 msgid "Last marked"
 msgstr "Востаннє оцінено"
 
-#: lib/screens/insights_screen.dart:1873
+#: lib/screens/insights_screen.dart:2160
 msgid "Last school week"
 msgstr "Останній навчальний тиждень"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1427
+#: lib/screens/insights_screen.dart:1432
 msgid "Late {late} of {count} day"
 msgid_plural "Late {late} of {count} days"
 msgstr[0] "Дні із запізненням: {late} з {count}"
@@ -1060,11 +1075,11 @@ msgstr[1] "Дні із запізненням: {late} з {count}"
 msgstr[2] "Дні із запізненням: {late} з {count}"
 msgstr[3] "Дні із запізненням: {late} з {count}"
 
-#: lib/screens/insights_screen.dart:1360
+#: lib/screens/insights_screen.dart:1365
 msgid "Lates"
 msgstr "Запізнення"
 
-#: lib/screens/insights_screen.dart:1217
+#: lib/screens/insights_screen.dart:1222
 msgid "Latest week"
 msgstr "Останній тиждень"
 
@@ -1072,11 +1087,15 @@ msgstr "Останній тиждень"
 msgid "Left (user status)"
 msgstr "Вибув"
 
+#: lib/screens/insights_screen.dart:1950 lib/screens/insights_screen.dart:1951
+msgid "Left this year"
+msgstr "Вибули цього року"
+
 #: lib/screens/my_timetable_screen.dart:601
 msgid "Lesson planning is coming soon"
 msgstr "Планування уроків незабаром"
 
-#: lib/screens/insights_screen.dart:2124
+#: lib/screens/insights_screen.dart:2411
 msgid "Lessons planned each week"
 msgstr "Заплановані уроки щотижня"
 
@@ -1128,7 +1147,7 @@ msgid "Mark read"
 msgstr "Позначити як прочитане"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2509
+#: lib/screens/insights_screen.dart:2796
 msgid "Marked {date}"
 msgstr "Оцінено {date}"
 
@@ -1137,7 +1156,7 @@ msgstr "Оцінено {date}"
 msgid "Master Timetable"
 msgstr "Загальний розклад"
 
-#: lib/screens/insights_screen.dart:2303
+#: lib/screens/insights_screen.dart:2590
 msgid "Missing marks"
 msgstr "Пропущені оцінки"
 
@@ -1168,17 +1187,21 @@ msgstr "Мої заняття"
 msgid "Name and Short Name are required"
 msgstr "Назва й коротка назва обов’язкові"
 
+#: lib/screens/insights_screen.dart:1946 lib/screens/insights_screen.dart:1947
+msgid "New this year"
+msgstr "Нові цього року"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:152
 #: lib/screens/dashboard_screen.dart:766
 msgid "Next class: {class}"
 msgstr "Наступне заняття: {class}"
 
-#: lib/screens/insights_screen.dart:2151
+#: lib/screens/insights_screen.dart:2438
 msgid "Next lesson without a plan"
 msgstr "Наступний урок без плану"
 
-#: lib/screens/insights_screen.dart:1872
+#: lib/screens/insights_screen.dart:2159
 msgid "Next week"
 msgstr "Наступного тижня"
 
@@ -1206,11 +1229,11 @@ msgstr ""
 "Без реклами, аналітики, стеження, звітів про збої та сервісів push-"
 "сповіщень. Застосунок ніколи не продає й не передає ваші дані."
 
-#: lib/screens/insights_screen.dart:927
+#: lib/screens/insights_screen.dart:932
 msgid "No attendance has been recorded in this period yet."
 msgstr "У цей період відвідуваність ще не відмічали."
 
-#: lib/screens/insights_screen.dart:1575
+#: lib/screens/insights_screen.dart:1580
 msgid "No behaviour records in this period."
 msgstr "У цей період немає записів про поведінку."
 
@@ -1230,7 +1253,7 @@ msgstr "З цим обліковим записом не пов’язано ж�
 msgid "No class"
 msgstr "Немає заняття"
 
-#: lib/screens/insights_screen.dart:427
+#: lib/screens/insights_screen.dart:432
 msgid "No classes are timetabled on this day."
 msgstr "Цього дня в розкладі немає занять."
 
@@ -1244,7 +1267,7 @@ msgstr "Занять не знайдено"
 msgid "No classes in this room today"
 msgstr "Сьогодні в цьому кабінеті немає занять"
 
-#: lib/screens/insights_screen.dart:2320
+#: lib/screens/insights_screen.dart:2607
 msgid "No classes match this filter."
 msgstr "Жоден клас не відповідає цьому фільтру."
 
@@ -1256,7 +1279,7 @@ msgstr "Немає запланованих занять"
 msgid "No classes scheduled today"
 msgstr "На сьогодні занять не заплановано"
 
-#: lib/screens/insights_screen.dart:1964 lib/screens/insights_screen.dart:2320
+#: lib/screens/insights_screen.dart:2251 lib/screens/insights_screen.dart:2607
 msgid "No classes to show."
 msgstr "Немає класів для показу."
 
@@ -1268,7 +1291,7 @@ msgstr "Ще немає занять"
 msgid "No columns in this term."
 msgstr "У цьому семестрі немає стовпців."
 
-#: lib/screens/insights_screen.dart:2196 lib/screens/insights_screen.dart:2490
+#: lib/screens/insights_screen.dart:2483 lib/screens/insights_screen.dart:2777
 msgid "No columns this term"
 msgstr "Немає стовпців у цьому семестрі"
 
@@ -1331,7 +1354,7 @@ msgstr "У журналі оцінок ще немає записів"
 msgid "No matches found"
 msgstr "Збігів не знайдено"
 
-#: lib/screens/insights_screen.dart:1623
+#: lib/screens/insights_screen.dart:1628
 msgid "No negative records in this period."
 msgstr "У цей період немає негативних записів."
 
@@ -1355,17 +1378,17 @@ msgstr "Людей не знайдено"
 msgid "No phone on record"
 msgstr "Немає номера телефону"
 
-#: lib/screens/insights_screen.dart:1623
+#: lib/screens/insights_screen.dart:1628
 msgid "No positive records in this period."
 msgstr "У цей період немає позитивних записів."
 
-#: lib/screens/insights_screen.dart:669 lib/screens/insights_screen.dart:750
+#: lib/screens/insights_screen.dart:674 lib/screens/insights_screen.dart:755
 #: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "Немає запису"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1788
+#: lib/screens/insights_screen.dart:1793
 msgid "No records: {list}"
 msgstr "Без записів: {list}"
 
@@ -1392,11 +1415,11 @@ msgstr "Цього року немає зарахованих учнів"
 msgid "No students found"
 msgstr "Учнів не знайдено"
 
-#: lib/screens/insights_screen.dart:1370
+#: lib/screens/insights_screen.dart:1375
 msgid "No students were absent in this period."
 msgstr "У цей період жоден учень не був відсутній."
 
-#: lib/screens/insights_screen.dart:1370
+#: lib/screens/insights_screen.dart:1375
 msgid "No students were late in this period."
 msgstr "У цей період жоден учень не запізнювався."
 
@@ -1416,7 +1439,7 @@ msgstr "На цей день розкладу немає"
 msgid "No timetable for today"
 msgstr "На сьогодні розкладу немає"
 
-#: lib/screens/insights_screen.dart:1942
+#: lib/screens/insights_screen.dart:2229
 msgid "No timetabled lessons this term."
 msgstr "У цьому семестрі в розкладі немає уроків."
 
@@ -1453,8 +1476,8 @@ msgstr "Наразі не зараховано"
 msgid "Not enrolled in any classes yet"
 msgstr "Ще не зараховано на жодне заняття"
 
-#: lib/screens/insights_screen.dart:2509 lib/screens/insights_screen.dart:386
-#: lib/screens/insights_screen.dart:484
+#: lib/screens/insights_screen.dart:2796 lib/screens/insights_screen.dart:391
+#: lib/screens/insights_screen.dart:489
 msgid "Not marked"
 msgstr "Не позначено"
 
@@ -1487,11 +1510,11 @@ msgstr ""
 "Тут це поки не підключено — зарахування тут не додає предмети автоматично. "
 "За потреби завершіть зарахування на предмети на вебсайті."
 
-#: lib/screens/insights_screen.dart:2302
+#: lib/screens/insights_screen.dart:2589
 msgid "Nothing marked"
 msgstr "Нічого не оцінено"
 
-#: lib/screens/insights_screen.dart:2197
+#: lib/screens/insights_screen.dart:2484
 msgid "Nothing marked yet"
 msgstr "Ще нічого не оцінено"
 
@@ -1692,15 +1715,15 @@ msgstr "Нещодавня відвідуваність"
 msgid "Recorded earlier today"
 msgstr "Відмічено раніше сьогодні"
 
-#: lib/screens/insights_screen.dart:1677
+#: lib/screens/insights_screen.dart:1682
 msgid "Records each week"
 msgstr "Записи щотижня"
 
-#: lib/screens/insights_screen.dart:110
+#: lib/screens/insights_screen.dart:113
 msgid "Registers"
 msgstr "Журнали"
 
-#: lib/screens/insights_screen.dart:476
+#: lib/screens/insights_screen.dart:481
 msgid "Registers taken"
 msgstr "Відмічені журнали"
 
@@ -1933,7 +1956,7 @@ msgid ""
 "Students can see these grades (live since {date}). Hidden from parents."
 msgstr "Учні бачать ці оцінки (видно з {date}). Приховано від батьків."
 
-#: lib/screens/insights_screen.dart:2525
+#: lib/screens/insights_screen.dart:2812
 msgid "Students missing marks"
 msgstr "Учні з пропущеними оцінками"
 
@@ -2080,15 +2103,15 @@ msgstr ""
 "Це видалить усі зарахування й дані розкладу для цього заняття. Цю дію не "
 "можна скасувати."
 
-#: lib/screens/insights_screen.dart:2148
+#: lib/screens/insights_screen.dart:2435
 msgid "This term"
 msgstr "Цей семестр"
 
-#: lib/screens/insights_screen.dart:2075
+#: lib/screens/insights_screen.dart:2362
 msgid "This term so far"
 msgstr "Цей семестр досі"
 
-#: lib/screens/insights_screen.dart:2343
+#: lib/screens/insights_screen.dart:2630
 msgid ""
 "This term's columns. A missing mark is a student in the class with no mark "
 "in a column marked complete. Averages are worked out as in Gibbon's "
@@ -2100,7 +2123,7 @@ msgstr ""
 "Gibbon: шкала оцінки за замовчуванням, числові оцінки та вага кожного "
 "стовпця."
 
-#: lib/screens/insights_screen.dart:1874
+#: lib/screens/insights_screen.dart:2161
 msgid "This week"
 msgstr "Цього тижня"
 
@@ -2113,7 +2136,7 @@ msgstr "Розклад за кабінетами"
 msgid "Today's Timetable"
 msgstr "Розклад на сьогодні"
 
-#: lib/screens/insights_screen.dart:114
+#: lib/screens/insights_screen.dart:117
 msgid "Trends"
 msgstr "Тенденції"
 
@@ -2134,7 +2157,7 @@ msgstr[3] "Пробний період — залишилося {count} дня"
 msgid "Troubleshoot by seeing the app as another user"
 msgstr "Усувайте проблеми, переглядаючи застосунок як інший користувач"
 
-#: lib/screens/insights_screen.dart:188
+#: lib/screens/insights_screen.dart:193
 msgid "Try Again"
 msgstr "Спробувати ще раз"
 
@@ -2304,7 +2327,7 @@ msgstr "Перегляд від імені {name}"
 msgid "Virtual Classroom"
 msgstr "Віртуальний клас"
 
-#: lib/screens/insights_screen.dart:943
+#: lib/screens/insights_screen.dart:948
 msgid ""
 "Weekly attendance rate: present out of students marked present or absent. "
 "Days the school is closed are left out."
@@ -2325,7 +2348,7 @@ msgstr "Чого застосунок не робить"
 msgid "What the app keeps on this device"
 msgstr "Що застосунок зберігає на цьому пристрої"
 
-#: lib/screens/insights_screen.dart:922 lib/screens/insights_screen.dart:933
+#: lib/screens/insights_screen.dart:927 lib/screens/insights_screen.dart:938
 msgid "Whole School"
 msgstr "Уся школа"
 
@@ -2361,7 +2384,7 @@ msgstr ""
 msgid "You can use this section to record your own homework."
 msgstr "У цьому розділі можна записувати власні домашні завдання."
 
-#: lib/screens/insights_screen.dart:129
+#: lib/screens/insights_screen.dart:134
 msgid "You don't have access to Insights."
 msgstr "У вас немає доступу до аналітики."
 
@@ -2438,7 +2461,7 @@ msgid "primary"
 msgstr "основна"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1589
+#: lib/screens/insights_screen.dart:1594
 msgid "recorded by {count} staff member"
 msgid_plural "recorded by {count} staff members"
 msgstr[0] "Записали працівники: {count}"
@@ -2447,7 +2470,7 @@ msgstr[2] "Записали працівники: {count}"
 msgstr[3] "Записали працівники: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1432
+#: lib/screens/insights_screen.dart:1437
 msgid "since {date}"
 msgstr "з {date}"
 
@@ -2462,7 +2485,7 @@ msgid "{absent} absent of {total} sessions recorded"
 msgstr "Пропущено {absent} із {total} відмічених уроків"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1436
+#: lib/screens/insights_screen.dart:1441
 msgid "{count} absence"
 msgid_plural "{count} absences"
 msgstr[0] "Пропуски: {count}"
@@ -2471,7 +2494,7 @@ msgstr[2] "Пропуски: {count}"
 msgstr[3] "Пропуски: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1163 lib/screens/insights_screen.dart:711
+#: lib/screens/dashboard_screen.dart:1163 lib/screens/insights_screen.dart:716
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} відсутній"
@@ -2527,7 +2550,7 @@ msgstr[2] "{count} уроків сьогодні"
 msgstr[3] "{count} уроку сьогодні"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2289
+#: lib/screens/insights_screen.dart:2576
 msgid "{count} class with nothing marked"
 msgid_plural "{count} classes with nothing marked"
 msgstr[0] "Класи без оцінок: {count}"
@@ -2547,7 +2570,7 @@ msgstr[2] "{count} днів"
 msgstr[3] "{count} дня"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1432
+#: lib/screens/insights_screen.dart:1437
 msgid "{count} day in a row"
 msgid_plural "{count} days in a row"
 msgstr[0] "Днів поспіль: {count}"
@@ -2610,8 +2633,17 @@ msgstr[2] "{count} запізнилися"
 msgstr[3] "{count} запізнилися"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2200 lib/screens/insights_screen.dart:2290
-#: lib/screens/insights_screen.dart:2510
+#: lib/screens/insights_screen.dart:2103
+msgid "{count} left"
+msgid_plural "{count} left"
+msgstr[0] "Вибули: {count}"
+msgstr[1] "Вибули: {count}"
+msgstr[2] "Вибули: {count}"
+msgstr[3] "Вибули: {count}"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:2487 lib/screens/insights_screen.dart:2577
+#: lib/screens/insights_screen.dart:2797
 msgid "{count} missing mark"
 msgid_plural "{count} missing marks"
 msgstr[0] "Пропущені оцінки: {count}"
@@ -2629,13 +2661,22 @@ msgstr[2] "Після цього ще {count} уроків · усього сь�
 msgstr[3] "Після цього ще {count} уроку · усього сьогодні: {total}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1822
+#: lib/screens/insights_screen.dart:1827
 msgid "{count} negative record"
 msgid_plural "{count} negative records"
 msgstr[0] "Негативні записи: {count}"
 msgstr[1] "Негативні записи: {count}"
 msgstr[2] "Негативні записи: {count}"
 msgstr[3] "Негативні записи: {count}"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:2102
+msgid "{count} new"
+msgid_plural "{count} new"
+msgstr[0] "Нові: {count}"
+msgstr[1] "Нові: {count}"
+msgstr[2] "Нові: {count}"
+msgstr[3] "Нові: {count}"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/markbook_entry_screen.dart:376
@@ -2649,7 +2690,7 @@ msgstr[2] "{count} незбережених"
 msgstr[3] "{count} незбереженої"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:436
+#: lib/screens/insights_screen.dart:441
 msgid "{count} not taken"
 msgid_plural "{count} not taken"
 msgstr[0] "Не відмічено: {count}"
@@ -2669,7 +2710,7 @@ msgid "{count} of {total} students saved"
 msgstr "Збережено учнів: {count} з {total}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1823
+#: lib/screens/insights_screen.dart:1828
 msgid "{count} positive record"
 msgid_plural "{count} positive records"
 msgstr[0] "Позитивні записи: {count}"
@@ -2678,7 +2719,7 @@ msgstr[2] "Позитивні записи: {count}"
 msgstr[3] "Позитивні записи: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1575
+#: lib/screens/insights_screen.dart:1580
 msgid "{count} record"
 msgid_plural "{count} records"
 msgstr[0] "Записи: {count}"
@@ -2744,7 +2785,16 @@ msgstr[2] "{count} учнів зараховано"
 msgstr[3] "{count} учня зараховано"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:488
+#: lib/screens/insights_screen.dart:1962
+msgid "{count} student enrolled in {year}"
+msgid_plural "{count} students enrolled in {year}"
+msgstr[0] "Зараховані у {year}: {count}"
+msgstr[1] "Зараховані у {year}: {count}"
+msgstr[2] "Зараховані у {year}: {count}"
+msgstr[3] "Зараховані у {year}: {count}"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:493
 msgid "{count} student in registers not taken"
 msgid_plural "{count} students in registers not taken"
 msgstr[0] "Учні в невідмічених журналах: {count}"
@@ -2771,7 +2821,7 @@ msgstr[2] "{count} користувачів"
 msgstr[3] "{count} користувача"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2044 lib/screens/insights_screen.dart:2083
+#: lib/screens/insights_screen.dart:2331 lib/screens/insights_screen.dart:2370
 msgid "{count} with homework"
 msgid_plural "{count} with homework"
 msgstr[0] "З домашнім завданням: {count}"
@@ -2795,7 +2845,7 @@ msgid "{count}m ago"
 msgstr "{count} хв тому"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2270
+#: lib/screens/insights_screen.dart:2557
 msgid "{done} of {count} class fully marked"
 msgid_plural "{done} of {count} classes fully marked"
 msgstr[0] "Повністю оцінені класи: {done} з {count}"
@@ -2804,7 +2854,7 @@ msgstr[2] "Повністю оцінені класи: {done} з {count}"
 msgstr[3] "Повністю оцінені класи: {done} з {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1777
+#: lib/screens/insights_screen.dart:1782
 msgid "{done} of {count} student with a negative record"
 msgid_plural "{done} of {count} students with a negative record"
 msgstr[0] "Учні з негативним записом: {done} з {count}"
@@ -2813,12 +2863,12 @@ msgstr[2] "Учні з негативним записом: {done} з {count}"
 msgstr[3] "Учні з негативним записом: {done} з {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2150 lib/screens/string_store.dart
+#: lib/screens/insights_screen.dart:2437 lib/screens/string_store.dart
 msgid "{label}: "
 msgstr "{label}: "
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2199
+#: lib/screens/insights_screen.dart:2486
 msgid "{marked} of {count} column marked"
 msgid_plural "{marked} of {count} columns marked"
 msgstr[0] "Оцінені стовпці: {marked} з {count}"
@@ -2827,7 +2877,7 @@ msgstr[2] "Оцінені стовпці: {marked} з {count}"
 msgstr[3] "Оцінені стовпці: {marked} з {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1854
+#: lib/screens/insights_screen.dart:2141
 msgid "{planned} of {count} lesson planned"
 msgid_plural "{planned} of {count} lessons planned"
 msgstr[0] "Заплановано уроків: {planned} з {count}"
@@ -2836,7 +2886,7 @@ msgstr[2] "Заплановано уроків: {planned} з {count}"
 msgstr[3] "Заплановано уроків: {planned} з {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:478
+#: lib/screens/insights_screen.dart:483
 msgid "{taken} of {total}"
 msgstr "{taken} з {total}"
 

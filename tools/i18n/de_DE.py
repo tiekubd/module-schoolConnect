@@ -884,7 +884,38 @@ T = {'A punctuation mark or space': 'Ein Satzzeichen oder ein Leerzeichen',
  'This term so far': 'Dieses Halbjahr bisher',
  'This week': 'Diese Woche',
  'Next week': 'Nächste Woche',
- 'Last school week': 'Letzte Schulwoche'}
+ 'Last school week': 'Letzte Schulwoche',
+ "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'Gezählt '
+                                                                                                                                                                                                 'wie '
+                                                                                                                                                                                                 'in '
+                                                                                                                                                                                                 'Gibbons '
+                                                                                                                                                                                                 'Berichten: '
+                                                                                                                                                                                                 'Schüler/innen '
+                                                                                                                                                                                                 'heute '
+                                                                                                                                                                                                 'sind '
+                                                                                                                                                                                                 'dieses '
+                                                                                                                                                                                                 'Schuljahr '
+                                                                                                                                                                                                 'eingeschrieben '
+                                                                                                                                                                                                 'und '
+                                                                                                                                                                                                 'aktiv; '
+                                                                                                                                                                                                 'neue '
+                                                                                                                                                                                                 'waren '
+                                                                                                                                                                                                 'letztes '
+                                                                                                                                                                                                 'Schuljahr '
+                                                                                                                                                                                                 'nicht '
+                                                                                                                                                                                                 'eingeschrieben; '
+                                                                                                                                                                                                 'Abgänge '
+                                                                                                                                                                                                 'sind '
+                                                                                                                                                                                                 'dieses '
+                                                                                                                                                                                                 'Schuljahr '
+                                                                                                                                                                                                 'eingeschrieben, '
+                                                                                                                                                                                                 'aber '
+                                                                                                                                                                                                 'als '
+                                                                                                                                                                                                 'abgegangen '
+                                                                                                                                                                                                 'markiert.',
+ 'Did not return from {year}': 'Nicht zurückgekehrt aus {year}',
+ 'Left this year': 'Abgänge dieses Schuljahr',
+ 'New this year': 'Neu dieses Schuljahr'}
 
 P = {'At least {count} character': ('Mindestens {count} Zeichen', 'Mindestens {count} Zeichen'),
  'Behaviour records saved for {count} student!': ('Verhaltenseintrag für {count} Schüler/in gespeichert!', 'Verhaltenseinträge für {count} Schüler/innen gespeichert!'),
@@ -932,7 +963,10 @@ P = {'At least {count} character': ('Mindestens {count} Zeichen', 'Mindestens {c
  '{count} negative record': ('{count} negativer Eintrag', '{count} negative Einträge'),
  '{count} positive record': ('{count} positiver Eintrag', '{count} positive Einträge'),
  'recorded by {count} staff member': ('erfasst von {count} Mitarbeiter/in', 'erfasst von {count} Mitarbeiter/innen'),
- '{done} of {count} student with a negative record': ('{done} von {count} Schüler/in mit negativem Eintrag', '{done} von {count} Schüler/innen mit negativem Eintrag')}
+ '{done} of {count} student with a negative record': ('{done} von {count} Schüler/in mit negativem Eintrag', '{done} von {count} Schüler/innen mit negativem Eintrag'),
+ '{count} left': ('{count} Abgang', '{count} Abgänge'),
+ '{count} new': ('{count} neu', '{count} neu'),
+ '{count} student enrolled in {year}': ('{count} Schüler/in eingeschrieben {year}', '{count} Schüler/innen eingeschrieben {year}')}
 
 EXTRA = {'Formative': 'Formativ', 'Not Classified': 'Nicht klassifiziert', 'Present - Late': 'Anwesend - Verspätet', 'Present - Offsite': 'Anwesend - Außer Haus', 'Summative': 'Summativ'}
 
