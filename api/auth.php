@@ -115,6 +115,75 @@ function gibbonConnectAttendanceAccess(PDO $pdo, array $authUser): array
     ];
 }
 
+/**
+ * Does this role hold this Gibbon action? (module 1.16.32)
+ * Same rule as core's isActionAccessible(): a permission row for the role,
+ * on an active module. Pass several action names to ask "any of these".
+ */
+function gibbonConnectCanAction(PDO $pdo, $roleID, string $module, $actions): bool
+{
+    static $cache = [];
+    $actions = (array) $actions;
+    $key = $roleID . '|' . $module . '|' . implode(',', $actions);
+    if (isset($cache[$key])) return $cache[$key];
+    if (!$roleID || !$actions) return $cache[$key] = false;
+    $marks = implode(',', array_fill(0, count($actions), '?'));
+    $stmt = $pdo->prepare("SELECT 1 FROM gibbonAction
+        JOIN gibbonModule ON (gibbonModule.gibbonModuleID = gibbonAction.gibbonModuleID)
+        JOIN gibbonPermission ON (gibbonPermission.gibbonActionID = gibbonAction.gibbonActionID)
+        WHERE gibbonModule.name = ? AND gibbonModule.active = 'Y'
+        AND gibbonPermission.gibbonRoleID = ? AND gibbonAction.name IN ($marks) LIMIT 1");
+    $stmt->execute(array_merge([$module, $roleID], $actions));
+    return $cache[$key] = (bool) $stmt->fetchColumn();
+}
+
+/**
+ * The Gibbon actions each app feature follows (module 1.16.32). Before this,
+ * these features went by role name ("Administrator" / "Teacher"), which
+ * left out schools' own roles (e.g. "School Administrator", "Support Staff").
+ * Keys are what api/access.php returns and what the endpoints check.
+ */
+function gibbonConnectFeatureActions(): array
+{
+    return [
+        'markbook'          => ['Markbook', ['View Markbook_allClassesAllData', 'View Markbook_myClasses']],
+        'planner'           => ['Planner', ['Lesson Planner_viewEditAllClasses', 'Lesson Planner_viewAllEditMyClasses',
+                                            'Lesson Planner_viewOnly', 'Lesson Planner_viewMyClasses']],
+        'logBehaviour'      => ['Behaviour', ['Manage Behaviour Records_all', 'Manage Behaviour Records_my']],
+        'masterTimetable'   => ['Timetable', ['View Master Timetable']],
+        'adminUsers'        => ['User Admin', ['Manage Users_edit', 'Manage Users_editDelete']],
+        'adminFamilies'     => ['User Admin', ['Manage Families']],
+        'adminStaff'        => ['Staff', ['Manage Staff_general', 'Manage Staff_confidential']],
+        'adminCourses'      => ['Timetable Admin', ['Manage Courses & Classes']],
+        'adminCourseEnrol'  => ['Timetable Admin', ['Course Enrolment by Class', 'Course Enrolment by Person']],
+        'adminStudentEnrol' => ['Admissions', ['Student Enrolment']],
+        'adminSchool'       => ['School Admin', ['Manage School Years', 'Manage Terms', 'Days of the Week', 'Manage Special Days']],
+        'schoolConnect'     => ['School Connect', ['Manage School Connect']],
+    ];
+}
+
+/** [feature => bool] for the signed-in role. Staff features need a Staff role. */
+function gibbonConnectFeatureAccess(PDO $pdo, array $authUser): array
+{
+    $out = [];
+    $isStaff = ($authUser['category'] ?? '') === 'Staff';
+    foreach (gibbonConnectFeatureActions() as $feature => [$module, $actions]) {
+        $out[$feature] = $isStaff && gibbonConnectCanAction($pdo, $authUser['roleID'] ?? '', $module, $actions);
+    }
+    return $out;
+}
+
+/** Stop with 403 unless the signed-in role has this feature. */
+function gibbonConnectRequireFeature(PDO $pdo, array $authUser, string $feature, string $message): void
+{
+    $access = gibbonConnectFeatureAccess($pdo, $authUser);
+    if (empty($access[$feature])) {
+        http_response_code(403);
+        echo json_encode(['success' => false, 'message' => $message]);
+        exit;
+    }
+}
+
 function gibbonConnectCanTakeFormGroup(array $access, $formGroupID): bool
 {
     if ($access['formGroup'] === 'all') return true;

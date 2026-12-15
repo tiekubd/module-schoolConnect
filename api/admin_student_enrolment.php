@@ -37,11 +37,9 @@ try {
     require_once __DIR__ . '/auth.php';
     $authUser = gibbonConnectRequireAuth($pdo);
 
-    if ($authUser['role'] !== 'Administrator') {
-        http_response_code(403);
-        echo json_encode(['success' => false, 'message' => 'Not permitted']);
-        exit;
-    }
+    // Follows Gibbon's own permission (Admissions › Student Enrolment), not the role name
+    // (module 1.16.32; before, Administrator only).
+    gibbonConnectRequireFeature($pdo, $authUser, 'adminStudentEnrol', 'Not permitted');
 
     $schoolYearID = $authUser['schoolYearID'];
 

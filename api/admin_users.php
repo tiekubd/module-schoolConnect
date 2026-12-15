@@ -376,11 +376,20 @@ try {
     require_once __DIR__ . '/auth.php';
     $authUser = gibbonConnectRequireAuth($pdo);
 
-    // User management is Administrator-only — matches Gibbon's own User
-    // Admin module access control. Respects the currently ACTIVE (possibly
-    // switched) role, so a Teacher/Admin dual-role account loses access
-    // here the moment they switch away from Administrator.
-    if ($authUser['role'] !== 'Administrator') {
+    // Follows Gibbon's own permissions for the ACTIVE (possibly switched)
+    // role (module 1.16.32; before, Administrator only):
+    //   - Manage Users (_edit or _editDelete) for everything here;
+    //   - deleting needs Manage Users_editDelete, as in core;
+    //   - 'meta' (year groups, roles... for pickers) is also used by the
+    //     Courses and Student Enrolment screens, so those permissions do too.
+    $features = gibbonConnectFeatureAccess($pdo, $authUser);
+    $allowed = $action === 'meta'
+        ? ($features['adminUsers'] || $features['adminCourses'] || $features['adminStudentEnrol'] || $features['adminCourseEnrol'])
+        : $features['adminUsers'];
+    if ($allowed && $action === 'delete') {
+        $allowed = gibbonConnectCanAction($pdo, $authUser['roleID'] ?? '', 'User Admin', 'Manage Users_editDelete');
+    }
+    if (!$allowed) {
         http_response_code(403);
         echo json_encode(['success' => false, 'message' => 'Not permitted']);
         exit;

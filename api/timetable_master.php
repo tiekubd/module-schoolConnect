@@ -24,11 +24,9 @@ try {
     require_once __DIR__ . '/auth.php';
     $authUser = gibbonConnectRequireAuth($pdo);
 
-    if ($authUser['category'] !== 'Staff') {
-        http_response_code(403);
-        echo json_encode(['success' => false, 'message' => 'Not permitted to view the master timetable']);
-        exit;
-    }
+    // Module 1.16.32: Gibbon's View Master Timetable permission (before,
+    // any staff role on the server, Administrators only in the app).
+    gibbonConnectRequireFeature($pdo, $authUser, 'masterTimetable', 'Not permitted to view the master timetable');
 
     // ── ACTION: list_timetables ───────────────────────────────────────────────
     // Returns all timetables grouped by school year
