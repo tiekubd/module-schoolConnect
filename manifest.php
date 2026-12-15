@@ -15,7 +15,7 @@ $description = "Mobile app API for School Connect, an app for Gibbon — provide
 $entryURL    = "index.php";
 $type        = "Additional";
 $category    = "Other";
-$version     = "1.16.31"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
+$version     = "1.16.32"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
                           // bump this whenever a change on the PHP side ships, matching
                           // whichever app version it was released alongside. Not every
                           // Flutter build number needs a bump here, just PHP module
@@ -334,6 +334,18 @@ $version     = "1.16.31"; // Tracks the Flutter app's marketing version (pubspec
                           // whole school with Form Group Summary or Age & Gender
                           // Summary, lists with New Students / Left Students.
                           // Translations in all languages. No schema change.
+                          //
+                          // 1.16.32: features follow Gibbon's permissions, not
+                          // role names. New api/access.php tells the app which
+                          // the signed-in role may use; behaviour.php (Manage
+                          // Behaviour Records), timetable_master.php (View Master
+                          // Timetable), the admin_*.php endpoints (Manage Users,
+                          // Manage Families, Manage Staff, Manage Courses &
+                          // Classes, Course Enrolment, Student Enrolment, School
+                          // Admin calendar actions; deleting a user needs Manage
+                          // Users_editDelete) and saving School Connect settings
+                          // (Manage School Connect) check the same actions. Before,
+                          // Administrator / Teacher by role name. No schema change.
 $author      = "Tieku Bortei-Doku / High Point Education";
 $url         = "https://highpointedu.com";
 

@@ -56,11 +56,9 @@ try {
 
 $authUser = gibbonConnectRequireAuth($pdo);
 
-if (!in_array($authUser['role'], ['Administrator', 'Teacher'], true)) {
-    http_response_code(403);
-    echo json_encode(['success' => false, 'message' => 'Not permitted to log behaviour records']);
-    exit;
-}
+// Module 1.16.32: Gibbon's Manage Behaviour Records (_all or _my), the
+// permission behind the website's Add record, not the role name.
+gibbonConnectRequireFeature($pdo, $authUser, 'logBehaviour', 'Not permitted to log behaviour records');
 
 $input  = json_decode(file_get_contents('php://input'), true) ?? [];
 $action = trim($input['action'] ?? '');

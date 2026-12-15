@@ -76,8 +76,10 @@ try {
     }
 
     if ($action === 'set') {
-        if ($authUser['role'] !== 'Administrator') {
-            echo json_encode(['success' => false, 'message' => 'Only Administrator accounts can change settings.']);
+        // Module 1.16.32: Gibbon's "Manage School Connect" permission (the
+        // module's own settings page), not the role name.
+        if (!gibbonConnectFeatureAccess($pdo, $authUser)['schoolConnect']) {
+            echo json_encode(['success' => false, 'message' => 'Not permitted to change School Connect settings.']);
             exit;
         }
 
