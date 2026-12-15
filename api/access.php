@@ -10,7 +10,7 @@
  * Response: { success, version: 1, features: { markbook, planner,
  *   logBehaviour, masterTimetable, adminUsers, adminFamilies, adminStaff,
  *   adminCourses, adminCourseEnrol, adminStudentEnrol, adminSchool,
- *   schoolConnect } }   (each true/false)
+ *   schoolConnect, impersonate } }   (each true/false)
  *
  * Apps before 1.16.33 don't call this and keep their role-name rules.
  */

@@ -159,6 +159,9 @@ function gibbonConnectFeatureActions(): array
         'adminStudentEnrol' => ['Admissions', ['Student Enrolment']],
         'adminSchool'       => ['School Admin', ['Manage School Years', 'Manage Terms', 'Days of the Week', 'Manage Special Days']],
         'schoolConnect'     => ['School Connect', ['Manage School Connect']],
+        // Shown in the Admin screen; impersonate.php adds its own stricter
+        // checks (config allow-list, primary Administrator role).
+        'impersonate'       => ['System Admin', ['Impersonate User']],
     ];
 }
 
