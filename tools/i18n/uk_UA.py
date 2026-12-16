@@ -915,7 +915,62 @@ T = {'A punctuation mark or space': 'Розділовий знак або про
  'No year group': 'Без класу',
  'Received each month': 'Отримано щомісяця',
  'View records': 'Переглянути записи',
- 'Recorded by {name}': 'Записав(ла): {name}'}
+ 'Recorded by {name}': 'Записав(ла): {name}',
+ 'App': 'Застосунок',
+ "Can't sign in": 'Не може увійти',
+ 'End of term': 'Кінець семестру',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": 'Сім’ї '
+                                                                                                                                                                                                                                                 'учнів '
+                                                                                                                                                                                                                                                 'цього '
+                                                                                                                                                                                                                                                 'року. '
+                                                                                                                                                                                                                                                 'Сім’я '
+                                                                                                                                                                                                                                                 'вважається '
+                                                                                                                                                                                                                                                 'такою, '
+                                                                                                                                                                                                                                                 'що '
+                                                                                                                                                                                                                                                 'входила, '
+                                                                                                                                                                                                                                                 'якщо '
+                                                                                                                                                                                                                                                 'хтось '
+                                                                                                                                                                                                                                                 'із '
+                                                                                                                                                                                                                                                 'батьків '
+                                                                                                                                                                                                                                                 'увійшов '
+                                                                                                                                                                                                                                                 'у '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'чи '
+                                                                                                                                                                                                                                                 'School '
+                                                                                                                                                                                                                                                 'Connect '
+                                                                                                                                                                                                                                                 'або '
+                                                                                                                                                                                                                                                 'користувався '
+                                                                                                                                                                                                                                                 'застосунком. '
+                                                                                                                                                                                                                                                 'Батьки, '
+                                                                                                                                                                                                                                                 'які '
+                                                                                                                                                                                                                                                 'також '
+                                                                                                                                                                                                                                                 'є '
+                                                                                                                                                                                                                                                 'працівниками, '
+                                                                                                                                                                                                                                                 'не '
+                                                                                                                                                                                                                                                 'враховуються, '
+                                                                                                                                                                                                                                                 'бо '
+                                                                                                                                                                                                                                                 'входять '
+                                                                                                                                                                                                                                                 'у '
+                                                                                                                                                                                                                                                 'справах '
+                                                                                                                                                                                                                                                 'роботи. '
+                                                                                                                                                                                                                                                 'Входи '
+                                                                                                                                                                                                                                                 'щотижня '
+                                                                                                                                                                                                                                                 'взято '
+                                                                                                                                                                                                                                                 'з '
+                                                                                                                                                                                                                                                 'журналу '
+                                                                                                                                                                                                                                                 'Gibbon.',
+ 'Families using the app': 'Сім’ї, що користуються застосунком',
+ 'Last signed in {date}': 'Останній вхід {date}',
+ 'Never signed in': 'Ніколи не входив',
+ 'No form group': 'Без класу',
+ 'No parent can sign in': 'Ніхто з батьків не може увійти',
+ 'Parents are staff': 'Батьки — працівники',
+ 'Parents signing in each week': 'Входи батьків щотижня',
+ 'Signed in before this school year': 'Входив до цього навчального року',
+ 'Signed in before this term': 'Входив до цього семестру',
+ 'Signed in this school year': 'Входив цього навчального року',
+ 'Signed in this term': 'Входив цього семестру',
+ 'uses the app': 'користується застосунком'}
 
 P = {'All {count} class done for today': ('Усі уроки на сьогодні завершено ({count})',
                                       'Усі уроки на сьогодні завершено ({count})',
@@ -1009,7 +1064,16 @@ P = {'All {count} class done for today': ('Усі уроки на сьогодн
                                                                   'Позначено у відкритих заявах (очікують або в листі очікування): {count}',
                                                                   'Позначено у відкритих заявах (очікують або в листі очікування): {count}',
                                                                   'Позначено у відкритих заявах (очікують або в листі очікування): {count}'),
- '{count} follow-up': ('Подальші дії: {count}', 'Подальші дії: {count}', 'Подальші дії: {count}', 'Подальші дії: {count}')}
+ '{count} follow-up': ('Подальші дії: {count}', 'Подальші дії: {count}', 'Подальші дії: {count}', 'Подальші дії: {count}'),
+ '{count} family uses the app': ('Сім’ї, що користуються застосунком: {count}',
+                                 'Сім’ї, що користуються застосунком: {count}',
+                                 'Сім’ї, що користуються застосунком: {count}',
+                                 'Сім’ї, що користуються застосунком: {count}'),
+ '{count} parent': ('Батьки: {count}', 'Батьки: {count}', 'Батьки: {count}', 'Батьки: {count}'),
+ '{count} student this year is not in a family, so their parents are not counted.': ('Учні цього року без сім’ї: {count}, тому їхніх батьків не враховано.',
+                                                                                     'Учні цього року без сім’ї: {count}, тому їхніх батьків не враховано.',
+                                                                                     'Учні цього року без сім’ї: {count}, тому їхніх батьків не враховано.',
+                                                                                     'Учні цього року без сім’ї: {count}, тому їхніх батьків не враховано.')}
 
 EXTRA = {'Present - Late': 'Присутність - запізнення', 'Present - Offsite': 'Присутність - поза школою',
          'Formative': 'Формувальне', 'Summative': 'Підсумкове', 'Not Classified': 'Не класифіковано'}

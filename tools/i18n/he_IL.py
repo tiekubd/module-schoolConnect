@@ -868,7 +868,58 @@ T = {'A punctuation mark or space': 'סימן פיסוק או רווח',
  'No year group': 'ללא שכבה',
  'Received each month': 'התקבלו בכל חודש',
  'View records': 'הצגת הרשומות',
- 'Recorded by {name}': 'נרשם על ידי {name}'}
+ 'Recorded by {name}': 'נרשם על ידי {name}',
+ 'App': 'אפליקציה',
+ "Can't sign in": 'לא יכול להתחבר',
+ 'End of term': 'סוף המחצית',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": 'משפחות '
+                                                                                                                                                                                                                                                 'של '
+                                                                                                                                                                                                                                                 'תלמידי '
+                                                                                                                                                                                                                                                 'השנה. '
+                                                                                                                                                                                                                                                 'משפחה '
+                                                                                                                                                                                                                                                 'נחשבת '
+                                                                                                                                                                                                                                                 'כמחוברת '
+                                                                                                                                                                                                                                                 'כאשר '
+                                                                                                                                                                                                                                                 'הורה '
+                                                                                                                                                                                                                                                 'התחבר '
+                                                                                                                                                                                                                                                 'ל-Gibbon '
+                                                                                                                                                                                                                                                 'או '
+                                                                                                                                                                                                                                                 'ל-School '
+                                                                                                                                                                                                                                                 'Connect, '
+                                                                                                                                                                                                                                                 'או '
+                                                                                                                                                                                                                                                 'השתמש '
+                                                                                                                                                                                                                                                 'באפליקציה. '
+                                                                                                                                                                                                                                                 'הורים '
+                                                                                                                                                                                                                                                 'שהם '
+                                                                                                                                                                                                                                                 'גם '
+                                                                                                                                                                                                                                                 'אנשי '
+                                                                                                                                                                                                                                                 'צוות '
+                                                                                                                                                                                                                                                 'אינם '
+                                                                                                                                                                                                                                                 'נספרים, '
+                                                                                                                                                                                                                                                 'כי '
+                                                                                                                                                                                                                                                 'הם '
+                                                                                                                                                                                                                                                 'מתחברים '
+                                                                                                                                                                                                                                                 'לצורך '
+                                                                                                                                                                                                                                                 'עבודה. '
+                                                                                                                                                                                                                                                 'ההתחברויות '
+                                                                                                                                                                                                                                                 'בכל '
+                                                                                                                                                                                                                                                 'שבוע '
+                                                                                                                                                                                                                                                 'נלקחות '
+                                                                                                                                                                                                                                                 'מהיומן '
+                                                                                                                                                                                                                                                 'של '
+                                                                                                                                                                                                                                                 'Gibbon.',
+ 'Families using the app': 'משפחות שמשתמשות באפליקציה',
+ 'Last signed in {date}': 'התחבר לאחרונה ב-{date}',
+ 'Never signed in': 'מעולם לא התחבר',
+ 'No form group': 'ללא כיתת אם',
+ 'No parent can sign in': 'אף הורה לא יכול להתחבר',
+ 'Parents are staff': 'ההורים הם אנשי צוות',
+ 'Parents signing in each week': 'הורים שהתחברו בכל שבוע',
+ 'Signed in before this school year': 'התחבר לפני שנת הלימודים הזו',
+ 'Signed in before this term': 'התחבר לפני המחצית הזו',
+ 'Signed in this school year': 'התחבר בשנת הלימודים הזו',
+ 'Signed in this term': 'התחבר במחצית הזו',
+ 'uses the app': 'משתמש באפליקציה'}
 
 P = {'All {count} class done for today': ('השיעור של היום הסתיים', 'כל {count} השיעורים של היום הסתיימו'),
  'At least {count} character': ('לפחות תו אחד', 'לפחות {count} תווים'),
@@ -923,7 +974,11 @@ P = {'All {count} class done for today': ('השיעור של היום הסתיי
  '{count} application': ('בקשות: {count}', 'בקשות: {count}'),
  '{count} more started but not submitted': ('התחילו ולא נשלחו: {count}', 'התחילו ולא נשלחו: {count}'),
  'Ticked on {count} open application (Pending or Waiting List)': ('מסומן בבקשות פתוחות (בהמתנה או ברשימת המתנה): {count}', 'מסומן בבקשות פתוחות (בהמתנה או ברשימת המתנה): {count}'),
- '{count} follow-up': ('פעולות המשך: {count}', 'פעולות המשך: {count}')}
+ '{count} follow-up': ('פעולות המשך: {count}', 'פעולות המשך: {count}'),
+ '{count} family uses the app': ('משפחות שמשתמשות באפליקציה: {count}', 'משפחות שמשתמשות באפליקציה: {count}'),
+ '{count} parent': ('הורים: {count}', 'הורים: {count}'),
+ '{count} student this year is not in a family, so their parents are not counted.': ('תלמידי השנה שאינם במשפחה: {count}, ולכן הוריהם אינם נספרים.',
+                                                                                     'תלמידי השנה שאינם במשפחה: {count}, ולכן הוריהם אינם נספרים.')}
 
 EXTRA = {'Present - Late': 'נוכחות - איחור', 'Present - Offsite': 'נוכחות - מחוץ לבית הספר',
          'Formative': 'מעצבת', 'Summative': 'מסכמת', 'Not Classified': 'לא מסווג'}

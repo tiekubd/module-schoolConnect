@@ -993,7 +993,73 @@ T = {'A punctuation mark or space': 'Ένα σημείο στίξης ή κεν�
  'No year group': 'Χωρίς τάξη',
  'Received each month': 'Παραλαβές ανά μήνα',
  'View records': 'Προβολή καταχωρίσεων',
- 'Recorded by {name}': 'Καταχωρίστηκε από {name}'}
+ 'Recorded by {name}': 'Καταχωρίστηκε από {name}',
+ 'App': 'Εφαρμογή',
+ "Can't sign in": 'Δεν μπορεί να συνδεθεί',
+ 'End of term': 'Τέλος τριμήνου',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": 'Οικογένειες '
+                                                                                                                                                                                                                                                 'των '
+                                                                                                                                                                                                                                                 'μαθητών '
+                                                                                                                                                                                                                                                 'αυτής '
+                                                                                                                                                                                                                                                 'της '
+                                                                                                                                                                                                                                                 'χρονιάς. '
+                                                                                                                                                                                                                                                 'Μια '
+                                                                                                                                                                                                                                                 'οικογένεια '
+                                                                                                                                                                                                                                                 'έχει '
+                                                                                                                                                                                                                                                 'συνδεθεί '
+                                                                                                                                                                                                                                                 'όταν '
+                                                                                                                                                                                                                                                 'ένας '
+                                                                                                                                                                                                                                                 'γονέας '
+                                                                                                                                                                                                                                                 'συνδέθηκε '
+                                                                                                                                                                                                                                                 'στο '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'ή '
+                                                                                                                                                                                                                                                 'στο '
+                                                                                                                                                                                                                                                 'School '
+                                                                                                                                                                                                                                                 'Connect '
+                                                                                                                                                                                                                                                 'ή '
+                                                                                                                                                                                                                                                 'χρησιμοποίησε '
+                                                                                                                                                                                                                                                 'την '
+                                                                                                                                                                                                                                                 'εφαρμογή. '
+                                                                                                                                                                                                                                                 'Οι '
+                                                                                                                                                                                                                                                 'γονείς '
+                                                                                                                                                                                                                                                 'που '
+                                                                                                                                                                                                                                                 'είναι '
+                                                                                                                                                                                                                                                 'και '
+                                                                                                                                                                                                                                                 'μέλη '
+                                                                                                                                                                                                                                                 'του '
+                                                                                                                                                                                                                                                 'προσωπικού '
+                                                                                                                                                                                                                                                 'δεν '
+                                                                                                                                                                                                                                                 'μετρούν, '
+                                                                                                                                                                                                                                                 'αφού '
+                                                                                                                                                                                                                                                 'συνδέονται '
+                                                                                                                                                                                                                                                 'για '
+                                                                                                                                                                                                                                                 'τη '
+                                                                                                                                                                                                                                                 'δουλειά '
+                                                                                                                                                                                                                                                 'τους. '
+                                                                                                                                                                                                                                                 'Οι '
+                                                                                                                                                                                                                                                 'συνδέσεις '
+                                                                                                                                                                                                                                                 'ανά '
+                                                                                                                                                                                                                                                 'εβδομάδα '
+                                                                                                                                                                                                                                                 'προέρχονται '
+                                                                                                                                                                                                                                                 'από '
+                                                                                                                                                                                                                                                 'το '
+                                                                                                                                                                                                                                                 'αρχείο '
+                                                                                                                                                                                                                                                 'καταγραφής '
+                                                                                                                                                                                                                                                 'του '
+                                                                                                                                                                                                                                                 'Gibbon.',
+ 'Families using the app': 'Οικογένειες που χρησιμοποιούν την εφαρμογή',
+ 'Last signed in {date}': 'Τελευταία σύνδεση {date}',
+ 'Never signed in': 'Δεν έχει συνδεθεί ποτέ',
+ 'No form group': 'Χωρίς τμήμα',
+ 'No parent can sign in': 'Κανένας γονέας δεν μπορεί να συνδεθεί',
+ 'Parents are staff': 'Οι γονείς είναι προσωπικό',
+ 'Parents signing in each week': 'Συνδέσεις γονέων ανά εβδομάδα',
+ 'Signed in before this school year': 'Σύνδεση πριν από αυτή τη σχολική χρονιά',
+ 'Signed in before this term': 'Σύνδεση πριν από αυτό το τρίμηνο',
+ 'Signed in this school year': 'Σύνδεση αυτή τη σχολική χρονιά',
+ 'Signed in this term': 'Σύνδεση αυτό το τρίμηνο',
+ 'uses the app': 'χρησιμοποιεί την εφαρμογή'}
 
 P = {'All {count} class done for today': ('Το σημερινό μάθημα ολοκληρώθηκε', 'Και τα {count} σημερινά μαθήματα ολοκληρώθηκαν'),
  'At least {count} character': ('Τουλάχιστον {count} χαρακτήρας', 'Τουλάχιστον {count} χαρακτήρες'),
@@ -1049,7 +1115,11 @@ P = {'All {count} class done for today': ('Το σημερινό μάθημα ο
  '{count} more started but not submitted': ('{count} ακόμη ξεκίνησε αλλά δεν υποβλήθηκε', '{count} ακόμη ξεκίνησαν αλλά δεν υποβλήθηκαν'),
  'Ticked on {count} open application (Pending or Waiting List)': ('Επιλεγμένο σε {count} ανοιχτή αίτηση (σε εκκρεμότητα ή σε λίστα αναμονής)',
                                                                   'Επιλεγμένο σε {count} ανοιχτές αιτήσεις (σε εκκρεμότητα ή σε λίστα αναμονής)'),
- '{count} follow-up': ('{count} ενέργεια συνέχειας', '{count} ενέργειες συνέχειας')}
+ '{count} follow-up': ('{count} ενέργεια συνέχειας', '{count} ενέργειες συνέχειας'),
+ '{count} family uses the app': ('{count} οικογένεια χρησιμοποιεί την εφαρμογή', '{count} οικογένειες χρησιμοποιούν την εφαρμογή'),
+ '{count} parent': ('{count} γονέας', '{count} γονείς'),
+ '{count} student this year is not in a family, so their parents are not counted.': ('{count} μαθητής αυτής της χρονιάς δεν ανήκει σε οικογένεια, οπότε οι γονείς του δεν μετρούν.',
+                                                                                     '{count} μαθητές αυτής της χρονιάς δεν ανήκουν σε οικογένεια, οπότε οι γονείς τους δεν μετρούν.')}
 
 EXTRA = {'Present - Late': 'Παρών/ούσα - Καθυστέρηση', 'Present - Offsite': 'Παρών/ούσα - Εκτός σχολείου',
          'Formative': 'Διαμορφωτική', 'Summative': 'Τελική', 'Not Classified': 'Χωρίς κατάταξη'}

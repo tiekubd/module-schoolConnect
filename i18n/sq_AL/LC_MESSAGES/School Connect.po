@@ -14,11 +14,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: lib/screens/insights_screen.dart:1329 lib/screens/insights_screen.dart:1546
+#: lib/screens/insights_screen.dart:1334 lib/screens/insights_screen.dart:1551
 msgid "4 Weeks"
 msgstr "4 javë"
 
-#: lib/screens/insights_screen.dart:1401
+#: lib/screens/insights_screen.dart:1406
 msgid ""
 "A day counts as absent when the last mark that day is absent; Left counts as"
 " present. A late day is counted once, however many late marks it has. Days "
@@ -29,7 +29,7 @@ msgstr ""
 "sado shënime vonese të ketë. Ditët kur shkolla është e mbyllur nuk "
 "llogariten."
 
-#: lib/screens/insights_screen.dart:2905
+#: lib/screens/insights_screen.dart:3343
 msgid ""
 "A lesson on the timetable is planned when its class has a lesson plan in the"
 " Planner that day at an overlapping time, so one plan can cover a double "
@@ -61,7 +61,7 @@ msgid "About & Privacy"
 msgstr "Rreth aplikacionit dhe privatësia"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1436
+#: lib/screens/insights_screen.dart:1441
 msgid "Absent {absent} of {count} day ({rate})"
 msgid_plural "Absent {absent} of {count} days ({rate})"
 msgstr[0] "Mungon {absent} nga {count} ditë ({rate})"
@@ -115,7 +115,7 @@ msgstr "Të gjitha llojet"
 msgid "All Year Groups"
 msgstr "Të gjitha nivelet"
 
-#: lib/screens/insights_screen.dart:3437
+#: lib/screens/insights_screen.dart:3875
 msgid "All marks are entered in the marked columns."
 msgstr "Të gjitha notat janë vendosur në kolonat e kryera."
 
@@ -130,6 +130,10 @@ msgstr[1] "Të {count} orët e sotme përfunduan"
 #: lib/screens/user_password_screen.dart:101
 msgid "An uppercase and a lowercase letter"
 msgstr "Një shkronjë e madhe dhe një e vogël"
+
+#: lib/screens/insights_screen.dart:3015
+msgid "App"
+msgstr "Aplikacioni"
 
 #: lib/screens/about_screen.dart:179
 msgid "App version"
@@ -169,7 +173,7 @@ msgstr[1] "Të paktën {count} karaktere"
 msgid "Attendance This Year"
 msgstr "Frekuentimi këtë vit"
 
-#: lib/screens/insights_screen.dart:386
+#: lib/screens/insights_screen.dart:391
 msgid "Attendance not taken"
 msgstr "Frekuentimi nuk u mor"
 
@@ -177,7 +181,7 @@ msgstr "Frekuentimi nuk u mor"
 msgid "Attendance not taken yet today"
 msgstr "Frekuentimi nuk është marrë ende sot"
 
-#: lib/screens/insights_screen.dart:670
+#: lib/screens/insights_screen.dart:675
 msgid "Attendance rate"
 msgstr "Shkalla e frekuentimit"
 
@@ -186,11 +190,11 @@ msgstr "Shkalla e frekuentimit"
 msgid "Attendance saved!"
 msgstr "Frekuentimi u ruajt!"
 
-#: lib/screens/insights_screen.dart:386
+#: lib/screens/insights_screen.dart:391
 msgid "Attendance taken"
 msgstr "Frekuentimi u mor"
 
-#: lib/screens/insights_screen.dart:1223
+#: lib/screens/insights_screen.dart:1228
 msgid "Average"
 msgstr "Mesatarja"
 
@@ -198,7 +202,7 @@ msgstr "Mesatarja"
 msgid "Behaviour record saved!"
 msgstr "Shënimi i sjelljes u ruajt!"
 
-#: lib/screens/insights_screen.dart:1672
+#: lib/screens/insights_screen.dart:1677
 msgid ""
 "Behaviour records of current students, as in Gibbon's Find Behaviour "
 "Patterns."
@@ -213,7 +217,7 @@ msgid_plural "Behaviour records saved for {count} students!"
 msgstr[0] "Shënimi i sjelljes u ruajt për {count} nxënës!"
 msgstr[1] "Shënimet e sjelljes u ruajtën për {count} nxënës!"
 
-#: lib/screens/insights_screen.dart:1671
+#: lib/screens/insights_screen.dart:1676
 msgid ""
 "Behaviour records you created for current students, as in Gibbon's Behaviour"
 " module."
@@ -258,6 +262,10 @@ msgstr ""
 "Kamera dhe fotot: vetëm kur zgjidhni të bashkëngjitni një foto në një "
 "kërkesë për përditësim të dhënash. Aplikacioni ju pyet më parë dhe mund të "
 "refuzoni."
+
+#: lib/screens/insights_screen.dart:3148
+msgid "Can't sign in"
+msgstr "Nuk mund të hyjë"
 
 #: lib/screens/special_days_screen.dart:552
 msgid "Cancel Bookings?"
@@ -319,7 +327,7 @@ msgstr "Regjistrimet në grupe"
 msgid "Class Roster"
 msgstr "Lista e grupit"
 
-#: lib/screens/insights_screen.dart:3379
+#: lib/screens/insights_screen.dart:3817
 msgid "Class average"
 msgstr "Mesatarja e klasës"
 
@@ -431,8 +439,8 @@ msgstr "Emri i përdoruesit nuk u krijua dot"
 msgid "Could not load Form Groups"
 msgstr "Klasat nuk u ngarkuan dot"
 
-#: lib/screens/insights_screen.dart:1293 lib/screens/insights_screen.dart:1516
-#: lib/screens/insights_screen.dart:174
+#: lib/screens/insights_screen.dart:1298 lib/screens/insights_screen.dart:1521
+#: lib/screens/insights_screen.dart:179
 msgid "Could not load Insights"
 msgstr "Statistikat nuk u ngarkuan dot"
 
@@ -728,7 +736,7 @@ msgstr "Viti shkollor nuk u ndërrua dot"
 msgid "Could not update"
 msgstr "Nuk u përditësua dot"
 
-#: lib/screens/insights_screen.dart:2582
+#: lib/screens/insights_screen.dart:2587
 msgid ""
 "Counted as in Gibbon's Manage Applications: applications for this school "
 "year, by the year they apply for, or the year they were received in when "
@@ -738,7 +746,7 @@ msgstr ""
 "shkollor, sipas vitit për të cilin aplikojnë, ose vitit kur u morën nëse nuk"
 " u zgjodh asnjë. Aplikimet e nisura por të padërguara vetëm numërohen."
 
-#: lib/screens/insights_screen.dart:2231
+#: lib/screens/insights_screen.dart:2236
 msgid ""
 "Counted as in Gibbon's reports: students today are enrolled this year with "
 "status Full; new students were not enrolled last year; students who left are"
@@ -806,7 +814,7 @@ msgid "Developed by High Point Education"
 msgstr "Zhvilluar nga High Point Education"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2184
+#: lib/screens/insights_screen.dart:2189
 msgid "Did not return from {year}"
 msgstr "Nuk u kthyen nga {year}"
 
@@ -842,6 +850,10 @@ msgstr "I ndryshueshëm"
 msgid "Email: Must be unique"
 msgstr "Email: duhet të jetë unik"
 
+#: lib/screens/insights_screen.dart:3051
+msgid "End of term"
+msgstr "Fundi i periudhës"
+
 #: lib/screens/course_manage_list_screen.dart:324
 msgid "Enrolable Year Groups"
 msgstr "Nivelet ku mund të regjistrohet"
@@ -857,6 +869,22 @@ msgid ""
 msgstr ""
 "Kushdo që mund të menaxhojë modulet në Gibbon merr një njoftim kur del një "
 "modul i ri School Connect."
+
+#: lib/screens/insights_screen.dart:2962
+msgid ""
+"Families of this year's students. A family has signed in when a parent "
+"signed in to Gibbon or School Connect, or used the app. Parents who are also"
+" staff are left out, as they sign in for work. Sign-ins each week come from "
+"Gibbon's log."
+msgstr ""
+"Familjet e nxënësve të këtij viti. Një familje ka hyrë kur një prind ka hyrë"
+" në Gibbon ose School Connect, ose ka përdorur aplikacionin. Prindërit që "
+"janë edhe punonjës nuk numërohen, sepse hyjnë për punë. Hyrjet çdo javë "
+"vijnë nga regjistri i Gibbon."
+
+#: lib/screens/insights_screen.dart:2900
+msgid "Families using the app"
+msgstr "Familjet që përdorin aplikacionin"
 
 #: lib/screens/data_personal_edit_screen.dart:430
 msgid "Family name as shown in ID documents"
@@ -892,7 +920,7 @@ msgstr "Mënyra zyrtare e drejtimit ndaj prindërve"
 msgid "From a class register"
 msgstr "Nga frekuentimi i një grupi"
 
-#: lib/screens/insights_screen.dart:1210
+#: lib/screens/insights_screen.dart:1215
 msgid "From class registers: each lesson counts once."
 msgstr "Nga regjistrat e grupeve: çdo orë mësimi numërohet një herë."
 
@@ -1002,7 +1030,7 @@ msgstr ""
 "Funksioni \"Hyr si përdorues\" kërkon modulin School Connect 1.16.09 ose më "
 "të ri në serverin e shkollës."
 
-#: lib/screens/dashboard_screen.dart:815 lib/screens/insights_screen.dart:132
+#: lib/screens/dashboard_screen.dart:815 lib/screens/insights_screen.dart:137
 msgid "Insights"
 msgstr "Statistika"
 
@@ -1051,7 +1079,7 @@ msgstr "10 ditët e fundit të mësimit — sipas orës"
 msgid "Last 20 school days"
 msgstr "20 ditët e fundit të mësimit"
 
-#: lib/screens/insights_screen.dart:1441
+#: lib/screens/insights_screen.dart:1446
 msgid "Last absent"
 msgstr "Mungesa e fundit"
 
@@ -1059,26 +1087,31 @@ msgstr "Mungesa e fundit"
 msgid "Last class of the day"
 msgstr "Ora e fundit e ditës"
 
-#: lib/screens/insights_screen.dart:3315
+#: lib/screens/insights_screen.dart:3753
 msgid "Last marked"
 msgstr "Vlerësimi i fundit"
 
-#: lib/screens/insights_screen.dart:2782
+#: lib/screens/insights_screen.dart:3220
 msgid "Last school week"
 msgstr "Java e fundit e mësimit"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1434
+#: lib/screens/insights_screen.dart:3147
+msgid "Last signed in {date}"
+msgstr "Hyrja e fundit më {date}"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1439
 msgid "Late {late} of {count} day"
 msgid_plural "Late {late} of {count} days"
 msgstr[0] "Me vonesë {late} nga {count} ditë"
 msgstr[1] "Me vonesë {late} nga {count} ditë"
 
-#: lib/screens/insights_screen.dart:1367
+#: lib/screens/insights_screen.dart:1372
 msgid "Lates"
 msgstr "Vonesa"
 
-#: lib/screens/insights_screen.dart:1224
+#: lib/screens/insights_screen.dart:1229
 msgid "Latest week"
 msgstr "Java e fundit"
 
@@ -1086,7 +1119,7 @@ msgstr "Java e fundit"
 msgid "Left (user status)"
 msgstr "Larguar"
 
-#: lib/screens/insights_screen.dart:2178 lib/screens/insights_screen.dart:2179
+#: lib/screens/insights_screen.dart:2183 lib/screens/insights_screen.dart:2184
 msgid "Left this year"
 msgstr "Të larguar këtë vit"
 
@@ -1094,7 +1127,7 @@ msgstr "Të larguar këtë vit"
 msgid "Lesson planning is coming soon"
 msgstr "Planifikimi i mësimit vjen së shpejti"
 
-#: lib/screens/insights_screen.dart:3033
+#: lib/screens/insights_screen.dart:3471
 msgid "Lessons planned each week"
 msgstr "Orë të planifikuara çdo javë"
 
@@ -1146,7 +1179,7 @@ msgid "Mark read"
 msgstr "Shëno si të lexuar"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3418
+#: lib/screens/insights_screen.dart:3856
 msgid "Marked {date}"
 msgstr "Vlerësuar më {date}"
 
@@ -1155,7 +1188,7 @@ msgstr "Vlerësuar më {date}"
 msgid "Master Timetable"
 msgstr "Orari i përgjithshëm"
 
-#: lib/screens/insights_screen.dart:3212
+#: lib/screens/insights_screen.dart:3650
 msgid "Missing marks"
 msgstr "Nota që mungojnë"
 
@@ -1186,7 +1219,11 @@ msgstr "Grupet e mia"
 msgid "Name and Short Name are required"
 msgstr "Emri dhe emri i shkurtër janë të detyrueshëm"
 
-#: lib/screens/insights_screen.dart:2174 lib/screens/insights_screen.dart:2175
+#: lib/screens/insights_screen.dart:2776 lib/screens/insights_screen.dart:3148
+msgid "Never signed in"
+msgstr "Nuk ka hyrë kurrë"
+
+#: lib/screens/insights_screen.dart:2179 lib/screens/insights_screen.dart:2180
 msgid "New this year"
 msgstr "Të rinj këtë vit"
 
@@ -1196,11 +1233,11 @@ msgstr "Të rinj këtë vit"
 msgid "Next class: {class}"
 msgstr "Ora e radhës: {class}"
 
-#: lib/screens/insights_screen.dart:3060
+#: lib/screens/insights_screen.dart:3498
 msgid "Next lesson without a plan"
 msgstr "Ora tjetër pa plan"
 
-#: lib/screens/insights_screen.dart:2781
+#: lib/screens/insights_screen.dart:3219
 msgid "Next week"
 msgstr "Java tjetër"
 
@@ -1229,15 +1266,15 @@ msgstr ""
 "njoftimesh push. Aplikacioni nuk i shet dhe nuk i ndan kurrë të dhënat "
 "tuaja."
 
-#: lib/screens/insights_screen.dart:2513
+#: lib/screens/insights_screen.dart:2518
 msgid "No applications for this school year yet."
 msgstr "Ende nuk ka aplikime për këtë vit shkollor."
 
-#: lib/screens/insights_screen.dart:934
+#: lib/screens/insights_screen.dart:939
 msgid "No attendance has been recorded in this period yet."
 msgstr "Ende nuk është regjistruar frekuentim në këtë periudhë."
 
-#: lib/screens/insights_screen.dart:1604
+#: lib/screens/insights_screen.dart:1609
 msgid "No behaviour records in this period."
 msgstr "Asnjë e dhënë sjelljeje në këtë periudhë."
 
@@ -1257,7 +1294,7 @@ msgstr "Asnjë fëmijë nuk është lidhur me këtë llogari"
 msgid "No class"
 msgstr "Nuk ka orë"
 
-#: lib/screens/insights_screen.dart:434
+#: lib/screens/insights_screen.dart:439
 msgid "No classes are timetabled on this day."
 msgstr "Nuk ka grupe në orar këtë ditë."
 
@@ -1271,7 +1308,7 @@ msgstr "Nuk u gjetën grupe"
 msgid "No classes in this room today"
 msgstr "Sot nuk ka orë në këtë sallë"
 
-#: lib/screens/insights_screen.dart:3229
+#: lib/screens/insights_screen.dart:3667
 msgid "No classes match this filter."
 msgstr "Asnjë klasë nuk përputhet me këtë filtër."
 
@@ -1283,7 +1320,7 @@ msgstr "Nuk ka orë të planifikuara"
 msgid "No classes scheduled today"
 msgstr "Sot nuk ka orë të planifikuara"
 
-#: lib/screens/insights_screen.dart:2873 lib/screens/insights_screen.dart:3229
+#: lib/screens/insights_screen.dart:3311 lib/screens/insights_screen.dart:3667
 msgid "No classes to show."
 msgstr "Nuk ka klasa për të shfaqur."
 
@@ -1295,7 +1332,7 @@ msgstr "Ende nuk ka grupe"
 msgid "No columns in this term."
 msgstr "Nuk ka kolona në këtë semestër."
 
-#: lib/screens/insights_screen.dart:3105 lib/screens/insights_screen.dart:3399
+#: lib/screens/insights_screen.dart:3543 lib/screens/insights_screen.dart:3837
 msgid "No columns this term"
 msgstr "Asnjë kolonë këtë periudhë"
 
@@ -1332,6 +1369,10 @@ msgstr "Nuk ka anëtarë të familjes"
 msgid "No family record found"
 msgstr "Nuk u gjet regjistrimi i familjes"
 
+#: lib/screens/insights_screen.dart:2944 lib/screens/insights_screen.dart:2949
+msgid "No form group"
+msgstr "Pa klasë"
+
 #: lib/screens/student_grades_screen.dart:123
 msgid "No grades available"
 msgstr "Nuk ka nota"
@@ -1358,7 +1399,7 @@ msgstr "Regjistri i notave nuk ka ende shënime"
 msgid "No matches found"
 msgstr "Nuk u gjet asnjë përputhje"
 
-#: lib/screens/insights_screen.dart:1874
+#: lib/screens/insights_screen.dart:1879
 msgid "No negative records in this period."
 msgstr "Asnjë e dhënë negative në këtë periudhë."
 
@@ -1369,6 +1410,10 @@ msgstr "Nuk ka njoftime"
 #: lib/screens/admin_settings_screen.dart:235
 msgid "No notifications about new School Connect module versions."
 msgstr "Pa njoftime për versione të reja të modulit School Connect."
+
+#: lib/screens/insights_screen.dart:2777
+msgid "No parent can sign in"
+msgstr "Asnjë prind nuk mund të hyjë"
 
 #: lib/screens/course_class_roster_screen.dart:112
 msgid "No participants yet"
@@ -1382,17 +1427,17 @@ msgstr "Nuk u gjetën persona"
 msgid "No phone on record"
 msgstr "Nuk ka numër telefoni"
 
-#: lib/screens/insights_screen.dart:1874
+#: lib/screens/insights_screen.dart:1879
 msgid "No positive records in this period."
 msgstr "Asnjë e dhënë pozitive në këtë periudhë."
 
-#: lib/screens/insights_screen.dart:676 lib/screens/insights_screen.dart:757
+#: lib/screens/insights_screen.dart:681 lib/screens/insights_screen.dart:762
 #: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "Nuk ka të dhëna"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1820
+#: lib/screens/insights_screen.dart:1825
 msgid "No records: {list}"
 msgstr "Pa të dhëna: {list}"
 
@@ -1419,11 +1464,11 @@ msgstr "Këtë vit nuk ka nxënës të regjistruar"
 msgid "No students found"
 msgstr "Nuk u gjetën nxënës"
 
-#: lib/screens/insights_screen.dart:1377
+#: lib/screens/insights_screen.dart:1382
 msgid "No students were absent in this period."
 msgstr "Asnjë nxënës nuk ka munguar në këtë periudhë."
 
-#: lib/screens/insights_screen.dart:1377
+#: lib/screens/insights_screen.dart:1382
 msgid "No students were late in this period."
 msgstr "Asnjë nxënës nuk ka ardhur me vonesë në këtë periudhë."
 
@@ -1443,7 +1488,7 @@ msgstr "Nuk ka orar për këtë ditë"
 msgid "No timetable for today"
 msgstr "Sot nuk ka orar"
 
-#: lib/screens/insights_screen.dart:2851
+#: lib/screens/insights_screen.dart:3289
 msgid "No timetabled lessons this term."
 msgstr "Asnjë orë në orar këtë periudhë."
 
@@ -1451,7 +1496,7 @@ msgstr "Asnjë orë në orar këtë periudhë."
 msgid "No users found"
 msgstr "Nuk u gjetën përdorues"
 
-#: lib/screens/insights_screen.dart:2530 lib/screens/insights_screen.dart:2534
+#: lib/screens/insights_screen.dart:2535 lib/screens/insights_screen.dart:2539
 msgid "No year group"
 msgstr "Pa klasë"
 
@@ -1484,8 +1529,8 @@ msgstr "Aktualisht i paregjistruar"
 msgid "Not enrolled in any classes yet"
 msgstr "Ende i paregjistruar në asnjë grup"
 
-#: lib/screens/insights_screen.dart:3418 lib/screens/insights_screen.dart:393
-#: lib/screens/insights_screen.dart:491
+#: lib/screens/insights_screen.dart:3856 lib/screens/insights_screen.dart:398
+#: lib/screens/insights_screen.dart:496
 msgid "Not marked"
 msgstr "Pa shënuar"
 
@@ -1519,11 +1564,11 @@ msgstr ""
 "automatikisht. Nëse nevojitet, përfundoni regjistrimin në lëndë në faqen e "
 "internetit."
 
-#: lib/screens/insights_screen.dart:3211
+#: lib/screens/insights_screen.dart:3649
 msgid "Nothing marked"
 msgstr "Asgjë e vlerësuar"
 
-#: lib/screens/insights_screen.dart:3106
+#: lib/screens/insights_screen.dart:3544
 msgid "Nothing marked yet"
 msgstr "Ende asgjë e vlerësuar"
 
@@ -1591,6 +1636,10 @@ msgstr "Grupe të tjera"
 msgid "Other services you may see"
 msgstr "Shërbime të tjera që mund të shihni"
 
+#: lib/screens/insights_screen.dart:2778
+msgid "Parents are staff"
+msgstr "Prindërit janë punonjës"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/markbook_entry_screen.dart:562
 msgid ""
@@ -1598,6 +1647,10 @@ msgid ""
 msgstr ""
 "Prindërit i shohin këto nota (të dukshme që nga {date}). Të fshehura për "
 "nxënësit."
+
+#: lib/screens/insights_screen.dart:3001
+msgid "Parents signing in each week"
+msgstr "Prindërit që hyjnë çdo javë"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/markbook_entry_screen.dart:561
@@ -1721,7 +1774,7 @@ msgstr "Lexoni politikën e plotë të privatësisë"
 msgid "Receipt ID"
 msgstr "Numri i mandatit"
 
-#: lib/screens/insights_screen.dart:2666
+#: lib/screens/insights_screen.dart:2671
 msgid "Received each month"
 msgstr "Të marra çdo muaj"
 
@@ -1731,7 +1784,7 @@ msgid "Recent Attendance"
 msgstr "Frekuentimi i fundit"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1941
+#: lib/screens/insights_screen.dart:1946
 msgid "Recorded by {name}"
 msgstr "Regjistruar nga {name}"
 
@@ -1739,15 +1792,15 @@ msgstr "Regjistruar nga {name}"
 msgid "Recorded earlier today"
 msgstr "Regjistruar më herët sot"
 
-#: lib/screens/insights_screen.dart:1702
+#: lib/screens/insights_screen.dart:1707
 msgid "Records each week"
 msgstr "Të dhëna çdo javë"
 
-#: lib/screens/insights_screen.dart:113
+#: lib/screens/insights_screen.dart:116
 msgid "Registers"
 msgstr "Regjistrat"
 
-#: lib/screens/insights_screen.dart:483
+#: lib/screens/insights_screen.dart:488
 msgid "Registers taken"
 msgstr "Regjistra të marrë"
 
@@ -1931,6 +1984,22 @@ msgstr "Vendosur paraprakisht"
 msgid "Share"
 msgstr "Ndaj"
 
+#: lib/screens/insights_screen.dart:2775
+msgid "Signed in before this school year"
+msgstr "Ka hyrë para këtij viti shkollor"
+
+#: lib/screens/insights_screen.dart:2775
+msgid "Signed in before this term"
+msgstr "Ka hyrë para kësaj periudhe"
+
+#: lib/screens/insights_screen.dart:2774
+msgid "Signed in this school year"
+msgstr "Ka hyrë këtë vit shkollor"
+
+#: lib/screens/insights_screen.dart:2774
+msgid "Signed in this term"
+msgstr "Ka hyrë këtë periudhë"
+
 #: lib/screens/about_screen.dart:265
 msgid ""
 "Signing out removes the sign-in token, your username and any downloaded "
@@ -1981,7 +2050,7 @@ msgstr ""
 "Nxënësit i shohin këto nota (të dukshme që nga {date}). Të fshehura për "
 "prindërit."
 
-#: lib/screens/insights_screen.dart:3434
+#: lib/screens/insights_screen.dart:3872
 msgid "Students missing marks"
 msgstr "Nxënës me nota që mungojnë"
 
@@ -2141,15 +2210,15 @@ msgstr ""
 "Kjo heq të gjitha të dhënat e regjistrimit dhe të orarit për këtë grup. Nuk "
 "mund të zhbëhet."
 
-#: lib/screens/insights_screen.dart:3057
+#: lib/screens/insights_screen.dart:3495
 msgid "This term"
 msgstr "Kjo periudhë"
 
-#: lib/screens/insights_screen.dart:2984
+#: lib/screens/insights_screen.dart:3422
 msgid "This term so far"
 msgstr "Kjo periudhë deri tani"
 
-#: lib/screens/insights_screen.dart:3252
+#: lib/screens/insights_screen.dart:3690
 msgid ""
 "This term's columns. A missing mark is a student in the class with no mark "
 "in a column marked complete. Averages are worked out as in Gibbon's "
@@ -2161,12 +2230,12 @@ msgstr ""
 "Regjistrin e notave të Gibbon: shkalla standarde e vlerësimit, notat "
 "numerike dhe ponderimi i çdo kolone."
 
-#: lib/screens/insights_screen.dart:2783
+#: lib/screens/insights_screen.dart:3221
 msgid "This week"
 msgstr "Kjo javë"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2552
+#: lib/screens/insights_screen.dart:2557
 msgid "Ticked on {count} open application (Pending or Waiting List)"
 msgid_plural "Ticked on {count} open applications (Pending or Waiting List)"
 msgstr[0] ""
@@ -2183,7 +2252,7 @@ msgstr "Orari sipas sallës"
 msgid "Today's Timetable"
 msgstr "Orari i sotëm"
 
-#: lib/screens/insights_screen.dart:117
+#: lib/screens/insights_screen.dart:120
 msgid "Trends"
 msgstr "Tendencat"
 
@@ -2202,7 +2271,7 @@ msgstr[1] "Provë — mbeten {count} ditë"
 msgid "Troubleshoot by seeing the app as another user"
 msgstr "Zgjidhni problemet duke parë aplikacionin si një përdorues tjetër"
 
-#: lib/screens/insights_screen.dart:195
+#: lib/screens/insights_screen.dart:200
 msgid "Try Again"
 msgstr "Provoni përsëri"
 
@@ -2356,7 +2425,7 @@ msgstr "Shiko planet e mësimit për këtë grup"
 msgid "View photo"
 msgstr "Shiko foton"
 
-#: lib/screens/insights_screen.dart:1646
+#: lib/screens/insights_screen.dart:1651
 msgid "View records"
 msgstr "Shiko regjistrimet"
 
@@ -2381,7 +2450,7 @@ msgstr "Duke parë si {name}"
 msgid "Virtual Classroom"
 msgstr "Klasa virtuale"
 
-#: lib/screens/insights_screen.dart:950
+#: lib/screens/insights_screen.dart:955
 msgid ""
 "Weekly attendance rate: present out of students marked present or absent. "
 "Days the school is closed are left out."
@@ -2402,7 +2471,7 @@ msgstr "Çfarë nuk bën aplikacioni"
 msgid "What the app keeps on this device"
 msgstr "Çfarë ruan aplikacioni në këtë pajisje"
 
-#: lib/screens/insights_screen.dart:929 lib/screens/insights_screen.dart:940
+#: lib/screens/insights_screen.dart:934 lib/screens/insights_screen.dart:945
 msgid "Whole School"
 msgstr "Gjithë shkolla"
 
@@ -2439,7 +2508,7 @@ msgid "You can use this section to record your own homework."
 msgstr ""
 "Mund ta përdorni këtë seksion për të shënuar detyrat tuaja të shtëpisë."
 
-#: lib/screens/insights_screen.dart:136
+#: lib/screens/insights_screen.dart:141
 msgid "You don't have access to Insights."
 msgstr "Nuk keni qasje në statistika."
 
@@ -2518,14 +2587,14 @@ msgid "primary"
 msgstr "kryesor"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1629
+#: lib/screens/insights_screen.dart:1634
 msgid "recorded by {count} staff member"
 msgid_plural "recorded by {count} staff members"
 msgstr[0] "regjistruar nga {count} punonjës"
 msgstr[1] "regjistruar nga {count} punonjës"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1439
+#: lib/screens/insights_screen.dart:1444
 msgid "since {date}"
 msgstr "që nga {date}"
 
@@ -2534,27 +2603,31 @@ msgstr "që nga {date}"
 msgid "until {time}"
 msgstr "deri në {time}"
 
+#: lib/screens/insights_screen.dart:3151
+msgid "uses the app"
+msgstr "përdor aplikacionin"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/student_attendance_screen.dart:247
 msgid "{absent} absent of {total} sessions recorded"
 msgstr "{absent} mungesa nga {total} orë të regjistruara"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1443
+#: lib/screens/insights_screen.dart:1448
 msgid "{count} absence"
 msgid_plural "{count} absences"
 msgstr[0] "{count} mungesë"
 msgstr[1] "{count} mungesa"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1180 lib/screens/insights_screen.dart:718
+#: lib/screens/dashboard_screen.dart:1180 lib/screens/insights_screen.dart:723
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} mungon"
 msgstr[1] "{count} mungojnë"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2485 lib/screens/insights_screen.dart:2677
+#: lib/screens/insights_screen.dart:2490 lib/screens/insights_screen.dart:2682
 msgid "{count} application"
 msgid_plural "{count} applications"
 msgstr[0] "{count} aplikim"
@@ -2598,7 +2671,7 @@ msgstr[0] "{count} orë sot"
 msgstr[1] "{count} orë sot"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3198
+#: lib/screens/insights_screen.dart:3636
 msgid "{count} class with nothing marked"
 msgid_plural "{count} classes with nothing marked"
 msgstr[0] "{count} klasë pa asgjë të vlerësuar"
@@ -2614,7 +2687,7 @@ msgstr[0] "{count} ditë"
 msgstr[1] "{count} ditë"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1439
+#: lib/screens/insights_screen.dart:1444
 msgid "{count} day in a row"
 msgid_plural "{count} days in a row"
 msgstr[0] "{count} ditë rresht"
@@ -2643,13 +2716,21 @@ msgstr[1] "{count} salla"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/family_list_screen.dart:114
+#: lib/screens/insights_screen.dart:2876
 msgid "{count} family"
 msgid_plural "{count} families"
 msgstr[0] "{count} familje"
 msgstr[1] "{count} familje"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1949
+#: lib/screens/insights_screen.dart:2910
+msgid "{count} family uses the app"
+msgid_plural "{count} families use the app"
+msgstr[0] "{count} familje përdor aplikacionin"
+msgstr[1] "{count} familje përdorin aplikacionin"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1954
 msgid "{count} follow-up"
 msgid_plural "{count} follow-ups"
 msgstr[0] "{count} ndjekje"
@@ -2670,15 +2751,15 @@ msgstr[0] "{count} me vonesë"
 msgstr[1] "{count} me vonesë"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2331
+#: lib/screens/insights_screen.dart:2336
 msgid "{count} left"
 msgid_plural "{count} left"
 msgstr[0] "{count} i larguar"
 msgstr[1] "{count} të larguar"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3109 lib/screens/insights_screen.dart:3199
-#: lib/screens/insights_screen.dart:3419
+#: lib/screens/insights_screen.dart:3547 lib/screens/insights_screen.dart:3637
+#: lib/screens/insights_screen.dart:3857
 msgid "{count} missing mark"
 msgid_plural "{count} missing marks"
 msgstr[0] "{count} notë që mungon"
@@ -2692,21 +2773,21 @@ msgstr[0] "Edhe {count} orë pas kësaj · gjithsej sot {total}"
 msgstr[1] "Edhe {count} orë pas kësaj · gjithsej sot {total}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2505
+#: lib/screens/insights_screen.dart:2510
 msgid "{count} more started but not submitted"
 msgid_plural "{count} more started but not submitted"
 msgstr[0] "edhe {count} i nisur por i padërguar"
 msgstr[1] "edhe {count} të nisura por të padërguara"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2055
+#: lib/screens/insights_screen.dart:2060
 msgid "{count} negative record"
 msgid_plural "{count} negative records"
 msgstr[0] "{count} e dhënë negative"
 msgstr[1] "{count} të dhëna negative"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2330
+#: lib/screens/insights_screen.dart:2335
 msgid "{count} new"
 msgid_plural "{count} new"
 msgstr[0] "{count} i ri"
@@ -2722,7 +2803,7 @@ msgstr[0] "{count} e paruajtur"
 msgstr[1] "{count} të paruajtura"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:443
+#: lib/screens/insights_screen.dart:448
 msgid "{count} not taken"
 msgid_plural "{count} not taken"
 msgstr[0] "{count} i pamarrë"
@@ -2740,14 +2821,21 @@ msgid "{count} of {total} students saved"
 msgstr "{count} nga {total} nxënës të ruajtur"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2056
+#: lib/screens/insights_screen.dart:3013
+msgid "{count} parent"
+msgid_plural "{count} parents"
+msgstr[0] "{count} prind"
+msgstr[1] "{count} prindër"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:2061
 msgid "{count} positive record"
 msgid_plural "{count} positive records"
 msgstr[0] "{count} e dhënë pozitive"
 msgstr[1] "{count} të dhëna pozitive"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1604 lib/screens/insights_screen.dart:2012
+#: lib/screens/insights_screen.dart:1609 lib/screens/insights_screen.dart:2017
 msgid "{count} record"
 msgid_plural "{count} records"
 msgstr[0] "{count} e dhënë"
@@ -2799,18 +2887,33 @@ msgstr[0] "{count} nxënës i regjistruar"
 msgstr[1] "{count} nxënës të regjistruar"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2190
+#: lib/screens/insights_screen.dart:2195
 msgid "{count} student enrolled in {year}"
 msgid_plural "{count} students enrolled in {year}"
 msgstr[0] "{count} nxënës i regjistruar në {year}"
 msgstr[1] "{count} nxënës të regjistruar në {year}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:495
+#: lib/screens/insights_screen.dart:500
 msgid "{count} student in registers not taken"
 msgid_plural "{count} students in registers not taken"
 msgstr[0] "{count} nxënës në regjistra të pamarrë"
 msgstr[1] "{count} nxënës në regjistra të pamarrë"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:2920
+msgid ""
+"{count} student this year is not in a family, so their parents are not "
+"counted."
+msgid_plural ""
+"{count} students this year are not in a family, so their parents are not "
+"counted."
+msgstr[0] ""
+"{count} nxënës i këtij viti nuk është në asnjë familje, prandaj prindërit e "
+"tij nuk numërohen."
+msgstr[1] ""
+"{count} nxënës të këtij viti nuk janë në asnjë familje, prandaj prindërit e "
+"tyre nuk numërohen."
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/notifications_screen.dart:253
@@ -2827,7 +2930,7 @@ msgstr[0] "{count} përdorues"
 msgstr[1] "{count} përdorues"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2953 lib/screens/insights_screen.dart:2992
+#: lib/screens/insights_screen.dart:3391 lib/screens/insights_screen.dart:3430
 msgid "{count} with homework"
 msgid_plural "{count} with homework"
 msgstr[0] "{count} me detyrë shtëpie"
@@ -2849,40 +2952,40 @@ msgid "{count}m ago"
 msgstr "para {count} minutash"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3179
+#: lib/screens/insights_screen.dart:3617
 msgid "{done} of {count} class fully marked"
 msgid_plural "{done} of {count} classes fully marked"
 msgstr[0] "{done} nga {count} klasë e vlerësuar plotësisht"
 msgstr[1] "{done} nga {count} klasa të vlerësuara plotësisht"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1806
+#: lib/screens/insights_screen.dart:1811
 msgid "{done} of {count} student with a negative record"
 msgid_plural "{done} of {count} students with a negative record"
 msgstr[0] "{done} nga {count} nxënës me një të dhënë negative"
 msgstr[1] "{done} nga {count} nxënës me një të dhënë negative"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3059 lib/screens/string_store.dart
+#: lib/screens/insights_screen.dart:3497 lib/screens/string_store.dart
 msgid "{label}: "
 msgstr "{label}: "
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3108
+#: lib/screens/insights_screen.dart:3546
 msgid "{marked} of {count} column marked"
 msgid_plural "{marked} of {count} columns marked"
 msgstr[0] "{marked} nga {count} kolonë e vlerësuar"
 msgstr[1] "{marked} nga {count} kolona të vlerësuara"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2763
+#: lib/screens/insights_screen.dart:3201
 msgid "{planned} of {count} lesson planned"
 msgid_plural "{planned} of {count} lessons planned"
 msgstr[0] "{planned} nga {count} orë e planifikuar"
 msgstr[1] "{planned} nga {count} orë të planifikuara"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:485
+#: lib/screens/insights_screen.dart:490
 msgid "{taken} of {total}"
 msgstr "{taken} nga {total}"
 
@@ -3912,6 +4015,10 @@ msgstr "E paguar"
 # Gibbon core string: corrects Gibbon's translation for the app
 msgid "Parent Dashboard"
 msgstr "Kreu i prindit"
+
+# Gibbon core string: corrects Gibbon's translation for the app
+msgid "Parents"
+msgstr "Prindërit"
 
 # Gibbon core string: corrects Gibbon's translation for the app
 msgid "Partial"

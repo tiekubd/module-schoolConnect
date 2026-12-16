@@ -978,7 +978,68 @@ T = {'A punctuation mark or space': 'Um sinal de pontuação ou um espaço',
  'No year group': 'Sem série',
  'Received each month': 'Recebidas por mês',
  'View records': 'Ver registros',
- 'Recorded by {name}': 'Registrado por {name}'}
+ 'Recorded by {name}': 'Registrado por {name}',
+ 'App': 'App',
+ "Can't sign in": 'Não pode entrar',
+ 'End of term': 'Fim do período',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": 'Famílias '
+                                                                                                                                                                                                                                                 'dos '
+                                                                                                                                                                                                                                                 'alunos '
+                                                                                                                                                                                                                                                 'deste '
+                                                                                                                                                                                                                                                 'ano. '
+                                                                                                                                                                                                                                                 'Uma '
+                                                                                                                                                                                                                                                 'família '
+                                                                                                                                                                                                                                                 'entrou '
+                                                                                                                                                                                                                                                 'quando '
+                                                                                                                                                                                                                                                 'um '
+                                                                                                                                                                                                                                                 'responsável '
+                                                                                                                                                                                                                                                 'entrou '
+                                                                                                                                                                                                                                                 'no '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'ou '
+                                                                                                                                                                                                                                                 'no '
+                                                                                                                                                                                                                                                 'School '
+                                                                                                                                                                                                                                                 'Connect, '
+                                                                                                                                                                                                                                                 'ou '
+                                                                                                                                                                                                                                                 'usou '
+                                                                                                                                                                                                                                                 'o '
+                                                                                                                                                                                                                                                 'app. '
+                                                                                                                                                                                                                                                 'Responsáveis '
+                                                                                                                                                                                                                                                 'que '
+                                                                                                                                                                                                                                                 'também '
+                                                                                                                                                                                                                                                 'fazem '
+                                                                                                                                                                                                                                                 'parte '
+                                                                                                                                                                                                                                                 'da '
+                                                                                                                                                                                                                                                 'equipe '
+                                                                                                                                                                                                                                                 'não '
+                                                                                                                                                                                                                                                 'são '
+                                                                                                                                                                                                                                                 'contados, '
+                                                                                                                                                                                                                                                 'pois '
+                                                                                                                                                                                                                                                 'entram '
+                                                                                                                                                                                                                                                 'para '
+                                                                                                                                                                                                                                                 'trabalhar. '
+                                                                                                                                                                                                                                                 'Os '
+                                                                                                                                                                                                                                                 'acessos '
+                                                                                                                                                                                                                                                 'de '
+                                                                                                                                                                                                                                                 'cada '
+                                                                                                                                                                                                                                                 'semana '
+                                                                                                                                                                                                                                                 'vêm '
+                                                                                                                                                                                                                                                 'do '
+                                                                                                                                                                                                                                                 'registro '
+                                                                                                                                                                                                                                                 'do '
+                                                                                                                                                                                                                                                 'Gibbon.',
+ 'Families using the app': 'Famílias que usam o app',
+ 'Last signed in {date}': 'Último acesso em {date}',
+ 'Never signed in': 'Nunca entrou',
+ 'No form group': 'Sem turma',
+ 'No parent can sign in': 'Nenhum responsável pode entrar',
+ 'Parents are staff': 'Responsáveis da equipe',
+ 'Parents signing in each week': 'Responsáveis que entraram em cada semana',
+ 'Signed in before this school year': 'Entrou antes deste ano letivo',
+ 'Signed in before this term': 'Entrou antes deste período',
+ 'Signed in this school year': 'Entrou neste ano letivo',
+ 'Signed in this term': 'Entrou neste período',
+ 'uses the app': 'usa o app'}
 
 P = {'At least {count} character': ('Pelo menos {count} caractere', 'Pelo menos {count} caracteres'),
  'Behaviour records saved for {count} student!': ('Registro de comportamento salvo para {count} aluno!', 'Registros de comportamento salvos para {count} alunos!'),
@@ -1034,7 +1095,11 @@ P = {'At least {count} character': ('Pelo menos {count} caractere', 'Pelo menos 
  '{count} more started but not submitted': ('mais {count} iniciada mas não enviada', 'mais {count} iniciadas mas não enviadas'),
  'Ticked on {count} open application (Pending or Waiting List)': ('Marcado em {count} inscrição aberta (pendente ou lista de espera)',
                                                                   'Marcado em {count} inscrições abertas (pendentes ou lista de espera)'),
- '{count} follow-up': ('{count} acompanhamento', '{count} acompanhamentos')}
+ '{count} follow-up': ('{count} acompanhamento', '{count} acompanhamentos'),
+ '{count} family uses the app': ('{count} família usa o app', '{count} famílias usam o app'),
+ '{count} parent': ('{count} responsável', '{count} responsáveis'),
+ '{count} student this year is not in a family, so their parents are not counted.': ('{count} aluno deste ano não está em nenhuma família, então seus responsáveis não são contados.',
+                                                                                     '{count} alunos deste ano não estão em nenhuma família, então seus responsáveis não são contados.')}
 
 GAPS = {'Exclude from coverage?': 'Excluir da substituição?',
  'Impersonate User': 'Acessar como usuário',

@@ -24,6 +24,7 @@ T = {'Behaviour record saved!': 'Behavior record saved!',
  'My Form Groups': 'My Homerooms',
  'No Form Groups found': 'No Homerooms found',
  'No behaviour records in this period.': 'No behavior records in this period.',
+ 'No form group': 'No homeroom',
  'No markbook entries yet': 'No gradebook entries yet',
  'Not wired up here yet — enrolling here does not auto-add courses. Finish course enrolment on the website if this student needs it.': 'Not wired up here yet — enrolling here does not auto-add '
                                                                                                                                        'courses. Finish course enrollment on the website if this '

@@ -1070,7 +1070,81 @@ T = {'A punctuation mark or space': 'Một dấu câu hoặc khoảng trắng',
  'No year group': 'Không có khối lớp',
  'Received each month': 'Nhận theo tháng',
  'View records': 'Xem các bản ghi',
- 'Recorded by {name}': 'Người ghi: {name}'}
+ 'Recorded by {name}': 'Người ghi: {name}',
+ 'App': 'Ứng dụng',
+ "Can't sign in": 'Không thể đăng nhập',
+ 'End of term': 'Cuối học kỳ',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": 'Các '
+                                                                                                                                                                                                                                                 'gia '
+                                                                                                                                                                                                                                                 'đình '
+                                                                                                                                                                                                                                                 'của '
+                                                                                                                                                                                                                                                 'học '
+                                                                                                                                                                                                                                                 'sinh '
+                                                                                                                                                                                                                                                 'năm '
+                                                                                                                                                                                                                                                 'nay. '
+                                                                                                                                                                                                                                                 'Một '
+                                                                                                                                                                                                                                                 'gia '
+                                                                                                                                                                                                                                                 'đình '
+                                                                                                                                                                                                                                                 'được '
+                                                                                                                                                                                                                                                 'tính '
+                                                                                                                                                                                                                                                 'là '
+                                                                                                                                                                                                                                                 'đã '
+                                                                                                                                                                                                                                                 'đăng '
+                                                                                                                                                                                                                                                 'nhập '
+                                                                                                                                                                                                                                                 'khi '
+                                                                                                                                                                                                                                                 'phụ '
+                                                                                                                                                                                                                                                 'huynh '
+                                                                                                                                                                                                                                                 'đăng '
+                                                                                                                                                                                                                                                 'nhập '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'hoặc '
+                                                                                                                                                                                                                                                 'School '
+                                                                                                                                                                                                                                                 'Connect, '
+                                                                                                                                                                                                                                                 'hoặc '
+                                                                                                                                                                                                                                                 'dùng '
+                                                                                                                                                                                                                                                 'ứng '
+                                                                                                                                                                                                                                                 'dụng. '
+                                                                                                                                                                                                                                                 'Phụ '
+                                                                                                                                                                                                                                                 'huynh '
+                                                                                                                                                                                                                                                 'đồng '
+                                                                                                                                                                                                                                                 'thời '
+                                                                                                                                                                                                                                                 'là '
+                                                                                                                                                                                                                                                 'nhân '
+                                                                                                                                                                                                                                                 'viên '
+                                                                                                                                                                                                                                                 'không '
+                                                                                                                                                                                                                                                 'được '
+                                                                                                                                                                                                                                                 'tính, '
+                                                                                                                                                                                                                                                 'vì '
+                                                                                                                                                                                                                                                 'họ '
+                                                                                                                                                                                                                                                 'đăng '
+                                                                                                                                                                                                                                                 'nhập '
+                                                                                                                                                                                                                                                 'để '
+                                                                                                                                                                                                                                                 'làm '
+                                                                                                                                                                                                                                                 'việc. '
+                                                                                                                                                                                                                                                 'Số '
+                                                                                                                                                                                                                                                 'lượt '
+                                                                                                                                                                                                                                                 'đăng '
+                                                                                                                                                                                                                                                 'nhập '
+                                                                                                                                                                                                                                                 'mỗi '
+                                                                                                                                                                                                                                                 'tuần '
+                                                                                                                                                                                                                                                 'lấy '
+                                                                                                                                                                                                                                                 'từ '
+                                                                                                                                                                                                                                                 'nhật '
+                                                                                                                                                                                                                                                 'ký '
+                                                                                                                                                                                                                                                 'của '
+                                                                                                                                                                                                                                                 'Gibbon.',
+ 'Families using the app': 'Gia đình dùng ứng dụng',
+ 'Last signed in {date}': 'Đăng nhập gần nhất {date}',
+ 'Never signed in': 'Chưa từng đăng nhập',
+ 'No form group': 'Không có lớp chủ nhiệm',
+ 'No parent can sign in': 'Không phụ huynh nào đăng nhập được',
+ 'Parents are staff': 'Phụ huynh là nhân viên',
+ 'Parents signing in each week': 'Phụ huynh đăng nhập mỗi tuần',
+ 'Signed in before this school year': 'Đăng nhập trước năm học này',
+ 'Signed in before this term': 'Đăng nhập trước học kỳ này',
+ 'Signed in this school year': 'Đăng nhập trong năm học này',
+ 'Signed in this term': 'Đăng nhập trong học kỳ này',
+ 'uses the app': 'dùng ứng dụng'}
 
 P = {'All {count} class done for today': ('Đã xong cả {count} tiết học hôm nay',),
  'At least {count} character': ('Ít nhất {count} ký tự',),
@@ -1125,7 +1199,10 @@ P = {'All {count} class done for today': ('Đã xong cả {count} tiết học h
  '{count} application': ('{count} hồ sơ',),
  '{count} more started but not submitted': ('thêm {count} hồ sơ đã bắt đầu nhưng chưa nộp',),
  'Ticked on {count} open application (Pending or Waiting List)': ('Đã đánh dấu trên {count} hồ sơ đang mở (đang chờ hoặc danh sách chờ)',),
- '{count} follow-up': ('{count} lần theo dõi tiếp',)}
+ '{count} follow-up': ('{count} lần theo dõi tiếp',),
+ '{count} family uses the app': ('{count} gia đình dùng ứng dụng',),
+ '{count} parent': ('{count} phụ huynh',),
+ '{count} student this year is not in a family, so their parents are not counted.': ('{count} học sinh năm nay không thuộc gia đình nào, nên phụ huynh của các em không được tính.',)}
 
 EXTRA = {'Present - Late': 'Có mặt - Đi muộn', 'Present - Offsite': 'Có mặt - Ngoài trường',
          'Formative': 'Thường xuyên', 'Summative': 'Định kỳ', 'Not Classified': 'Chưa phân loại'}

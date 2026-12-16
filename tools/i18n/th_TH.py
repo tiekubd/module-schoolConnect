@@ -635,7 +635,33 @@ T = {'A punctuation mark or space': 'เครื่องหมายวรร�
  'No year group': 'ไม่ระบุระดับชั้น',
  'Received each month': 'ได้รับในแต่ละเดือน',
  'View records': 'ดูบันทึก',
- 'Recorded by {name}': 'บันทึกโดย {name}'}
+ 'Recorded by {name}': 'บันทึกโดย {name}',
+ 'App': 'แอป',
+ "Can't sign in": 'เข้าสู่ระบบไม่ได้',
+ 'End of term': 'สิ้นภาคเรียน',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": 'ครอบครัวของนักเรียนในปีนี้ '
+                                                                                                                                                                                                                                                 'ครอบครัวจะนับว่าเข้าสู่ระบบแล้วเมื่อผู้ปกครองเข้าสู่ระบบ '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'หรือ '
+                                                                                                                                                                                                                                                 'School '
+                                                                                                                                                                                                                                                 'Connect '
+                                                                                                                                                                                                                                                 'หรือใช้แอป '
+                                                                                                                                                                                                                                                 'ผู้ปกครองที่เป็นบุคลากรด้วยจะไม่นับ '
+                                                                                                                                                                                                                                                 'เพราะเข้าสู่ระบบเพื่อทำงาน '
+                                                                                                                                                                                                                                                 'จำนวนการเข้าสู่ระบบแต่ละสัปดาห์มาจากบันทึกของ '
+                                                                                                                                                                                                                                                 'Gibbon',
+ 'Families using the app': 'ครอบครัวที่ใช้แอป',
+ 'Last signed in {date}': 'เข้าสู่ระบบล่าสุด {date}',
+ 'Never signed in': 'ไม่เคยเข้าสู่ระบบ',
+ 'No form group': 'ไม่มีห้องประจำชั้น',
+ 'No parent can sign in': 'ไม่มีผู้ปกครองที่เข้าสู่ระบบได้',
+ 'Parents are staff': 'ผู้ปกครองเป็นบุคลากร',
+ 'Parents signing in each week': 'ผู้ปกครองที่เข้าสู่ระบบแต่ละสัปดาห์',
+ 'Signed in before this school year': 'เข้าสู่ระบบก่อนปีการศึกษานี้',
+ 'Signed in before this term': 'เข้าสู่ระบบก่อนภาคเรียนนี้',
+ 'Signed in this school year': 'เข้าสู่ระบบในปีการศึกษานี้',
+ 'Signed in this term': 'เข้าสู่ระบบในภาคเรียนนี้',
+ 'uses the app': 'ใช้แอป'}
 
 P = {'All {count} class done for today': ('วันนี้เรียนครบทั้ง {count} คาบแล้ว',),
  'At least {count} character': ('อย่างน้อย {count} ตัวอักษร',),
@@ -690,7 +716,10 @@ P = {'All {count} class done for today': ('วันนี้เรียนค�
  '{count} application': ('ใบสมัคร {count} ฉบับ',),
  '{count} more started but not submitted': ('เริ่มแต่ยังไม่ส่งอีก {count} ฉบับ',),
  'Ticked on {count} open application (Pending or Waiting List)': ('จากใบสมัครที่ยังเปิดอยู่ {count} ฉบับ (รอดำเนินการหรือรายการรอ)',),
- '{count} follow-up': ('การติดตามผล {count} ครั้ง',)}
+ '{count} follow-up': ('การติดตามผล {count} ครั้ง',),
+ '{count} family uses the app': ('ครอบครัวที่ใช้แอป {count} ครอบครัว',),
+ '{count} parent': ('ผู้ปกครอง {count} คน',),
+ '{count} student this year is not in a family, so their parents are not counted.': ('นักเรียนปีนี้ {count} คนไม่ได้อยู่ในครอบครัวใด จึงไม่นับผู้ปกครองของนักเรียนเหล่านี้',)}
 
 EXTRA = {'Present - Late': 'มาสาย', 'Present - Offsite': 'มาเรียน - นอกสถานที่',
          'Formative': 'ระหว่างเรียน', 'Summative': 'ปลายภาค', 'Not Classified': 'ไม่ได้จัดประเภท'}

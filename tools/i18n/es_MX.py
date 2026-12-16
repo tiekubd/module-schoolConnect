@@ -990,7 +990,79 @@ T = {'A punctuation mark or space': 'Un signo de puntuación o un espacio',
  'No year group': 'Sin nivel',
  'Received each month': 'Recibidas cada mes',
  'View records': 'Ver registros',
- 'Recorded by {name}': 'Registrado por {name}'}
+ 'Recorded by {name}': 'Registrado por {name}',
+ 'App': 'App',
+ "Can't sign in": 'No puede iniciar sesión',
+ 'End of term': 'Fin del trimestre',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": 'Familias '
+                                                                                                                                                                                                                                                 'de '
+                                                                                                                                                                                                                                                 'los '
+                                                                                                                                                                                                                                                 'estudiantes '
+                                                                                                                                                                                                                                                 'de '
+                                                                                                                                                                                                                                                 'este '
+                                                                                                                                                                                                                                                 'curso. '
+                                                                                                                                                                                                                                                 'Una '
+                                                                                                                                                                                                                                                 'familia '
+                                                                                                                                                                                                                                                 'ha '
+                                                                                                                                                                                                                                                 'iniciado '
+                                                                                                                                                                                                                                                 'sesión '
+                                                                                                                                                                                                                                                 'cuando '
+                                                                                                                                                                                                                                                 'un '
+                                                                                                                                                                                                                                                 'responsable '
+                                                                                                                                                                                                                                                 'ha '
+                                                                                                                                                                                                                                                 'iniciado '
+                                                                                                                                                                                                                                                 'sesión '
+                                                                                                                                                                                                                                                 'en '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'o '
+                                                                                                                                                                                                                                                 'School '
+                                                                                                                                                                                                                                                 'Connect, '
+                                                                                                                                                                                                                                                 'o '
+                                                                                                                                                                                                                                                 'ha '
+                                                                                                                                                                                                                                                 'usado '
+                                                                                                                                                                                                                                                 'la '
+                                                                                                                                                                                                                                                 'app. '
+                                                                                                                                                                                                                                                 'Los '
+                                                                                                                                                                                                                                                 'responsables '
+                                                                                                                                                                                                                                                 'que '
+                                                                                                                                                                                                                                                 'también '
+                                                                                                                                                                                                                                                 'son '
+                                                                                                                                                                                                                                                 'personal '
+                                                                                                                                                                                                                                                 'del '
+                                                                                                                                                                                                                                                 'centro '
+                                                                                                                                                                                                                                                 'no '
+                                                                                                                                                                                                                                                 'se '
+                                                                                                                                                                                                                                                 'cuentan, '
+                                                                                                                                                                                                                                                 'ya '
+                                                                                                                                                                                                                                                 'que '
+                                                                                                                                                                                                                                                 'inician '
+                                                                                                                                                                                                                                                 'sesión '
+                                                                                                                                                                                                                                                 'por '
+                                                                                                                                                                                                                                                 'trabajo. '
+                                                                                                                                                                                                                                                 'Los '
+                                                                                                                                                                                                                                                 'inicios '
+                                                                                                                                                                                                                                                 'de '
+                                                                                                                                                                                                                                                 'sesión '
+                                                                                                                                                                                                                                                 'de '
+                                                                                                                                                                                                                                                 'cada '
+                                                                                                                                                                                                                                                 'semana '
+                                                                                                                                                                                                                                                 'proceden '
+                                                                                                                                                                                                                                                 'del '
+                                                                                                                                                                                                                                                 'registro '
+                                                                                                                                                                                                                                                 'de '
+                                                                                                                                                                                                                                                 'Gibbon.',
+ 'Families using the app': 'Familias que usan la app',
+ 'Last signed in {date}': 'Último inicio de sesión: {date}',
+ 'Never signed in': 'Nunca ha iniciado sesión',
+ 'No form group': 'Sin curso',
+ 'No parent can sign in': 'Ningún responsable puede iniciar sesión',
+ 'Parents are staff': 'Responsables del personal',
+ 'Parents signing in each week': 'Responsables que inician sesión cada semana',
+ 'Signed in before this school year': 'Sesión iniciada antes de este curso escolar',
+ 'Signed in before this term': 'Sesión iniciada antes de este trimestre',
+ 'Signed in this school year': 'Sesión iniciada este curso escolar',
+ 'Signed in this term': 'Sesión iniciada este trimestre',
+ 'uses the app': 'usa la app'}
 
 P = {'All {count} class done for today': ('{count} clase terminada por hoy', 'Las {count} clases han terminado por hoy'),
  'At least {count} character': ('Al menos {count} carácter', 'Al menos {count} caracteres'),
@@ -1046,7 +1118,11 @@ P = {'All {count} class done for today': ('{count} clase terminada por hoy', 'La
  '{count} more started but not submitted': ('{count} más iniciada pero no enviada', '{count} más iniciadas pero no enviadas'),
  'Ticked on {count} open application (Pending or Waiting List)': ('Marcado en {count} solicitud abierta (pendiente o en lista de espera)',
                                                                   'Marcado en {count} solicitudes abiertas (pendientes o en lista de espera)'),
- '{count} follow-up': ('{count} seguimiento', '{count} seguimientos')}
+ '{count} follow-up': ('{count} seguimiento', '{count} seguimientos'),
+ '{count} family uses the app': ('{count} familia usa la app', '{count} familias usan la app'),
+ '{count} parent': ('{count} responsable', '{count} responsables'),
+ '{count} student this year is not in a family, so their parents are not counted.': ('{count} estudiante de este curso no está en ninguna familia, así que sus responsables no se cuentan.',
+                                                                                     '{count} estudiantes de este curso no están en ninguna familia, así que sus responsables no se cuentan.')}
 
 EXTRA = {'Formative': 'Formativa', 'Not Classified': 'Sin clasificar', 'Present - Late': 'Presente - Atrasado', 'Present - Offsite': 'Presente - Fuera de la escuela', 'Summative': 'Sumativa'}
 

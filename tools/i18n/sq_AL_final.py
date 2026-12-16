@@ -443,4 +443,5 @@ FINAL = {
     'Rejected': 'Refuzuar',   # Insights Admissions (app 1.16.34)
     'Withdrawn': 'Tërhequr',   # Insights Admissions (app 1.16.34)
     'Milestones': 'Arritjet',   # Insights Admissions (app 1.16.34)
+    'Parents': 'Prindërit',   # Insights Parents tab (app 1.16.35)
 }

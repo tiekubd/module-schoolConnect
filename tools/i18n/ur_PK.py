@@ -1055,7 +1055,85 @@ T = {'A punctuation mark or space': 'کوئی رموزِ اوقاف کا نشا�
  'No year group': 'کوئی جماعت نہیں',
  'Received each month': 'ہر ماہ موصول',
  'View records': 'ریکارڈ دیکھیں',
- 'Recorded by {name}': 'درج کنندہ: {name}'}
+ 'Recorded by {name}': 'درج کنندہ: {name}',
+ 'App': 'ایپ',
+ "Can't sign in": 'لاگ اِن نہیں کر سکتا',
+ 'End of term': 'ٹرم کا اختتام',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": 'اس '
+                                                                                                                                                                                                                                                 'سال '
+                                                                                                                                                                                                                                                 'کے '
+                                                                                                                                                                                                                                                 'طلبہ '
+                                                                                                                                                                                                                                                 'کے '
+                                                                                                                                                                                                                                                 'خاندان۔ '
+                                                                                                                                                                                                                                                 'کسی '
+                                                                                                                                                                                                                                                 'خاندان '
+                                                                                                                                                                                                                                                 'کو '
+                                                                                                                                                                                                                                                 'لاگ '
+                                                                                                                                                                                                                                                 'اِن '
+                                                                                                                                                                                                                                                 'شمار '
+                                                                                                                                                                                                                                                 'کیا '
+                                                                                                                                                                                                                                                 'جاتا '
+                                                                                                                                                                                                                                                 'ہے '
+                                                                                                                                                                                                                                                 'جب '
+                                                                                                                                                                                                                                                 'کوئی '
+                                                                                                                                                                                                                                                 'والدین '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'یا '
+                                                                                                                                                                                                                                                 'School '
+                                                                                                                                                                                                                                                 'Connect '
+                                                                                                                                                                                                                                                 'میں '
+                                                                                                                                                                                                                                                 'لاگ '
+                                                                                                                                                                                                                                                 'اِن '
+                                                                                                                                                                                                                                                 'ہوں، '
+                                                                                                                                                                                                                                                 'یا '
+                                                                                                                                                                                                                                                 'ایپ '
+                                                                                                                                                                                                                                                 'استعمال '
+                                                                                                                                                                                                                                                 'کریں۔ '
+                                                                                                                                                                                                                                                 'جو '
+                                                                                                                                                                                                                                                 'والدین '
+                                                                                                                                                                                                                                                 'عملے '
+                                                                                                                                                                                                                                                 'کے '
+                                                                                                                                                                                                                                                 'رکن '
+                                                                                                                                                                                                                                                 'بھی '
+                                                                                                                                                                                                                                                 'ہیں '
+                                                                                                                                                                                                                                                 'انہیں '
+                                                                                                                                                                                                                                                 'شمار '
+                                                                                                                                                                                                                                                 'نہیں '
+                                                                                                                                                                                                                                                 'کیا '
+                                                                                                                                                                                                                                                 'جاتا، '
+                                                                                                                                                                                                                                                 'کیونکہ '
+                                                                                                                                                                                                                                                 'وہ '
+                                                                                                                                                                                                                                                 'کام '
+                                                                                                                                                                                                                                                 'کے '
+                                                                                                                                                                                                                                                 'لیے '
+                                                                                                                                                                                                                                                 'لاگ '
+                                                                                                                                                                                                                                                 'اِن '
+                                                                                                                                                                                                                                                 'کرتے '
+                                                                                                                                                                                                                                                 'ہیں۔ '
+                                                                                                                                                                                                                                                 'ہر '
+                                                                                                                                                                                                                                                 'ہفتے '
+                                                                                                                                                                                                                                                 'کے '
+                                                                                                                                                                                                                                                 'لاگ '
+                                                                                                                                                                                                                                                 'اِن '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'کے '
+                                                                                                                                                                                                                                                 'لاگ '
+                                                                                                                                                                                                                                                 'سے '
+                                                                                                                                                                                                                                                 'لیے '
+                                                                                                                                                                                                                                                 'گئے '
+                                                                                                                                                                                                                                                 'ہیں۔',
+ 'Families using the app': 'ایپ استعمال کرنے والے خاندان',
+ 'Last signed in {date}': 'آخری لاگ اِن {date}',
+ 'Never signed in': 'کبھی لاگ اِن نہیں کیا',
+ 'No form group': 'کوئی سیکشن نہیں',
+ 'No parent can sign in': 'کوئی والدین لاگ اِن نہیں کر سکتے',
+ 'Parents are staff': 'والدین عملے کے رکن ہیں',
+ 'Parents signing in each week': 'ہر ہفتے لاگ اِن کرنے والے والدین',
+ 'Signed in before this school year': 'اس تعلیمی سال سے پہلے لاگ اِن کیا',
+ 'Signed in before this term': 'اس ٹرم سے پہلے لاگ اِن کیا',
+ 'Signed in this school year': 'اس تعلیمی سال لاگ اِن کیا',
+ 'Signed in this term': 'اس ٹرم لاگ اِن کیا',
+ 'uses the app': 'ایپ استعمال کرتا ہے'}
 
 P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل ہو گیا', 'آج کے تمام {count} پیریڈ مکمل ہو گئے'),
  'At least {count} character': ('کم از کم {count} حرف', 'کم از کم {count} حروف'),
@@ -1111,7 +1189,11 @@ P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل
  '{count} more started but not submitted': ('مزید {count} شروع کی گئی مگر جمع نہیں ہوئی', 'مزید {count} شروع کی گئیں مگر جمع نہیں ہوئیں'),
  'Ticked on {count} open application (Pending or Waiting List)': ('{count} کھلی درخواست پر نشان لگا (زیر التواء یا انتظار کی فہرست)',
                                                                   '{count} کھلی درخواستوں پر نشان لگا (زیر التواء یا انتظار کی فہرست)'),
- '{count} follow-up': ('{count} فالو اپ', '{count} فالو اپ')}
+ '{count} follow-up': ('{count} فالو اپ', '{count} فالو اپ'),
+ '{count} family uses the app': ('{count} خاندان ایپ استعمال کرتا ہے', '{count} خاندان ایپ استعمال کرتے ہیں'),
+ '{count} parent': ('{count} والد/والدہ', '{count} والدین'),
+ '{count} student this year is not in a family, so their parents are not counted.': ('اس سال کا {count} طالب علم کسی خاندان میں نہیں، اس لیے اس کے والدین شمار نہیں کیے گئے۔',
+                                                                                     'اس سال کے {count} طلبہ کسی خاندان میں نہیں، اس لیے ان کے والدین شمار نہیں کیے گئے۔')}
 
 EXTRA = {'Present - Late': 'حاضر - دیر سے', 'Present - Offsite': 'حاضر - اسکول سے باہر',
          'Formative': 'تشکیلی', 'Summative': 'مجموعی', 'Not Classified': 'غیر درجہ بند'}

@@ -943,7 +943,64 @@ T = {'A punctuation mark or space': 'Znak interpunkcyjny lub spacja',
  'No year group': 'Bez klasy',
  'Received each month': 'Wpłynęło w każdym miesiącu',
  'View records': 'Zobacz wpisy',
- 'Recorded by {name}': 'Wpisał(a): {name}'}
+ 'Recorded by {name}': 'Wpisał(a): {name}',
+ 'App': 'Aplikacja',
+ "Can't sign in": 'Nie może się zalogować',
+ 'End of term': 'Koniec semestru',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": 'Rodziny '
+                                                                                                                                                                                                                                                 'uczniów '
+                                                                                                                                                                                                                                                 'z '
+                                                                                                                                                                                                                                                 'tego '
+                                                                                                                                                                                                                                                 'roku. '
+                                                                                                                                                                                                                                                 'Rodzina '
+                                                                                                                                                                                                                                                 'się '
+                                                                                                                                                                                                                                                 'zalogowała, '
+                                                                                                                                                                                                                                                 'gdy '
+                                                                                                                                                                                                                                                 'rodzic '
+                                                                                                                                                                                                                                                 'zalogował '
+                                                                                                                                                                                                                                                 'się '
+                                                                                                                                                                                                                                                 'do '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'lub '
+                                                                                                                                                                                                                                                 'School '
+                                                                                                                                                                                                                                                 'Connect '
+                                                                                                                                                                                                                                                 'albo '
+                                                                                                                                                                                                                                                 'korzystał '
+                                                                                                                                                                                                                                                 'z '
+                                                                                                                                                                                                                                                 'aplikacji. '
+                                                                                                                                                                                                                                                 'Rodzice, '
+                                                                                                                                                                                                                                                 'którzy '
+                                                                                                                                                                                                                                                 'są '
+                                                                                                                                                                                                                                                 'też '
+                                                                                                                                                                                                                                                 'pracownikami, '
+                                                                                                                                                                                                                                                 'nie '
+                                                                                                                                                                                                                                                 'są '
+                                                                                                                                                                                                                                                 'liczeni, '
+                                                                                                                                                                                                                                                 'bo '
+                                                                                                                                                                                                                                                 'logują '
+                                                                                                                                                                                                                                                 'się '
+                                                                                                                                                                                                                                                 'do '
+                                                                                                                                                                                                                                                 'pracy. '
+                                                                                                                                                                                                                                                 'Logowania '
+                                                                                                                                                                                                                                                 'w '
+                                                                                                                                                                                                                                                 'kolejnych '
+                                                                                                                                                                                                                                                 'tygodniach '
+                                                                                                                                                                                                                                                 'pochodzą '
+                                                                                                                                                                                                                                                 'z '
+                                                                                                                                                                                                                                                 'dziennika '
+                                                                                                                                                                                                                                                 'Gibbon.',
+ 'Families using the app': 'Rodziny korzystające z aplikacji',
+ 'Last signed in {date}': 'Ostatnie logowanie {date}',
+ 'Never signed in': 'Nigdy się nie zalogował',
+ 'No form group': 'Bez klasy',
+ 'No parent can sign in': 'Żaden rodzic nie może się zalogować',
+ 'Parents are staff': 'Rodzice są pracownikami',
+ 'Parents signing in each week': 'Logowania rodziców w kolejnych tygodniach',
+ 'Signed in before this school year': 'Logowanie przed tym rokiem szkolnym',
+ 'Signed in before this term': 'Logowanie przed tym semestrem',
+ 'Signed in this school year': 'Logowanie w tym roku szkolnym',
+ 'Signed in this term': 'Logowanie w tym semestrze',
+ 'uses the app': 'korzysta z aplikacji'}
 
 P = {'All {count} class done for today': ('Zakończono dzisiejszą lekcję',
                                       'Zakończono wszystkie dzisiejsze lekcje ({count})',
@@ -1031,7 +1088,16 @@ P = {'All {count} class done for today': ('Zakończono dzisiejszą lekcję',
                                                                   'Zaznaczone w otwartych wnioskach (oczekujące lub lista oczekujących): {count}',
                                                                   'Zaznaczone w otwartych wnioskach (oczekujące lub lista oczekujących): {count}',
                                                                   'Zaznaczone w otwartych wnioskach (oczekujące lub lista oczekujących): {count}'),
- '{count} follow-up': ('Dalsze działania: {count}', 'Dalsze działania: {count}', 'Dalsze działania: {count}', 'Dalsze działania: {count}')}
+ '{count} follow-up': ('Dalsze działania: {count}', 'Dalsze działania: {count}', 'Dalsze działania: {count}', 'Dalsze działania: {count}'),
+ '{count} family uses the app': ('Rodziny korzystające z aplikacji: {count}',
+                                 'Rodziny korzystające z aplikacji: {count}',
+                                 'Rodziny korzystające z aplikacji: {count}',
+                                 'Rodziny korzystające z aplikacji: {count}'),
+ '{count} parent': ('Rodzice: {count}', 'Rodzice: {count}', 'Rodzice: {count}', 'Rodzice: {count}'),
+ '{count} student this year is not in a family, so their parents are not counted.': ('Uczniowie z tego roku bez rodziny: {count}, więc ich rodzice nie są liczeni.',
+                                                                                     'Uczniowie z tego roku bez rodziny: {count}, więc ich rodzice nie są liczeni.',
+                                                                                     'Uczniowie z tego roku bez rodziny: {count}, więc ich rodzice nie są liczeni.',
+                                                                                     'Uczniowie z tego roku bez rodziny: {count}, więc ich rodzice nie są liczeni.')}
 
 EXTRA = {'Present - Late': 'Obecność - spóźnienie', 'Present - Offsite': 'Obecność - poza szkołą',
          'Formative': 'Kształtujące', 'Summative': 'Podsumowujące', 'Not Classified': 'Niesklasyfikowane'}

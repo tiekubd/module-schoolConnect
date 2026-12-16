@@ -1009,7 +1009,75 @@ T = {'A punctuation mark or space': 'Un signe de ponctuation ou une espace',
  'No year group': 'Sans niveau',
  'Received each month': 'Reçues chaque mois',
  'View records': 'Voir les saisies',
- 'Recorded by {name}': 'Saisie par {name}'}
+ 'Recorded by {name}': 'Saisie par {name}',
+ 'App': 'Appli',
+ "Can't sign in": 'Ne peut pas se connecter',
+ 'End of term': 'Fin de trimestre',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": 'Familles '
+                                                                                                                                                                                                                                                 'des '
+                                                                                                                                                                                                                                                 'élèves '
+                                                                                                                                                                                                                                                 'de '
+                                                                                                                                                                                                                                                 'cette '
+                                                                                                                                                                                                                                                 'année. '
+                                                                                                                                                                                                                                                 'Une '
+                                                                                                                                                                                                                                                 'famille '
+                                                                                                                                                                                                                                                 "s'est "
+                                                                                                                                                                                                                                                 'connectée '
+                                                                                                                                                                                                                                                 'quand '
+                                                                                                                                                                                                                                                 'un '
+                                                                                                                                                                                                                                                 'parent '
+                                                                                                                                                                                                                                                 "s'est "
+                                                                                                                                                                                                                                                 'connecté '
+                                                                                                                                                                                                                                                 'à '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'ou '
+                                                                                                                                                                                                                                                 'à '
+                                                                                                                                                                                                                                                 'School '
+                                                                                                                                                                                                                                                 'Connect, '
+                                                                                                                                                                                                                                                 'ou '
+                                                                                                                                                                                                                                                 'a '
+                                                                                                                                                                                                                                                 'utilisé '
+                                                                                                                                                                                                                                                 "l'application. "
+                                                                                                                                                                                                                                                 'Les '
+                                                                                                                                                                                                                                                 'parents '
+                                                                                                                                                                                                                                                 'qui '
+                                                                                                                                                                                                                                                 'font '
+                                                                                                                                                                                                                                                 'aussi '
+                                                                                                                                                                                                                                                 'partie '
+                                                                                                                                                                                                                                                 'du '
+                                                                                                                                                                                                                                                 'personnel '
+                                                                                                                                                                                                                                                 'ne '
+                                                                                                                                                                                                                                                 'sont '
+                                                                                                                                                                                                                                                 'pas '
+                                                                                                                                                                                                                                                 'comptés, '
+                                                                                                                                                                                                                                                 'car '
+                                                                                                                                                                                                                                                 'ils '
+                                                                                                                                                                                                                                                 'se '
+                                                                                                                                                                                                                                                 'connectent '
+                                                                                                                                                                                                                                                 'pour '
+                                                                                                                                                                                                                                                 'leur '
+                                                                                                                                                                                                                                                 'travail. '
+                                                                                                                                                                                                                                                 'Les '
+                                                                                                                                                                                                                                                 'connexions '
+                                                                                                                                                                                                                                                 'par '
+                                                                                                                                                                                                                                                 'semaine '
+                                                                                                                                                                                                                                                 'viennent '
+                                                                                                                                                                                                                                                 'du '
+                                                                                                                                                                                                                                                 'journal '
+                                                                                                                                                                                                                                                 'de '
+                                                                                                                                                                                                                                                 'Gibbon.',
+ 'Families using the app': "Familles qui utilisent l'application",
+ 'Last signed in {date}': 'Dernière connexion le {date}',
+ 'Never signed in': 'Jamais connecté',
+ 'No form group': 'Sans classe',
+ 'No parent can sign in': 'Aucun parent ne peut se connecter',
+ 'Parents are staff': 'Parents membres du personnel',
+ 'Parents signing in each week': 'Parents connectés chaque semaine',
+ 'Signed in before this school year': 'Connecté avant cette année scolaire',
+ 'Signed in before this term': 'Connecté avant ce trimestre',
+ 'Signed in this school year': 'Connecté cette année scolaire',
+ 'Signed in this term': 'Connecté ce trimestre',
+ 'uses the app': "utilise l'application"}
 
 P = {'At least {count} character': ('Au moins {count} caractère', 'Au moins {count} caractères'),
  'Behaviour records saved for {count} student!': ('Fiche de comportement enregistrée pour {count} élève\xa0!', 'Fiches de comportement enregistrées pour {count} élèves\xa0!'),
@@ -1065,7 +1133,11 @@ P = {'At least {count} character': ('Au moins {count} caractère', 'Au moins {co
  '{count} more started but not submitted': ('{count} autre commencée mais non envoyée', '{count} autres commencées mais non envoyées'),
  'Ticked on {count} open application (Pending or Waiting List)': ("Cochée sur {count} candidature ouverte (en attente ou liste d'attente)",
                                                                   "Cochée sur {count} candidatures ouvertes (en attente ou liste d'attente)"),
- '{count} follow-up': ('{count} suivi', '{count} suivis')}
+ '{count} follow-up': ('{count} suivi', '{count} suivis'),
+ '{count} family uses the app': ("{count} famille utilise l'application", "{count} familles utilisent l'application"),
+ '{count} parent': ('{count} parent', '{count} parents'),
+ '{count} student this year is not in a family, so their parents are not counted.': ("{count} élève de cette année n'est dans aucune famille : ses parents ne sont donc pas comptés.",
+                                                                                     '{count} élèves de cette année ne sont dans aucune famille : leurs parents ne sont donc pas comptés.')}
 
 GAPS = {'By Form Group': 'Par classe',
  'Course': 'Matière',
