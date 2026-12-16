@@ -967,7 +967,47 @@ T = {'A punctuation mark or space': 'Un signe de ponctuation ou une espace',
                                                                                                                                                                                                  'partis.',
  'Did not return from {year}': 'Non revenus de {year}',
  'Left this year': 'Départs cette année',
- 'New this year': 'Nouveaux cette année'}
+ 'New this year': 'Nouveaux cette année',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": 'Compté '
+                                                                                                                                                                                                                                'comme '
+                                                                                                                                                                                                                                'dans '
+                                                                                                                                                                                                                                '« '
+                                                                                                                                                                                                                                'Gérer '
+                                                                                                                                                                                                                                'les '
+                                                                                                                                                                                                                                'candidatures '
+                                                                                                                                                                                                                                '» '
+                                                                                                                                                                                                                                'de '
+                                                                                                                                                                                                                                'Gibbon '
+                                                                                                                                                                                                                                ': '
+                                                                                                                                                                                                                                'candidatures '
+                                                                                                                                                                                                                                'pour '
+                                                                                                                                                                                                                                'cette '
+                                                                                                                                                                                                                                'année '
+                                                                                                                                                                                                                                'scolaire, '
+                                                                                                                                                                                                                                'selon '
+                                                                                                                                                                                                                                "l'année "
+                                                                                                                                                                                                                                'visée, '
+                                                                                                                                                                                                                                'ou '
+                                                                                                                                                                                                                                "l'année "
+                                                                                                                                                                                                                                'de '
+                                                                                                                                                                                                                                'réception '
+                                                                                                                                                                                                                                'si '
+                                                                                                                                                                                                                                'aucune '
+                                                                                                                                                                                                                                "n'a "
+                                                                                                                                                                                                                                'été '
+                                                                                                                                                                                                                                'choisie. '
+                                                                                                                                                                                                                                'Les '
+                                                                                                                                                                                                                                'candidatures '
+                                                                                                                                                                                                                                'commencées '
+                                                                                                                                                                                                                                'mais '
+                                                                                                                                                                                                                                'non '
+                                                                                                                                                                                                                                'envoyées '
+                                                                                                                                                                                                                                'sont '
+                                                                                                                                                                                                                                'seulement '
+                                                                                                                                                                                                                                'comptées.',
+ 'No applications for this school year yet.': "Aucune candidature pour cette année scolaire pour l'instant.",
+ 'No year group': 'Sans niveau',
+ 'Received each month': 'Reçues chaque mois'}
 
 P = {'At least {count} character': ('Au moins {count} caractère', 'Au moins {count} caractères'),
  'Behaviour records saved for {count} student!': ('Fiche de comportement enregistrée pour {count} élève\xa0!', 'Fiches de comportement enregistrées pour {count} élèves\xa0!'),
@@ -1018,7 +1058,11 @@ P = {'At least {count} character': ('Au moins {count} caractère', 'Au moins {co
  '{done} of {count} student with a negative record': ('{done} élève sur {count} avec une fiche négative', '{done} élèves sur {count} avec une fiche négative'),
  '{count} left': ('{count} départ', '{count} départs'),
  '{count} new': ('{count} nouveau', '{count} nouveaux'),
- '{count} student enrolled in {year}': ('{count} élève inscrit en {year}', '{count} élèves inscrits en {year}')}
+ '{count} student enrolled in {year}': ('{count} élève inscrit en {year}', '{count} élèves inscrits en {year}'),
+ '{count} application': ('{count} candidature', '{count} candidatures'),
+ '{count} more started but not submitted': ('{count} autre commencée mais non envoyée', '{count} autres commencées mais non envoyées'),
+ 'Ticked on {count} open application (Pending or Waiting List)': ("Cochée sur {count} candidature ouverte (en attente ou liste d'attente)",
+                                                                  "Cochée sur {count} candidatures ouvertes (en attente ou liste d'attente)")}
 
 GAPS = {'By Form Group': 'Par classe',
  'Course': 'Matière',

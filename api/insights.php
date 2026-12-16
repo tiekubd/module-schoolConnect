@@ -32,6 +32,10 @@ POST, JSON body {action, ...}. Actions:
              the default: the 4 weeks to `until`, or 'term'): totals by
              type, week by week, by year group, and the students with
              records, most negative first
+  admissions Insight 9 (1.16.33+): admission applications for this school
+             year or the next (`schoolYearID`): by status, year group
+             applied for, month received and milestone, with the list of
+             applications; see the action for the definitions
   planning   Insight 5 (1.16.30+): timetabled lessons with a lesson plan:
              this week and next (or, in a holiday, the last school week),
              this term week by week, by class and by teacher; see
@@ -83,6 +87,8 @@ Who sees what (core's permissions for the matching reports, current role):
              Admissions > New Students / Left Students
   behaviour  whole school with View Behaviour Records_all, else the records
              they created (View or Manage Behaviour Records_my)
+  admissions Admissions > Manage Applications (whole school); only shown
+             when the school has at least one application
   planning   all classes and teachers with Lesson Planner_viewEditAllClasses
              or _viewOnly, else the classes they teach (no teacher list)
 Staff roles only (role category Staff). The attendance insights need the
@@ -168,6 +174,7 @@ function gibbonInsightsAccess(PDO $pdo, array $u): array
         'planning'  => '',
         'behaviour' => '',
         'enrolment' => '',
+        'admissions' => '',
         'myFormGroupIDs' => [], 'myClassIDs' => [], 'myMarkbookClassIDs' => [], 'myPlanningClassIDs' => [],
     ];
     if (($u['category'] ?? '') !== 'Staff' || empty($u['schoolYearID'])) return $none;
@@ -175,8 +182,9 @@ function gibbonInsightsAccess(PDO $pdo, array $u): array
     [$none['planning'], $none['myPlanningClassIDs']] = gibbonInsightsPlanningAccess($pdo, $u);
     $none['behaviour'] = gibbonInsightsBehaviourAccess($pdo, $u);
     $none['enrolment'] = gibbonInsightsEnrolmentAccess($pdo, $u);
+    $none['admissions'] = gibbonInsightsAdmissionsAccess($pdo, $u);
     $none['available'] = $none['markbook'] !== '' || $none['planning'] !== '' || $none['behaviour'] !== ''
-        || $none['enrolment'] !== '';
+        || $none['enrolment'] !== '' || $none['admissions'] !== '';
     $active = $pdo->query("SELECT 1 FROM gibbonModule WHERE name = 'Attendance' AND active = 'Y'")->fetchColumn();
     if (!$active) return $none;  // Markbook, planning and behaviour may still be available
 
@@ -217,6 +225,7 @@ function gibbonInsightsAccess(PDO $pdo, array $u): array
         'planning' => $none['planning'],
         'behaviour' => $none['behaviour'],
         'enrolment' => $none['enrolment'],
+        'admissions' => $none['admissions'],
         'myFormGroupIDs' => $myFG,
         'myClassIDs'     => $myCL,
         'myMarkbookClassIDs' => $none['myMarkbookClassIDs'],
@@ -224,7 +233,8 @@ function gibbonInsightsAccess(PDO $pdo, array $u): array
     ];
     $out['available'] = $out['registers']['formGroups'] !== '' || $out['registers']['classes'] !== ''
         || $out['mix'] !== '' || in_array(true, $out['trends'], true) || $out['students'] !== ''
-        || $out['markbook'] !== '' || $out['planning'] !== '' || $out['behaviour'] !== '' || $out['enrolment'] !== '';
+        || $out['markbook'] !== '' || $out['planning'] !== '' || $out['behaviour'] !== '' || $out['enrolment'] !== ''
+        || $out['admissions'] !== '';
     return $out;
 }
 
@@ -480,6 +490,22 @@ function gibbonInsightsEnrolmentAccess(PDO $pdo, array $u): string
     $role = $u['roleID'] ?? '';
     return gibbonInsightsCanAction($pdo, $role, 'Students', 'Form Group Summary')
         || gibbonInsightsCanAction($pdo, $role, 'Students', 'Age & Gender Summary') ? 'all' : '';
+}
+
+/** Admissions access (1.16.33+): 'all' with Admissions > Manage
+ *  Applications, else ''. Also '' when the school has no applications at all
+ *  (schools that don't take applications in Gibbon don't get an empty tab). */
+function gibbonInsightsAdmissionsAccess(PDO $pdo, array $u): string
+{
+    if (!gibbonInsightsCanAction($pdo, $u['roleID'] ?? '', 'Admissions', 'Manage Applications')) return '';
+    try {
+        $any = $pdo->query("SELECT 1 FROM gibbonAdmissionsApplication a
+            JOIN gibbonForm f ON (f.gibbonFormID = a.gibbonFormID AND f.type = 'Application')
+            LIMIT 1")->fetchColumn();
+    } catch (PDOException $e) {
+        return '';  // no admissions tables
+    }
+    return $any ? 'all' : '';
 }
 
 /** Behaviour access (1.16.30+), following the Behaviour module's grouped
@@ -1696,6 +1722,137 @@ try {
             'formGroups'   => $formGroups,  // by their main year group, then name
             'newStudents'  => $canNew ? $newStudents : null,    // null: no access to New Students
             'leftStudents' => $canLeft ? $leftStudents : null,  // null: no access to Left Students
+        ]);
+        exit;
+    }
+
+    // ── ADMISSIONS (Insight 9) ────────────────────────────────────────────
+    // Applications as Admissions > Manage Applications lists them (core
+    // AdmissionsApplicationGateway::queryApplicationsBySchoolYear):
+    //   - forms of type 'Application' only;
+    //   - an application's year is the year it applies for, or, when that is
+    //     empty, the school year whose dates contain the day it was created;
+    //   - 'Incomplete' (started, never submitted) is left out of everything
+    //     except its own count, as core hides it by default.
+    // Years offered: the current school year and the next one. Default: the
+    // next year if it has submitted applications (schools take applications
+    // for next year during this one), else the current year.
+    // Milestones: the school's own list (Application Form > milestones), in
+    // its order; for open applications (Pending, Waiting List) how many have
+    // each one ticked. Schools use milestones as a checklist that includes
+    // outcomes, so they are counted one by one, not as "progress".
+    if ($action === 'admissions') {
+        if ($access['admissions'] === '') {
+            echo json_encode(['success' => false, 'message' => "You don't have access to this insight."]);
+            exit;
+        }
+        $statuses = ['Pending', 'Waiting List', 'Accepted', 'Rejected', 'Withdrawn'];
+
+        $stmt = $pdo->prepare("SELECT gibbonSchoolYearID, name, status, sequenceNumber FROM gibbonSchoolYear
+            WHERE gibbonSchoolYearID = :year
+            OR sequenceNumber = (SELECT MIN(sequenceNumber) FROM gibbonSchoolYear
+                WHERE sequenceNumber > (SELECT sequenceNumber FROM gibbonSchoolYear WHERE gibbonSchoolYearID = :year))
+            ORDER BY sequenceNumber");
+        $stmt->execute(['year' => $yearID]);
+        $years = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
+        // which year each application belongs to (core's rule)
+        $yearOf = "COALESCE(sy.gibbonSchoolYearID, yc.gibbonSchoolYearID)";
+        $from = "FROM gibbonAdmissionsApplication a
+            JOIN gibbonForm f ON (f.gibbonFormID = a.gibbonFormID AND f.type = 'Application')
+            LEFT JOIN gibbonSchoolYear sy ON (sy.gibbonSchoolYearID = a.gibbonSchoolYearID)
+            LEFT JOIN gibbonSchoolYear yc ON (sy.gibbonSchoolYearID IS NULL
+                AND a.timestampCreated BETWEEN yc.firstDay AND yc.lastDay)";
+
+        $ids = array_map(fn($y) => (int) $y['gibbonSchoolYearID'], $years);
+        $stmt = $pdo->query("SELECT $yearOf AS y, SUM(a.status <> 'Incomplete') AS submitted
+            $from WHERE $yearOf IN (" . implode(',', $ids ?: [0]) . ") GROUP BY y");
+        $submittedByYear = array_map('intval', $stmt->fetchAll(PDO::FETCH_KEY_PAIR));
+
+        $yearList = [];
+        foreach ($years as $y) {
+            $id = (int) $y['gibbonSchoolYearID'];
+            $yearList[] = ['id' => (string) $id, 'name' => $y['name'], 'status' => $y['status'],
+                'current' => $id === (int) $yearID, 'submitted' => $submittedByYear[$id] ?? 0];
+        }
+        $next = count($yearList) > 1 ? $yearList[1] : null;
+        $selected = (int) ($input['schoolYearID'] ?? 0);
+        if (!in_array($selected, $ids, true)) {
+            $selected = ($next && $next['submitted'] > 0) ? (int) $next['id'] : (int) $yearID;
+        }
+
+        $stmt = $pdo->prepare("SELECT a.gibbonAdmissionsApplicationID AS id, a.status, a.priority,
+                a.milestones, a.timestampCreated,
+                JSON_UNQUOTE(JSON_EXTRACT(a.data, '$.preferredName')) AS preferredName,
+                JSON_UNQUOTE(JSON_EXTRACT(a.data, '$.firstName')) AS firstName,
+                JSON_UNQUOTE(JSON_EXTRACT(a.data, '$.surname')) AS surname,
+                yg.gibbonYearGroupID AS ygID, yg.nameShort AS ygShort, yg.name AS ygName, yg.sequenceNumber AS ygSeq
+            $from
+            LEFT JOIN gibbonYearGroup yg ON (yg.gibbonYearGroupID = a.gibbonYearGroupID)
+            WHERE $yearOf = :sel
+            ORDER BY FIELD(a.status, 'Pending', 'Waiting List', 'Accepted', 'Rejected', 'Withdrawn', 'Incomplete'),
+                a.priority DESC, a.timestampCreated DESC");
+        $stmt->execute(['sel' => $selected]);
+
+        $milestoneNames = array_values(array_filter(array_map('trim', explode(',',
+            (string) $pdo->query("SELECT value FROM gibbonSetting
+                WHERE scope = 'Application Form' AND name = 'milestones'")->fetchColumn()))));
+        $milestoneOpen = array_fill_keys($milestoneNames, 0);
+
+        $zero = array_fill_keys($statuses, 0);
+        $summary = $zero;
+        $incomplete = 0;
+        $yearGroups = [];
+        $months = [];
+        $open = 0;
+        $applications = [];
+        foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $r) {
+            if ($r['status'] === 'Incomplete') { $incomplete++; continue; }
+            if (!isset($summary[$r['status']])) continue;
+            $summary[$r['status']]++;
+            $yg = $r['ygID'] ? (int) $r['ygID'] : 0;
+            if (!isset($yearGroups[$yg])) {
+                $yearGroups[$yg] = ['id' => (string) $yg, 'nameShort' => $r['ygShort'], 'name' => $r['ygName'],
+                    '_seq' => $r['ygID'] ? (int) $r['ygSeq'] : PHP_INT_MAX, 'total' => 0] + $zero;
+            }
+            $yearGroups[$yg][$r['status']]++;
+            $yearGroups[$yg]['total']++;
+            $month = substr((string) $r['timestampCreated'], 0, 7);
+            if ($month !== '') $months[$month] = ($months[$month] ?? 0) + 1;
+
+            $ticked = array_keys(json_decode((string) $r['milestones'], true) ?: []);
+            $isOpen = $r['status'] === 'Pending' || $r['status'] === 'Waiting List';
+            if ($isOpen) {
+                $open++;
+                foreach ($ticked as $m) if (isset($milestoneOpen[$m])) $milestoneOpen[$m]++;
+            }
+            $applications[] = [
+                'id' => (string) $r['id'],
+                'preferredName' => $r['preferredName'] ?: $r['firstName'],
+                'surname' => $r['surname'],
+                'status' => $r['status'],
+                'yearGroupID' => (string) $yg,
+                'yearGroup' => $r['ygShort'],
+                'date' => substr((string) $r['timestampCreated'], 0, 10),
+                // in the school's milestone order
+                'milestones' => array_values(array_intersect($milestoneNames, $ticked)),
+            ];
+        }
+        uasort($yearGroups, fn($a, $b) => $a['_seq'] <=> $b['_seq']);
+        foreach ($yearGroups as &$g) unset($g['_seq']);
+        unset($g);
+        ksort($months);
+
+        echo json_encode([
+            'success'      => true,
+            'today'        => date('Y-m-d'),
+            'years'        => $yearList,          // this year, then next (if set up)
+            'schoolYearID' => (string) $selected,
+            'summary'      => $summary + ['total' => array_sum($summary), 'open' => $open, 'incomplete' => $incomplete],
+            'yearGroups'   => array_values($yearGroups),  // year group order; id '0' = none chosen
+            'months'       => array_map(fn($m, $n) => ['month' => $m, 'count' => $n], array_keys($months), $months),
+            'milestones'   => array_map(fn($m) => ['name' => $m, 'open' => $milestoneOpen[$m]], $milestoneNames),
+            'applications' => $applications,      // Manage Applications' order
         ]);
         exit;
     }

@@ -835,7 +835,36 @@ T = {'A punctuation mark or space': 'Bir noktalama işareti veya boşluk',
                                                                                                                                                                                                  'işaretli.',
  'Did not return from {year}': '{year} yılından dönmeyenler',
  'Left this year': 'Bu yıl ayrılanlar',
- 'New this year': 'Bu yıl yeni'}
+ 'New this year': 'Bu yıl yeni',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": "Gibbon'daki "
+                                                                                                                                                                                                                                '“Başvuruları '
+                                                                                                                                                                                                                                'Yönet” '
+                                                                                                                                                                                                                                'gibi '
+                                                                                                                                                                                                                                'sayılır: '
+                                                                                                                                                                                                                                'bu '
+                                                                                                                                                                                                                                'öğretim '
+                                                                                                                                                                                                                                'yılı '
+                                                                                                                                                                                                                                'için '
+                                                                                                                                                                                                                                'başvurular, '
+                                                                                                                                                                                                                                'başvurulan '
+                                                                                                                                                                                                                                'yıla '
+                                                                                                                                                                                                                                'göre '
+                                                                                                                                                                                                                                'ya '
+                                                                                                                                                                                                                                'da '
+                                                                                                                                                                                                                                'yıl '
+                                                                                                                                                                                                                                'seçilmediyse '
+                                                                                                                                                                                                                                'alındıkları '
+                                                                                                                                                                                                                                'yıla '
+                                                                                                                                                                                                                                'göre. '
+                                                                                                                                                                                                                                'Başlanmış '
+                                                                                                                                                                                                                                'ama '
+                                                                                                                                                                                                                                'gönderilmemiş '
+                                                                                                                                                                                                                                'başvurular '
+                                                                                                                                                                                                                                'yalnızca '
+                                                                                                                                                                                                                                'sayılır.',
+ 'No applications for this school year yet.': 'Bu öğretim yılı için henüz başvuru yok.',
+ 'No year group': 'Sınıf seviyesi yok',
+ 'Received each month': 'Aylık alınan'}
 
 P = {'At least {count} character': ('En az {count} karakter', 'En az {count} karakter'),
  'Behaviour records saved for {count} student!': ('{count} öğrenci için davranış kaydı kaydedildi!', '{count} öğrenci için davranış kayıtları kaydedildi!'),
@@ -886,7 +915,11 @@ P = {'At least {count} character': ('En az {count} karakter', 'En az {count} kar
  '{done} of {count} student with a negative record': ('{count} öğrenciden {done} olumsuz kayıtlı', '{count} öğrenciden {done} olumsuz kayıtlı'),
  '{count} left': ('{count} ayrıldı', '{count} ayrıldı'),
  '{count} new': ('{count} yeni', '{count} yeni'),
- '{count} student enrolled in {year}': ('{year} yılında {count} kayıtlı öğrenci', '{year} yılında {count} kayıtlı öğrenci')}
+ '{count} student enrolled in {year}': ('{year} yılında {count} kayıtlı öğrenci', '{year} yılında {count} kayıtlı öğrenci'),
+ '{count} application': ('{count} başvuru', '{count} başvuru'),
+ '{count} more started but not submitted': ('{count} tane daha başlanmış ama gönderilmemiş', '{count} tane daha başlanmış ama gönderilmemiş'),
+ 'Ticked on {count} open application (Pending or Waiting List)': ('{count} açık başvuruda işaretli (beklemede veya bekleme listesinde)',
+                                                                  '{count} açık başvuruda işaretli (beklemede veya bekleme listesinde)')}
 
 EXTRA = {'Present - Late': 'Mevcut - Geç', 'Present - Offsite': 'Mevcut - Okul Dışında',
          'Formative': 'Biçimlendirici', 'Summative': 'Düzey Belirleyici', 'Not Classified': 'Sınıflandırılmamış'}

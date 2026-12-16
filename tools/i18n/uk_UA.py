@@ -879,7 +879,41 @@ T = {'A punctuation mark or space': 'Розділовий знак або про
                                                                                                                                                                                                  'вибулі.',
  'Did not return from {year}': 'Не повернулися з {year}',
  'Left this year': 'Вибули цього року',
- 'New this year': 'Нові цього року'}
+ 'New this year': 'Нові цього року',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": 'Пораховано '
+                                                                                                                                                                                                                                'як '
+                                                                                                                                                                                                                                'у '
+                                                                                                                                                                                                                                '«Керуванні '
+                                                                                                                                                                                                                                'заявами» '
+                                                                                                                                                                                                                                'Gibbon: '
+                                                                                                                                                                                                                                'заяви '
+                                                                                                                                                                                                                                'на '
+                                                                                                                                                                                                                                'цей '
+                                                                                                                                                                                                                                'навчальний '
+                                                                                                                                                                                                                                'рік '
+                                                                                                                                                                                                                                'за '
+                                                                                                                                                                                                                                'роком, '
+                                                                                                                                                                                                                                'на '
+                                                                                                                                                                                                                                'який '
+                                                                                                                                                                                                                                'подають, '
+                                                                                                                                                                                                                                'або '
+                                                                                                                                                                                                                                'за '
+                                                                                                                                                                                                                                'роком '
+                                                                                                                                                                                                                                'отримання, '
+                                                                                                                                                                                                                                'якщо '
+                                                                                                                                                                                                                                'рік '
+                                                                                                                                                                                                                                'не '
+                                                                                                                                                                                                                                'вибрано. '
+                                                                                                                                                                                                                                'Розпочаті, '
+                                                                                                                                                                                                                                'але '
+                                                                                                                                                                                                                                'не '
+                                                                                                                                                                                                                                'надіслані '
+                                                                                                                                                                                                                                'заяви '
+                                                                                                                                                                                                                                'лише '
+                                                                                                                                                                                                                                'враховуються.',
+ 'No applications for this school year yet.': 'Ще немає заяв на цей навчальний рік.',
+ 'No year group': 'Без класу',
+ 'Received each month': 'Отримано щомісяця'}
 
 P = {'All {count} class done for today': ('Усі уроки на сьогодні завершено ({count})',
                                       'Усі уроки на сьогодні завершено ({count})',
@@ -966,7 +1000,13 @@ P = {'All {count} class done for today': ('Усі уроки на сьогодн
                                                       'Учні з негативним записом: {done} з {count}'),
  '{count} left': ('Вибули: {count}', 'Вибули: {count}', 'Вибули: {count}', 'Вибули: {count}'),
  '{count} new': ('Нові: {count}', 'Нові: {count}', 'Нові: {count}', 'Нові: {count}'),
- '{count} student enrolled in {year}': ('Зараховані у {year}: {count}', 'Зараховані у {year}: {count}', 'Зараховані у {year}: {count}', 'Зараховані у {year}: {count}')}
+ '{count} student enrolled in {year}': ('Зараховані у {year}: {count}', 'Зараховані у {year}: {count}', 'Зараховані у {year}: {count}', 'Зараховані у {year}: {count}'),
+ '{count} application': ('Заяви: {count}', 'Заяви: {count}', 'Заяви: {count}', 'Заяви: {count}'),
+ '{count} more started but not submitted': ('Розпочаті, не надіслані: {count}', 'Розпочаті, не надіслані: {count}', 'Розпочаті, не надіслані: {count}', 'Розпочаті, не надіслані: {count}'),
+ 'Ticked on {count} open application (Pending or Waiting List)': ('Позначено у відкритих заявах (очікують або в листі очікування): {count}',
+                                                                  'Позначено у відкритих заявах (очікують або в листі очікування): {count}',
+                                                                  'Позначено у відкритих заявах (очікують або в листі очікування): {count}',
+                                                                  'Позначено у відкритих заявах (очікують або в листі очікування): {count}')}
 
 EXTRA = {'Present - Late': 'Присутність - запізнення', 'Present - Offsite': 'Присутність - поза школою',
          'Formative': 'Формувальне', 'Summative': 'Підсумкове', 'Not Classified': 'Не класифіковано'}

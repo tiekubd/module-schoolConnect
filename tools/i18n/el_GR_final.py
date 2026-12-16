@@ -433,4 +433,6 @@ FINAL = {
     'Columns': 'Στήλες',   # Insights Markbook (app 1.16.29)
     'Weighting': 'Βαρύτητα',   # Insights Markbook (app 1.16.29)
     'Observation': 'Παρατήρηση',   # Insights Behaviour (app 1.16.30)
+    'Accepted': 'Εγκρίθηκε',   # Insights Admissions (app 1.16.34)
+    'Milestones': 'Ορόσημα',   # Insights Admissions (app 1.16.34)
 }

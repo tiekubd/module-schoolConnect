@@ -854,7 +854,43 @@ T = {'A punctuation mark or space': 'علامة ترقيم أو مسافة',
                                                                                                                                                                                                  'غادروا.',
  'Did not return from {year}': 'لم يعودوا من {year}',
  'Left this year': 'غادروا هذا العام',
- 'New this year': 'جدد هذا العام'}
+ 'New this year': 'جدد هذا العام',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": 'محسوبة '
+                                                                                                                                                                                                                                'كما '
+                                                                                                                                                                                                                                'في '
+                                                                                                                                                                                                                                'صفحة '
+                                                                                                                                                                                                                                'إدارة '
+                                                                                                                                                                                                                                'الطلبات '
+                                                                                                                                                                                                                                'في '
+                                                                                                                                                                                                                                'Gibbon: '
+                                                                                                                                                                                                                                'طلبات '
+                                                                                                                                                                                                                                'هذا '
+                                                                                                                                                                                                                                'العام '
+                                                                                                                                                                                                                                'الدراسي، '
+                                                                                                                                                                                                                                'حسب '
+                                                                                                                                                                                                                                'العام '
+                                                                                                                                                                                                                                'الذي '
+                                                                                                                                                                                                                                'يُتقدَّم '
+                                                                                                                                                                                                                                'إليه، '
+                                                                                                                                                                                                                                'أو '
+                                                                                                                                                                                                                                'العام '
+                                                                                                                                                                                                                                'الذي '
+                                                                                                                                                                                                                                'استُلمت '
+                                                                                                                                                                                                                                'فيه '
+                                                                                                                                                                                                                                'إن '
+                                                                                                                                                                                                                                'لم '
+                                                                                                                                                                                                                                'يُحدَّد '
+                                                                                                                                                                                                                                'عام. '
+                                                                                                                                                                                                                                'الطلبات '
+                                                                                                                                                                                                                                'التي '
+                                                                                                                                                                                                                                'بدأت '
+                                                                                                                                                                                                                                'ولم '
+                                                                                                                                                                                                                                'تُرسَل '
+                                                                                                                                                                                                                                'تُعَدّ '
+                                                                                                                                                                                                                                'فقط.',
+ 'No applications for this school year yet.': 'لا توجد طلبات لهذا العام الدراسي بعد.',
+ 'No year group': 'دون صف دراسي',
+ 'Received each month': 'المستلمة كل شهر'}
 
 P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف واحد على الأقل', 'حرفان على الأقل', '{count} أحرف على الأقل', '{count} حرفًا على الأقل', '{count} حرف على الأقل'),
  'Behaviour records saved for {count} student!': ('تم حفظ سجلات السلوك لـ {count} طالب!',
@@ -1000,7 +1036,20 @@ P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف 
                                         'المسجلون في {year}: {count}',
                                         'المسجلون في {year}: {count}',
                                         'المسجلون في {year}: {count}',
-                                        'المسجلون في {year}: {count}')}
+                                        'المسجلون في {year}: {count}'),
+ '{count} application': ('الطلبات: {count}', 'الطلبات: {count}', 'الطلبات: {count}', 'الطلبات: {count}', 'الطلبات: {count}', 'الطلبات: {count}'),
+ '{count} more started but not submitted': ('بدأت ولم تُرسَل: {count}',
+                                            'بدأت ولم تُرسَل: {count}',
+                                            'بدأت ولم تُرسَل: {count}',
+                                            'بدأت ولم تُرسَل: {count}',
+                                            'بدأت ولم تُرسَل: {count}',
+                                            'بدأت ولم تُرسَل: {count}'),
+ 'Ticked on {count} open application (Pending or Waiting List)': ('محدد في الطلبات المفتوحة (معلق أو قائمة الانتظار): {count}',
+                                                                  'محدد في الطلبات المفتوحة (معلق أو قائمة الانتظار): {count}',
+                                                                  'محدد في الطلبات المفتوحة (معلق أو قائمة الانتظار): {count}',
+                                                                  'محدد في الطلبات المفتوحة (معلق أو قائمة الانتظار): {count}',
+                                                                  'محدد في الطلبات المفتوحة (معلق أو قائمة الانتظار): {count}',
+                                                                  'محدد في الطلبات المفتوحة (معلق أو قائمة الانتظار): {count}')}
 
 GAPS = {'Auto-Enrol Courses?': 'التسجيل التلقائي في المناهج؟',
  'Data Updates': 'تحديثات البيانات',

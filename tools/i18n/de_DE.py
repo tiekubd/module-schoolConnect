@@ -915,7 +915,45 @@ T = {'A punctuation mark or space': 'Ein Satzzeichen oder ein Leerzeichen',
                                                                                                                                                                                                  'markiert.',
  'Did not return from {year}': 'Nicht zurückgekehrt aus {year}',
  'Left this year': 'Abgänge dieses Schuljahr',
- 'New this year': 'Neu dieses Schuljahr'}
+ 'New this year': 'Neu dieses Schuljahr',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": 'Gezählt '
+                                                                                                                                                                                                                                'wie '
+                                                                                                                                                                                                                                'in '
+                                                                                                                                                                                                                                'Gibbons '
+                                                                                                                                                                                                                                '„Bewerbungen '
+                                                                                                                                                                                                                                'verwalten“: '
+                                                                                                                                                                                                                                'Bewerbungen '
+                                                                                                                                                                                                                                'für '
+                                                                                                                                                                                                                                'dieses '
+                                                                                                                                                                                                                                'Schuljahr, '
+                                                                                                                                                                                                                                'nach '
+                                                                                                                                                                                                                                'dem '
+                                                                                                                                                                                                                                'Schuljahr, '
+                                                                                                                                                                                                                                'für '
+                                                                                                                                                                                                                                'das '
+                                                                                                                                                                                                                                'sie '
+                                                                                                                                                                                                                                'sich '
+                                                                                                                                                                                                                                'bewerben, '
+                                                                                                                                                                                                                                'oder '
+                                                                                                                                                                                                                                'dem '
+                                                                                                                                                                                                                                'Schuljahr '
+                                                                                                                                                                                                                                'ihres '
+                                                                                                                                                                                                                                'Eingangs, '
+                                                                                                                                                                                                                                'wenn '
+                                                                                                                                                                                                                                'keines '
+                                                                                                                                                                                                                                'gewählt '
+                                                                                                                                                                                                                                'wurde. '
+                                                                                                                                                                                                                                'Begonnene, '
+                                                                                                                                                                                                                                'aber '
+                                                                                                                                                                                                                                'nicht '
+                                                                                                                                                                                                                                'abgeschickte '
+                                                                                                                                                                                                                                'Bewerbungen '
+                                                                                                                                                                                                                                'werden '
+                                                                                                                                                                                                                                'nur '
+                                                                                                                                                                                                                                'gezählt.',
+ 'No applications for this school year yet.': 'Noch keine Bewerbungen für dieses Schuljahr.',
+ 'No year group': 'Keine Jahrgangsstufe',
+ 'Received each month': 'Eingang pro Monat'}
 
 P = {'At least {count} character': ('Mindestens {count} Zeichen', 'Mindestens {count} Zeichen'),
  'Behaviour records saved for {count} student!': ('Verhaltenseintrag für {count} Schüler/in gespeichert!', 'Verhaltenseinträge für {count} Schüler/innen gespeichert!'),
@@ -966,7 +1004,11 @@ P = {'At least {count} character': ('Mindestens {count} Zeichen', 'Mindestens {c
  '{done} of {count} student with a negative record': ('{done} von {count} Schüler/in mit negativem Eintrag', '{done} von {count} Schüler/innen mit negativem Eintrag'),
  '{count} left': ('{count} Abgang', '{count} Abgänge'),
  '{count} new': ('{count} neu', '{count} neu'),
- '{count} student enrolled in {year}': ('{count} Schüler/in eingeschrieben {year}', '{count} Schüler/innen eingeschrieben {year}')}
+ '{count} student enrolled in {year}': ('{count} Schüler/in eingeschrieben {year}', '{count} Schüler/innen eingeschrieben {year}'),
+ '{count} application': ('{count} Bewerbung', '{count} Bewerbungen'),
+ '{count} more started but not submitted': ('{count} weitere begonnen, aber nicht abgeschickt', '{count} weitere begonnen, aber nicht abgeschickt'),
+ 'Ticked on {count} open application (Pending or Waiting List)': ('Abgehakt bei {count} offenen Bewerbung (ausstehend oder Warteliste)',
+                                                                  'Abgehakt bei {count} offenen Bewerbungen (ausstehend oder Warteliste)')}
 
 EXTRA = {'Formative': 'Formativ', 'Not Classified': 'Nicht klassifiziert', 'Present - Late': 'Anwesend - Verspätet', 'Present - Offsite': 'Anwesend - Außer Haus', 'Summative': 'Summativ'}
 

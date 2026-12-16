@@ -850,7 +850,37 @@ T = {'A punctuation mark or space': 'Skyrybos ženklas arba tarpas',
                                                                                                                                                                                                  'išvykę.',
  'Did not return from {year}': 'Negrįžo iš {year}',
  'Left this year': 'Išvyko šiais metais',
- 'New this year': 'Nauji šiais metais'}
+ 'New this year': 'Nauji šiais metais',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": 'Skaičiuojama '
+                                                                                                                                                                                                                                'kaip '
+                                                                                                                                                                                                                                'Gibbon '
+                                                                                                                                                                                                                                '„Tvarkyti '
+                                                                                                                                                                                                                                'prašymus“: '
+                                                                                                                                                                                                                                'prašymai '
+                                                                                                                                                                                                                                'šiems '
+                                                                                                                                                                                                                                'mokslo '
+                                                                                                                                                                                                                                'metams '
+                                                                                                                                                                                                                                'pagal '
+                                                                                                                                                                                                                                'metus, '
+                                                                                                                                                                                                                                'į '
+                                                                                                                                                                                                                                'kuriuos '
+                                                                                                                                                                                                                                'teikiama, '
+                                                                                                                                                                                                                                'arba '
+                                                                                                                                                                                                                                'metus, '
+                                                                                                                                                                                                                                'kuriais '
+                                                                                                                                                                                                                                'gauti, '
+                                                                                                                                                                                                                                'jei '
+                                                                                                                                                                                                                                'metai '
+                                                                                                                                                                                                                                'nepasirinkti. '
+                                                                                                                                                                                                                                'Pradėti, '
+                                                                                                                                                                                                                                'bet '
+                                                                                                                                                                                                                                'nepateikti '
+                                                                                                                                                                                                                                'prašymai '
+                                                                                                                                                                                                                                'tik '
+                                                                                                                                                                                                                                'suskaičiuojami.',
+ 'No applications for this school year yet.': 'Šiems mokslo metams prašymų dar nėra.',
+ 'No year group': 'Be klasės',
+ 'Received each month': 'Gauta kiekvieną mėnesį'}
 
 P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})'),
  'At least {count} character': ('Bent {count} simbolis', 'Bent {count} simboliai', 'Bent {count} simbolių'),
@@ -905,7 +935,12 @@ P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({c
                                                       'Mokiniai su neigiamu įrašu: {done} iš {count}'),
  '{count} left': ('Išvyko: {count}', 'Išvyko: {count}', 'Išvyko: {count}'),
  '{count} new': ('Nauji: {count}', 'Nauji: {count}', 'Nauji: {count}'),
- '{count} student enrolled in {year}': ('Įregistruota {year}: {count}', 'Įregistruota {year}: {count}', 'Įregistruota {year}: {count}')}
+ '{count} student enrolled in {year}': ('Įregistruota {year}: {count}', 'Įregistruota {year}: {count}', 'Įregistruota {year}: {count}'),
+ '{count} application': ('Prašymai: {count}', 'Prašymai: {count}', 'Prašymai: {count}'),
+ '{count} more started but not submitted': ('Pradėti, bet nepateikti: {count}', 'Pradėti, bet nepateikti: {count}', 'Pradėti, bet nepateikti: {count}'),
+ 'Ticked on {count} open application (Pending or Waiting List)': ('Pažymėta atviruose prašymuose (laukiama arba laukiančiųjų sąraše): {count}',
+                                                                  'Pažymėta atviruose prašymuose (laukiama arba laukiančiųjų sąraše): {count}',
+                                                                  'Pažymėta atviruose prašymuose (laukiama arba laukiančiųjų sąraše): {count}')}
 
 EXTRA = {'Present - Late': 'Atvyko - pavėlavo', 'Present - Offsite': 'Atvyko - ne mokykloje',
          'Formative': 'Formuojamasis', 'Summative': 'Apibendrinamasis', 'Not Classified': 'Neklasifikuota'}

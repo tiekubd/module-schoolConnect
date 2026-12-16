@@ -947,7 +947,52 @@ T = {'A punctuation mark or space': 'Un signe de puntuació o un espai',
                                                                                                                                                                                                  'retirats.',
  'Did not return from {year}': 'No han tornat de {year}',
  'Left this year': 'Han marxat aquest curs',
- 'New this year': 'Nous aquest curs'}
+ 'New this year': 'Nous aquest curs',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": 'Comptat '
+                                                                                                                                                                                                                                'com '
+                                                                                                                                                                                                                                'a '
+                                                                                                                                                                                                                                '«Gestiona '
+                                                                                                                                                                                                                                'les '
+                                                                                                                                                                                                                                'sol·licituds» '
+                                                                                                                                                                                                                                'de '
+                                                                                                                                                                                                                                'Gibbon: '
+                                                                                                                                                                                                                                'sol·licituds '
+                                                                                                                                                                                                                                'per '
+                                                                                                                                                                                                                                'a '
+                                                                                                                                                                                                                                'aquest '
+                                                                                                                                                                                                                                'curs, '
+                                                                                                                                                                                                                                'segons '
+                                                                                                                                                                                                                                'el '
+                                                                                                                                                                                                                                'curs '
+                                                                                                                                                                                                                                'al '
+                                                                                                                                                                                                                                'qual '
+                                                                                                                                                                                                                                'opten, '
+                                                                                                                                                                                                                                'o '
+                                                                                                                                                                                                                                'el '
+                                                                                                                                                                                                                                'curs '
+                                                                                                                                                                                                                                'en '
+                                                                                                                                                                                                                                'què '
+                                                                                                                                                                                                                                'es '
+                                                                                                                                                                                                                                'van '
+                                                                                                                                                                                                                                'rebre '
+                                                                                                                                                                                                                                'si '
+                                                                                                                                                                                                                                'no '
+                                                                                                                                                                                                                                "se'n "
+                                                                                                                                                                                                                                'va '
+                                                                                                                                                                                                                                'triar '
+                                                                                                                                                                                                                                'cap. '
+                                                                                                                                                                                                                                'Les '
+                                                                                                                                                                                                                                'sol·licituds '
+                                                                                                                                                                                                                                'començades '
+                                                                                                                                                                                                                                'però '
+                                                                                                                                                                                                                                'no '
+                                                                                                                                                                                                                                'enviades '
+                                                                                                                                                                                                                                'només '
+                                                                                                                                                                                                                                'es '
+                                                                                                                                                                                                                                'compten.',
+ 'No applications for this school year yet.': 'Encara no hi ha sol·licituds per a aquest curs.',
+ 'No year group': 'Sense nivell',
+ 'Received each month': 'Rebudes cada mes'}
 
 P = {'All {count} class done for today': ("S'ha acabat la classe d'avui", "S'han acabat les {count} classes d'avui"),
  'At least {count} character': ('Com a mínim {count} caràcter', 'Com a mínim {count} caràcters'),
@@ -998,7 +1043,11 @@ P = {'All {count} class done for today': ("S'ha acabat la classe d'avui", "S'han
  '{done} of {count} student with a negative record': ('{done} de {count} alumne amb un registre negatiu', '{done} de {count} alumnes amb un registre negatiu'),
  '{count} left': ('{count} ha marxat', '{count} han marxat'),
  '{count} new': ('{count} nou', '{count} nous'),
- '{count} student enrolled in {year}': ('{count} alumne matriculat el {year}', '{count} alumnes matriculats el {year}')}
+ '{count} student enrolled in {year}': ('{count} alumne matriculat el {year}', '{count} alumnes matriculats el {year}'),
+ '{count} application': ('{count} sol·licitud', '{count} sol·licituds'),
+ '{count} more started but not submitted': ('{count} més començada però no enviada', '{count} més començades però no enviades'),
+ 'Ticked on {count} open application (Pending or Waiting List)': ("Marcada en {count} sol·licitud oberta (pendent o en llista d'espera)",
+                                                                  "Marcada en {count} sol·licituds obertes (pendents o en llista d'espera)")}
 
 EXTRA = {'Present - Late': 'Present - Retard', 'Present - Offsite': 'Present - Fora del centre',
          'Formative': 'Formativa', 'Summative': 'Sumativa', 'Not Classified': 'Sense classificar'}

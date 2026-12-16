@@ -435,4 +435,5 @@ FINAL = {
     'Columns': 'کالمز',   # Insights Markbook (app 1.16.29)
     'Weighting': 'وزن',   # Insights Markbook (app 1.16.29)
     'Observation': 'مشاہدہ',   # Insights Behaviour (app 1.16.30)
+    'Pending': 'زیر التواء',   # Insights Admissions (app 1.16.34)
 }

@@ -437,4 +437,10 @@ FINAL = {
     'Enrolment': 'Regjistrimi',   # Insights Enrolment (app 1.16.31)
     'Female': 'Femër',   # Insights Enrolment (app 1.16.31)
     'Male': 'Mashkull',   # Insights Enrolment (app 1.16.31)
+    'Pending': 'Në pritje',   # Insights Admissions (app 1.16.34)
+    'Waiting List': 'Lista e pritjes',   # Insights Admissions (app 1.16.34)
+    'Accepted': 'Pranuar',   # Insights Admissions (app 1.16.34)
+    'Rejected': 'Refuzuar',   # Insights Admissions (app 1.16.34)
+    'Withdrawn': 'Tërhequr',   # Insights Admissions (app 1.16.34)
+    'Milestones': 'Arritjet',   # Insights Admissions (app 1.16.34)
 }

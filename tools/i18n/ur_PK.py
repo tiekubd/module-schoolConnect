@@ -1005,7 +1005,55 @@ T = {'A punctuation mark or space': 'کوئی رموزِ اوقاف کا نشا�
                                                                                                                                                                                                  'ہیں۔',
  'Did not return from {year}': '{year} سے واپس نہیں آئے',
  'Left this year': 'اس سال چھوڑ گئے',
- 'New this year': 'اس سال نئے'}
+ 'New this year': 'اس سال نئے',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": 'Gibbon '
+                                                                                                                                                                                                                                'کے '
+                                                                                                                                                                                                                                '"درخواستوں '
+                                                                                                                                                                                                                                'کا '
+                                                                                                                                                                                                                                'انتظام" '
+                                                                                                                                                                                                                                'کی '
+                                                                                                                                                                                                                                'طرح '
+                                                                                                                                                                                                                                'شمار: '
+                                                                                                                                                                                                                                'اس '
+                                                                                                                                                                                                                                'تعلیمی '
+                                                                                                                                                                                                                                'سال '
+                                                                                                                                                                                                                                'کی '
+                                                                                                                                                                                                                                'درخواستیں، '
+                                                                                                                                                                                                                                'جس '
+                                                                                                                                                                                                                                'سال '
+                                                                                                                                                                                                                                'کے '
+                                                                                                                                                                                                                                'لیے '
+                                                                                                                                                                                                                                'درخواست '
+                                                                                                                                                                                                                                'دی '
+                                                                                                                                                                                                                                'گئی، '
+                                                                                                                                                                                                                                'یا '
+                                                                                                                                                                                                                                'اگر '
+                                                                                                                                                                                                                                'کوئی '
+                                                                                                                                                                                                                                'سال '
+                                                                                                                                                                                                                                'منتخب '
+                                                                                                                                                                                                                                'نہ '
+                                                                                                                                                                                                                                'ہو '
+                                                                                                                                                                                                                                'تو '
+                                                                                                                                                                                                                                'جس '
+                                                                                                                                                                                                                                'سال '
+                                                                                                                                                                                                                                'موصول '
+                                                                                                                                                                                                                                'ہوئیں۔ '
+                                                                                                                                                                                                                                'شروع '
+                                                                                                                                                                                                                                'کی '
+                                                                                                                                                                                                                                'گئی '
+                                                                                                                                                                                                                                'مگر '
+                                                                                                                                                                                                                                'جمع '
+                                                                                                                                                                                                                                'نہ '
+                                                                                                                                                                                                                                'کرائی '
+                                                                                                                                                                                                                                'گئی '
+                                                                                                                                                                                                                                'درخواستیں '
+                                                                                                                                                                                                                                'صرف '
+                                                                                                                                                                                                                                'گنی '
+                                                                                                                                                                                                                                'جاتی '
+                                                                                                                                                                                                                                'ہیں۔',
+ 'No applications for this school year yet.': 'اس تعلیمی سال کے لیے ابھی کوئی درخواست نہیں۔',
+ 'No year group': 'کوئی جماعت نہیں',
+ 'Received each month': 'ہر ماہ موصول'}
 
 P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل ہو گیا', 'آج کے تمام {count} پیریڈ مکمل ہو گئے'),
  'At least {count} character': ('کم از کم {count} حرف', 'کم از کم {count} حروف'),
@@ -1056,7 +1104,11 @@ P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل
  '{done} of {count} student with a negative record': ('{count} میں سے {done} طالب علم کا منفی ریکارڈ', '{count} میں سے {done} طلبہ کا منفی ریکارڈ'),
  '{count} left': ('{count} چھوڑ گیا', '{count} چھوڑ گئے'),
  '{count} new': ('{count} نیا', '{count} نئے'),
- '{count} student enrolled in {year}': ('{year} میں {count} طالب علم داخل', '{year} میں {count} طلبہ داخل')}
+ '{count} student enrolled in {year}': ('{year} میں {count} طالب علم داخل', '{year} میں {count} طلبہ داخل'),
+ '{count} application': ('{count} درخواست', '{count} درخواستیں'),
+ '{count} more started but not submitted': ('مزید {count} شروع کی گئی مگر جمع نہیں ہوئی', 'مزید {count} شروع کی گئیں مگر جمع نہیں ہوئیں'),
+ 'Ticked on {count} open application (Pending or Waiting List)': ('{count} کھلی درخواست پر نشان لگا (زیر التواء یا انتظار کی فہرست)',
+                                                                  '{count} کھلی درخواستوں پر نشان لگا (زیر التواء یا انتظار کی فہرست)')}
 
 EXTRA = {'Present - Late': 'حاضر - دیر سے', 'Present - Offsite': 'حاضر - اسکول سے باہر',
          'Formative': 'تشکیلی', 'Summative': 'مجموعی', 'Not Classified': 'غیر درجہ بند'}

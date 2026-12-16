@@ -924,7 +924,51 @@ T = {'A punctuation mark or space': "'n Leesteken of spasie",
                                                                                                                                                                                                  'vertrek.',
  'Did not return from {year}': 'Nie teruggekeer van {year} nie',
  'Left this year': 'Hierdie jaar vertrek',
- 'New this year': 'Nuut hierdie jaar'}
+ 'New this year': 'Nuut hierdie jaar',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": 'Getel '
+                                                                                                                                                                                                                                'soos '
+                                                                                                                                                                                                                                'in '
+                                                                                                                                                                                                                                'Gibbon '
+                                                                                                                                                                                                                                'se '
+                                                                                                                                                                                                                                'Bestuur '
+                                                                                                                                                                                                                                'Aansoeke: '
+                                                                                                                                                                                                                                'aansoeke '
+                                                                                                                                                                                                                                'vir '
+                                                                                                                                                                                                                                'hierdie '
+                                                                                                                                                                                                                                'skooljaar, '
+                                                                                                                                                                                                                                'volgens '
+                                                                                                                                                                                                                                'die '
+                                                                                                                                                                                                                                'jaar '
+                                                                                                                                                                                                                                'waarvoor '
+                                                                                                                                                                                                                                'hulle '
+                                                                                                                                                                                                                                'aansoek '
+                                                                                                                                                                                                                                'doen, '
+                                                                                                                                                                                                                                'of '
+                                                                                                                                                                                                                                'die '
+                                                                                                                                                                                                                                'jaar '
+                                                                                                                                                                                                                                'waarin '
+                                                                                                                                                                                                                                'hulle '
+                                                                                                                                                                                                                                'ontvang '
+                                                                                                                                                                                                                                'is '
+                                                                                                                                                                                                                                'as '
+                                                                                                                                                                                                                                'geen '
+                                                                                                                                                                                                                                'gekies '
+                                                                                                                                                                                                                                'is '
+                                                                                                                                                                                                                                'nie. '
+                                                                                                                                                                                                                                'Aansoeke '
+                                                                                                                                                                                                                                'wat '
+                                                                                                                                                                                                                                'begin '
+                                                                                                                                                                                                                                'maar '
+                                                                                                                                                                                                                                'nie '
+                                                                                                                                                                                                                                'ingedien '
+                                                                                                                                                                                                                                'is '
+                                                                                                                                                                                                                                'nie, '
+                                                                                                                                                                                                                                'word '
+                                                                                                                                                                                                                                'slegs '
+                                                                                                                                                                                                                                'getel.',
+ 'No applications for this school year yet.': 'Nog geen aansoeke vir hierdie skooljaar nie.',
+ 'No year group': 'Geen jaargroep',
+ 'Received each month': 'Elke maand ontvang'}
 
 P = {'All {count} class done for today': ('Vandag se klas is klaar', 'Al {count} klasse vir vandag is klaar'),
  'At least {count} character': ('Minstens {count} karakter', 'Minstens {count} karakters'),
@@ -975,7 +1019,10 @@ P = {'All {count} class done for today': ('Vandag se klas is klaar', 'Al {count}
  '{done} of {count} student with a negative record': ('{done} van {count} leerder met ’n negatiewe rekord', '{done} van {count} leerders met ’n negatiewe rekord'),
  '{count} left': ('{count} vertrek', '{count} vertrek'),
  '{count} new': ('{count} nuut', '{count} nuut'),
- '{count} student enrolled in {year}': ('{count} leerder ingeskryf in {year}', '{count} leerders ingeskryf in {year}')}
+ '{count} student enrolled in {year}': ('{count} leerder ingeskryf in {year}', '{count} leerders ingeskryf in {year}'),
+ '{count} application': ('{count} aansoek', '{count} aansoeke'),
+ '{count} more started but not submitted': ('nog {count} begin maar nie ingedien nie', 'nog {count} begin maar nie ingedien nie'),
+ 'Ticked on {count} open application (Pending or Waiting List)': ('Gemerk op {count} oop aansoek (Hangende of Waglys)', 'Gemerk op {count} oop aansoeke (Hangende of Waglys)')}
 
 EXTRA = {'Present - Late': 'Aanwesig - Laat', 'Present - Offsite': 'Aanwesig - Buite die skool',
          'Formative': 'Formatief', 'Summative': 'Summatief', 'Not Classified': 'Ongeklassifiseer'}

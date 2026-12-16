@@ -443,4 +443,7 @@ FINAL = {
     'Weighting': '权重',   # Insights Markbook (app 1.16.29)
     'Observation': '观察',   # Insights Behaviour (app 1.16.30)
     'Enrolment': '学生人数',   # Insights Enrolment (app 1.16.31)
+    'Accepted': '已录取',   # Insights Admissions (app 1.16.34)
+    'Rejected': '未录取',   # Insights Admissions (app 1.16.34)
+    'Withdrawn': '已撤回',   # Insights Admissions (app 1.16.34)
 }

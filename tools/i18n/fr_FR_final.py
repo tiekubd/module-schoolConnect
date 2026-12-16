@@ -442,4 +442,6 @@ FINAL = {
     'Weighting': 'Pondération',   # Insights Markbook (app 1.16.29)
     'Observation': 'Observation',   # Insights Behaviour (app 1.16.30)
     'Enrolment': 'Effectifs',   # Insights Enrolment (app 1.16.31)
+    'Pending': 'En attente',   # Insights Admissions (app 1.16.34)
+    'Milestones': 'Étapes',   # Insights Admissions (app 1.16.34)
 }

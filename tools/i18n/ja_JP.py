@@ -546,7 +546,11 @@ T = {'A punctuation mark or space': '句読点またはスペース',
  "Counted as in Gibbon's reports: students today are enrolled this year with status Full; new students were not enrolled last year; students who left are enrolled this year with status Left.": 'Gibbonのレポートと同じ数え方です：現在の生徒は今年度在籍中の生徒、新入生は前年度に在籍していなかった生徒、退学者は今年度在籍し退学済みとされた生徒です。',
  'Did not return from {year}': '{year}から戻らなかった生徒',
  'Left this year': '今年度の退学者',
- 'New this year': '今年度の新入生'}
+ 'New this year': '今年度の新入生',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": 'Gibbonの「出願の管理」と同じ数え方です：この学年度の出願（出願先の学年度、未選択の場合は受付日の学年度）。開始したが未提出の出願は件数のみ表示します。',
+ 'No applications for this school year yet.': 'この学年度の出願はまだありません。',
+ 'No year group': '学年なし',
+ 'Received each month': '月別の受付数'}
 
 P = {'At least {count} character': ('{count}文字以上',),
  'Behaviour records saved for {count} student!': ('{count}人の生徒の行動記録を保存しました！',),
@@ -597,7 +601,10 @@ P = {'At least {count} character': ('{count}文字以上',),
  '{done} of {count} student with a negative record': ('ネガティブな記録のある生徒 {count}人中{done}人',),
  '{count} left': ('退学 {count}人',),
  '{count} new': ('新入 {count}人',),
- '{count} student enrolled in {year}': ('{year}の在籍者 {count}人',)}
+ '{count} student enrolled in {year}': ('{year}の在籍者 {count}人',),
+ '{count} application': ('出願 {count}件',),
+ '{count} more started but not submitted': ('ほかに開始・未提出 {count}件',),
+ 'Ticked on {count} open application (Pending or Waiting List)': ('未決の出願 {count}件（審査中・補欠）のうち',)}
 
 EXTRA = {'Present - Late': '出席 - 遅刻', 'Present - Offsite': '出席 - 校外',
          'Formative': '形成的評価', 'Summative': '総括的評価', 'Not Classified': '未分類'}

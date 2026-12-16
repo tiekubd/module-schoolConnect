@@ -950,7 +950,49 @@ T = {'A punctuation mark or space': 'Un signo de puntuación o un espacio',
                                                                                                                                                                                                  'retirados.',
  'Did not return from {year}': 'No regresaron de {year}',
  'Left this year': 'Retirados este año',
- 'New this year': 'Nuevos este año'}
+ 'New this year': 'Nuevos este año',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": 'Contado '
+                                                                                                                                                                                                                                'como '
+                                                                                                                                                                                                                                'en '
+                                                                                                                                                                                                                                '«Gestionar '
+                                                                                                                                                                                                                                'solicitudes» '
+                                                                                                                                                                                                                                'de '
+                                                                                                                                                                                                                                'Gibbon: '
+                                                                                                                                                                                                                                'solicitudes '
+                                                                                                                                                                                                                                'para '
+                                                                                                                                                                                                                                'este '
+                                                                                                                                                                                                                                'año '
+                                                                                                                                                                                                                                'escolar, '
+                                                                                                                                                                                                                                'según '
+                                                                                                                                                                                                                                'el '
+                                                                                                                                                                                                                                'año '
+                                                                                                                                                                                                                                'al '
+                                                                                                                                                                                                                                'que '
+                                                                                                                                                                                                                                'postulan, '
+                                                                                                                                                                                                                                'o '
+                                                                                                                                                                                                                                'el '
+                                                                                                                                                                                                                                'año '
+                                                                                                                                                                                                                                'en '
+                                                                                                                                                                                                                                'que '
+                                                                                                                                                                                                                                'se '
+                                                                                                                                                                                                                                'recibieron '
+                                                                                                                                                                                                                                'si '
+                                                                                                                                                                                                                                'no '
+                                                                                                                                                                                                                                'se '
+                                                                                                                                                                                                                                'eligió '
+                                                                                                                                                                                                                                'ninguno. '
+                                                                                                                                                                                                                                'Las '
+                                                                                                                                                                                                                                'solicitudes '
+                                                                                                                                                                                                                                'iniciadas '
+                                                                                                                                                                                                                                'pero '
+                                                                                                                                                                                                                                'no '
+                                                                                                                                                                                                                                'enviadas '
+                                                                                                                                                                                                                                'solo '
+                                                                                                                                                                                                                                'se '
+                                                                                                                                                                                                                                'cuentan.',
+ 'No applications for this school year yet.': 'Aún no hay solicitudes para este año escolar.',
+ 'No year group': 'Sin nivel',
+ 'Received each month': 'Recibidas cada mes'}
 
 P = {'At least {count} character': ('Al menos {count} carácter', 'Al menos {count} caracteres'),
  'Behaviour records saved for {count} student!': ('¡Registro de comportamiento guardado para {count} estudiante!', '¡Registros de comportamiento guardados para {count} estudiantes!'),
@@ -1001,7 +1043,11 @@ P = {'At least {count} character': ('Al menos {count} carácter', 'Al menos {cou
  '{done} of {count} student with a negative record': ('{done} de {count} estudiante con un registro negativo', '{done} de {count} estudiantes con un registro negativo'),
  '{count} left': ('{count} retirado', '{count} retirados'),
  '{count} new': ('{count} nuevo', '{count} nuevos'),
- '{count} student enrolled in {year}': ('{count} estudiante matriculado en {year}', '{count} estudiantes matriculados en {year}')}
+ '{count} student enrolled in {year}': ('{count} estudiante matriculado en {year}', '{count} estudiantes matriculados en {year}'),
+ '{count} application': ('{count} solicitud', '{count} solicitudes'),
+ '{count} more started but not submitted': ('{count} más iniciada pero no enviada', '{count} más iniciadas pero no enviadas'),
+ 'Ticked on {count} open application (Pending or Waiting List)': ('Marcado en {count} solicitud abierta (pendiente o en lista de espera)',
+                                                                  'Marcado en {count} solicitudes abiertas (pendientes o en lista de espera)')}
 
 EXTRA = {'Formative': 'Formativa', 'Not Classified': 'Sin clasificar', 'Present - Late': 'Presente - Tarde', 'Present - Offsite': 'Presente - Fuera del centro', 'Summative': 'Sumativa'}
 

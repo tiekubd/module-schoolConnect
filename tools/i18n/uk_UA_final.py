@@ -431,4 +431,5 @@ FINAL = {
     'Columns': 'Стовпці',   # Insights Markbook (app 1.16.29)
     'Weighting': 'Вага',   # Insights Markbook (app 1.16.29)
     'Observation': 'Спостереження',   # Insights Behaviour (app 1.16.30)
+    'Withdrawn': 'Відкликано',   # Insights Admissions (app 1.16.34)
 }

@@ -949,7 +949,49 @@ T = {'A punctuation mark or space': 'Ένα σημείο στίξης ή κεν�
                                                                                                                                                                                                  'αποχωρήσαντες.',
  'Did not return from {year}': 'Δεν επέστρεψαν από {year}',
  'Left this year': 'Αποχώρησαν φέτος',
- 'New this year': 'Νέοι φέτος'}
+ 'New this year': 'Νέοι φέτος',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": 'Μετρημένες '
+                                                                                                                                                                                                                                'όπως '
+                                                                                                                                                                                                                                'στη '
+                                                                                                                                                                                                                                '«Διαχείριση '
+                                                                                                                                                                                                                                'αιτήσεων» '
+                                                                                                                                                                                                                                'του '
+                                                                                                                                                                                                                                'Gibbon: '
+                                                                                                                                                                                                                                'αιτήσεις '
+                                                                                                                                                                                                                                'για '
+                                                                                                                                                                                                                                'αυτό '
+                                                                                                                                                                                                                                'το '
+                                                                                                                                                                                                                                'σχολικό '
+                                                                                                                                                                                                                                'έτος, '
+                                                                                                                                                                                                                                'με '
+                                                                                                                                                                                                                                'βάση '
+                                                                                                                                                                                                                                'το '
+                                                                                                                                                                                                                                'έτος '
+                                                                                                                                                                                                                                'για '
+                                                                                                                                                                                                                                'το '
+                                                                                                                                                                                                                                'οποίο '
+                                                                                                                                                                                                                                'υποβάλλονται '
+                                                                                                                                                                                                                                'ή '
+                                                                                                                                                                                                                                'το '
+                                                                                                                                                                                                                                'έτος '
+                                                                                                                                                                                                                                'παραλαβής '
+                                                                                                                                                                                                                                'τους, '
+                                                                                                                                                                                                                                'αν '
+                                                                                                                                                                                                                                'δεν '
+                                                                                                                                                                                                                                'επιλέχθηκε '
+                                                                                                                                                                                                                                'έτος. '
+                                                                                                                                                                                                                                'Οι '
+                                                                                                                                                                                                                                'αιτήσεις '
+                                                                                                                                                                                                                                'που '
+                                                                                                                                                                                                                                'ξεκίνησαν '
+                                                                                                                                                                                                                                'αλλά '
+                                                                                                                                                                                                                                'δεν '
+                                                                                                                                                                                                                                'υποβλήθηκαν '
+                                                                                                                                                                                                                                'απλώς '
+                                                                                                                                                                                                                                'μετρώνται.',
+ 'No applications for this school year yet.': 'Δεν υπάρχουν ακόμη αιτήσεις για αυτό το σχολικό έτος.',
+ 'No year group': 'Χωρίς τάξη',
+ 'Received each month': 'Παραλαβές ανά μήνα'}
 
 P = {'All {count} class done for today': ('Το σημερινό μάθημα ολοκληρώθηκε', 'Και τα {count} σημερινά μαθήματα ολοκληρώθηκαν'),
  'At least {count} character': ('Τουλάχιστον {count} χαρακτήρας', 'Τουλάχιστον {count} χαρακτήρες'),
@@ -1000,7 +1042,11 @@ P = {'All {count} class done for today': ('Το σημερινό μάθημα ο
  '{done} of {count} student with a negative record': ('{done} από {count} μαθητής με αρνητική εγγραφή', '{done} από {count} μαθητές με αρνητική εγγραφή'),
  '{count} left': ('{count} αποχώρησε', '{count} αποχώρησαν'),
  '{count} new': ('{count} νέος', '{count} νέοι'),
- '{count} student enrolled in {year}': ('{count} μαθητής εγγεγραμμένος το {year}', '{count} μαθητές εγγεγραμμένοι το {year}')}
+ '{count} student enrolled in {year}': ('{count} μαθητής εγγεγραμμένος το {year}', '{count} μαθητές εγγεγραμμένοι το {year}'),
+ '{count} application': ('{count} αίτηση', '{count} αιτήσεις'),
+ '{count} more started but not submitted': ('{count} ακόμη ξεκίνησε αλλά δεν υποβλήθηκε', '{count} ακόμη ξεκίνησαν αλλά δεν υποβλήθηκαν'),
+ 'Ticked on {count} open application (Pending or Waiting List)': ('Επιλεγμένο σε {count} ανοιχτή αίτηση (σε εκκρεμότητα ή σε λίστα αναμονής)',
+                                                                  'Επιλεγμένο σε {count} ανοιχτές αιτήσεις (σε εκκρεμότητα ή σε λίστα αναμονής)')}
 
 EXTRA = {'Present - Late': 'Παρών/ούσα - Καθυστέρηση', 'Present - Offsite': 'Παρών/ούσα - Εκτός σχολείου',
          'Formative': 'Διαμορφωτική', 'Summative': 'Τελική', 'Not Classified': 'Χωρίς κατάταξη'}

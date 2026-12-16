@@ -903,7 +903,44 @@ T = {'A punctuation mark or space': 'Interpunkcijski znak ili razmak',
                                                                                                                                                                                                  'ispisani.',
  'Did not return from {year}': 'Nisu se vratili iz {year}',
  'Left this year': 'Ispisani ove godine',
- 'New this year': 'Novi ove godine'}
+ 'New this year': 'Novi ove godine',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": 'Brojano '
+                                                                                                                                                                                                                                'kao '
+                                                                                                                                                                                                                                'u '
+                                                                                                                                                                                                                                'Gibbonovom '
+                                                                                                                                                                                                                                '„Upravljanju '
+                                                                                                                                                                                                                                'prijavama”: '
+                                                                                                                                                                                                                                'prijave '
+                                                                                                                                                                                                                                'za '
+                                                                                                                                                                                                                                'ovu '
+                                                                                                                                                                                                                                'školsku '
+                                                                                                                                                                                                                                'godinu, '
+                                                                                                                                                                                                                                'prema '
+                                                                                                                                                                                                                                'godini '
+                                                                                                                                                                                                                                'za '
+                                                                                                                                                                                                                                'koju '
+                                                                                                                                                                                                                                'se '
+                                                                                                                                                                                                                                'prijavljuju '
+                                                                                                                                                                                                                                'ili '
+                                                                                                                                                                                                                                'godini '
+                                                                                                                                                                                                                                'kad '
+                                                                                                                                                                                                                                'su '
+                                                                                                                                                                                                                                'zaprimljene '
+                                                                                                                                                                                                                                'ako '
+                                                                                                                                                                                                                                'godina '
+                                                                                                                                                                                                                                'nije '
+                                                                                                                                                                                                                                'odabrana. '
+                                                                                                                                                                                                                                'Prijave '
+                                                                                                                                                                                                                                'započete, '
+                                                                                                                                                                                                                                'ali '
+                                                                                                                                                                                                                                'ne '
+                                                                                                                                                                                                                                'poslane '
+                                                                                                                                                                                                                                'samo '
+                                                                                                                                                                                                                                'se '
+                                                                                                                                                                                                                                'broje.',
+ 'No applications for this school year yet.': 'Još nema prijava za ovu školsku godinu.',
+ 'No year group': 'Bez razreda',
+ 'Received each month': 'Zaprimljeno po mjesecima'}
 
 P = {'All {count} class done for today': ('Današnja nastava je završena ({count} sat)', 'Današnja nastava je završena ({count} sata)', 'Današnja nastava je završena ({count} sati)'),
  'At least {count} character': ('Barem {count} znak', 'Barem {count} znaka', 'Barem {count} znakova'),
@@ -962,7 +999,12 @@ P = {'All {count} class done for today': ('Današnja nastava je završena ({coun
                                                       'Učenici s negativnim zapisom: {done} od {count}'),
  '{count} left': ('Ispisani: {count}', 'Ispisani: {count}', 'Ispisani: {count}'),
  '{count} new': ('Novi: {count}', 'Novi: {count}', 'Novi: {count}'),
- '{count} student enrolled in {year}': ('Upisani {year}: {count}', 'Upisani {year}: {count}', 'Upisani {year}: {count}')}
+ '{count} student enrolled in {year}': ('Upisani {year}: {count}', 'Upisani {year}: {count}', 'Upisani {year}: {count}'),
+ '{count} application': ('Prijave: {count}', 'Prijave: {count}', 'Prijave: {count}'),
+ '{count} more started but not submitted': ('Započete, a ne poslane: {count}', 'Započete, a ne poslane: {count}', 'Započete, a ne poslane: {count}'),
+ 'Ticked on {count} open application (Pending or Waiting List)': ('Označeno na otvorenim prijavama (na čekanju ili lista čekanja): {count}',
+                                                                  'Označeno na otvorenim prijavama (na čekanju ili lista čekanja): {count}',
+                                                                  'Označeno na otvorenim prijavama (na čekanju ili lista čekanja): {count}')}
 
 EXTRA = {'Present - Late': 'Prisutan - kasni', 'Present - Offsite': 'Prisutan - izvan škole',
          'Formative': 'Formativno', 'Summative': 'Sumativno', 'Not Classified': 'Nerazvrstano'}
@@ -1006,6 +1048,7 @@ GAPS = {"Access data on family's children?": 'Pristup podacima o djeci iz obitel
  'Long-Term Medication?': 'Dugotrajna terapija?',
  'Maximum Enrolment': 'Najveći broj upisanih',
  'Message Wall': 'Oglasna ploča',
+ 'Milestones': 'Prekretnice',
  'Minimum Enrolment': 'Najmanji broj upisanih',
  'My Form Group': 'Moj razredni odjel',
  'My Students': 'Moji učenici',
