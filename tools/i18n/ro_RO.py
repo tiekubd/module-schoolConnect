@@ -969,7 +969,70 @@ T = {'A punctuation mark or space': 'Un semn de punctuație sau un spațiu',
  'No year group': 'Fără clasă',
  'Received each month': 'Primite în fiecare lună',
  'View records': 'Vezi înregistrările',
- 'Recorded by {name}': 'Înregistrat de {name}'}
+ 'Recorded by {name}': 'Înregistrat de {name}',
+ 'App': 'Aplicație',
+ "Can't sign in": 'Nu se poate conecta',
+ 'End of term': 'Sfârșit de semestru',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": 'Familiile '
+                                                                                                                                                                                                                                                 'elevilor '
+                                                                                                                                                                                                                                                 'din '
+                                                                                                                                                                                                                                                 'acest '
+                                                                                                                                                                                                                                                 'an. '
+                                                                                                                                                                                                                                                 'O '
+                                                                                                                                                                                                                                                 'familie '
+                                                                                                                                                                                                                                                 's-a '
+                                                                                                                                                                                                                                                 'conectat '
+                                                                                                                                                                                                                                                 'atunci '
+                                                                                                                                                                                                                                                 'când '
+                                                                                                                                                                                                                                                 'un '
+                                                                                                                                                                                                                                                 'părinte '
+                                                                                                                                                                                                                                                 's-a '
+                                                                                                                                                                                                                                                 'conectat '
+                                                                                                                                                                                                                                                 'la '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'sau '
+                                                                                                                                                                                                                                                 'School '
+                                                                                                                                                                                                                                                 'Connect '
+                                                                                                                                                                                                                                                 'ori '
+                                                                                                                                                                                                                                                 'a '
+                                                                                                                                                                                                                                                 'folosit '
+                                                                                                                                                                                                                                                 'aplicația. '
+                                                                                                                                                                                                                                                 'Părinții '
+                                                                                                                                                                                                                                                 'care '
+                                                                                                                                                                                                                                                 'fac '
+                                                                                                                                                                                                                                                 'parte '
+                                                                                                                                                                                                                                                 'și '
+                                                                                                                                                                                                                                                 'din '
+                                                                                                                                                                                                                                                 'personal '
+                                                                                                                                                                                                                                                 'nu '
+                                                                                                                                                                                                                                                 'sunt '
+                                                                                                                                                                                                                                                 'numărați, '
+                                                                                                                                                                                                                                                 'pentru '
+                                                                                                                                                                                                                                                 'că '
+                                                                                                                                                                                                                                                 'se '
+                                                                                                                                                                                                                                                 'conectează '
+                                                                                                                                                                                                                                                 'pentru '
+                                                                                                                                                                                                                                                 'muncă. '
+                                                                                                                                                                                                                                                 'Conectările '
+                                                                                                                                                                                                                                                 'din '
+                                                                                                                                                                                                                                                 'fiecare '
+                                                                                                                                                                                                                                                 'săptămână '
+                                                                                                                                                                                                                                                 'provin '
+                                                                                                                                                                                                                                                 'din '
+                                                                                                                                                                                                                                                 'jurnalul '
+                                                                                                                                                                                                                                                 'Gibbon.',
+ 'Families using the app': 'Familii care folosesc aplicația',
+ 'Last signed in {date}': 'Ultima conectare: {date}',
+ 'Never signed in': 'Nu s-a conectat niciodată',
+ 'No form group': 'Fără clasă',
+ 'No parent can sign in': 'Niciun părinte nu se poate conecta',
+ 'Parents are staff': 'Părinții fac parte din personal',
+ 'Parents signing in each week': 'Conectările părinților în fiecare săptămână',
+ 'Signed in before this school year': 'Conectat înainte de acest an școlar',
+ 'Signed in before this term': 'Conectat înainte de acest semestru',
+ 'Signed in this school year': 'Conectat în acest an școlar',
+ 'Signed in this term': 'Conectat în acest semestru',
+ 'uses the app': 'folosește aplicația'}
 
 P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cele {count} ore de azi s-au încheiat', 'Toate cele {count} de ore de azi s-au încheiat'),
  'At least {count} character': ('Cel puțin {count} caracter', 'Cel puțin {count} caractere', 'Cel puțin {count} de caractere'),
@@ -1032,7 +1095,12 @@ P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cel
  'Ticked on {count} open application (Pending or Waiting List)': ('Bifate în cererile deschise (în așteptare sau listă de așteptare): {count}',
                                                                   'Bifate în cererile deschise (în așteptare sau listă de așteptare): {count}',
                                                                   'Bifate în cererile deschise (în așteptare sau listă de așteptare): {count}'),
- '{count} follow-up': ('Urmăriri: {count}', 'Urmăriri: {count}', 'Urmăriri: {count}')}
+ '{count} follow-up': ('Urmăriri: {count}', 'Urmăriri: {count}', 'Urmăriri: {count}'),
+ '{count} family uses the app': ('Familii care folosesc aplicația: {count}', 'Familii care folosesc aplicația: {count}', 'Familii care folosesc aplicația: {count}'),
+ '{count} parent': ('Părinți: {count}', 'Părinți: {count}', 'Părinți: {count}'),
+ '{count} student this year is not in a family, so their parents are not counted.': ('Elevi din acest an fără familie: {count}, deci părinții lor nu sunt numărați.',
+                                                                                     'Elevi din acest an fără familie: {count}, deci părinții lor nu sunt numărați.',
+                                                                                     'Elevi din acest an fără familie: {count}, deci părinții lor nu sunt numărați.')}
 
 EXTRA = {'Present - Late': 'Prezent - Întârziat', 'Present - Offsite': 'Prezent - În afara școlii',
          'Formative': 'Formativă', 'Summative': 'Sumativă', 'Not Classified': 'Neclasificat'}

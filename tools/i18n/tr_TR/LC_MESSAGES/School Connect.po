@@ -14,11 +14,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n>1);\n"
 
-#: lib/screens/insights_screen.dart:1329 lib/screens/insights_screen.dart:1546
+#: lib/screens/insights_screen.dart:1334 lib/screens/insights_screen.dart:1551
 msgid "4 Weeks"
 msgstr "4 hafta"
 
-#: lib/screens/insights_screen.dart:1401
+#: lib/screens/insights_screen.dart:1406
 msgid ""
 "A day counts as absent when the last mark that day is absent; Left counts as"
 " present. A late day is counted once, however many late marks it has. Days "
@@ -28,7 +28,7 @@ msgstr ""
 " Geç kalınan bir gün, kaç geç kalma kaydı olursa olsun bir kez sayılır. "
 "Okulun kapalı olduğu günler sayılmaz."
 
-#: lib/screens/insights_screen.dart:2905
+#: lib/screens/insights_screen.dart:3343
 msgid ""
 "A lesson on the timetable is planned when its class has a lesson plan in the"
 " Planner that day at an overlapping time, so one plan can cover a double "
@@ -59,7 +59,7 @@ msgid "About & Privacy"
 msgstr "Hakkında ve Gizlilik"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1436
+#: lib/screens/insights_screen.dart:1441
 msgid "Absent {absent} of {count} day ({rate})"
 msgid_plural "Absent {absent} of {count} days ({rate})"
 msgstr[0] "{count} günün {absent} günü devamsız ({rate})"
@@ -113,7 +113,7 @@ msgstr "Tüm Türler"
 msgid "All Year Groups"
 msgstr "Tüm Sınıf Düzeyleri"
 
-#: lib/screens/insights_screen.dart:3437
+#: lib/screens/insights_screen.dart:3875
 msgid "All marks are entered in the marked columns."
 msgstr "Tamamlanan sütunlardaki tüm notlar girildi."
 
@@ -128,6 +128,10 @@ msgstr[1] "Bugünkü {count} dersin tamamı bitti"
 #: lib/screens/user_password_screen.dart:101
 msgid "An uppercase and a lowercase letter"
 msgstr "Bir büyük ve bir küçük harf"
+
+#: lib/screens/insights_screen.dart:3015
+msgid "App"
+msgstr "Uygulama"
 
 #: lib/screens/about_screen.dart:179
 msgid "App version"
@@ -167,7 +171,7 @@ msgstr[1] "En az {count} karakter"
 msgid "Attendance This Year"
 msgstr "Bu Yılki Yoklama"
 
-#: lib/screens/insights_screen.dart:386
+#: lib/screens/insights_screen.dart:391
 msgid "Attendance not taken"
 msgstr "Yoklama alınmadı"
 
@@ -175,7 +179,7 @@ msgstr "Yoklama alınmadı"
 msgid "Attendance not taken yet today"
 msgstr "Bugün henüz yoklama alınmadı"
 
-#: lib/screens/insights_screen.dart:670
+#: lib/screens/insights_screen.dart:675
 msgid "Attendance rate"
 msgstr "Devam oranı"
 
@@ -184,11 +188,11 @@ msgstr "Devam oranı"
 msgid "Attendance saved!"
 msgstr "Yoklama kaydedildi!"
 
-#: lib/screens/insights_screen.dart:386
+#: lib/screens/insights_screen.dart:391
 msgid "Attendance taken"
 msgstr "Yoklama alındı"
 
-#: lib/screens/insights_screen.dart:1223
+#: lib/screens/insights_screen.dart:1228
 msgid "Average"
 msgstr "Ortalama"
 
@@ -196,7 +200,7 @@ msgstr "Ortalama"
 msgid "Behaviour record saved!"
 msgstr "Davranış kaydı kaydedildi!"
 
-#: lib/screens/insights_screen.dart:1672
+#: lib/screens/insights_screen.dart:1677
 msgid ""
 "Behaviour records of current students, as in Gibbon's Find Behaviour "
 "Patterns."
@@ -211,7 +215,7 @@ msgid_plural "Behaviour records saved for {count} students!"
 msgstr[0] "{count} öğrenci için davranış kaydı kaydedildi!"
 msgstr[1] "{count} öğrenci için davranış kayıtları kaydedildi!"
 
-#: lib/screens/insights_screen.dart:1671
+#: lib/screens/insights_screen.dart:1676
 msgid ""
 "Behaviour records you created for current students, as in Gibbon's Behaviour"
 " module."
@@ -255,6 +259,10 @@ msgid ""
 msgstr ""
 "Kamera ve fotoğraflar: yalnızca bir veri güncelleme talebine fotoğraf "
 "eklemeyi seçtiğinizde. Uygulama önce izin ister ve reddedebilirsiniz."
+
+#: lib/screens/insights_screen.dart:3148
+msgid "Can't sign in"
+msgstr "Giriş yapamaz"
 
 #: lib/screens/special_days_screen.dart:552
 msgid "Cancel Bookings?"
@@ -316,7 +324,7 @@ msgstr "Sınıf Kayıtları"
 msgid "Class Roster"
 msgstr "Sınıf Listesi"
 
-#: lib/screens/insights_screen.dart:3379
+#: lib/screens/insights_screen.dart:3817
 msgid "Class average"
 msgstr "Sınıf ortalaması"
 
@@ -428,8 +436,8 @@ msgstr "Kullanıcı adı oluşturulamadı"
 msgid "Could not load Form Groups"
 msgstr "Şubeler yüklenemedi"
 
-#: lib/screens/insights_screen.dart:1293 lib/screens/insights_screen.dart:1516
-#: lib/screens/insights_screen.dart:174
+#: lib/screens/insights_screen.dart:1298 lib/screens/insights_screen.dart:1521
+#: lib/screens/insights_screen.dart:179
 msgid "Could not load Insights"
 msgstr "İstatistikler yüklenemedi"
 
@@ -725,7 +733,7 @@ msgstr "Eğitim öğretim yılı değiştirilemedi"
 msgid "Could not update"
 msgstr "Güncellenemedi"
 
-#: lib/screens/insights_screen.dart:2582
+#: lib/screens/insights_screen.dart:2587
 msgid ""
 "Counted as in Gibbon's Manage Applications: applications for this school "
 "year, by the year they apply for, or the year they were received in when "
@@ -735,7 +743,7 @@ msgstr ""
 "başvurular, başvurulan yıla göre ya da yıl seçilmediyse alındıkları yıla "
 "göre. Başlanmış ama gönderilmemiş başvurular yalnızca sayılır."
 
-#: lib/screens/insights_screen.dart:2231
+#: lib/screens/insights_screen.dart:2236
 msgid ""
 "Counted as in Gibbon's reports: students today are enrolled this year with "
 "status Full; new students were not enrolled last year; students who left are"
@@ -803,7 +811,7 @@ msgid "Developed by High Point Education"
 msgstr "High Point Education tarafından geliştirildi"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2184
+#: lib/screens/insights_screen.dart:2189
 msgid "Did not return from {year}"
 msgstr "{year} yılından dönmeyenler"
 
@@ -839,6 +847,10 @@ msgstr "Düzenlenebilir"
 msgid "Email: Must be unique"
 msgstr "E-posta: benzersiz olmalıdır"
 
+#: lib/screens/insights_screen.dart:3051
+msgid "End of term"
+msgstr "Dönem sonu"
+
 #: lib/screens/course_manage_list_screen.dart:324
 msgid "Enrolable Year Groups"
 msgstr "Kayda Açık Sınıf Düzeyleri"
@@ -854,6 +866,22 @@ msgid ""
 msgstr ""
 "Gibbon'da modülleri yönetebilen herkes, yeni bir School Connect modülü "
 "yayımlandığında bildirim alır."
+
+#: lib/screens/insights_screen.dart:2962
+msgid ""
+"Families of this year's students. A family has signed in when a parent "
+"signed in to Gibbon or School Connect, or used the app. Parents who are also"
+" staff are left out, as they sign in for work. Sign-ins each week come from "
+"Gibbon's log."
+msgstr ""
+"Bu yılın öğrencilerinin aileleri. Bir veli Gibbon veya School Connect'e "
+"giriş yaptığında ya da uygulamayı kullandığında aile giriş yapmış sayılır. "
+"Aynı zamanda personel olan veliler sayılmaz, çünkü iş için giriş yaparlar. "
+"Haftalık girişler Gibbon'un kayıtlarından alınır."
+
+#: lib/screens/insights_screen.dart:2900
+msgid "Families using the app"
+msgstr "Uygulamayı kullanan aileler"
 
 #: lib/screens/data_personal_edit_screen.dart:430
 msgid "Family name as shown in ID documents"
@@ -888,7 +916,7 @@ msgstr "Velilere hitap ederken kullanılacak resmî ad"
 msgid "From a class register"
 msgstr "Bir sınıfın yoklamasından"
 
-#: lib/screens/insights_screen.dart:1210
+#: lib/screens/insights_screen.dart:1215
 msgid "From class registers: each lesson counts once."
 msgstr "Sınıf yoklamalarından: her ders bir kez sayılır."
 
@@ -997,7 +1025,7 @@ msgstr ""
 "Kullanıcı olarak giriş için okul sunucusunda School Connect modülü 1.16.09 "
 "veya üstü gerekir."
 
-#: lib/screens/dashboard_screen.dart:815 lib/screens/insights_screen.dart:132
+#: lib/screens/dashboard_screen.dart:815 lib/screens/insights_screen.dart:137
 msgid "Insights"
 msgstr "İstatistikler"
 
@@ -1046,7 +1074,7 @@ msgstr "Son 10 okul günü — ders saatine göre"
 msgid "Last 20 school days"
 msgstr "Son 20 okul günü"
 
-#: lib/screens/insights_screen.dart:1441
+#: lib/screens/insights_screen.dart:1446
 msgid "Last absent"
 msgstr "Son devamsızlık"
 
@@ -1054,26 +1082,31 @@ msgstr "Son devamsızlık"
 msgid "Last class of the day"
 msgstr "Günün son dersi"
 
-#: lib/screens/insights_screen.dart:3315
+#: lib/screens/insights_screen.dart:3753
 msgid "Last marked"
 msgstr "Son not girişi"
 
-#: lib/screens/insights_screen.dart:2782
+#: lib/screens/insights_screen.dart:3220
 msgid "Last school week"
 msgstr "Son okul haftası"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1434
+#: lib/screens/insights_screen.dart:3147
+msgid "Last signed in {date}"
+msgstr "Son giriş: {date}"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1439
 msgid "Late {late} of {count} day"
 msgid_plural "Late {late} of {count} days"
 msgstr[0] "{count} günün {late} günü geç"
 msgstr[1] "{count} günün {late} günü geç"
 
-#: lib/screens/insights_screen.dart:1367
+#: lib/screens/insights_screen.dart:1372
 msgid "Lates"
 msgstr "Geç kalmalar"
 
-#: lib/screens/insights_screen.dart:1224
+#: lib/screens/insights_screen.dart:1229
 msgid "Latest week"
 msgstr "Son hafta"
 
@@ -1081,7 +1114,7 @@ msgstr "Son hafta"
 msgid "Left (user status)"
 msgstr "Ayrıldı"
 
-#: lib/screens/insights_screen.dart:2178 lib/screens/insights_screen.dart:2179
+#: lib/screens/insights_screen.dart:2183 lib/screens/insights_screen.dart:2184
 msgid "Left this year"
 msgstr "Bu yıl ayrılanlar"
 
@@ -1089,7 +1122,7 @@ msgstr "Bu yıl ayrılanlar"
 msgid "Lesson planning is coming soon"
 msgstr "Ders planlama yakında geliyor"
 
-#: lib/screens/insights_screen.dart:3033
+#: lib/screens/insights_screen.dart:3471
 msgid "Lessons planned each week"
 msgstr "Her hafta planlanan dersler"
 
@@ -1141,7 +1174,7 @@ msgid "Mark read"
 msgstr "Okundu işaretle"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3418
+#: lib/screens/insights_screen.dart:3856
 msgid "Marked {date}"
 msgstr "{date} tarihinde not girildi"
 
@@ -1150,7 +1183,7 @@ msgstr "{date} tarihinde not girildi"
 msgid "Master Timetable"
 msgstr "Genel Ders Programı"
 
-#: lib/screens/insights_screen.dart:3212
+#: lib/screens/insights_screen.dart:3650
 msgid "Missing marks"
 msgstr "Eksik notlar"
 
@@ -1181,7 +1214,11 @@ msgstr "Sınıflarım"
 msgid "Name and Short Name are required"
 msgstr "Ad ve kısa ad zorunludur"
 
-#: lib/screens/insights_screen.dart:2174 lib/screens/insights_screen.dart:2175
+#: lib/screens/insights_screen.dart:2776 lib/screens/insights_screen.dart:3148
+msgid "Never signed in"
+msgstr "Hiç giriş yapmadı"
+
+#: lib/screens/insights_screen.dart:2179 lib/screens/insights_screen.dart:2180
 msgid "New this year"
 msgstr "Bu yıl yeni"
 
@@ -1191,11 +1228,11 @@ msgstr "Bu yıl yeni"
 msgid "Next class: {class}"
 msgstr "Sonraki ders: {class}"
 
-#: lib/screens/insights_screen.dart:3060
+#: lib/screens/insights_screen.dart:3498
 msgid "Next lesson without a plan"
 msgstr "Planı olmayan sonraki ders"
 
-#: lib/screens/insights_screen.dart:2781
+#: lib/screens/insights_screen.dart:3219
 msgid "Next week"
 msgstr "Gelecek hafta"
 
@@ -1223,15 +1260,15 @@ msgstr ""
 "Reklam, analiz, izleme, çökme raporlama ve anlık bildirim hizmeti yok. "
 "Uygulama verilerinizi asla satmaz veya paylaşmaz."
 
-#: lib/screens/insights_screen.dart:2513
+#: lib/screens/insights_screen.dart:2518
 msgid "No applications for this school year yet."
 msgstr "Bu öğretim yılı için henüz başvuru yok."
 
-#: lib/screens/insights_screen.dart:934
+#: lib/screens/insights_screen.dart:939
 msgid "No attendance has been recorded in this period yet."
 msgstr "Bu dönemde henüz yoklama kaydedilmedi."
 
-#: lib/screens/insights_screen.dart:1604
+#: lib/screens/insights_screen.dart:1609
 msgid "No behaviour records in this period."
 msgstr "Bu dönemde davranış kaydı yok."
 
@@ -1251,7 +1288,7 @@ msgstr "Bu hesaba bağlı çocuk yok"
 msgid "No class"
 msgstr "Sınıf yok"
 
-#: lib/screens/insights_screen.dart:434
+#: lib/screens/insights_screen.dart:439
 msgid "No classes are timetabled on this day."
 msgstr "Bu gün ders programında sınıf yok."
 
@@ -1265,7 +1302,7 @@ msgstr "Sınıf bulunamadı"
 msgid "No classes in this room today"
 msgstr "Bugün bu derslikte ders yok"
 
-#: lib/screens/insights_screen.dart:3229
+#: lib/screens/insights_screen.dart:3667
 msgid "No classes match this filter."
 msgstr "Bu filtreye uyan sınıf yok."
 
@@ -1277,7 +1314,7 @@ msgstr "Planlanmış ders yok"
 msgid "No classes scheduled today"
 msgstr "Bugün planlanmış ders yok"
 
-#: lib/screens/insights_screen.dart:2873 lib/screens/insights_screen.dart:3229
+#: lib/screens/insights_screen.dart:3311 lib/screens/insights_screen.dart:3667
 msgid "No classes to show."
 msgstr "Gösterilecek sınıf yok."
 
@@ -1289,7 +1326,7 @@ msgstr "Henüz sınıf yok"
 msgid "No columns in this term."
 msgstr "Bu dönemde sütun yok."
 
-#: lib/screens/insights_screen.dart:3105 lib/screens/insights_screen.dart:3399
+#: lib/screens/insights_screen.dart:3543 lib/screens/insights_screen.dart:3837
 msgid "No columns this term"
 msgstr "Bu dönem sütun yok"
 
@@ -1326,6 +1363,10 @@ msgstr "Kayıtlı aile üyesi yok"
 msgid "No family record found"
 msgstr "Aile kaydı bulunamadı"
 
+#: lib/screens/insights_screen.dart:2944 lib/screens/insights_screen.dart:2949
+msgid "No form group"
+msgstr "Şube yok"
+
 #: lib/screens/student_grades_screen.dart:123
 msgid "No grades available"
 msgstr "Not yok"
@@ -1352,7 +1393,7 @@ msgstr "Puan defterinde henüz kayıt yok"
 msgid "No matches found"
 msgstr "Sonuç bulunamadı"
 
-#: lib/screens/insights_screen.dart:1874
+#: lib/screens/insights_screen.dart:1879
 msgid "No negative records in this period."
 msgstr "Bu dönemde olumsuz kayıt yok."
 
@@ -1363,6 +1404,10 @@ msgstr "Bildirim yok"
 #: lib/screens/admin_settings_screen.dart:235
 msgid "No notifications about new School Connect module versions."
 msgstr "Yeni School Connect modülü sürümleri hakkında bildirim yok."
+
+#: lib/screens/insights_screen.dart:2777
+msgid "No parent can sign in"
+msgstr "Hiçbir veli giriş yapamaz"
 
 #: lib/screens/course_class_roster_screen.dart:112
 msgid "No participants yet"
@@ -1376,17 +1421,17 @@ msgstr "Kişi bulunamadı"
 msgid "No phone on record"
 msgstr "Kayıtlı telefon yok"
 
-#: lib/screens/insights_screen.dart:1874
+#: lib/screens/insights_screen.dart:1879
 msgid "No positive records in this period."
 msgstr "Bu dönemde olumlu kayıt yok."
 
-#: lib/screens/insights_screen.dart:676 lib/screens/insights_screen.dart:757
+#: lib/screens/insights_screen.dart:681 lib/screens/insights_screen.dart:762
 #: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "Kayıt yok"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1820
+#: lib/screens/insights_screen.dart:1825
 msgid "No records: {list}"
 msgstr "Kaydı olmayanlar: {list}"
 
@@ -1413,11 +1458,11 @@ msgstr "Bu yıl kayıtlı öğrenci yok"
 msgid "No students found"
 msgstr "Öğrenci bulunamadı"
 
-#: lib/screens/insights_screen.dart:1377
+#: lib/screens/insights_screen.dart:1382
 msgid "No students were absent in this period."
 msgstr "Bu dönemde devamsızlık yapan öğrenci yok."
 
-#: lib/screens/insights_screen.dart:1377
+#: lib/screens/insights_screen.dart:1382
 msgid "No students were late in this period."
 msgstr "Bu dönemde geç kalan öğrenci yok."
 
@@ -1437,7 +1482,7 @@ msgstr "Bu gün için ders programı yok"
 msgid "No timetable for today"
 msgstr "Bugün için ders programı yok"
 
-#: lib/screens/insights_screen.dart:2851
+#: lib/screens/insights_screen.dart:3289
 msgid "No timetabled lessons this term."
 msgstr "Bu dönem ders programında ders yok."
 
@@ -1445,7 +1490,7 @@ msgstr "Bu dönem ders programında ders yok."
 msgid "No users found"
 msgstr "Kullanıcı bulunamadı"
 
-#: lib/screens/insights_screen.dart:2530 lib/screens/insights_screen.dart:2534
+#: lib/screens/insights_screen.dart:2535 lib/screens/insights_screen.dart:2539
 msgid "No year group"
 msgstr "Sınıf seviyesi yok"
 
@@ -1478,8 +1523,8 @@ msgstr "Şu anda kayıtlı değil"
 msgid "Not enrolled in any classes yet"
 msgstr "Henüz hiçbir sınıfa kayıtlı değil"
 
-#: lib/screens/insights_screen.dart:3418 lib/screens/insights_screen.dart:393
-#: lib/screens/insights_screen.dart:491
+#: lib/screens/insights_screen.dart:3856 lib/screens/insights_screen.dart:398
+#: lib/screens/insights_screen.dart:496
 msgid "Not marked"
 msgstr "İşaretlenmedi"
 
@@ -1512,11 +1557,11 @@ msgstr ""
 "Burada henüz kullanılamıyor — buradan kayıt yapmak dersleri otomatik "
 "eklemez. Bu öğrencinin ihtiyacı varsa ders kaydını web sitesinde tamamlayın."
 
-#: lib/screens/insights_screen.dart:3211
+#: lib/screens/insights_screen.dart:3649
 msgid "Nothing marked"
 msgstr "Not girilmedi"
 
-#: lib/screens/insights_screen.dart:3106
+#: lib/screens/insights_screen.dart:3544
 msgid "Nothing marked yet"
 msgstr "Henüz not girilmedi"
 
@@ -1584,6 +1629,10 @@ msgstr "Diğer sınıflar"
 msgid "Other services you may see"
 msgstr "Görebileceğiniz diğer hizmetler"
 
+#: lib/screens/insights_screen.dart:2778
+msgid "Parents are staff"
+msgstr "Veliler personel"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/markbook_entry_screen.dart:562
 msgid ""
@@ -1591,6 +1640,10 @@ msgid ""
 msgstr ""
 "Veliler bu notları görebilir ({date} tarihinden beri görünür). Öğrencilerden"
 " gizli."
+
+#: lib/screens/insights_screen.dart:3001
+msgid "Parents signing in each week"
+msgstr "Her hafta giriş yapan veliler"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/markbook_entry_screen.dart:561
@@ -1713,7 +1766,7 @@ msgstr "Gizlilik politikasının tamamını okuyun"
 msgid "Receipt ID"
 msgstr "Makbuz No"
 
-#: lib/screens/insights_screen.dart:2666
+#: lib/screens/insights_screen.dart:2671
 msgid "Received each month"
 msgstr "Aylık alınan"
 
@@ -1723,7 +1776,7 @@ msgid "Recent Attendance"
 msgstr "Son Yoklamalar"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1941
+#: lib/screens/insights_screen.dart:1946
 msgid "Recorded by {name}"
 msgstr "Kaydeden: {name}"
 
@@ -1731,15 +1784,15 @@ msgstr "Kaydeden: {name}"
 msgid "Recorded earlier today"
 msgstr "Bugün daha önce girildi"
 
-#: lib/screens/insights_screen.dart:1702
+#: lib/screens/insights_screen.dart:1707
 msgid "Records each week"
 msgstr "Her hafta kayıtlar"
 
-#: lib/screens/insights_screen.dart:113
+#: lib/screens/insights_screen.dart:116
 msgid "Registers"
 msgstr "Yoklamalar"
 
-#: lib/screens/insights_screen.dart:483
+#: lib/screens/insights_screen.dart:488
 msgid "Registers taken"
 msgstr "Alınan yoklamalar"
 
@@ -1922,6 +1975,22 @@ msgstr "Önceden girildi"
 msgid "Share"
 msgstr "Paylaş"
 
+#: lib/screens/insights_screen.dart:2775
+msgid "Signed in before this school year"
+msgstr "Bu öğretim yılından önce giriş yaptı"
+
+#: lib/screens/insights_screen.dart:2775
+msgid "Signed in before this term"
+msgstr "Bu dönemden önce giriş yaptı"
+
+#: lib/screens/insights_screen.dart:2774
+msgid "Signed in this school year"
+msgstr "Bu öğretim yılı giriş yaptı"
+
+#: lib/screens/insights_screen.dart:2774
+msgid "Signed in this term"
+msgstr "Bu dönem giriş yaptı"
+
 #: lib/screens/about_screen.dart:265
 msgid ""
 "Signing out removes the sign-in token, your username and any downloaded "
@@ -1973,7 +2042,7 @@ msgstr ""
 "Öğrenciler bu notları görebilir ({date} tarihinden beri görünür). Velilerden"
 " gizli."
 
-#: lib/screens/insights_screen.dart:3434
+#: lib/screens/insights_screen.dart:3872
 msgid "Students missing marks"
 msgstr "Eksik notu olan öğrenciler"
 
@@ -2124,15 +2193,15 @@ msgstr ""
 "Bu işlem bu sınıfın tüm kayıt ve ders programı verilerini siler. Geri "
 "alınamaz."
 
-#: lib/screens/insights_screen.dart:3057
+#: lib/screens/insights_screen.dart:3495
 msgid "This term"
 msgstr "Bu dönem"
 
-#: lib/screens/insights_screen.dart:2984
+#: lib/screens/insights_screen.dart:3422
 msgid "This term so far"
 msgstr "Bu dönem şimdiye kadar"
 
-#: lib/screens/insights_screen.dart:3252
+#: lib/screens/insights_screen.dart:3690
 msgid ""
 "This term's columns. A missing mark is a student in the class with no mark "
 "in a column marked complete. Averages are worked out as in Gibbon's "
@@ -2144,12 +2213,12 @@ msgstr ""
 "Defteri'ndeki gibi hesaplanır: varsayılan değerlendirme ölçeği, sayısal "
 "notlar ve her sütunun ağırlığı."
 
-#: lib/screens/insights_screen.dart:2783
+#: lib/screens/insights_screen.dart:3221
 msgid "This week"
 msgstr "Bu hafta"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2552
+#: lib/screens/insights_screen.dart:2557
 msgid "Ticked on {count} open application (Pending or Waiting List)"
 msgid_plural "Ticked on {count} open applications (Pending or Waiting List)"
 msgstr[0] ""
@@ -2166,7 +2235,7 @@ msgstr "Mekâna Göre Ders Programı"
 msgid "Today's Timetable"
 msgstr "Bugünün Ders Programı"
 
-#: lib/screens/insights_screen.dart:117
+#: lib/screens/insights_screen.dart:120
 msgid "Trends"
 msgstr "Eğilimler"
 
@@ -2185,7 +2254,7 @@ msgstr[1] "Deneme süresi — {count} gün kaldı"
 msgid "Troubleshoot by seeing the app as another user"
 msgstr "Uygulamayı başka bir kullanıcı gibi görerek sorun giderin"
 
-#: lib/screens/insights_screen.dart:195
+#: lib/screens/insights_screen.dart:200
 msgid "Try Again"
 msgstr "Tekrar dene"
 
@@ -2336,7 +2405,7 @@ msgstr "Bu sınıfın ders planlarını görüntüleyin"
 msgid "View photo"
 msgstr "Fotoğrafı göster"
 
-#: lib/screens/insights_screen.dart:1646
+#: lib/screens/insights_screen.dart:1651
 msgid "View records"
 msgstr "Kayıtları görüntüle"
 
@@ -2361,7 +2430,7 @@ msgstr "{name} olarak görüntüleniyor"
 msgid "Virtual Classroom"
 msgstr "Sanal Sınıf"
 
-#: lib/screens/insights_screen.dart:950
+#: lib/screens/insights_screen.dart:955
 msgid ""
 "Weekly attendance rate: present out of students marked present or absent. "
 "Days the school is closed are left out."
@@ -2382,7 +2451,7 @@ msgstr "Uygulamanın yapmadıkları"
 msgid "What the app keeps on this device"
 msgstr "Uygulamanın bu cihazda sakladıkları"
 
-#: lib/screens/insights_screen.dart:929 lib/screens/insights_screen.dart:940
+#: lib/screens/insights_screen.dart:934 lib/screens/insights_screen.dart:945
 msgid "Whole School"
 msgstr "Tüm okul"
 
@@ -2418,7 +2487,7 @@ msgstr ""
 msgid "You can use this section to record your own homework."
 msgstr "Bu bölümü kendi ödevlerinizi kaydetmek için kullanabilirsiniz."
 
-#: lib/screens/insights_screen.dart:136
+#: lib/screens/insights_screen.dart:141
 msgid "You don't have access to Insights."
 msgstr "İstatistiklere erişiminiz yok."
 
@@ -2497,14 +2566,14 @@ msgid "primary"
 msgstr "birincil"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1629
+#: lib/screens/insights_screen.dart:1634
 msgid "recorded by {count} staff member"
 msgid_plural "recorded by {count} staff members"
 msgstr[0] "{count} personel tarafından kaydedildi"
 msgstr[1] "{count} personel tarafından kaydedildi"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1439
+#: lib/screens/insights_screen.dart:1444
 msgid "since {date}"
 msgstr "{date} tarihinden beri"
 
@@ -2513,27 +2582,31 @@ msgstr "{date} tarihinden beri"
 msgid "until {time}"
 msgstr "{time} saatine kadar"
 
+#: lib/screens/insights_screen.dart:3151
+msgid "uses the app"
+msgstr "uygulamayı kullanıyor"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/student_attendance_screen.dart:247
 msgid "{absent} absent of {total} sessions recorded"
 msgstr "Kaydedilen {total} dersin {absent} tanesinde devamsız"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1443
+#: lib/screens/insights_screen.dart:1448
 msgid "{count} absence"
 msgid_plural "{count} absences"
 msgstr[0] "{count} devamsızlık"
 msgstr[1] "{count} devamsızlık"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1180 lib/screens/insights_screen.dart:718
+#: lib/screens/dashboard_screen.dart:1180 lib/screens/insights_screen.dart:723
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} devamsız"
 msgstr[1] "{count} devamsız"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2485 lib/screens/insights_screen.dart:2677
+#: lib/screens/insights_screen.dart:2490 lib/screens/insights_screen.dart:2682
 msgid "{count} application"
 msgid_plural "{count} applications"
 msgstr[0] "{count} başvuru"
@@ -2577,7 +2650,7 @@ msgstr[0] "Bugün {count} ders"
 msgstr[1] "Bugün {count} ders"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3198
+#: lib/screens/insights_screen.dart:3636
 msgid "{count} class with nothing marked"
 msgid_plural "{count} classes with nothing marked"
 msgstr[0] "Not girilmeyen {count} sınıf"
@@ -2593,7 +2666,7 @@ msgstr[0] "{count} gün"
 msgstr[1] "{count} gün"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1439
+#: lib/screens/insights_screen.dart:1444
 msgid "{count} day in a row"
 msgid_plural "{count} days in a row"
 msgstr[0] "Üst üste {count} gün"
@@ -2622,13 +2695,21 @@ msgstr[1] "{count} mekân"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/family_list_screen.dart:114
+#: lib/screens/insights_screen.dart:2876
 msgid "{count} family"
 msgid_plural "{count} families"
 msgstr[0] "{count} aile"
 msgstr[1] "{count} aile"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1949
+#: lib/screens/insights_screen.dart:2910
+msgid "{count} family uses the app"
+msgid_plural "{count} families use the app"
+msgstr[0] "{count} aile uygulamayı kullanıyor"
+msgstr[1] "{count} aile uygulamayı kullanıyor"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1954
 msgid "{count} follow-up"
 msgid_plural "{count} follow-ups"
 msgstr[0] "{count} takip"
@@ -2649,15 +2730,15 @@ msgstr[0] "{count} geç"
 msgstr[1] "{count} geç"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2331
+#: lib/screens/insights_screen.dart:2336
 msgid "{count} left"
 msgid_plural "{count} left"
 msgstr[0] "{count} ayrıldı"
 msgstr[1] "{count} ayrıldı"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3109 lib/screens/insights_screen.dart:3199
-#: lib/screens/insights_screen.dart:3419
+#: lib/screens/insights_screen.dart:3547 lib/screens/insights_screen.dart:3637
+#: lib/screens/insights_screen.dart:3857
 msgid "{count} missing mark"
 msgid_plural "{count} missing marks"
 msgstr[0] "{count} eksik not"
@@ -2671,21 +2752,21 @@ msgstr[0] "Bundan sonra {count} ders daha · bugün {total}"
 msgstr[1] "Bundan sonra {count} ders daha · bugün {total}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2505
+#: lib/screens/insights_screen.dart:2510
 msgid "{count} more started but not submitted"
 msgid_plural "{count} more started but not submitted"
 msgstr[0] "{count} tane daha başlanmış ama gönderilmemiş"
 msgstr[1] "{count} tane daha başlanmış ama gönderilmemiş"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2055
+#: lib/screens/insights_screen.dart:2060
 msgid "{count} negative record"
 msgid_plural "{count} negative records"
 msgstr[0] "{count} olumsuz kayıt"
 msgstr[1] "{count} olumsuz kayıt"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2330
+#: lib/screens/insights_screen.dart:2335
 msgid "{count} new"
 msgid_plural "{count} new"
 msgstr[0] "{count} yeni"
@@ -2701,7 +2782,7 @@ msgstr[0] "{count} kaydedilmedi"
 msgstr[1] "{count} kaydedilmedi"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:443
+#: lib/screens/insights_screen.dart:448
 msgid "{count} not taken"
 msgid_plural "{count} not taken"
 msgstr[0] "{count} alınmadı"
@@ -2719,14 +2800,21 @@ msgid "{count} of {total} students saved"
 msgstr "{total} öğrenciden {count} tanesi kaydedildi"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2056
+#: lib/screens/insights_screen.dart:3013
+msgid "{count} parent"
+msgid_plural "{count} parents"
+msgstr[0] "{count} veli"
+msgstr[1] "{count} veli"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:2061
 msgid "{count} positive record"
 msgid_plural "{count} positive records"
 msgstr[0] "{count} olumlu kayıt"
 msgstr[1] "{count} olumlu kayıt"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1604 lib/screens/insights_screen.dart:2012
+#: lib/screens/insights_screen.dart:1609 lib/screens/insights_screen.dart:2017
 msgid "{count} record"
 msgid_plural "{count} records"
 msgstr[0] "{count} kayıt"
@@ -2778,18 +2866,33 @@ msgstr[0] "{count} öğrenci kayıtlı"
 msgstr[1] "{count} öğrenci kayıtlı"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2190
+#: lib/screens/insights_screen.dart:2195
 msgid "{count} student enrolled in {year}"
 msgid_plural "{count} students enrolled in {year}"
 msgstr[0] "{year} yılında {count} kayıtlı öğrenci"
 msgstr[1] "{year} yılında {count} kayıtlı öğrenci"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:495
+#: lib/screens/insights_screen.dart:500
 msgid "{count} student in registers not taken"
 msgid_plural "{count} students in registers not taken"
 msgstr[0] "Alınmayan yoklamalarda {count} öğrenci"
 msgstr[1] "Alınmayan yoklamalarda {count} öğrenci"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:2920
+msgid ""
+"{count} student this year is not in a family, so their parents are not "
+"counted."
+msgid_plural ""
+"{count} students this year are not in a family, so their parents are not "
+"counted."
+msgstr[0] ""
+"Bu yılın {count} öğrencisi hiçbir ailede değil, bu yüzden velileri "
+"sayılmıyor."
+msgstr[1] ""
+"Bu yılın {count} öğrencisi hiçbir ailede değil, bu yüzden velileri "
+"sayılmıyor."
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/notifications_screen.dart:253
@@ -2806,7 +2909,7 @@ msgstr[0] "{count} kullanıcı"
 msgstr[1] "{count} kullanıcı"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2953 lib/screens/insights_screen.dart:2992
+#: lib/screens/insights_screen.dart:3391 lib/screens/insights_screen.dart:3430
 msgid "{count} with homework"
 msgid_plural "{count} with homework"
 msgstr[0] "{count} ödevli"
@@ -2828,40 +2931,40 @@ msgid "{count}m ago"
 msgstr "{count} dk önce"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3179
+#: lib/screens/insights_screen.dart:3617
 msgid "{done} of {count} class fully marked"
 msgid_plural "{done} of {count} classes fully marked"
 msgstr[0] "{count} sınıfın {done} tanesi tamamen notlandı"
 msgstr[1] "{count} sınıfın {done} tanesi tamamen notlandı"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1806
+#: lib/screens/insights_screen.dart:1811
 msgid "{done} of {count} student with a negative record"
 msgid_plural "{done} of {count} students with a negative record"
 msgstr[0] "{count} öğrenciden {done} olumsuz kayıtlı"
 msgstr[1] "{count} öğrenciden {done} olumsuz kayıtlı"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3059 lib/screens/string_store.dart
+#: lib/screens/insights_screen.dart:3497 lib/screens/string_store.dart
 msgid "{label}: "
 msgstr "{label}: "
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3108
+#: lib/screens/insights_screen.dart:3546
 msgid "{marked} of {count} column marked"
 msgid_plural "{marked} of {count} columns marked"
 msgstr[0] "{count} sütunun {marked} tanesi notlandı"
 msgstr[1] "{count} sütunun {marked} tanesi notlandı"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2763
+#: lib/screens/insights_screen.dart:3201
 msgid "{planned} of {count} lesson planned"
 msgid_plural "{planned} of {count} lessons planned"
 msgstr[0] "{count} dersten {planned} planlandı"
 msgstr[1] "{count} dersten {planned} planlandı"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:485
+#: lib/screens/insights_screen.dart:490
 msgid "{taken} of {total}"
 msgstr "{total} içinden {taken}"
 

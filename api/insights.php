@@ -36,6 +36,11 @@ POST, JSON body {action, ...}. Actions:
              year or the next (`schoolYearID`): by status, year group
              applied for, month received and milestone, with the list of
              applications; see the action for the definitions
+  engagement Insight 11 (1.16.34+): parent engagement: families of this
+             year's students who signed in (website or app) this term,
+             earlier, never, or can't sign in; parent sign-ins week by week
+             over 12 months; by form group; the list of families with their
+             parents' last sign-in. See the action for the definitions
   planning   Insight 5 (1.16.30+): timetabled lessons with a lesson plan:
              this week and next (or, in a holiday, the last school week),
              this term week by week, by class and by teacher; see
@@ -89,6 +94,8 @@ Who sees what (core's permissions for the matching reports, current role):
              they created (View or Manage Behaviour Records_my)
   admissions Admissions > Manage Applications (whole school); only shown
              when the school has at least one application
+  engagement User Admin > Manage Families (whole school); only shown when a
+             student enrolled this year belongs to a family
   planning   all classes and teachers with Lesson Planner_viewEditAllClasses
              or _viewOnly, else the classes they teach (no teacher list)
 Staff roles only (role category Staff). The attendance insights need the
@@ -175,6 +182,7 @@ function gibbonInsightsAccess(PDO $pdo, array $u): array
         'behaviour' => '',
         'enrolment' => '',
         'admissions' => '',
+        'engagement' => '',
         'myFormGroupIDs' => [], 'myClassIDs' => [], 'myMarkbookClassIDs' => [], 'myPlanningClassIDs' => [],
     ];
     if (($u['category'] ?? '') !== 'Staff' || empty($u['schoolYearID'])) return $none;
@@ -183,8 +191,9 @@ function gibbonInsightsAccess(PDO $pdo, array $u): array
     $none['behaviour'] = gibbonInsightsBehaviourAccess($pdo, $u);
     $none['enrolment'] = gibbonInsightsEnrolmentAccess($pdo, $u);
     $none['admissions'] = gibbonInsightsAdmissionsAccess($pdo, $u);
+    $none['engagement'] = gibbonInsightsEngagementAccess($pdo, $u);
     $none['available'] = $none['markbook'] !== '' || $none['planning'] !== '' || $none['behaviour'] !== ''
-        || $none['enrolment'] !== '' || $none['admissions'] !== '';
+        || $none['enrolment'] !== '' || $none['admissions'] !== '' || $none['engagement'] !== '';
     $active = $pdo->query("SELECT 1 FROM gibbonModule WHERE name = 'Attendance' AND active = 'Y'")->fetchColumn();
     if (!$active) return $none;  // Markbook, planning and behaviour may still be available
 
@@ -226,6 +235,7 @@ function gibbonInsightsAccess(PDO $pdo, array $u): array
         'behaviour' => $none['behaviour'],
         'enrolment' => $none['enrolment'],
         'admissions' => $none['admissions'],
+        'engagement' => $none['engagement'],
         'myFormGroupIDs' => $myFG,
         'myClassIDs'     => $myCL,
         'myMarkbookClassIDs' => $none['myMarkbookClassIDs'],
@@ -234,7 +244,7 @@ function gibbonInsightsAccess(PDO $pdo, array $u): array
     $out['available'] = $out['registers']['formGroups'] !== '' || $out['registers']['classes'] !== ''
         || $out['mix'] !== '' || in_array(true, $out['trends'], true) || $out['students'] !== ''
         || $out['markbook'] !== '' || $out['planning'] !== '' || $out['behaviour'] !== '' || $out['enrolment'] !== ''
-        || $out['admissions'] !== '';
+        || $out['admissions'] !== '' || $out['engagement'] !== '';
     return $out;
 }
 
@@ -506,6 +516,19 @@ function gibbonInsightsAdmissionsAccess(PDO $pdo, array $u): string
         return '';  // no admissions tables
     }
     return $any ? 'all' : '';
+}
+
+/** Parent engagement access (1.16.34+): 'all' with User Admin > Manage
+ *  Families (the insight lists parents by name), else ''. Also '' when no
+ *  student enrolled this year belongs to a family. */
+function gibbonInsightsEngagementAccess(PDO $pdo, array $u): string
+{
+    if (!gibbonInsightsCanAction($pdo, $u['roleID'] ?? '', 'User Admin', 'Manage Families')) return '';
+    $stmt = $pdo->prepare("SELECT 1 FROM gibbonStudentEnrolment se
+        JOIN gibbonFamilyChild fc ON (fc.gibbonPersonID = se.gibbonPersonID)
+        WHERE se.gibbonSchoolYearID = ? LIMIT 1");
+    $stmt->execute([$u['schoolYearID']]);
+    return $stmt->fetchColumn() ? 'all' : '';
 }
 
 /** Behaviour access (1.16.30+), following the Behaviour module's grouped
@@ -1871,6 +1894,215 @@ try {
             'months'       => array_map(fn($m, $n) => ['month' => $m, 'count' => $n], array_keys($months), $months),
             'milestones'   => array_map(fn($m) => ['name' => $m, 'open' => $milestoneOpen[$m]], $milestoneNames),
             'applications' => $applications,      // Manage Applications' order
+        ]);
+        exit;
+    }
+
+    // ── PARENT ENGAGEMENT (Insight 11) ────────────────────────────────────
+    /*
+     * Families = families with a student enrolled this school year (person
+     * status Full); a family with children in two form groups is in both.
+     * Parents = the family's adults with person status Full, leaving out
+     * anyone who is also staff (a gibbonStaff record): their sign-ins are
+     * mostly for work. A family whose adults are all staff is 'staff' and
+     * isn't judged.
+     * A parent's last activity = the later of gibbonPerson.lastTimestamp (last
+     * sign-in, website or app; core and the module both set it) and their
+     * latest School Connect session use (gibbonConnectSession.lastUsed, not
+     * impersonation sessions). The app keeps people signed in for weeks, so
+     * lastUsed is what shows they still use it.
+     * Family status, first that applies: active (a parent active since the
+     * term began: the latest term of the year begun by today, so reports sent
+     * after term ends still count; no terms: the school year), earlier
+     * (active before that), never (a parent may sign in but none ever has),
+     * noLogin (no parent may sign in: canLogin N, or no adults).
+     * Weekly sign-ins: Gibbon's log, 'Login - Success' by those parents in the
+     * last 12 months (gibbonModuleID School Connect = app, else website);
+     * weeks start on First Day Of The Week.
+     */
+    if ($action === 'engagement') {
+        if ($access['engagement'] === '') {
+            echo json_encode(['success' => false, 'message' => "You don't have access to this insight."]);
+            exit;
+        }
+        $today = date('Y-m-d');
+
+        $stmt = $pdo->prepare("SELECT name, firstDay, lastDay FROM gibbonSchoolYearTerm
+            WHERE gibbonSchoolYearID = ? AND firstDay <= ? ORDER BY firstDay DESC LIMIT 1");
+        $stmt->execute([$yearID, $today]);
+        $term = $stmt->fetch(PDO::FETCH_ASSOC) ?: null;
+        $since = $term ? $term['firstDay'] : $year['firstDay'];
+
+        // This year's students in families, with form group and year group
+        $stmt = $pdo->prepare("SELECT fc.gibbonFamilyID AS fam, s.gibbonPersonID AS sid,
+                s.preferredName, s.surname,
+                fg.gibbonFormGroupID AS fgID, fg.nameShort AS fgShort, fg.name AS fgName,
+                yg.sequenceNumber AS ygSeq
+            FROM gibbonStudentEnrolment se
+            JOIN gibbonPerson s ON (s.gibbonPersonID = se.gibbonPersonID AND s.status = 'Full')
+            JOIN gibbonFamilyChild fc ON (fc.gibbonPersonID = se.gibbonPersonID)
+            LEFT JOIN gibbonFormGroup fg ON (fg.gibbonFormGroupID = se.gibbonFormGroupID)
+            LEFT JOIN gibbonYearGroup yg ON (yg.gibbonYearGroupID = se.gibbonYearGroupID)
+            WHERE se.gibbonSchoolYearID = ?
+            ORDER BY yg.sequenceNumber, fg.nameShort, s.surname, s.preferredName");
+        $stmt->execute([$yearID]);
+        $families = [];   // famID => ['children' => [], 'fg' => [fgID => true]]
+        $formGroups = []; // fgID => info
+        foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $r) {
+            $f = (int) $r['fam'];
+            $fg = $r['fgID'] ? (int) $r['fgID'] : 0;
+            if (!isset($formGroups[$fg])) {
+                $formGroups[$fg] = ['id' => (string) $fg, 'nameShort' => $r['fgShort'], 'name' => $r['fgName'],
+                    '_seq' => $r['fgID'] ? (int) $r['ygSeq'] : PHP_INT_MAX];
+            }
+            $families[$f]['fg'][$fg] = true;
+            $families[$f]['children'][(int) $r['sid']] = ['preferredName' => $r['preferredName'],
+                'surname' => $r['surname'], 'formGroup' => $r['fgShort']];
+        }
+
+        $stmt = $pdo->prepare("SELECT COUNT(*) FROM gibbonStudentEnrolment se
+            JOIN gibbonPerson s ON (s.gibbonPersonID = se.gibbonPersonID AND s.status = 'Full')
+            WHERE se.gibbonSchoolYearID = ?
+            AND NOT EXISTS (SELECT 1 FROM gibbonFamilyChild fc WHERE fc.gibbonPersonID = se.gibbonPersonID)");
+        $stmt->execute([$yearID]);
+        $noFamily = (int) $stmt->fetchColumn();
+
+        // Their adults
+        $adults = [];  // famID => list
+        $parentIDs = [];
+        if ($families) {
+            $stmt = $pdo->query("SELECT fa.gibbonFamilyID AS fam, p.gibbonPersonID AS pid, p.title,
+                    p.preferredName, p.surname, p.canLogin, p.lastTimestamp, st.gibbonStaffID IS NOT NULL AS isStaff
+                FROM gibbonFamilyAdult fa
+                JOIN gibbonPerson p ON (p.gibbonPersonID = fa.gibbonPersonID AND p.status = 'Full')
+                LEFT JOIN gibbonStaff st ON (st.gibbonPersonID = p.gibbonPersonID)
+                WHERE fa.gibbonFamilyID IN (" . gibbonInsightsIDs(array_keys($families)) . ")
+                ORDER BY fa.contactPriority, p.surname, p.preferredName");
+            foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $r) {
+                $adults[(int) $r['fam']][] = $r;
+                if (!$r['isStaff']) $parentIDs[(int) $r['pid']] = true;
+            }
+        }
+
+        // Latest app use per person (the tables appear on first use)
+        $appLast = [];
+        if ($parentIDs) {
+            $idList = gibbonInsightsIDs(array_keys($parentIDs));
+            $hasImp = (bool) $pdo->query("SHOW TABLES LIKE 'gibbonConnectImpersonation'")->fetchColumn();
+            if ($pdo->query("SHOW TABLES LIKE 'gibbonConnectSession'")->fetchColumn()) {
+                $stmt = $pdo->query("SELECT cs.gibbonPersonID + 0 AS pid, MAX(cs.lastUsed) AS lastUsed
+                    FROM gibbonConnectSession cs
+                    WHERE cs.gibbonPersonID + 0 IN ($idList)"
+                    . ($hasImp ? " AND cs.token NOT IN (SELECT token FROM gibbonConnectImpersonation)" : '') . "
+                    GROUP BY cs.gibbonPersonID + 0");
+                $appLast = array_map('strval', $stmt->fetchAll(PDO::FETCH_KEY_PAIR));
+            }
+        }
+
+        $statuses = ['active', 'earlier', 'never', 'noLogin', 'staff'];
+        $zero = array_fill_keys($statuses, 0);
+        $summary = $zero + ['families' => 0, 'appEver' => 0, 'appThisTerm' => 0, 'parentsActive' => 0];
+        foreach ($formGroups as &$g) $g += $zero + ['families' => 0];
+        unset($g);
+        $list = [];
+        foreach ($families as $famID => $f) {
+            $parents = [];
+            $last = null; $lastApp = null; $canSignIn = false; $staffOnly = true;
+            foreach ($adults[$famID] ?? [] as $a) {
+                if ($a['isStaff']) continue;
+                $staffOnly = false;
+                $pid = (int) $a['pid'];
+                $web = $a['lastTimestamp'] ?: null;
+                $app = $appLast[$pid] ?? null;
+                $act = max((string) $web, (string) $app) ?: null;
+                if ($a['canLogin'] === 'Y') $canSignIn = true;
+                if ($act !== null && ($last === null || $act > $last)) $last = $act;
+                if ($app !== null && ($lastApp === null || $app > $lastApp)) $lastApp = $app;
+                if ($act !== null && substr($act, 0, 10) >= $since) $summary['parentsActive']++;
+                $parents[] = [
+                    'name' => trim($a['preferredName'] . ' ' . $a['surname']),
+                    'title' => $a['title'],
+                    'canLogin' => $a['canLogin'] === 'Y',
+                    'lastActive' => $act ? substr($act, 0, 10) : null,
+                    'lastApp' => $app ? substr($app, 0, 10) : null,
+                ];
+            }
+            $hasAdults = count($adults[$famID] ?? []) > 0;
+            if ($staffOnly && $hasAdults) $status = 'staff';
+            elseif ($last !== null && substr($last, 0, 10) >= $since) $status = 'active';
+            elseif ($last !== null) $status = 'earlier';
+            elseif ($canSignIn) $status = 'never';
+            else $status = 'noLogin';
+
+            $summary['families']++;
+            $summary[$status]++;
+            if ($lastApp !== null) $summary['appEver']++;
+            if ($lastApp !== null && substr($lastApp, 0, 10) >= $since) $summary['appThisTerm']++;
+            foreach (array_keys($f['fg']) as $fg) {
+                $formGroups[$fg][$status]++;
+                $formGroups[$fg]['families']++;
+            }
+            $list[] = [
+                'id' => (string) $famID,
+                'status' => $status,
+                'lastActive' => $last ? substr($last, 0, 10) : null,
+                'usesApp' => $lastApp !== null,
+                'formGroupIDs' => array_map('strval', array_keys($f['fg'])),
+                'children' => array_values($f['children']),
+                'parents' => $parents,
+            ];
+        }
+        if ($list) {
+            $names = $pdo->query("SELECT gibbonFamilyID + 0, name FROM gibbonFamily
+                WHERE gibbonFamilyID IN (" . gibbonInsightsIDs(array_keys($families)) . ")")->fetchAll(PDO::FETCH_KEY_PAIR);
+            foreach ($list as &$l) $l['name'] = $names[(int) $l['id']] ?? '';
+            unset($l);
+            usort($list, fn($a, $b) => strcasecmp($a['name'], $b['name']));
+        }
+        uasort($formGroups, fn($a, $b) => [$a['_seq'], (string) $a['nameShort']] <=> [$b['_seq'], (string) $b['nameShort']]);
+        foreach ($formGroups as &$g) unset($g['_seq']);
+        unset($g);
+
+        // Parent sign-ins week by week, last 12 months
+        $firstDay = gibbonConnectFirstDayOfWeek($pdo);
+        $from = gibbonConnectWeekStartFor((new DateTime($today))->modify('-12 months'), $firstDay);
+        $weeks = [];
+        for ($d = clone $from; $d->format('Y-m-d') <= $today; $d->modify('+7 days')) {
+            $weeks[$d->format('Y-m-d')] = ['start' => $d->format('Y-m-d'), 'parents' => [], 'website' => 0, 'app' => 0];
+        }
+        if ($parentIDs) {
+            $stmt = $pdo->prepare("SELECT l.gibbonPersonID + 0 AS pid, DATE(l.timestamp) AS d,
+                    l.gibbonModuleID IS NOT NULL AND l.gibbonModuleID = (SELECT gibbonModuleID FROM gibbonModule WHERE name = 'School Connect') AS isApp
+                FROM gibbonLog l
+                WHERE l.title = 'Login - Success' AND l.timestamp >= ?
+                AND l.gibbonPersonID IN (" . gibbonInsightsIDs(array_keys($parentIDs)) . ")");
+            $stmt->execute([$from->format('Y-m-d')]);
+            foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $r) {
+                $w = gibbonConnectWeekStartFor(new DateTime($r['d']), $firstDay)->format('Y-m-d');
+                if (!isset($weeks[$w])) continue;
+                $weeks[$w]['parents'][(int) $r['pid']] = true;
+                $weeks[$w][$r['isApp'] ? 'app' : 'website']++;
+            }
+        }
+        $weekList = array_map(fn($w) => ['start' => $w['start'], 'parents' => count($w['parents']),
+            'website' => $w['website'], 'app' => $w['app']], array_values($weeks));
+
+        $stmt = $pdo->prepare("SELECT name, firstDay, lastDay FROM gibbonSchoolYearTerm
+            WHERE lastDay >= ? AND firstDay <= ? ORDER BY firstDay");
+        $stmt->execute([$from->format('Y-m-d'), $today]);
+        $terms = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
+        echo json_encode([
+            'success'    => true,
+            'today'      => $today,
+            'since'      => $since,
+            'termName'   => $term['name'] ?? null,     // null: no terms, so the school year
+            'summary'    => $summary,                  // family counts by status; parentsActive = parents
+            'noFamily'   => $noFamily,                 // this year's students in no family
+            'weeks'      => $weekList,                 // 12 months, oldest first
+            'terms'      => $terms,                    // terms in those 12 months, to mark term ends
+            'formGroups' => array_values($formGroups), // year group order; id '0' = no form group
+            'families'   => $list,                     // by family name
         ]);
         exit;
     }

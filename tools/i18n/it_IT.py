@@ -986,7 +986,70 @@ T = {'A punctuation mark or space': 'Un segno di punteggiatura o uno spazio',
  'No year group': 'Nessuna classe',
  'Received each month': 'Ricevute ogni mese',
  'View records': 'Visualizza le note',
- 'Recorded by {name}': 'Registrata da {name}'}
+ 'Recorded by {name}': 'Registrata da {name}',
+ 'App': 'App',
+ "Can't sign in": 'Non può accedere',
+ 'End of term': 'Fine periodo',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": 'Famiglie '
+                                                                                                                                                                                                                                                 'degli '
+                                                                                                                                                                                                                                                 'studenti '
+                                                                                                                                                                                                                                                 'di '
+                                                                                                                                                                                                                                                 "quest'anno. "
+                                                                                                                                                                                                                                                 'Una '
+                                                                                                                                                                                                                                                 'famiglia '
+                                                                                                                                                                                                                                                 'ha '
+                                                                                                                                                                                                                                                 'effettuato '
+                                                                                                                                                                                                                                                 "l'accesso "
+                                                                                                                                                                                                                                                 'quando '
+                                                                                                                                                                                                                                                 'un '
+                                                                                                                                                                                                                                                 'genitore '
+                                                                                                                                                                                                                                                 'ha '
+                                                                                                                                                                                                                                                 'effettuato '
+                                                                                                                                                                                                                                                 "l'accesso "
+                                                                                                                                                                                                                                                 'a '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'o '
+                                                                                                                                                                                                                                                 'School '
+                                                                                                                                                                                                                                                 'Connect, '
+                                                                                                                                                                                                                                                 'o '
+                                                                                                                                                                                                                                                 'ha '
+                                                                                                                                                                                                                                                 'usato '
+                                                                                                                                                                                                                                                 "l'app. "
+                                                                                                                                                                                                                                                 'I '
+                                                                                                                                                                                                                                                 'genitori '
+                                                                                                                                                                                                                                                 'che '
+                                                                                                                                                                                                                                                 'fanno '
+                                                                                                                                                                                                                                                 'parte '
+                                                                                                                                                                                                                                                 'anche '
+                                                                                                                                                                                                                                                 'del '
+                                                                                                                                                                                                                                                 'personale '
+                                                                                                                                                                                                                                                 'non '
+                                                                                                                                                                                                                                                 'sono '
+                                                                                                                                                                                                                                                 'contati, '
+                                                                                                                                                                                                                                                 'perché '
+                                                                                                                                                                                                                                                 'accedono '
+                                                                                                                                                                                                                                                 'per '
+                                                                                                                                                                                                                                                 'lavoro. '
+                                                                                                                                                                                                                                                 'Gli '
+                                                                                                                                                                                                                                                 'accessi '
+                                                                                                                                                                                                                                                 'settimanali '
+                                                                                                                                                                                                                                                 'provengono '
+                                                                                                                                                                                                                                                 'dal '
+                                                                                                                                                                                                                                                 'registro '
+                                                                                                                                                                                                                                                 'di '
+                                                                                                                                                                                                                                                 'Gibbon.',
+ 'Families using the app': "Famiglie che usano l'app",
+ 'Last signed in {date}': 'Ultimo accesso il {date}',
+ 'Never signed in': "Mai effettuato l'accesso",
+ 'No form group': 'Nessun gruppo classe',
+ 'No parent can sign in': 'Nessun genitore può accedere',
+ 'Parents are staff': 'Genitori del personale',
+ 'Parents signing in each week': 'Genitori che accedono ogni settimana',
+ 'Signed in before this school year': "Accesso prima di quest'anno scolastico",
+ 'Signed in before this term': 'Accesso prima di questo periodo',
+ 'Signed in this school year': "Accesso in quest'anno scolastico",
+ 'Signed in this term': 'Accesso in questo periodo',
+ 'uses the app': "usa l'app"}
 
 P = {'At least {count} character': ('Almeno {count} carattere', 'Almeno {count} caratteri'),
  'Behaviour records saved for {count} student!': ('Nota di comportamento salvata per {count} studente!', 'Note di comportamento salvate per {count} studenti!'),
@@ -1041,7 +1104,11 @@ P = {'At least {count} character': ('Almeno {count} carattere', 'Almeno {count} 
  '{count} application': ('{count} domanda', '{count} domande'),
  '{count} more started but not submitted': ('altra {count} iniziata ma non inviata', 'altre {count} iniziate ma non inviate'),
  'Ticked on {count} open application (Pending or Waiting List)': ("Spuntata su {count} domanda aperta (in attesa o lista d'attesa)", "Spuntata su {count} domande aperte (in attesa o lista d'attesa)"),
- '{count} follow-up': ('{count} azione successiva', '{count} azioni successive')}
+ '{count} follow-up': ('{count} azione successiva', '{count} azioni successive'),
+ '{count} family uses the app': ("{count} famiglia usa l'app", "{count} famiglie usano l'app"),
+ '{count} parent': ('{count} genitore', '{count} genitori'),
+ '{count} student this year is not in a family, so their parents are not counted.': ("{count} studente di quest'anno non è in nessuna famiglia, quindi i suoi genitori non sono contati.",
+                                                                                     "{count} studenti di quest'anno non sono in nessuna famiglia, quindi i loro genitori non sono contati.")}
 
 EXTRA = {'Present - Late': 'Presente - In Ritardo', 'Present - Offsite': 'Presente - Fuori Sede',
          'Formative': 'Formativa', 'Summative': 'Sommativa', 'Not Classified': 'Non Classificata'}

@@ -14,11 +14,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: lib/screens/insights_screen.dart:1329 lib/screens/insights_screen.dart:1546
+#: lib/screens/insights_screen.dart:1334 lib/screens/insights_screen.dart:1551
 msgid "4 Weeks"
 msgstr "4 εβδομάδες"
 
-#: lib/screens/insights_screen.dart:1401
+#: lib/screens/insights_screen.dart:1406
 msgid ""
 "A day counts as absent when the last mark that day is absent; Left counts as"
 " present. A late day is counted once, however many late marks it has. Days "
@@ -29,7 +29,7 @@ msgstr ""
 "φορά, όσες καταχωρίσεις καθυστέρησης κι αν έχει. Οι μέρες που το σχολείο "
 "είναι κλειστό δεν υπολογίζονται."
 
-#: lib/screens/insights_screen.dart:2905
+#: lib/screens/insights_screen.dart:3343
 msgid ""
 "A lesson on the timetable is planned when its class has a lesson plan in the"
 " Planner that day at an overlapping time, so one plan can cover a double "
@@ -62,7 +62,7 @@ msgid "About & Privacy"
 msgstr "Σχετικά & απόρρητο"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1436
+#: lib/screens/insights_screen.dart:1441
 msgid "Absent {absent} of {count} day ({rate})"
 msgid_plural "Absent {absent} of {count} days ({rate})"
 msgstr[0] "Απών {absent} από {count} μέρα ({rate})"
@@ -116,7 +116,7 @@ msgstr "Όλοι οι τύποι"
 msgid "All Year Groups"
 msgstr "Όλες οι τάξεις"
 
-#: lib/screens/insights_screen.dart:3437
+#: lib/screens/insights_screen.dart:3875
 msgid "All marks are entered in the marked columns."
 msgstr "Όλοι οι βαθμοί έχουν καταχωριστεί στις ολοκληρωμένες στήλες."
 
@@ -131,6 +131,10 @@ msgstr[1] "Και τα {count} σημερινά μαθήματα ολοκληρ�
 #: lib/screens/user_password_screen.dart:101
 msgid "An uppercase and a lowercase letter"
 msgstr "Ένα κεφαλαίο και ένα πεζό γράμμα"
+
+#: lib/screens/insights_screen.dart:3015
+msgid "App"
+msgstr "Εφαρμογή"
 
 #: lib/screens/about_screen.dart:179
 msgid "App version"
@@ -170,7 +174,7 @@ msgstr[1] "Τουλάχιστον {count} χαρακτήρες"
 msgid "Attendance This Year"
 msgstr "Παρουσίες φέτος"
 
-#: lib/screens/insights_screen.dart:386
+#: lib/screens/insights_screen.dart:391
 msgid "Attendance not taken"
 msgstr "Δεν ελήφθησαν παρουσίες"
 
@@ -178,7 +182,7 @@ msgstr "Δεν ελήφθησαν παρουσίες"
 msgid "Attendance not taken yet today"
 msgstr "Δεν έχουν ληφθεί ακόμη παρουσίες σήμερα"
 
-#: lib/screens/insights_screen.dart:670
+#: lib/screens/insights_screen.dart:675
 msgid "Attendance rate"
 msgstr "Ποσοστό παρουσίας"
 
@@ -187,11 +191,11 @@ msgstr "Ποσοστό παρουσίας"
 msgid "Attendance saved!"
 msgstr "Οι παρουσίες αποθηκεύτηκαν!"
 
-#: lib/screens/insights_screen.dart:386
+#: lib/screens/insights_screen.dart:391
 msgid "Attendance taken"
 msgstr "Ελήφθησαν παρουσίες"
 
-#: lib/screens/insights_screen.dart:1223
+#: lib/screens/insights_screen.dart:1228
 msgid "Average"
 msgstr "Μέσος όρος"
 
@@ -199,7 +203,7 @@ msgstr "Μέσος όρος"
 msgid "Behaviour record saved!"
 msgstr "Η καταγραφή συμπεριφοράς αποθηκεύτηκε!"
 
-#: lib/screens/insights_screen.dart:1672
+#: lib/screens/insights_screen.dart:1677
 msgid ""
 "Behaviour records of current students, as in Gibbon's Find Behaviour "
 "Patterns."
@@ -214,7 +218,7 @@ msgid_plural "Behaviour records saved for {count} students!"
 msgstr[0] "Η καταγραφή συμπεριφοράς αποθηκεύτηκε για {count} μαθητή!"
 msgstr[1] "Οι καταγραφές συμπεριφοράς αποθηκεύτηκαν για {count} μαθητές!"
 
-#: lib/screens/insights_screen.dart:1671
+#: lib/screens/insights_screen.dart:1676
 msgid ""
 "Behaviour records you created for current students, as in Gibbon's Behaviour"
 " module."
@@ -260,6 +264,10 @@ msgstr ""
 "Κάμερα και φωτογραφίες: μόνο όταν επιλέγετε να επισυνάψετε φωτογραφία σε "
 "αίτημα ενημέρωσης δεδομένων. Η εφαρμογή ζητά πρώτα άδεια και μπορείτε να "
 "αρνηθείτε."
+
+#: lib/screens/insights_screen.dart:3148
+msgid "Can't sign in"
+msgstr "Δεν μπορεί να συνδεθεί"
 
 #: lib/screens/special_days_screen.dart:552
 msgid "Cancel Bookings?"
@@ -321,7 +329,7 @@ msgstr "Εγγραφές σε ομάδες μαθημάτων"
 msgid "Class Roster"
 msgstr "Κατάλογος μαθητών"
 
-#: lib/screens/insights_screen.dart:3379
+#: lib/screens/insights_screen.dart:3817
 msgid "Class average"
 msgstr "Μέσος όρος τάξης"
 
@@ -435,8 +443,8 @@ msgstr "Δεν ήταν δυνατή η δημιουργία ονόματος χ
 msgid "Could not load Form Groups"
 msgstr "Δεν ήταν δυνατή η φόρτωση των τμημάτων"
 
-#: lib/screens/insights_screen.dart:1293 lib/screens/insights_screen.dart:1516
-#: lib/screens/insights_screen.dart:174
+#: lib/screens/insights_screen.dart:1298 lib/screens/insights_screen.dart:1521
+#: lib/screens/insights_screen.dart:179
 msgid "Could not load Insights"
 msgstr "Δεν ήταν δυνατή η φόρτωση των στατιστικών"
 
@@ -732,7 +740,7 @@ msgstr "Δεν ήταν δυνατή η αλλαγή σχολικού έτους
 msgid "Could not update"
 msgstr "Δεν ήταν δυνατή η ενημέρωση"
 
-#: lib/screens/insights_screen.dart:2582
+#: lib/screens/insights_screen.dart:2587
 msgid ""
 "Counted as in Gibbon's Manage Applications: applications for this school "
 "year, by the year they apply for, or the year they were received in when "
@@ -743,7 +751,7 @@ msgstr ""
 "τους, αν δεν επιλέχθηκε έτος. Οι αιτήσεις που ξεκίνησαν αλλά δεν υποβλήθηκαν"
 " απλώς μετρώνται."
 
-#: lib/screens/insights_screen.dart:2231
+#: lib/screens/insights_screen.dart:2236
 msgid ""
 "Counted as in Gibbon's reports: students today are enrolled this year with "
 "status Full; new students were not enrolled last year; students who left are"
@@ -811,7 +819,7 @@ msgid "Developed by High Point Education"
 msgstr "Ανάπτυξη: High Point Education"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2184
+#: lib/screens/insights_screen.dart:2189
 msgid "Did not return from {year}"
 msgstr "Δεν επέστρεψαν από {year}"
 
@@ -847,6 +855,10 @@ msgstr "Επεξεργάσιμο"
 msgid "Email: Must be unique"
 msgstr "Email: πρέπει να είναι μοναδικό"
 
+#: lib/screens/insights_screen.dart:3051
+msgid "End of term"
+msgstr "Τέλος τριμήνου"
+
 #: lib/screens/course_manage_list_screen.dart:324
 msgid "Enrolable Year Groups"
 msgstr "Τάξεις για εγγραφή"
@@ -862,6 +874,23 @@ msgid ""
 msgstr ""
 "Όσοι μπορούν να διαχειρίζονται λειτουργίες στο Gibbon λαμβάνουν ειδοποίηση "
 "όταν κυκλοφορεί νέα λειτουργία School Connect."
+
+#: lib/screens/insights_screen.dart:2962
+msgid ""
+"Families of this year's students. A family has signed in when a parent "
+"signed in to Gibbon or School Connect, or used the app. Parents who are also"
+" staff are left out, as they sign in for work. Sign-ins each week come from "
+"Gibbon's log."
+msgstr ""
+"Οικογένειες των μαθητών αυτής της χρονιάς. Μια οικογένεια έχει συνδεθεί όταν"
+" ένας γονέας συνδέθηκε στο Gibbon ή στο School Connect ή χρησιμοποίησε την "
+"εφαρμογή. Οι γονείς που είναι και μέλη του προσωπικού δεν μετρούν, αφού "
+"συνδέονται για τη δουλειά τους. Οι συνδέσεις ανά εβδομάδα προέρχονται από το"
+" αρχείο καταγραφής του Gibbon."
+
+#: lib/screens/insights_screen.dart:2900
+msgid "Families using the app"
+msgstr "Οικογένειες που χρησιμοποιούν την εφαρμογή"
 
 #: lib/screens/data_personal_edit_screen.dart:430
 msgid "Family name as shown in ID documents"
@@ -896,7 +925,7 @@ msgstr "Επίσημη προσφώνηση γονέων"
 msgid "From a class register"
 msgstr "Από παρουσίες ομάδας μαθήματος"
 
-#: lib/screens/insights_screen.dart:1210
+#: lib/screens/insights_screen.dart:1215
 msgid "From class registers: each lesson counts once."
 msgstr "Από παρουσιολόγια ομάδων μαθημάτων: κάθε μάθημα μετράει μία φορά."
 
@@ -1007,7 +1036,7 @@ msgstr ""
 "Η «Σύνδεση ως χρήστης» απαιτεί τη λειτουργία School Connect έκδοσης 1.16.09 "
 "ή νεότερης στον διακομιστή του σχολείου."
 
-#: lib/screens/dashboard_screen.dart:815 lib/screens/insights_screen.dart:132
+#: lib/screens/dashboard_screen.dart:815 lib/screens/insights_screen.dart:137
 msgid "Insights"
 msgstr "Στατιστικά"
 
@@ -1058,7 +1087,7 @@ msgstr "Τελευταίες 10 σχολικές ημέρες — ανά ώρα"
 msgid "Last 20 school days"
 msgstr "Τελευταίες 20 σχολικές ημέρες"
 
-#: lib/screens/insights_screen.dart:1441
+#: lib/screens/insights_screen.dart:1446
 msgid "Last absent"
 msgstr "Τελευταία απουσία"
 
@@ -1066,26 +1095,31 @@ msgstr "Τελευταία απουσία"
 msgid "Last class of the day"
 msgstr "Τελευταίο μάθημα της ημέρας"
 
-#: lib/screens/insights_screen.dart:3315
+#: lib/screens/insights_screen.dart:3753
 msgid "Last marked"
 msgstr "Τελευταία βαθμολόγηση"
 
-#: lib/screens/insights_screen.dart:2782
+#: lib/screens/insights_screen.dart:3220
 msgid "Last school week"
 msgstr "Τελευταία σχολική εβδομάδα"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1434
+#: lib/screens/insights_screen.dart:3147
+msgid "Last signed in {date}"
+msgstr "Τελευταία σύνδεση {date}"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1439
 msgid "Late {late} of {count} day"
 msgid_plural "Late {late} of {count} days"
 msgstr[0] "Καθυστέρηση {late} από {count} μέρα"
 msgstr[1] "Καθυστέρηση {late} από {count} μέρες"
 
-#: lib/screens/insights_screen.dart:1367
+#: lib/screens/insights_screen.dart:1372
 msgid "Lates"
 msgstr "Καθυστερήσεις"
 
-#: lib/screens/insights_screen.dart:1224
+#: lib/screens/insights_screen.dart:1229
 msgid "Latest week"
 msgstr "Τελευταία εβδομάδα"
 
@@ -1093,7 +1127,7 @@ msgstr "Τελευταία εβδομάδα"
 msgid "Left (user status)"
 msgstr "Αποχώρησε"
 
-#: lib/screens/insights_screen.dart:2178 lib/screens/insights_screen.dart:2179
+#: lib/screens/insights_screen.dart:2183 lib/screens/insights_screen.dart:2184
 msgid "Left this year"
 msgstr "Αποχώρησαν φέτος"
 
@@ -1101,7 +1135,7 @@ msgstr "Αποχώρησαν φέτος"
 msgid "Lesson planning is coming soon"
 msgstr "Ο προγραμματισμός μαθημάτων έρχεται σύντομα"
 
-#: lib/screens/insights_screen.dart:3033
+#: lib/screens/insights_screen.dart:3471
 msgid "Lessons planned each week"
 msgstr "Προγραμματισμένα μαθήματα κάθε εβδομάδα"
 
@@ -1153,7 +1187,7 @@ msgid "Mark read"
 msgstr "Σήμανση ως αναγνωσμένο"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3418
+#: lib/screens/insights_screen.dart:3856
 msgid "Marked {date}"
 msgstr "Βαθμολογήθηκε {date}"
 
@@ -1162,7 +1196,7 @@ msgstr "Βαθμολογήθηκε {date}"
 msgid "Master Timetable"
 msgstr "Γενικό πρόγραμμα"
 
-#: lib/screens/insights_screen.dart:3212
+#: lib/screens/insights_screen.dart:3650
 msgid "Missing marks"
 msgstr "Βαθμοί που λείπουν"
 
@@ -1193,7 +1227,11 @@ msgstr "Οι ομάδες μαθημάτων μου"
 msgid "Name and Short Name are required"
 msgstr "Το όνομα και το σύντομο όνομα είναι υποχρεωτικά"
 
-#: lib/screens/insights_screen.dart:2174 lib/screens/insights_screen.dart:2175
+#: lib/screens/insights_screen.dart:2776 lib/screens/insights_screen.dart:3148
+msgid "Never signed in"
+msgstr "Δεν έχει συνδεθεί ποτέ"
+
+#: lib/screens/insights_screen.dart:2179 lib/screens/insights_screen.dart:2180
 msgid "New this year"
 msgstr "Νέοι φέτος"
 
@@ -1203,11 +1241,11 @@ msgstr "Νέοι φέτος"
 msgid "Next class: {class}"
 msgstr "Επόμενο: {class}"
 
-#: lib/screens/insights_screen.dart:3060
+#: lib/screens/insights_screen.dart:3498
 msgid "Next lesson without a plan"
 msgstr "Επόμενο μάθημα χωρίς σχέδιο"
 
-#: lib/screens/insights_screen.dart:2781
+#: lib/screens/insights_screen.dart:3219
 msgid "Next week"
 msgstr "Την επόμενη εβδομάδα"
 
@@ -1236,15 +1274,15 @@ msgstr ""
 " υπηρεσίες push ειδοποιήσεων. Η εφαρμογή δεν πουλά και δεν κοινοποιεί ποτέ "
 "τα δεδομένα σας."
 
-#: lib/screens/insights_screen.dart:2513
+#: lib/screens/insights_screen.dart:2518
 msgid "No applications for this school year yet."
 msgstr "Δεν υπάρχουν ακόμη αιτήσεις για αυτό το σχολικό έτος."
 
-#: lib/screens/insights_screen.dart:934
+#: lib/screens/insights_screen.dart:939
 msgid "No attendance has been recorded in this period yet."
 msgstr "Δεν έχουν καταγραφεί ακόμη παρουσίες σε αυτή την περίοδο."
 
-#: lib/screens/insights_screen.dart:1604
+#: lib/screens/insights_screen.dart:1609
 msgid "No behaviour records in this period."
 msgstr "Καμία εγγραφή συμπεριφοράς σε αυτό το διάστημα."
 
@@ -1264,7 +1302,7 @@ msgstr "Δεν υπάρχουν παιδιά συνδεδεμένα με αυτ�
 msgid "No class"
 msgstr "Χωρίς μάθημα"
 
-#: lib/screens/insights_screen.dart:434
+#: lib/screens/insights_screen.dart:439
 msgid "No classes are timetabled on this day."
 msgstr "Δεν υπάρχουν ομάδες μαθημάτων στο ωρολόγιο πρόγραμμα αυτή την ημέρα."
 
@@ -1278,7 +1316,7 @@ msgstr "Δεν βρέθηκαν ομάδες μαθημάτων"
 msgid "No classes in this room today"
 msgstr "Δεν υπάρχουν μαθήματα σε αυτή την αίθουσα σήμερα"
 
-#: lib/screens/insights_screen.dart:3229
+#: lib/screens/insights_screen.dart:3667
 msgid "No classes match this filter."
 msgstr "Καμία τάξη δεν ταιριάζει με αυτό το φίλτρο."
 
@@ -1290,7 +1328,7 @@ msgstr "Δεν υπάρχουν προγραμματισμένα μαθήματ�
 msgid "No classes scheduled today"
 msgstr "Δεν υπάρχουν προγραμματισμένα μαθήματα σήμερα"
 
-#: lib/screens/insights_screen.dart:2873 lib/screens/insights_screen.dart:3229
+#: lib/screens/insights_screen.dart:3311 lib/screens/insights_screen.dart:3667
 msgid "No classes to show."
 msgstr "Δεν υπάρχουν τάξεις για εμφάνιση."
 
@@ -1302,7 +1340,7 @@ msgstr "Δεν υπάρχουν ακόμη ομάδες μαθημάτων"
 msgid "No columns in this term."
 msgstr "Δεν υπάρχουν στήλες σε αυτή την περίοδο."
 
-#: lib/screens/insights_screen.dart:3105 lib/screens/insights_screen.dart:3399
+#: lib/screens/insights_screen.dart:3543 lib/screens/insights_screen.dart:3837
 msgid "No columns this term"
 msgstr "Καμία στήλη αυτό το τρίμηνο"
 
@@ -1339,6 +1377,10 @@ msgstr "Δεν υπάρχουν μέλη οικογένειας"
 msgid "No family record found"
 msgstr "Δεν βρέθηκε εγγραφή οικογένειας"
 
+#: lib/screens/insights_screen.dart:2944 lib/screens/insights_screen.dart:2949
+msgid "No form group"
+msgstr "Χωρίς τμήμα"
+
 #: lib/screens/student_grades_screen.dart:123
 msgid "No grades available"
 msgstr "Δεν υπάρχουν βαθμοί"
@@ -1365,7 +1407,7 @@ msgstr "Δεν υπάρχουν ακόμη καταχωρίσεις στο βα�
 msgid "No matches found"
 msgstr "Δεν βρέθηκαν αποτελέσματα"
 
-#: lib/screens/insights_screen.dart:1874
+#: lib/screens/insights_screen.dart:1879
 msgid "No negative records in this period."
 msgstr "Καμία αρνητική εγγραφή σε αυτό το διάστημα."
 
@@ -1376,6 +1418,10 @@ msgstr "Δεν υπάρχουν ειδοποιήσεις"
 #: lib/screens/admin_settings_screen.dart:235
 msgid "No notifications about new School Connect module versions."
 msgstr "Χωρίς ειδοποιήσεις για νέες εκδόσεις της λειτουργίας School Connect."
+
+#: lib/screens/insights_screen.dart:2777
+msgid "No parent can sign in"
+msgstr "Κανένας γονέας δεν μπορεί να συνδεθεί"
 
 #: lib/screens/course_class_roster_screen.dart:112
 msgid "No participants yet"
@@ -1389,17 +1435,17 @@ msgstr "Δεν βρέθηκαν άτομα"
 msgid "No phone on record"
 msgstr "Δεν υπάρχει τηλέφωνο"
 
-#: lib/screens/insights_screen.dart:1874
+#: lib/screens/insights_screen.dart:1879
 msgid "No positive records in this period."
 msgstr "Καμία θετική εγγραφή σε αυτό το διάστημα."
 
-#: lib/screens/insights_screen.dart:676 lib/screens/insights_screen.dart:757
+#: lib/screens/insights_screen.dart:681 lib/screens/insights_screen.dart:762
 #: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "Δεν υπάρχει εγγραφή"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1820
+#: lib/screens/insights_screen.dart:1825
 msgid "No records: {list}"
 msgstr "Χωρίς εγγραφές: {list}"
 
@@ -1426,11 +1472,11 @@ msgstr "Δεν υπάρχουν εγγεγραμμένοι μαθητές φέτ
 msgid "No students found"
 msgstr "Δεν βρέθηκαν μαθητές"
 
-#: lib/screens/insights_screen.dart:1377
+#: lib/screens/insights_screen.dart:1382
 msgid "No students were absent in this period."
 msgstr "Κανένας μαθητής δεν απουσίασε σε αυτό το διάστημα."
 
-#: lib/screens/insights_screen.dart:1377
+#: lib/screens/insights_screen.dart:1382
 msgid "No students were late in this period."
 msgstr "Κανένας μαθητής δεν καθυστέρησε σε αυτό το διάστημα."
 
@@ -1450,7 +1496,7 @@ msgstr "Δεν υπάρχει πρόγραμμα για αυτή την ημέρ
 msgid "No timetable for today"
 msgstr "Δεν υπάρχει πρόγραμμα για σήμερα"
 
-#: lib/screens/insights_screen.dart:2851
+#: lib/screens/insights_screen.dart:3289
 msgid "No timetabled lessons this term."
 msgstr "Κανένα μάθημα στο πρόγραμμα αυτό το τρίμηνο."
 
@@ -1458,7 +1504,7 @@ msgstr "Κανένα μάθημα στο πρόγραμμα αυτό το τρί
 msgid "No users found"
 msgstr "Δεν βρέθηκαν χρήστες"
 
-#: lib/screens/insights_screen.dart:2530 lib/screens/insights_screen.dart:2534
+#: lib/screens/insights_screen.dart:2535 lib/screens/insights_screen.dart:2539
 msgid "No year group"
 msgstr "Χωρίς τάξη"
 
@@ -1493,8 +1539,8 @@ msgstr "Δεν είναι εγγεγραμμένος αυτή τη στιγμή"
 msgid "Not enrolled in any classes yet"
 msgstr "Δεν έχει εγγραφεί ακόμη σε καμία ομάδα μαθήματος"
 
-#: lib/screens/insights_screen.dart:3418 lib/screens/insights_screen.dart:393
-#: lib/screens/insights_screen.dart:491
+#: lib/screens/insights_screen.dart:3856 lib/screens/insights_screen.dart:398
+#: lib/screens/insights_screen.dart:496
 msgid "Not marked"
 msgstr "Χωρίς σήμανση"
 
@@ -1527,11 +1573,11 @@ msgstr ""
 "Δεν είναι ακόμη διαθέσιμο εδώ — η εγγραφή εδώ δεν προσθέτει αυτόματα "
 "μαθήματα. Αν χρειάζεται, ολοκληρώστε την εγγραφή σε μαθήματα στον ιστότοπο."
 
-#: lib/screens/insights_screen.dart:3211
+#: lib/screens/insights_screen.dart:3649
 msgid "Nothing marked"
 msgstr "Τίποτα βαθμολογημένο"
 
-#: lib/screens/insights_screen.dart:3106
+#: lib/screens/insights_screen.dart:3544
 msgid "Nothing marked yet"
 msgstr "Τίποτα βαθμολογημένο ακόμα"
 
@@ -1602,6 +1648,10 @@ msgstr "Άλλες ομάδες μαθημάτων"
 msgid "Other services you may see"
 msgstr "Άλλες υπηρεσίες που μπορεί να δείτε"
 
+#: lib/screens/insights_screen.dart:2778
+msgid "Parents are staff"
+msgstr "Οι γονείς είναι προσωπικό"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/markbook_entry_screen.dart:562
 msgid ""
@@ -1609,6 +1659,10 @@ msgid ""
 msgstr ""
 "Οι γονείς βλέπουν αυτούς τους βαθμούς (ορατοί από {date}). Κρυφοί από τους "
 "μαθητές."
+
+#: lib/screens/insights_screen.dart:3001
+msgid "Parents signing in each week"
+msgstr "Συνδέσεις γονέων ανά εβδομάδα"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/markbook_entry_screen.dart:561
@@ -1733,7 +1787,7 @@ msgstr "Διαβάστε την πλήρη πολιτική απορρήτου"
 msgid "Receipt ID"
 msgstr "Αριθμός απόδειξης"
 
-#: lib/screens/insights_screen.dart:2666
+#: lib/screens/insights_screen.dart:2671
 msgid "Received each month"
 msgstr "Παραλαβές ανά μήνα"
 
@@ -1743,7 +1797,7 @@ msgid "Recent Attendance"
 msgstr "Πρόσφατες παρουσίες"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1941
+#: lib/screens/insights_screen.dart:1946
 msgid "Recorded by {name}"
 msgstr "Καταχωρίστηκε από {name}"
 
@@ -1751,15 +1805,15 @@ msgstr "Καταχωρίστηκε από {name}"
 msgid "Recorded earlier today"
 msgstr "Καταχωρίστηκε νωρίτερα σήμερα"
 
-#: lib/screens/insights_screen.dart:1702
+#: lib/screens/insights_screen.dart:1707
 msgid "Records each week"
 msgstr "Εγγραφές ανά εβδομάδα"
 
-#: lib/screens/insights_screen.dart:113
+#: lib/screens/insights_screen.dart:116
 msgid "Registers"
 msgstr "Παρουσιολόγια"
 
-#: lib/screens/insights_screen.dart:483
+#: lib/screens/insights_screen.dart:488
 msgid "Registers taken"
 msgstr "Παρουσιολόγια που συμπληρώθηκαν"
 
@@ -1943,6 +1997,22 @@ msgstr "Ορίστηκε εκ των προτέρων"
 msgid "Share"
 msgstr "Κοινοποίηση"
 
+#: lib/screens/insights_screen.dart:2775
+msgid "Signed in before this school year"
+msgstr "Σύνδεση πριν από αυτή τη σχολική χρονιά"
+
+#: lib/screens/insights_screen.dart:2775
+msgid "Signed in before this term"
+msgstr "Σύνδεση πριν από αυτό το τρίμηνο"
+
+#: lib/screens/insights_screen.dart:2774
+msgid "Signed in this school year"
+msgstr "Σύνδεση αυτή τη σχολική χρονιά"
+
+#: lib/screens/insights_screen.dart:2774
+msgid "Signed in this term"
+msgstr "Σύνδεση αυτό το τρίμηνο"
+
 #: lib/screens/about_screen.dart:265
 msgid ""
 "Signing out removes the sign-in token, your username and any downloaded "
@@ -1994,7 +2064,7 @@ msgstr ""
 "Οι μαθητές βλέπουν αυτούς τους βαθμούς (ορατοί από {date}). Κρυφοί από τους "
 "γονείς."
 
-#: lib/screens/insights_screen.dart:3434
+#: lib/screens/insights_screen.dart:3872
 msgid "Students missing marks"
 msgstr "Μαθητές με βαθμούς που λείπουν"
 
@@ -2146,15 +2216,15 @@ msgstr ""
 "Αφαιρούνται όλα τα δεδομένα εγγραφών και προγράμματος αυτής της ομάδας "
 "μαθήματος. Η ενέργεια δεν αναιρείται."
 
-#: lib/screens/insights_screen.dart:3057
+#: lib/screens/insights_screen.dart:3495
 msgid "This term"
 msgstr "Αυτό το τρίμηνο"
 
-#: lib/screens/insights_screen.dart:2984
+#: lib/screens/insights_screen.dart:3422
 msgid "This term so far"
 msgstr "Αυτό το τρίμηνο μέχρι τώρα"
 
-#: lib/screens/insights_screen.dart:3252
+#: lib/screens/insights_screen.dart:3690
 msgid ""
 "This term's columns. A missing mark is a student in the class with no mark "
 "in a column marked complete. Averages are worked out as in Gibbon's "
@@ -2166,12 +2236,12 @@ msgstr ""
 "υπολογίζονται όπως στο Βαθμολόγιο του Gibbon: η προεπιλεγμένη κλίμακα "
 "αξιολόγησης, οι αριθμητικοί βαθμοί και η βαρύτητα κάθε στήλης."
 
-#: lib/screens/insights_screen.dart:2783
+#: lib/screens/insights_screen.dart:3221
 msgid "This week"
 msgstr "Αυτή την εβδομάδα"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2552
+#: lib/screens/insights_screen.dart:2557
 msgid "Ticked on {count} open application (Pending or Waiting List)"
 msgid_plural "Ticked on {count} open applications (Pending or Waiting List)"
 msgstr[0] ""
@@ -2188,7 +2258,7 @@ msgstr "Πρόγραμμα ανά αίθουσα"
 msgid "Today's Timetable"
 msgstr "Σημερινό πρόγραμμα"
 
-#: lib/screens/insights_screen.dart:117
+#: lib/screens/insights_screen.dart:120
 msgid "Trends"
 msgstr "Τάσεις"
 
@@ -2207,7 +2277,7 @@ msgstr[1] "Δοκιμαστική περίοδος — απομένουν {count
 msgid "Troubleshoot by seeing the app as another user"
 msgstr "Αντιμετώπιση προβλημάτων βλέποντας την εφαρμογή ως άλλος χρήστης"
 
-#: lib/screens/insights_screen.dart:195
+#: lib/screens/insights_screen.dart:200
 msgid "Try Again"
 msgstr "Δοκιμάστε ξανά"
 
@@ -2363,7 +2433,7 @@ msgstr "Προβολή σχεδίων μαθήματος για αυτή την 
 msgid "View photo"
 msgstr "Προβολή φωτογραφίας"
 
-#: lib/screens/insights_screen.dart:1646
+#: lib/screens/insights_screen.dart:1651
 msgid "View records"
 msgstr "Προβολή καταχωρίσεων"
 
@@ -2388,7 +2458,7 @@ msgstr "Προβολή ως {name}"
 msgid "Virtual Classroom"
 msgstr "Εικονική τάξη"
 
-#: lib/screens/insights_screen.dart:950
+#: lib/screens/insights_screen.dart:955
 msgid ""
 "Weekly attendance rate: present out of students marked present or absent. "
 "Days the school is closed are left out."
@@ -2410,7 +2480,7 @@ msgstr "Τι δεν κάνει η εφαρμογή"
 msgid "What the app keeps on this device"
 msgstr "Τι κρατά η εφαρμογή σε αυτή τη συσκευή"
 
-#: lib/screens/insights_screen.dart:929 lib/screens/insights_screen.dart:940
+#: lib/screens/insights_screen.dart:934 lib/screens/insights_screen.dart:945
 msgid "Whole School"
 msgstr "Όλο το σχολείο"
 
@@ -2448,7 +2518,7 @@ msgstr ""
 "Σε αυτή την ενότητα μπορείτε να καταγράφετε τις δικές σας εργασίες για το "
 "σπίτι."
 
-#: lib/screens/insights_screen.dart:136
+#: lib/screens/insights_screen.dart:141
 msgid "You don't have access to Insights."
 msgstr "Δεν έχετε πρόσβαση στα Στατιστικά."
 
@@ -2528,14 +2598,14 @@ msgid "primary"
 msgstr "κύριος"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1629
+#: lib/screens/insights_screen.dart:1634
 msgid "recorded by {count} staff member"
 msgid_plural "recorded by {count} staff members"
 msgstr[0] "καταχωρίστηκε από {count} μέλος του προσωπικού"
 msgstr[1] "καταχωρίστηκαν από {count} μέλη του προσωπικού"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1439
+#: lib/screens/insights_screen.dart:1444
 msgid "since {date}"
 msgstr "από {date}"
 
@@ -2544,27 +2614,31 @@ msgstr "από {date}"
 msgid "until {time}"
 msgstr "έως {time}"
 
+#: lib/screens/insights_screen.dart:3151
+msgid "uses the app"
+msgstr "χρησιμοποιεί την εφαρμογή"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/student_attendance_screen.dart:247
 msgid "{absent} absent of {total} sessions recorded"
 msgstr "{absent} απουσίες σε {total} καταγεγραμμένες ώρες"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1443
+#: lib/screens/insights_screen.dart:1448
 msgid "{count} absence"
 msgid_plural "{count} absences"
 msgstr[0] "{count} απουσία"
 msgstr[1] "{count} απουσίες"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1180 lib/screens/insights_screen.dart:718
+#: lib/screens/dashboard_screen.dart:1180 lib/screens/insights_screen.dart:723
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} απών"
 msgstr[1] "{count} απόντες"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2485 lib/screens/insights_screen.dart:2677
+#: lib/screens/insights_screen.dart:2490 lib/screens/insights_screen.dart:2682
 msgid "{count} application"
 msgid_plural "{count} applications"
 msgstr[0] "{count} αίτηση"
@@ -2608,7 +2682,7 @@ msgstr[0] "{count} μάθημα σήμερα"
 msgstr[1] "{count} μαθήματα σήμερα"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3198
+#: lib/screens/insights_screen.dart:3636
 msgid "{count} class with nothing marked"
 msgid_plural "{count} classes with nothing marked"
 msgstr[0] "{count} τάξη χωρίς βαθμολόγηση"
@@ -2624,7 +2698,7 @@ msgstr[0] "{count} ημέρα"
 msgstr[1] "{count} ημέρες"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1439
+#: lib/screens/insights_screen.dart:1444
 msgid "{count} day in a row"
 msgid_plural "{count} days in a row"
 msgstr[0] "{count} μέρα συνεχόμενα"
@@ -2653,13 +2727,21 @@ msgstr[1] "{count} αίθουσες"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/family_list_screen.dart:114
+#: lib/screens/insights_screen.dart:2876
 msgid "{count} family"
 msgid_plural "{count} families"
 msgstr[0] "{count} οικογένεια"
 msgstr[1] "{count} οικογένειες"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1949
+#: lib/screens/insights_screen.dart:2910
+msgid "{count} family uses the app"
+msgid_plural "{count} families use the app"
+msgstr[0] "{count} οικογένεια χρησιμοποιεί την εφαρμογή"
+msgstr[1] "{count} οικογένειες χρησιμοποιούν την εφαρμογή"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1954
 msgid "{count} follow-up"
 msgid_plural "{count} follow-ups"
 msgstr[0] "{count} ενέργεια συνέχειας"
@@ -2680,15 +2762,15 @@ msgstr[0] "{count} καθυστέρηση"
 msgstr[1] "{count} καθυστερήσεις"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2331
+#: lib/screens/insights_screen.dart:2336
 msgid "{count} left"
 msgid_plural "{count} left"
 msgstr[0] "{count} αποχώρησε"
 msgstr[1] "{count} αποχώρησαν"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3109 lib/screens/insights_screen.dart:3199
-#: lib/screens/insights_screen.dart:3419
+#: lib/screens/insights_screen.dart:3547 lib/screens/insights_screen.dart:3637
+#: lib/screens/insights_screen.dart:3857
 msgid "{count} missing mark"
 msgid_plural "{count} missing marks"
 msgstr[0] "{count} βαθμός που λείπει"
@@ -2702,21 +2784,21 @@ msgstr[0] "Ακόμη {count} μάθημα μετά από αυτό · σύνο�
 msgstr[1] "Ακόμη {count} μαθήματα μετά από αυτό · σύνολο σήμερα: {total}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2505
+#: lib/screens/insights_screen.dart:2510
 msgid "{count} more started but not submitted"
 msgid_plural "{count} more started but not submitted"
 msgstr[0] "{count} ακόμη ξεκίνησε αλλά δεν υποβλήθηκε"
 msgstr[1] "{count} ακόμη ξεκίνησαν αλλά δεν υποβλήθηκαν"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2055
+#: lib/screens/insights_screen.dart:2060
 msgid "{count} negative record"
 msgid_plural "{count} negative records"
 msgstr[0] "{count} αρνητική εγγραφή"
 msgstr[1] "{count} αρνητικές εγγραφές"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2330
+#: lib/screens/insights_screen.dart:2335
 msgid "{count} new"
 msgid_plural "{count} new"
 msgstr[0] "{count} νέος"
@@ -2732,7 +2814,7 @@ msgstr[0] "{count} μη αποθηκευμένο"
 msgstr[1] "{count} μη αποθηκευμένα"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:443
+#: lib/screens/insights_screen.dart:448
 msgid "{count} not taken"
 msgid_plural "{count} not taken"
 msgstr[0] "{count} δεν ελήφθη"
@@ -2750,14 +2832,21 @@ msgid "{count} of {total} students saved"
 msgstr "{count} από {total} μαθητές αποθηκεύτηκαν"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2056
+#: lib/screens/insights_screen.dart:3013
+msgid "{count} parent"
+msgid_plural "{count} parents"
+msgstr[0] "{count} γονέας"
+msgstr[1] "{count} γονείς"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:2061
 msgid "{count} positive record"
 msgid_plural "{count} positive records"
 msgstr[0] "{count} θετική εγγραφή"
 msgstr[1] "{count} θετικές εγγραφές"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1604 lib/screens/insights_screen.dart:2012
+#: lib/screens/insights_screen.dart:1609 lib/screens/insights_screen.dart:2017
 msgid "{count} record"
 msgid_plural "{count} records"
 msgstr[0] "{count} εγγραφή"
@@ -2809,18 +2898,33 @@ msgstr[0] "{count} εγγεγραμμένος μαθητής"
 msgstr[1] "{count} εγγεγραμμένοι μαθητές"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2190
+#: lib/screens/insights_screen.dart:2195
 msgid "{count} student enrolled in {year}"
 msgid_plural "{count} students enrolled in {year}"
 msgstr[0] "{count} μαθητής εγγεγραμμένος το {year}"
 msgstr[1] "{count} μαθητές εγγεγραμμένοι το {year}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:495
+#: lib/screens/insights_screen.dart:500
 msgid "{count} student in registers not taken"
 msgid_plural "{count} students in registers not taken"
 msgstr[0] "{count} μαθητής σε παρουσιολόγια που δεν ελήφθησαν"
 msgstr[1] "{count} μαθητές σε παρουσιολόγια που δεν ελήφθησαν"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:2920
+msgid ""
+"{count} student this year is not in a family, so their parents are not "
+"counted."
+msgid_plural ""
+"{count} students this year are not in a family, so their parents are not "
+"counted."
+msgstr[0] ""
+"{count} μαθητής αυτής της χρονιάς δεν ανήκει σε οικογένεια, οπότε οι γονείς "
+"του δεν μετρούν."
+msgstr[1] ""
+"{count} μαθητές αυτής της χρονιάς δεν ανήκουν σε οικογένεια, οπότε οι γονείς"
+" τους δεν μετρούν."
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/notifications_screen.dart:253
@@ -2837,7 +2941,7 @@ msgstr[0] "{count} χρήστης"
 msgstr[1] "{count} χρήστες"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2953 lib/screens/insights_screen.dart:2992
+#: lib/screens/insights_screen.dart:3391 lib/screens/insights_screen.dart:3430
 msgid "{count} with homework"
 msgid_plural "{count} with homework"
 msgstr[0] "{count} με εργασία για το σπίτι"
@@ -2859,40 +2963,40 @@ msgid "{count}m ago"
 msgstr "πριν από {count} λεπ."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3179
+#: lib/screens/insights_screen.dart:3617
 msgid "{done} of {count} class fully marked"
 msgid_plural "{done} of {count} classes fully marked"
 msgstr[0] "{done} από {count} τάξη πλήρως βαθμολογημένη"
 msgstr[1] "{done} από {count} τάξεις πλήρως βαθμολογημένες"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1806
+#: lib/screens/insights_screen.dart:1811
 msgid "{done} of {count} student with a negative record"
 msgid_plural "{done} of {count} students with a negative record"
 msgstr[0] "{done} από {count} μαθητής με αρνητική εγγραφή"
 msgstr[1] "{done} από {count} μαθητές με αρνητική εγγραφή"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3059 lib/screens/string_store.dart
+#: lib/screens/insights_screen.dart:3497 lib/screens/string_store.dart
 msgid "{label}: "
 msgstr "{label}: "
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3108
+#: lib/screens/insights_screen.dart:3546
 msgid "{marked} of {count} column marked"
 msgid_plural "{marked} of {count} columns marked"
 msgstr[0] "{marked} από {count} στήλη βαθμολογημένη"
 msgstr[1] "{marked} από {count} στήλες βαθμολογημένες"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2763
+#: lib/screens/insights_screen.dart:3201
 msgid "{planned} of {count} lesson planned"
 msgid_plural "{planned} of {count} lessons planned"
 msgstr[0] "{planned} από {count} μάθημα προγραμματισμένο"
 msgstr[1] "{planned} από {count} μαθήματα προγραμματισμένα"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:485
+#: lib/screens/insights_screen.dart:490
 msgid "{taken} of {total}"
 msgstr "{taken} από {total}"
 

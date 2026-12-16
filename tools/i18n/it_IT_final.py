@@ -443,4 +443,5 @@ FINAL = {
     'Observation': 'Osservazione',   # Insights Behaviour (app 1.16.30)
     'Pending': 'In attesa',   # Insights Admissions (app 1.16.34)
     'Milestones': 'Tappe',   # Insights Admissions (app 1.16.34)
+    'Parents': 'Genitori',   # Insights Parents tab (app 1.16.35)
 }

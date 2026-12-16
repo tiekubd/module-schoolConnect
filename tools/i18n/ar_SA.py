@@ -892,7 +892,62 @@ T = {'A punctuation mark or space': 'علامة ترقيم أو مسافة',
  'No year group': 'دون صف دراسي',
  'Received each month': 'المستلمة كل شهر',
  'View records': 'عرض السجلات',
- 'Recorded by {name}': 'سجّله: {name}'}
+ 'Recorded by {name}': 'سجّله: {name}',
+ 'App': 'التطبيق',
+ "Can't sign in": 'لا يمكنه تسجيل الدخول',
+ 'End of term': 'نهاية الفصل الدراسي',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": 'عائلات '
+                                                                                                                                                                                                                                                 'طلاب '
+                                                                                                                                                                                                                                                 'هذا '
+                                                                                                                                                                                                                                                 'العام. '
+                                                                                                                                                                                                                                                 'تُعدّ '
+                                                                                                                                                                                                                                                 'العائلة '
+                                                                                                                                                                                                                                                 'قد '
+                                                                                                                                                                                                                                                 'سجّلت '
+                                                                                                                                                                                                                                                 'الدخول '
+                                                                                                                                                                                                                                                 'عندما '
+                                                                                                                                                                                                                                                 'يسجّل '
+                                                                                                                                                                                                                                                 'أحد '
+                                                                                                                                                                                                                                                 'الوالدين '
+                                                                                                                                                                                                                                                 'الدخول '
+                                                                                                                                                                                                                                                 'إلى '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'أو '
+                                                                                                                                                                                                                                                 'School '
+                                                                                                                                                                                                                                                 'Connect، '
+                                                                                                                                                                                                                                                 'أو '
+                                                                                                                                                                                                                                                 'يستخدم '
+                                                                                                                                                                                                                                                 'التطبيق. '
+                                                                                                                                                                                                                                                 'يُستبعد '
+                                                                                                                                                                                                                                                 'الوالدان '
+                                                                                                                                                                                                                                                 'الذين '
+                                                                                                                                                                                                                                                 'هم '
+                                                                                                                                                                                                                                                 'من '
+                                                                                                                                                                                                                                                 'الموظفين '
+                                                                                                                                                                                                                                                 'أيضًا، '
+                                                                                                                                                                                                                                                 'لأنهم '
+                                                                                                                                                                                                                                                 'يسجّلون '
+                                                                                                                                                                                                                                                 'الدخول '
+                                                                                                                                                                                                                                                 'للعمل. '
+                                                                                                                                                                                                                                                 'تسجيلات '
+                                                                                                                                                                                                                                                 'الدخول '
+                                                                                                                                                                                                                                                 'الأسبوعية '
+                                                                                                                                                                                                                                                 'مأخوذة '
+                                                                                                                                                                                                                                                 'من '
+                                                                                                                                                                                                                                                 'سجل '
+                                                                                                                                                                                                                                                 'Gibbon.',
+ 'Families using the app': 'عائلات تستخدم التطبيق',
+ 'Last signed in {date}': 'آخر تسجيل دخول: {date}',
+ 'Never signed in': 'لم يسجّل الدخول قط',
+ 'No form group': 'بدون صف دراسي',
+ 'No parent can sign in': 'لا يمكن لأي من الوالدين تسجيل الدخول',
+ 'Parents are staff': 'الوالدان من الموظفين',
+ 'Parents signing in each week': 'تسجيل دخول الوالدين كل أسبوع',
+ 'Signed in before this school year': 'سجّل الدخول قبل هذا العام الدراسي',
+ 'Signed in before this term': 'سجّل الدخول قبل هذا الفصل الدراسي',
+ 'Signed in this school year': 'سجّل الدخول هذا العام الدراسي',
+ 'Signed in this term': 'سجّل الدخول هذا الفصل الدراسي',
+ 'uses the app': 'يستخدم التطبيق'}
 
 P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف واحد على الأقل', 'حرفان على الأقل', '{count} أحرف على الأقل', '{count} حرفًا على الأقل', '{count} حرف على الأقل'),
  'Behaviour records saved for {count} student!': ('تم حفظ سجلات السلوك لـ {count} طالب!',
@@ -1052,7 +1107,20 @@ P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف 
                                                                   'محدد في الطلبات المفتوحة (معلق أو قائمة الانتظار): {count}',
                                                                   'محدد في الطلبات المفتوحة (معلق أو قائمة الانتظار): {count}',
                                                                   'محدد في الطلبات المفتوحة (معلق أو قائمة الانتظار): {count}'),
- '{count} follow-up': ('المتابعات: {count}', 'المتابعات: {count}', 'المتابعات: {count}', 'المتابعات: {count}', 'المتابعات: {count}', 'المتابعات: {count}')}
+ '{count} follow-up': ('المتابعات: {count}', 'المتابعات: {count}', 'المتابعات: {count}', 'المتابعات: {count}', 'المتابعات: {count}', 'المتابعات: {count}'),
+ '{count} family uses the app': ('عائلات تستخدم التطبيق: {count}',
+                                 'عائلات تستخدم التطبيق: {count}',
+                                 'عائلات تستخدم التطبيق: {count}',
+                                 'عائلات تستخدم التطبيق: {count}',
+                                 'عائلات تستخدم التطبيق: {count}',
+                                 'عائلات تستخدم التطبيق: {count}'),
+ '{count} parent': ('الوالدان: {count}', 'الوالدان: {count}', 'الوالدان: {count}', 'الوالدان: {count}', 'الوالدان: {count}', 'الوالدان: {count}'),
+ '{count} student this year is not in a family, so their parents are not counted.': ('طلاب هذا العام غير المرتبطين بعائلة: {count}، لذا لا يُحتسب والداهم.',
+                                                                                     'طلاب هذا العام غير المرتبطين بعائلة: {count}، لذا لا يُحتسب والداهم.',
+                                                                                     'طلاب هذا العام غير المرتبطين بعائلة: {count}، لذا لا يُحتسب والداهم.',
+                                                                                     'طلاب هذا العام غير المرتبطين بعائلة: {count}، لذا لا يُحتسب والداهم.',
+                                                                                     'طلاب هذا العام غير المرتبطين بعائلة: {count}، لذا لا يُحتسب والداهم.',
+                                                                                     'طلاب هذا العام غير المرتبطين بعائلة: {count}، لذا لا يُحتسب والداهم.')}
 
 GAPS = {'Auto-Enrol Courses?': 'التسجيل التلقائي في المناهج؟',
  'Data Updates': 'تحديثات البيانات',

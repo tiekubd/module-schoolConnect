@@ -552,7 +552,30 @@ T = {'A punctuation mark or space': '句読点またはスペース',
  'No year group': '学年なし',
  'Received each month': '月別の受付数',
  'View records': '記録を見る',
- 'Recorded by {name}': '記録者: {name}'}
+ 'Recorded by {name}': '記録者: {name}',
+ 'App': 'アプリ',
+ "Can't sign in": 'ログインできません',
+ 'End of term': '学期末',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": '今年度の生徒の家族です。保護者が '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'または '
+                                                                                                                                                                                                                                                 'School '
+                                                                                                                                                                                                                                                 'Connect '
+                                                                                                                                                                                                                                                 'にログインした場合、またはアプリを使った場合に、その家族はログインしたものとします。職員でもある保護者は、仕事のためにログインするため数えません。週ごとのログイン数は '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'のログから取得しています。',
+ 'Families using the app': 'アプリを使っている家族',
+ 'Last signed in {date}': '最終ログイン {date}',
+ 'Never signed in': '一度もログインしていない',
+ 'No form group': 'ホームルームなし',
+ 'No parent can sign in': 'ログインできる保護者がいない',
+ 'Parents are staff': '保護者が職員',
+ 'Parents signing in each week': '週ごとの保護者のログイン',
+ 'Signed in before this school year': '今年度より前にログイン',
+ 'Signed in before this term': '今学期より前にログイン',
+ 'Signed in this school year': '今年度にログイン',
+ 'Signed in this term': '今学期にログイン',
+ 'uses the app': 'アプリを使用'}
 
 P = {'At least {count} character': ('{count}文字以上',),
  'Behaviour records saved for {count} student!': ('{count}人の生徒の行動記録を保存しました！',),
@@ -607,7 +630,10 @@ P = {'At least {count} character': ('{count}文字以上',),
  '{count} application': ('出願 {count}件',),
  '{count} more started but not submitted': ('ほかに開始・未提出 {count}件',),
  'Ticked on {count} open application (Pending or Waiting List)': ('未決の出願 {count}件（審査中・補欠）のうち',),
- '{count} follow-up': ('フォローアップ {count}件',)}
+ '{count} follow-up': ('フォローアップ {count}件',),
+ '{count} family uses the app': ('アプリを使っている家族 {count}',),
+ '{count} parent': ('保護者 {count}人',),
+ '{count} student this year is not in a family, so their parents are not counted.': ('今年度の生徒 {count}人が家族に登録されていないため、その保護者は数えていません。',)}
 
 EXTRA = {'Present - Late': '出席 - 遅刻', 'Present - Offsite': '出席 - 校外',
          'Formative': '形成的評価', 'Summative': '総括的評価', 'Not Classified': '未分類'}

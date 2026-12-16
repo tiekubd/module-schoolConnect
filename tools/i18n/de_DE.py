@@ -955,7 +955,72 @@ T = {'A punctuation mark or space': 'Ein Satzzeichen oder ein Leerzeichen',
  'No year group': 'Keine Jahrgangsstufe',
  'Received each month': 'Eingang pro Monat',
  'View records': 'Einträge anzeigen',
- 'Recorded by {name}': 'Erfasst von {name}'}
+ 'Recorded by {name}': 'Erfasst von {name}',
+ 'App': 'App',
+ "Can't sign in": 'Kann sich nicht anmelden',
+ 'End of term': 'Halbjahresende',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": 'Familien '
+                                                                                                                                                                                                                                                 'der '
+                                                                                                                                                                                                                                                 'Schüler/innen '
+                                                                                                                                                                                                                                                 'dieses '
+                                                                                                                                                                                                                                                 'Schuljahres. '
+                                                                                                                                                                                                                                                 'Eine '
+                                                                                                                                                                                                                                                 'Familie '
+                                                                                                                                                                                                                                                 'hat '
+                                                                                                                                                                                                                                                 'sich '
+                                                                                                                                                                                                                                                 'angemeldet, '
+                                                                                                                                                                                                                                                 'wenn '
+                                                                                                                                                                                                                                                 'sich '
+                                                                                                                                                                                                                                                 'ein '
+                                                                                                                                                                                                                                                 'Elternteil '
+                                                                                                                                                                                                                                                 'bei '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'oder '
+                                                                                                                                                                                                                                                 'School '
+                                                                                                                                                                                                                                                 'Connect '
+                                                                                                                                                                                                                                                 'angemeldet '
+                                                                                                                                                                                                                                                 'oder '
+                                                                                                                                                                                                                                                 'die '
+                                                                                                                                                                                                                                                 'App '
+                                                                                                                                                                                                                                                 'benutzt '
+                                                                                                                                                                                                                                                 'hat. '
+                                                                                                                                                                                                                                                 'Eltern, '
+                                                                                                                                                                                                                                                 'die '
+                                                                                                                                                                                                                                                 'auch '
+                                                                                                                                                                                                                                                 'Mitarbeiter/innen '
+                                                                                                                                                                                                                                                 'sind, '
+                                                                                                                                                                                                                                                 'werden '
+                                                                                                                                                                                                                                                 'nicht '
+                                                                                                                                                                                                                                                 'gezählt, '
+                                                                                                                                                                                                                                                 'da '
+                                                                                                                                                                                                                                                 'sie '
+                                                                                                                                                                                                                                                 'sich '
+                                                                                                                                                                                                                                                 'für '
+                                                                                                                                                                                                                                                 'die '
+                                                                                                                                                                                                                                                 'Arbeit '
+                                                                                                                                                                                                                                                 'anmelden. '
+                                                                                                                                                                                                                                                 'Die '
+                                                                                                                                                                                                                                                 'Anmeldungen '
+                                                                                                                                                                                                                                                 'pro '
+                                                                                                                                                                                                                                                 'Woche '
+                                                                                                                                                                                                                                                 'stammen '
+                                                                                                                                                                                                                                                 'aus '
+                                                                                                                                                                                                                                                 'dem '
+                                                                                                                                                                                                                                                 'Protokoll '
+                                                                                                                                                                                                                                                 'von '
+                                                                                                                                                                                                                                                 'Gibbon.',
+ 'Families using the app': 'Familien, die die App nutzen',
+ 'Last signed in {date}': 'Zuletzt angemeldet am {date}',
+ 'Never signed in': 'Nie angemeldet',
+ 'No form group': 'Keine Klasse',
+ 'No parent can sign in': 'Kein Elternteil kann sich anmelden',
+ 'Parents are staff': 'Eltern sind Mitarbeiter/innen',
+ 'Parents signing in each week': 'Eltern-Anmeldungen pro Woche',
+ 'Signed in before this school year': 'Vor diesem Schuljahr angemeldet',
+ 'Signed in before this term': 'Vor diesem Halbjahr angemeldet',
+ 'Signed in this school year': 'In diesem Schuljahr angemeldet',
+ 'Signed in this term': 'In diesem Halbjahr angemeldet',
+ 'uses the app': 'nutzt die App'}
 
 P = {'At least {count} character': ('Mindestens {count} Zeichen', 'Mindestens {count} Zeichen'),
  'Behaviour records saved for {count} student!': ('Verhaltenseintrag für {count} Schüler/in gespeichert!', 'Verhaltenseinträge für {count} Schüler/innen gespeichert!'),
@@ -1011,7 +1076,11 @@ P = {'At least {count} character': ('Mindestens {count} Zeichen', 'Mindestens {c
  '{count} more started but not submitted': ('{count} weitere begonnen, aber nicht abgeschickt', '{count} weitere begonnen, aber nicht abgeschickt'),
  'Ticked on {count} open application (Pending or Waiting List)': ('Abgehakt bei {count} offenen Bewerbung (ausstehend oder Warteliste)',
                                                                   'Abgehakt bei {count} offenen Bewerbungen (ausstehend oder Warteliste)'),
- '{count} follow-up': ('{count} Nachverfolgung', '{count} Nachverfolgungen')}
+ '{count} follow-up': ('{count} Nachverfolgung', '{count} Nachverfolgungen'),
+ '{count} family uses the app': ('{count} Familie nutzt die App', '{count} Familien nutzen die App'),
+ '{count} parent': ('{count} Elternteil', '{count} Elternteile'),
+ '{count} student this year is not in a family, so their parents are not counted.': ('{count} Schüler/in dieses Schuljahres gehört zu keiner Familie, daher werden die Eltern nicht gezählt.',
+                                                                                     '{count} Schüler/innen dieses Schuljahres gehören zu keiner Familie, daher werden ihre Eltern nicht gezählt.')}
 
 EXTRA = {'Formative': 'Formativ', 'Not Classified': 'Nicht klassifiziert', 'Present - Late': 'Anwesend - Verspätet', 'Present - Offsite': 'Anwesend - Außer Haus', 'Summative': 'Summativ'}
 

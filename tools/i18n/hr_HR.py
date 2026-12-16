@@ -942,7 +942,63 @@ T = {'A punctuation mark or space': 'Interpunkcijski znak ili razmak',
  'No year group': 'Bez razreda',
  'Received each month': 'Zaprimljeno po mjesecima',
  'View records': 'Prikaži zapise',
- 'Recorded by {name}': 'Zapisao/la: {name}'}
+ 'Recorded by {name}': 'Zapisao/la: {name}',
+ 'App': 'Aplikacija',
+ "Can't sign in": 'Ne može se prijaviti',
+ 'End of term': 'Kraj polugodišta',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": 'Obitelji '
+                                                                                                                                                                                                                                                 'ovogodišnjih '
+                                                                                                                                                                                                                                                 'učenika. '
+                                                                                                                                                                                                                                                 'Obitelj '
+                                                                                                                                                                                                                                                 'se '
+                                                                                                                                                                                                                                                 'prijavila '
+                                                                                                                                                                                                                                                 'kada '
+                                                                                                                                                                                                                                                 'se '
+                                                                                                                                                                                                                                                 'roditelj '
+                                                                                                                                                                                                                                                 'prijavio '
+                                                                                                                                                                                                                                                 'u '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'ili '
+                                                                                                                                                                                                                                                 'School '
+                                                                                                                                                                                                                                                 'Connect, '
+                                                                                                                                                                                                                                                 'ili '
+                                                                                                                                                                                                                                                 'je '
+                                                                                                                                                                                                                                                 'koristio '
+                                                                                                                                                                                                                                                 'aplikaciju. '
+                                                                                                                                                                                                                                                 'Roditelji '
+                                                                                                                                                                                                                                                 'koji '
+                                                                                                                                                                                                                                                 'su '
+                                                                                                                                                                                                                                                 'ujedno '
+                                                                                                                                                                                                                                                 'i '
+                                                                                                                                                                                                                                                 'djelatnici '
+                                                                                                                                                                                                                                                 'ne '
+                                                                                                                                                                                                                                                 'broje '
+                                                                                                                                                                                                                                                 'se '
+                                                                                                                                                                                                                                                 'jer '
+                                                                                                                                                                                                                                                 'se '
+                                                                                                                                                                                                                                                 'prijavljuju '
+                                                                                                                                                                                                                                                 'zbog '
+                                                                                                                                                                                                                                                 'posla. '
+                                                                                                                                                                                                                                                 'Prijave '
+                                                                                                                                                                                                                                                 'po '
+                                                                                                                                                                                                                                                 'tjednima '
+                                                                                                                                                                                                                                                 'preuzete '
+                                                                                                                                                                                                                                                 'su '
+                                                                                                                                                                                                                                                 'iz '
+                                                                                                                                                                                                                                                 'Gibbonova '
+                                                                                                                                                                                                                                                 'zapisnika.',
+ 'Families using the app': 'Obitelji koje koriste aplikaciju',
+ 'Last signed in {date}': 'Zadnja prijava {date}',
+ 'Never signed in': 'Nikada se nije prijavio',
+ 'No form group': 'Bez razrednog odjela',
+ 'No parent can sign in': 'Nijedan roditelj se ne može prijaviti',
+ 'Parents are staff': 'Roditelji su djelatnici',
+ 'Parents signing in each week': 'Prijave roditelja po tjednima',
+ 'Signed in before this school year': 'Prijava prije ove školske godine',
+ 'Signed in before this term': 'Prijava prije ovog polugodišta',
+ 'Signed in this school year': 'Prijava ove školske godine',
+ 'Signed in this term': 'Prijava ovog polugodišta',
+ 'uses the app': 'koristi aplikaciju'}
 
 P = {'All {count} class done for today': ('Današnja nastava je završena ({count} sat)', 'Današnja nastava je završena ({count} sata)', 'Današnja nastava je završena ({count} sati)'),
  'At least {count} character': ('Barem {count} znak', 'Barem {count} znaka', 'Barem {count} znakova'),
@@ -1007,7 +1063,12 @@ P = {'All {count} class done for today': ('Današnja nastava je završena ({coun
  'Ticked on {count} open application (Pending or Waiting List)': ('Označeno na otvorenim prijavama (na čekanju ili lista čekanja): {count}',
                                                                   'Označeno na otvorenim prijavama (na čekanju ili lista čekanja): {count}',
                                                                   'Označeno na otvorenim prijavama (na čekanju ili lista čekanja): {count}'),
- '{count} follow-up': ('Daljnja praćenja: {count}', 'Daljnja praćenja: {count}', 'Daljnja praćenja: {count}')}
+ '{count} follow-up': ('Daljnja praćenja: {count}', 'Daljnja praćenja: {count}', 'Daljnja praćenja: {count}'),
+ '{count} family uses the app': ('Obitelji koje koriste aplikaciju: {count}', 'Obitelji koje koriste aplikaciju: {count}', 'Obitelji koje koriste aplikaciju: {count}'),
+ '{count} parent': ('Roditelji: {count}', 'Roditelji: {count}', 'Roditelji: {count}'),
+ '{count} student this year is not in a family, so their parents are not counted.': ('Ovogodišnji učenici bez obitelji: {count}, pa se njihovi roditelji ne broje.',
+                                                                                     'Ovogodišnji učenici bez obitelji: {count}, pa se njihovi roditelji ne broje.',
+                                                                                     'Ovogodišnji učenici bez obitelji: {count}, pa se njihovi roditelji ne broje.')}
 
 EXTRA = {'Present - Late': 'Prisutan - kasni', 'Present - Offsite': 'Prisutan - izvan škole',
          'Formative': 'Formativno', 'Summative': 'Sumativno', 'Not Classified': 'Nerazvrstano'}

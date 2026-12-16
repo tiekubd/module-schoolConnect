@@ -866,7 +866,58 @@ T = {'A punctuation mark or space': 'Bir noktalama işareti veya boşluk',
  'No year group': 'Sınıf seviyesi yok',
  'Received each month': 'Aylık alınan',
  'View records': 'Kayıtları görüntüle',
- 'Recorded by {name}': 'Kaydeden: {name}'}
+ 'Recorded by {name}': 'Kaydeden: {name}',
+ 'App': 'Uygulama',
+ "Can't sign in": 'Giriş yapamaz',
+ 'End of term': 'Dönem sonu',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": 'Bu '
+                                                                                                                                                                                                                                                 'yılın '
+                                                                                                                                                                                                                                                 'öğrencilerinin '
+                                                                                                                                                                                                                                                 'aileleri. '
+                                                                                                                                                                                                                                                 'Bir '
+                                                                                                                                                                                                                                                 'veli '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'veya '
+                                                                                                                                                                                                                                                 'School '
+                                                                                                                                                                                                                                                 "Connect'e "
+                                                                                                                                                                                                                                                 'giriş '
+                                                                                                                                                                                                                                                 'yaptığında '
+                                                                                                                                                                                                                                                 'ya '
+                                                                                                                                                                                                                                                 'da '
+                                                                                                                                                                                                                                                 'uygulamayı '
+                                                                                                                                                                                                                                                 'kullandığında '
+                                                                                                                                                                                                                                                 'aile '
+                                                                                                                                                                                                                                                 'giriş '
+                                                                                                                                                                                                                                                 'yapmış '
+                                                                                                                                                                                                                                                 'sayılır. '
+                                                                                                                                                                                                                                                 'Aynı '
+                                                                                                                                                                                                                                                 'zamanda '
+                                                                                                                                                                                                                                                 'personel '
+                                                                                                                                                                                                                                                 'olan '
+                                                                                                                                                                                                                                                 'veliler '
+                                                                                                                                                                                                                                                 'sayılmaz, '
+                                                                                                                                                                                                                                                 'çünkü '
+                                                                                                                                                                                                                                                 'iş '
+                                                                                                                                                                                                                                                 'için '
+                                                                                                                                                                                                                                                 'giriş '
+                                                                                                                                                                                                                                                 'yaparlar. '
+                                                                                                                                                                                                                                                 'Haftalık '
+                                                                                                                                                                                                                                                 'girişler '
+                                                                                                                                                                                                                                                 "Gibbon'un "
+                                                                                                                                                                                                                                                 'kayıtlarından '
+                                                                                                                                                                                                                                                 'alınır.',
+ 'Families using the app': 'Uygulamayı kullanan aileler',
+ 'Last signed in {date}': 'Son giriş: {date}',
+ 'Never signed in': 'Hiç giriş yapmadı',
+ 'No form group': 'Şube yok',
+ 'No parent can sign in': 'Hiçbir veli giriş yapamaz',
+ 'Parents are staff': 'Veliler personel',
+ 'Parents signing in each week': 'Her hafta giriş yapan veliler',
+ 'Signed in before this school year': 'Bu öğretim yılından önce giriş yaptı',
+ 'Signed in before this term': 'Bu dönemden önce giriş yaptı',
+ 'Signed in this school year': 'Bu öğretim yılı giriş yaptı',
+ 'Signed in this term': 'Bu dönem giriş yaptı',
+ 'uses the app': 'uygulamayı kullanıyor'}
 
 P = {'At least {count} character': ('En az {count} karakter', 'En az {count} karakter'),
  'Behaviour records saved for {count} student!': ('{count} öğrenci için davranış kaydı kaydedildi!', '{count} öğrenci için davranış kayıtları kaydedildi!'),
@@ -922,7 +973,11 @@ P = {'At least {count} character': ('En az {count} karakter', 'En az {count} kar
  '{count} more started but not submitted': ('{count} tane daha başlanmış ama gönderilmemiş', '{count} tane daha başlanmış ama gönderilmemiş'),
  'Ticked on {count} open application (Pending or Waiting List)': ('{count} açık başvuruda işaretli (beklemede veya bekleme listesinde)',
                                                                   '{count} açık başvuruda işaretli (beklemede veya bekleme listesinde)'),
- '{count} follow-up': ('{count} takip', '{count} takip')}
+ '{count} follow-up': ('{count} takip', '{count} takip'),
+ '{count} family uses the app': ('{count} aile uygulamayı kullanıyor', '{count} aile uygulamayı kullanıyor'),
+ '{count} parent': ('{count} veli', '{count} veli'),
+ '{count} student this year is not in a family, so their parents are not counted.': ('Bu yılın {count} öğrencisi hiçbir ailede değil, bu yüzden velileri sayılmıyor.',
+                                                                                     'Bu yılın {count} öğrencisi hiçbir ailede değil, bu yüzden velileri sayılmıyor.')}
 
 EXTRA = {'Present - Late': 'Mevcut - Geç', 'Present - Offsite': 'Mevcut - Okul Dışında',
          'Formative': 'Biçimlendirici', 'Summative': 'Düzey Belirleyici', 'Not Classified': 'Sınıflandırılmamış'}

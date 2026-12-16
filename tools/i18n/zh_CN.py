@@ -554,7 +554,30 @@ T = {'A punctuation mark or space': '一个标点符号或空格',
  'No year group': '未选年级',
  'Received each month': '每月收到',
  'View records': '查看记录',
- 'Recorded by {name}': '记录人：{name}'}
+ 'Recorded by {name}': '记录人：{name}',
+ 'App': 'App',
+ "Can't sign in": '无法登录',
+ 'End of term': '学期结束',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": '本学年学生的家庭。家长登录 '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 '或 '
+                                                                                                                                                                                                                                                 'School '
+                                                                                                                                                                                                                                                 'Connect，或使用 '
+                                                                                                                                                                                                                                                 'App，即视为该家庭已登录。同时是教职员的家长不计算在内，因为他们登录是为了工作。每周登录数据来自 '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 '的日志。',
+ 'Families using the app': '使用 App 的家庭',
+ 'Last signed in {date}': '最近登录：{date}',
+ 'Never signed in': '从未登录',
+ 'No form group': '未分班级',
+ 'No parent can sign in': '没有家长可以登录',
+ 'Parents are staff': '家长是教职员',
+ 'Parents signing in each week': '每周登录的家长',
+ 'Signed in before this school year': '本学年之前登录',
+ 'Signed in before this term': '本学期之前登录',
+ 'Signed in this school year': '本学年已登录',
+ 'Signed in this term': '本学期已登录',
+ 'uses the app': '使用 App'}
 
 P = {'All {count} class done for today': ('今天全部 {count} 节已完成',),
  'At least {count} character': ('至少 {count} 个字符',),
@@ -609,7 +632,10 @@ P = {'All {count} class done for today': ('今天全部 {count} 节已完成',),
  '{count} application': ('{count} 份申请',),
  '{count} more started but not submitted': ('另有 {count} 份已开始但未提交',),
  'Ticked on {count} open application (Pending or Waiting List)': ('在 {count} 份未结申请中勾选（待处理或候补名单）',),
- '{count} follow-up': ('{count} 条跟进',)}
+ '{count} follow-up': ('{count} 条跟进',),
+ '{count} family uses the app': ('{count} 个家庭使用 App',),
+ '{count} parent': ('{count} 名家长',),
+ '{count} student this year is not in a family, so their parents are not counted.': ('本学年有 {count} 名学生不属于任何家庭，因此其家长未计算在内。',)}
 
 EXTRA = {'Formative': '进展性', 'Not Classified': '未分类', 'Present - Late': '出勤 - 迟到', 'Present - Offsite': '出勤 - 校外', 'Summative': '总结性'}
 

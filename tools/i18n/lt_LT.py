@@ -882,7 +882,61 @@ T = {'A punctuation mark or space': 'Skyrybos ženklas arba tarpas',
  'No year group': 'Be klasės',
  'Received each month': 'Gauta kiekvieną mėnesį',
  'View records': 'Peržiūrėti įrašus',
- 'Recorded by {name}': 'Įrašė: {name}'}
+ 'Recorded by {name}': 'Įrašė: {name}',
+ 'App': 'Programėlė',
+ "Can't sign in": 'Negali prisijungti',
+ 'End of term': 'Trimestro pabaiga',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": 'Šių '
+                                                                                                                                                                                                                                                 'metų '
+                                                                                                                                                                                                                                                 'mokinių '
+                                                                                                                                                                                                                                                 'šeimos. '
+                                                                                                                                                                                                                                                 'Šeima '
+                                                                                                                                                                                                                                                 'laikoma '
+                                                                                                                                                                                                                                                 'prisijungusia, '
+                                                                                                                                                                                                                                                 'kai '
+                                                                                                                                                                                                                                                 'vienas '
+                                                                                                                                                                                                                                                 'iš '
+                                                                                                                                                                                                                                                 'tėvų '
+                                                                                                                                                                                                                                                 'prisijungė '
+                                                                                                                                                                                                                                                 'prie '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'ar '
+                                                                                                                                                                                                                                                 'School '
+                                                                                                                                                                                                                                                 'Connect '
+                                                                                                                                                                                                                                                 'arba '
+                                                                                                                                                                                                                                                 'naudojosi '
+                                                                                                                                                                                                                                                 'programėle. '
+                                                                                                                                                                                                                                                 'Tėvai, '
+                                                                                                                                                                                                                                                 'kurie '
+                                                                                                                                                                                                                                                 'kartu '
+                                                                                                                                                                                                                                                 'yra '
+                                                                                                                                                                                                                                                 'ir '
+                                                                                                                                                                                                                                                 'darbuotojai, '
+                                                                                                                                                                                                                                                 'neskaičiuojami, '
+                                                                                                                                                                                                                                                 'nes '
+                                                                                                                                                                                                                                                 'jie '
+                                                                                                                                                                                                                                                 'prisijungia '
+                                                                                                                                                                                                                                                 'darbo '
+                                                                                                                                                                                                                                                 'reikalais. '
+                                                                                                                                                                                                                                                 'Prisijungimai '
+                                                                                                                                                                                                                                                 'kiekvieną '
+                                                                                                                                                                                                                                                 'savaitę '
+                                                                                                                                                                                                                                                 'imami '
+                                                                                                                                                                                                                                                 'iš '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'žurnalo.',
+ 'Families using the app': 'Šeimos, naudojančios programėlę',
+ 'Last signed in {date}': 'Paskutinį kartą prisijungė {date}',
+ 'Never signed in': 'Niekada neprisijungė',
+ 'No form group': 'Be klasės',
+ 'No parent can sign in': 'Nė vienas iš tėvų negali prisijungti',
+ 'Parents are staff': 'Tėvai yra darbuotojai',
+ 'Parents signing in each week': 'Tėvų prisijungimai kiekvieną savaitę',
+ 'Signed in before this school year': 'Prisijungė iki šių mokslo metų',
+ 'Signed in before this term': 'Prisijungė iki šio trimestro',
+ 'Signed in this school year': 'Prisijungė šiais mokslo metais',
+ 'Signed in this term': 'Prisijungė šį trimestrą',
+ 'uses the app': 'naudojasi programėle'}
 
 P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})'),
  'At least {count} character': ('Bent {count} simbolis', 'Bent {count} simboliai', 'Bent {count} simbolių'),
@@ -943,7 +997,12 @@ P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({c
  'Ticked on {count} open application (Pending or Waiting List)': ('Pažymėta atviruose prašymuose (laukiama arba laukiančiųjų sąraše): {count}',
                                                                   'Pažymėta atviruose prašymuose (laukiama arba laukiančiųjų sąraše): {count}',
                                                                   'Pažymėta atviruose prašymuose (laukiama arba laukiančiųjų sąraše): {count}'),
- '{count} follow-up': ('Tolesni veiksmai: {count}', 'Tolesni veiksmai: {count}', 'Tolesni veiksmai: {count}')}
+ '{count} follow-up': ('Tolesni veiksmai: {count}', 'Tolesni veiksmai: {count}', 'Tolesni veiksmai: {count}'),
+ '{count} family uses the app': ('Šeimos, naudojančios programėlę: {count}', 'Šeimos, naudojančios programėlę: {count}', 'Šeimos, naudojančios programėlę: {count}'),
+ '{count} parent': ('Tėvai: {count}', 'Tėvai: {count}', 'Tėvai: {count}'),
+ '{count} student this year is not in a family, so their parents are not counted.': ('Šių metų mokiniai be šeimos: {count}, todėl jų tėvai neskaičiuojami.',
+                                                                                     'Šių metų mokiniai be šeimos: {count}, todėl jų tėvai neskaičiuojami.',
+                                                                                     'Šių metų mokiniai be šeimos: {count}, todėl jų tėvai neskaičiuojami.')}
 
 EXTRA = {'Present - Late': 'Atvyko - pavėlavo', 'Present - Offsite': 'Atvyko - ne mokykloje',
          'Formative': 'Formuojamasis', 'Summative': 'Apibendrinamasis', 'Not Classified': 'Neklasifikuota'}

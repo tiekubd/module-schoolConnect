@@ -1009,7 +1009,65 @@ T = {'A punctuation mark or space': 'Një shenjë pikësimi ose hapësirë',
  'No year group': 'Pa klasë',
  'Received each month': 'Të marra çdo muaj',
  'View records': 'Shiko regjistrimet',
- 'Recorded by {name}': 'Regjistruar nga {name}'}
+ 'Recorded by {name}': 'Regjistruar nga {name}',
+ 'App': 'Aplikacioni',
+ "Can't sign in": 'Nuk mund të hyjë',
+ 'End of term': 'Fundi i periudhës',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": 'Familjet '
+                                                                                                                                                                                                                                                 'e '
+                                                                                                                                                                                                                                                 'nxënësve '
+                                                                                                                                                                                                                                                 'të '
+                                                                                                                                                                                                                                                 'këtij '
+                                                                                                                                                                                                                                                 'viti. '
+                                                                                                                                                                                                                                                 'Një '
+                                                                                                                                                                                                                                                 'familje '
+                                                                                                                                                                                                                                                 'ka '
+                                                                                                                                                                                                                                                 'hyrë '
+                                                                                                                                                                                                                                                 'kur '
+                                                                                                                                                                                                                                                 'një '
+                                                                                                                                                                                                                                                 'prind '
+                                                                                                                                                                                                                                                 'ka '
+                                                                                                                                                                                                                                                 'hyrë '
+                                                                                                                                                                                                                                                 'në '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'ose '
+                                                                                                                                                                                                                                                 'School '
+                                                                                                                                                                                                                                                 'Connect, '
+                                                                                                                                                                                                                                                 'ose '
+                                                                                                                                                                                                                                                 'ka '
+                                                                                                                                                                                                                                                 'përdorur '
+                                                                                                                                                                                                                                                 'aplikacionin. '
+                                                                                                                                                                                                                                                 'Prindërit '
+                                                                                                                                                                                                                                                 'që '
+                                                                                                                                                                                                                                                 'janë '
+                                                                                                                                                                                                                                                 'edhe '
+                                                                                                                                                                                                                                                 'punonjës '
+                                                                                                                                                                                                                                                 'nuk '
+                                                                                                                                                                                                                                                 'numërohen, '
+                                                                                                                                                                                                                                                 'sepse '
+                                                                                                                                                                                                                                                 'hyjnë '
+                                                                                                                                                                                                                                                 'për '
+                                                                                                                                                                                                                                                 'punë. '
+                                                                                                                                                                                                                                                 'Hyrjet '
+                                                                                                                                                                                                                                                 'çdo '
+                                                                                                                                                                                                                                                 'javë '
+                                                                                                                                                                                                                                                 'vijnë '
+                                                                                                                                                                                                                                                 'nga '
+                                                                                                                                                                                                                                                 'regjistri '
+                                                                                                                                                                                                                                                 'i '
+                                                                                                                                                                                                                                                 'Gibbon.',
+ 'Families using the app': 'Familjet që përdorin aplikacionin',
+ 'Last signed in {date}': 'Hyrja e fundit më {date}',
+ 'Never signed in': 'Nuk ka hyrë kurrë',
+ 'No form group': 'Pa klasë',
+ 'No parent can sign in': 'Asnjë prind nuk mund të hyjë',
+ 'Parents are staff': 'Prindërit janë punonjës',
+ 'Parents signing in each week': 'Prindërit që hyjnë çdo javë',
+ 'Signed in before this school year': 'Ka hyrë para këtij viti shkollor',
+ 'Signed in before this term': 'Ka hyrë para kësaj periudhe',
+ 'Signed in this school year': 'Ka hyrë këtë vit shkollor',
+ 'Signed in this term': 'Ka hyrë këtë periudhë',
+ 'uses the app': 'përdor aplikacionin'}
 
 P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count} orët e sotme përfunduan'),
  'At least {count} character': ('Të paktën {count} karakter', 'Të paktën {count} karaktere'),
@@ -1065,7 +1123,11 @@ P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count}
  '{count} more started but not submitted': ('edhe {count} i nisur por i padërguar', 'edhe {count} të nisura por të padërguara'),
  'Ticked on {count} open application (Pending or Waiting List)': ('Shënuar në {count} aplikim të hapur (në pritje ose në listën e pritjes)',
                                                                   'Shënuar në {count} aplikime të hapura (në pritje ose në listën e pritjes)'),
- '{count} follow-up': ('{count} ndjekje', '{count} ndjekje')}
+ '{count} follow-up': ('{count} ndjekje', '{count} ndjekje'),
+ '{count} family uses the app': ('{count} familje përdor aplikacionin', '{count} familje përdorin aplikacionin'),
+ '{count} parent': ('{count} prind', '{count} prindër'),
+ '{count} student this year is not in a family, so their parents are not counted.': ('{count} nxënës i këtij viti nuk është në asnjë familje, prandaj prindërit e tij nuk numërohen.',
+                                                                                     '{count} nxënës të këtij viti nuk janë në asnjë familje, prandaj prindërit e tyre nuk numërohen.')}
 
 EXTRA = {'Present - Late': 'I pranishëm - Vonesë', 'Present - Offsite': 'I pranishëm - Jashtë shkollës',
          'Formative': 'Formuese', 'Summative': 'Përmbledhëse', 'Not Classified': 'E paklasifikuar'}

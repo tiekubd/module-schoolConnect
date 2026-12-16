@@ -987,7 +987,72 @@ T = {'A punctuation mark or space': 'Een leesteken of een spatie',
  'No year group': 'Geen jaargroep',
  'Received each month': 'Ontvangen per maand',
  'View records': 'Registraties bekijken',
- 'Recorded by {name}': 'Vastgelegd door {name}'}
+ 'Recorded by {name}': 'Vastgelegd door {name}',
+ 'App': 'App',
+ "Can't sign in": 'Kan niet inloggen',
+ 'End of term': 'Einde periode',
+ "Families of this year's students. A family has signed in when a parent signed in to Gibbon or School Connect, or used the app. Parents who are also staff are left out, as they sign in for work. Sign-ins each week come from Gibbon's log.": 'Gezinnen '
+                                                                                                                                                                                                                                                 'van '
+                                                                                                                                                                                                                                                 'de '
+                                                                                                                                                                                                                                                 'leerlingen '
+                                                                                                                                                                                                                                                 'van '
+                                                                                                                                                                                                                                                 'dit '
+                                                                                                                                                                                                                                                 'schooljaar. '
+                                                                                                                                                                                                                                                 'Een '
+                                                                                                                                                                                                                                                 'gezin '
+                                                                                                                                                                                                                                                 'heeft '
+                                                                                                                                                                                                                                                 'ingelogd '
+                                                                                                                                                                                                                                                 'als '
+                                                                                                                                                                                                                                                 'een '
+                                                                                                                                                                                                                                                 'ouder '
+                                                                                                                                                                                                                                                 'heeft '
+                                                                                                                                                                                                                                                 'ingelogd '
+                                                                                                                                                                                                                                                 'bij '
+                                                                                                                                                                                                                                                 'Gibbon '
+                                                                                                                                                                                                                                                 'of '
+                                                                                                                                                                                                                                                 'School '
+                                                                                                                                                                                                                                                 'Connect, '
+                                                                                                                                                                                                                                                 'of '
+                                                                                                                                                                                                                                                 'de '
+                                                                                                                                                                                                                                                 'app '
+                                                                                                                                                                                                                                                 'heeft '
+                                                                                                                                                                                                                                                 'gebruikt. '
+                                                                                                                                                                                                                                                 'Ouders '
+                                                                                                                                                                                                                                                 'die '
+                                                                                                                                                                                                                                                 'ook '
+                                                                                                                                                                                                                                                 'medewerker '
+                                                                                                                                                                                                                                                 'zijn, '
+                                                                                                                                                                                                                                                 'tellen '
+                                                                                                                                                                                                                                                 'niet '
+                                                                                                                                                                                                                                                 'mee, '
+                                                                                                                                                                                                                                                 'omdat '
+                                                                                                                                                                                                                                                 'ze '
+                                                                                                                                                                                                                                                 'inloggen '
+                                                                                                                                                                                                                                                 'voor '
+                                                                                                                                                                                                                                                 'hun '
+                                                                                                                                                                                                                                                 'werk. '
+                                                                                                                                                                                                                                                 'De '
+                                                                                                                                                                                                                                                 'inlogs '
+                                                                                                                                                                                                                                                 'per '
+                                                                                                                                                                                                                                                 'week '
+                                                                                                                                                                                                                                                 'komen '
+                                                                                                                                                                                                                                                 'uit '
+                                                                                                                                                                                                                                                 'het '
+                                                                                                                                                                                                                                                 'logboek '
+                                                                                                                                                                                                                                                 'van '
+                                                                                                                                                                                                                                                 'Gibbon.',
+ 'Families using the app': 'Gezinnen die de app gebruiken',
+ 'Last signed in {date}': 'Laatst ingelogd op {date}',
+ 'Never signed in': 'Nooit ingelogd',
+ 'No form group': 'Geen klas',
+ 'No parent can sign in': 'Geen ouder kan inloggen',
+ 'Parents are staff': 'Ouders zijn medewerkers',
+ 'Parents signing in each week': 'Ouders die elke week inloggen',
+ 'Signed in before this school year': 'Ingelogd vóór dit schooljaar',
+ 'Signed in before this term': 'Ingelogd vóór deze periode',
+ 'Signed in this school year': 'Ingelogd dit schooljaar',
+ 'Signed in this term': 'Ingelogd deze periode',
+ 'uses the app': 'gebruikt de app'}
 
 P = {'At least {count} character': ('Minstens {count} teken', 'Minstens {count} tekens'),
  'Behaviour records saved for {count} student!': ('Gedragsnotitie opgeslagen voor {count} leerling!', 'Gedragsnotities opgeslagen voor {count} leerlingen!'),
@@ -1043,7 +1108,11 @@ P = {'At least {count} character': ('Minstens {count} teken', 'Minstens {count} 
  '{count} more started but not submitted': ('nog {count} begonnen maar niet ingediend', 'nog {count} begonnen maar niet ingediend'),
  'Ticked on {count} open application (Pending or Waiting List)': ('Aangevinkt bij {count} open aanmelding (in behandeling of wachtlijst)',
                                                                   'Aangevinkt bij {count} open aanmeldingen (in behandeling of wachtlijst)'),
- '{count} follow-up': ('{count} opvolging', '{count} opvolgingen')}
+ '{count} follow-up': ('{count} opvolging', '{count} opvolgingen'),
+ '{count} family uses the app': ('{count} gezin gebruikt de app', '{count} gezinnen gebruiken de app'),
+ '{count} parent': ('{count} ouder', '{count} ouders'),
+ '{count} student this year is not in a family, so their parents are not counted.': ('{count} leerling van dit schooljaar hoort bij geen gezin, dus de ouders tellen niet mee.',
+                                                                                     '{count} leerlingen van dit schooljaar horen bij geen gezin, dus hun ouders tellen niet mee.')}
 
 EXTRA = {'Present - Late': 'Aanwezig - te laat', 'Present - Offsite': 'Aanwezig - buiten school',
          'Formative': 'Formatief', 'Summative': 'Summatief', 'Not Classified': 'Niet ingedeeld'}
