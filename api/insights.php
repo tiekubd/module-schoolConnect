@@ -1522,8 +1522,12 @@ try {
         }
 
         $mine = $scope === 'own' ? 'AND b.gibbonPersonIDCreator = :me' : '';
-        $stmt = $pdo->prepare("SELECT b.gibbonPersonID, b.date, b.type, b.descriptor, b.level, b.gibbonPersonIDCreator
+        $stmt = $pdo->prepare("SELECT b.gibbonBehaviourID, b.gibbonPersonID, b.date, b.type, b.descriptor, b.level,
+                b.gibbonPersonIDCreator, b.comment,
+                c.title AS creatorTitle, c.preferredName AS creatorPreferred, c.surname AS creatorSurname,
+                (SELECT COUNT(*) FROM gibbonBehaviourFollowUp f WHERE f.gibbonBehaviourID = b.gibbonBehaviourID) AS followUps
             FROM gibbonBehaviour b
+            LEFT JOIN gibbonPerson c ON (c.gibbonPersonID = b.gibbonPersonIDCreator)
             WHERE b.gibbonSchoolYearID = :year AND b.date BETWEEN :start AND :until $mine
             ORDER BY b.date, b.gibbonBehaviourID");
         $params = ['year' => $yearID, 'start' => $start, 'until' => $until];
@@ -1533,6 +1537,7 @@ try {
         $summary = $zero;
         $students = [];
         $recorders = [];
+        $records = [];  // 1.16.33+: every record, for the list (newest first below)
         foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $b) {
             $pid = (int) $b['gibbonPersonID'];
             if (!isset($people[$pid])) continue;  // not a current student
@@ -1563,8 +1568,20 @@ try {
             if ($key === 'negative') $st['lastNegative'] = $rec;
             if ($key === 'positive') $st['lastPositive'] = $rec;
             unset($st);
+            // The record itself. Its date is the incident date; the timestamp is
+            // left out because Gibbon updates it on every edit or follow-up.
+            $records[] = [
+                'id' => (string) $b['gibbonBehaviourID'], 'date' => $b['date'], 'type' => $b['type'],
+                'descriptor' => (string) $b['descriptor'], 'level' => (string) $b['level'],
+                'comment' => (string) $b['comment'], 'followUps' => (int) $b['followUps'],
+                'recordedBy' => trim(($b['creatorPreferred'] ?? '') . ' ' . ($b['creatorSurname'] ?? '')),
+                'personID' => (string) $p['gibbonPersonID'], 'firstName' => $p['firstName'],
+                'preferredName' => $p['preferredName'], 'surname' => $p['surname'], 'image_240' => $p['image_240'],
+                'formGroup' => $p['formGroup'], 'yearGroup' => $p['yearGroup'],
+            ];
         }
         ksort($weeks);
+        $records = array_reverse($records);  // newest first (date, then entry order)
 
         $students = array_values($students);
         usort($students, fn($a, $b) => [$b['negative'], $b['lastNegative']['date'] ?? '', $b['positive'], $a['_seq'], $a['surname'], $a['preferredName']]
@@ -1594,6 +1611,7 @@ try {
             'weeks'      => $outWeeks,   // [{week, start, end, positive, negative, observation}]
             'yearGroups' => $outYG,      // year groups with current students, in order
             'students'   => $students,   // students with records, most negative first
+            'records'    => $records,    // 1.16.33+: each record, newest first
         ]);
         exit;
     }
