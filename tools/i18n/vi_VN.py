@@ -1025,7 +1025,50 @@ T = {'A punctuation mark or space': 'Một dấu câu hoặc khoảng trắng',
                                                                                                                                                                                                  'nghỉ.',
  'Did not return from {year}': 'Không quay lại từ {year}',
  'Left this year': 'Nghỉ trong năm nay',
- 'New this year': 'Mới trong năm nay'}
+ 'New this year': 'Mới trong năm nay',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": 'Đếm '
+                                                                                                                                                                                                                                'như '
+                                                                                                                                                                                                                                'trang '
+                                                                                                                                                                                                                                '"Quản '
+                                                                                                                                                                                                                                'lý '
+                                                                                                                                                                                                                                'hồ '
+                                                                                                                                                                                                                                'sơ" '
+                                                                                                                                                                                                                                'của '
+                                                                                                                                                                                                                                'Gibbon: '
+                                                                                                                                                                                                                                'hồ '
+                                                                                                                                                                                                                                'sơ '
+                                                                                                                                                                                                                                'cho '
+                                                                                                                                                                                                                                'năm '
+                                                                                                                                                                                                                                'học '
+                                                                                                                                                                                                                                'này, '
+                                                                                                                                                                                                                                'theo '
+                                                                                                                                                                                                                                'năm '
+                                                                                                                                                                                                                                'học '
+                                                                                                                                                                                                                                'đăng '
+                                                                                                                                                                                                                                'ký, '
+                                                                                                                                                                                                                                'hoặc '
+                                                                                                                                                                                                                                'năm '
+                                                                                                                                                                                                                                'nhận '
+                                                                                                                                                                                                                                'hồ '
+                                                                                                                                                                                                                                'sơ '
+                                                                                                                                                                                                                                'nếu '
+                                                                                                                                                                                                                                'không '
+                                                                                                                                                                                                                                'chọn '
+                                                                                                                                                                                                                                'năm. '
+                                                                                                                                                                                                                                'Hồ '
+                                                                                                                                                                                                                                'sơ '
+                                                                                                                                                                                                                                'đã '
+                                                                                                                                                                                                                                'bắt '
+                                                                                                                                                                                                                                'đầu '
+                                                                                                                                                                                                                                'nhưng '
+                                                                                                                                                                                                                                'chưa '
+                                                                                                                                                                                                                                'nộp '
+                                                                                                                                                                                                                                'chỉ '
+                                                                                                                                                                                                                                'được '
+                                                                                                                                                                                                                                'đếm.',
+ 'No applications for this school year yet.': 'Chưa có hồ sơ cho năm học này.',
+ 'No year group': 'Không có khối lớp',
+ 'Received each month': 'Nhận theo tháng'}
 
 P = {'All {count} class done for today': ('Đã xong cả {count} tiết học hôm nay',),
  'At least {count} character': ('Ít nhất {count} ký tự',),
@@ -1076,7 +1119,10 @@ P = {'All {count} class done for today': ('Đã xong cả {count} tiết học h
  '{done} of {count} student with a negative record': ('{done}/{count} học sinh có bản ghi tiêu cực',),
  '{count} left': ('{count} nghỉ',),
  '{count} new': ('{count} mới',),
- '{count} student enrolled in {year}': ('{count} học sinh đăng ký năm {year}',)}
+ '{count} student enrolled in {year}': ('{count} học sinh đăng ký năm {year}',),
+ '{count} application': ('{count} hồ sơ',),
+ '{count} more started but not submitted': ('thêm {count} hồ sơ đã bắt đầu nhưng chưa nộp',),
+ 'Ticked on {count} open application (Pending or Waiting List)': ('Đã đánh dấu trên {count} hồ sơ đang mở (đang chờ hoặc danh sách chờ)',)}
 
 EXTRA = {'Present - Late': 'Có mặt - Đi muộn', 'Present - Offsite': 'Có mặt - Ngoài trường',
          'Formative': 'Thường xuyên', 'Summative': 'Định kỳ', 'Not Classified': 'Chưa phân loại'}

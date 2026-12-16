@@ -927,7 +927,47 @@ T = {'A punctuation mark or space': 'Un semn de punctuație sau un spațiu',
                                                                                                                                                                                                  'plecați.',
  'Did not return from {year}': 'Nu s-au întors din {year}',
  'Left this year': 'Plecați anul acesta',
- 'New this year': 'Noi anul acesta'}
+ 'New this year': 'Noi anul acesta',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": 'Numărate '
+                                                                                                                                                                                                                                'ca '
+                                                                                                                                                                                                                                'în '
+                                                                                                                                                                                                                                '„Gestionare '
+                                                                                                                                                                                                                                'cereri” '
+                                                                                                                                                                                                                                'din '
+                                                                                                                                                                                                                                'Gibbon: '
+                                                                                                                                                                                                                                'cereri '
+                                                                                                                                                                                                                                'pentru '
+                                                                                                                                                                                                                                'acest '
+                                                                                                                                                                                                                                'an '
+                                                                                                                                                                                                                                'școlar, '
+                                                                                                                                                                                                                                'după '
+                                                                                                                                                                                                                                'anul '
+                                                                                                                                                                                                                                'pentru '
+                                                                                                                                                                                                                                'care '
+                                                                                                                                                                                                                                'se '
+                                                                                                                                                                                                                                'aplică '
+                                                                                                                                                                                                                                'sau '
+                                                                                                                                                                                                                                'anul '
+                                                                                                                                                                                                                                'în '
+                                                                                                                                                                                                                                'care '
+                                                                                                                                                                                                                                'au '
+                                                                                                                                                                                                                                'fost '
+                                                                                                                                                                                                                                'primite, '
+                                                                                                                                                                                                                                'dacă '
+                                                                                                                                                                                                                                'nu '
+                                                                                                                                                                                                                                's-a '
+                                                                                                                                                                                                                                'ales '
+                                                                                                                                                                                                                                'niciunul. '
+                                                                                                                                                                                                                                'Cererile '
+                                                                                                                                                                                                                                'începute, '
+                                                                                                                                                                                                                                'dar '
+                                                                                                                                                                                                                                'netrimise '
+                                                                                                                                                                                                                                'sunt '
+                                                                                                                                                                                                                                'doar '
+                                                                                                                                                                                                                                'numărate.',
+ 'No applications for this school year yet.': 'Încă nu există cereri pentru acest an școlar.',
+ 'No year group': 'Fără clasă',
+ 'Received each month': 'Primite în fiecare lună'}
 
 P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cele {count} ore de azi s-au încheiat', 'Toate cele {count} de ore de azi s-au încheiat'),
  'At least {count} character': ('Cel puțin {count} caracter', 'Cel puțin {count} caractere', 'Cel puțin {count} de caractere'),
@@ -984,7 +1024,12 @@ P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cel
                                                       'Elevi cu o înregistrare negativă: {done} din {count}'),
  '{count} left': ('Plecați: {count}', 'Plecați: {count}', 'Plecați: {count}'),
  '{count} new': ('Noi: {count}', 'Noi: {count}', 'Noi: {count}'),
- '{count} student enrolled in {year}': ('Înscriși în {year}: {count}', 'Înscriși în {year}: {count}', 'Înscriși în {year}: {count}')}
+ '{count} student enrolled in {year}': ('Înscriși în {year}: {count}', 'Înscriși în {year}: {count}', 'Înscriși în {year}: {count}'),
+ '{count} application': ('Cereri: {count}', 'Cereri: {count}', 'Cereri: {count}'),
+ '{count} more started but not submitted': ('Începute, dar netrimise: {count}', 'Începute, dar netrimise: {count}', 'Începute, dar netrimise: {count}'),
+ 'Ticked on {count} open application (Pending or Waiting List)': ('Bifate în cererile deschise (în așteptare sau listă de așteptare): {count}',
+                                                                  'Bifate în cererile deschise (în așteptare sau listă de așteptare): {count}',
+                                                                  'Bifate în cererile deschise (în așteptare sau listă de așteptare): {count}')}
 
 EXTRA = {'Present - Late': 'Prezent - Întârziat', 'Present - Offsite': 'Prezent - În afara școlii',
          'Formative': 'Formativă', 'Summative': 'Sumativă', 'Not Classified': 'Neclasificat'}

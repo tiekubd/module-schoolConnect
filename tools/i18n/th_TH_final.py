@@ -433,4 +433,6 @@ FINAL = {
     'Columns': 'คอลัมน์',   # Insights Markbook (app 1.16.29)
     'Weighting': 'น้ำหนัก',   # Insights Markbook (app 1.16.29)
     'Observation': 'การสังเกต',   # Insights Behaviour (app 1.16.30)
+    'Withdrawn': 'ถอนตัว',   # Insights Admissions (app 1.16.34)
+    'Milestones': 'ขั้นตอนสำคัญ',   # Insights Admissions (app 1.16.34)
 }

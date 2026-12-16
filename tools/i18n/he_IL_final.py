@@ -430,4 +430,5 @@ FINAL = {
     'Columns': 'עמודות',   # Insights Markbook (app 1.16.29)
     'Weighting': 'שקילה',   # Insights Markbook (app 1.16.29)
     'Observation': 'תצפית',   # Insights Behaviour (app 1.16.30)
+    'Withdrawn': 'בוטל',   # Insights Admissions (app 1.16.34)
 }

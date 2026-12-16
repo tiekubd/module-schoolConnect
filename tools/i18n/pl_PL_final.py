@@ -412,4 +412,5 @@ FINAL = {
     'Behaviour': 'Zachowanie',   # Insights Behaviour (app 1.16.30)
     'Observation': 'Obserwacja',   # Insights Behaviour (app 1.16.30)
     'Enrolment': 'Liczba uczniów',   # Insights Enrolment (app 1.16.31)
+    'Pending': 'Oczekujące',   # Insights Admissions (app 1.16.34)
 }

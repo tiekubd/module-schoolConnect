@@ -14,11 +14,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: lib/screens/insights_screen.dart:1327 lib/screens/insights_screen.dart:1534
+#: lib/screens/insights_screen.dart:1329 lib/screens/insights_screen.dart:1546
 msgid "4 Weeks"
 msgstr "4 setmanes"
 
-#: lib/screens/insights_screen.dart:1399
+#: lib/screens/insights_screen.dart:1401
 msgid ""
 "A day counts as absent when the last mark that day is absent; Left counts as"
 " present. A late day is counted once, however many late marks it has. Days "
@@ -29,7 +29,7 @@ msgstr ""
 " les marques de retard que tingui. No es compten els dies que l'escola és "
 "tancada."
 
-#: lib/screens/insights_screen.dart:2283
+#: lib/screens/insights_screen.dart:2746
 msgid ""
 "A lesson on the timetable is planned when its class has a lesson plan in the"
 " Planner that day at an overlapping time, so one plan can cover a double "
@@ -54,13 +54,13 @@ msgstr ""
 "Un testimoni d'inici de sessió, desat a l'emmagatzematge segur del "
 "dispositiu (iOS Keychain o Android Keystore)"
 
-#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:946
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:963
 #: lib/screens/parent_dashboard_screen.dart:247
 msgid "About & Privacy"
 msgstr "Informació i privadesa"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1434
+#: lib/screens/insights_screen.dart:1436
 msgid "Absent {absent} of {count} day ({rate})"
 msgid_plural "Absent {absent} of {count} days ({rate})"
 msgstr[0] "Absent {absent} de {count} dia ({rate})"
@@ -83,11 +83,11 @@ msgstr "Afegiu un comentari"
 msgid "Add homework?"
 msgstr "Voleu afegir deures?"
 
-#: lib/screens/admin_screen.dart:142
+#: lib/screens/admin_screen.dart:79
 msgid "Add, edit, and remove closures"
 msgstr "Afegiu, editeu i suprimiu tancaments"
 
-#: lib/screens/admin_screen.dart:44
+#: lib/screens/admin_screen.dart:46
 msgid "Add, edit, and remove user accounts"
 msgstr "Afegiu, editeu i suprimiu comptes d'usuari"
 
@@ -114,12 +114,12 @@ msgstr "Tots els tipus"
 msgid "All Year Groups"
 msgstr "Tots els nivells"
 
-#: lib/screens/insights_screen.dart:2815
+#: lib/screens/insights_screen.dart:3278
 msgid "All marks are entered in the marked columns."
 msgstr "Totes les notes estan introduïdes a les columnes completades."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1105
+#: lib/screens/dashboard_screen.dart:1122
 msgid "All {count} class done for today"
 msgid_plural "All {count} classes done for today"
 msgstr[0] "S'ha acabat la classe d'avui"
@@ -134,7 +134,7 @@ msgstr "Una lletra majúscula i una de minúscula"
 msgid "App version"
 msgstr "Versió de l'aplicació"
 
-#: lib/screens/dashboard_screen.dart:948
+#: lib/screens/dashboard_screen.dart:965
 msgid "App version, connected school and your data"
 msgstr "Versió de l'aplicació, centre connectat i les vostres dades"
 
@@ -168,15 +168,15 @@ msgstr[1] "Com a mínim {count} caràcters"
 msgid "Attendance This Year"
 msgstr "Assistència aquest curs"
 
-#: lib/screens/insights_screen.dart:384
+#: lib/screens/insights_screen.dart:386
 msgid "Attendance not taken"
 msgstr "No s'ha passat llista"
 
-#: lib/screens/dashboard_screen.dart:1166
+#: lib/screens/dashboard_screen.dart:1183
 msgid "Attendance not taken yet today"
 msgstr "Avui encara no s'ha passat llista"
 
-#: lib/screens/insights_screen.dart:668
+#: lib/screens/insights_screen.dart:670
 msgid "Attendance rate"
 msgstr "Taxa d'assistència"
 
@@ -185,11 +185,11 @@ msgstr "Taxa d'assistència"
 msgid "Attendance saved!"
 msgstr "Assistència desada!"
 
-#: lib/screens/insights_screen.dart:384
+#: lib/screens/insights_screen.dart:386
 msgid "Attendance taken"
 msgstr "S'ha passat llista"
 
-#: lib/screens/insights_screen.dart:1221
+#: lib/screens/insights_screen.dart:1223
 msgid "Average"
 msgstr "Mitjana"
 
@@ -197,7 +197,7 @@ msgstr "Mitjana"
 msgid "Behaviour record saved!"
 msgstr "S'ha desat el registre de comportament!"
 
-#: lib/screens/insights_screen.dart:1652
+#: lib/screens/insights_screen.dart:1637
 msgid ""
 "Behaviour records of current students, as in Gibbon's Find Behaviour "
 "Patterns."
@@ -212,7 +212,7 @@ msgid_plural "Behaviour records saved for {count} students!"
 msgstr[0] "S'ha desat el registre de comportament per a {count} alumne!"
 msgstr[1] "S'han desat els registres de comportament per a {count} alumnes!"
 
-#: lib/screens/insights_screen.dart:1651
+#: lib/screens/insights_screen.dart:1636
 msgid ""
 "Behaviour records you created for current students, as in Gibbon's Behaviour"
 " module."
@@ -220,7 +220,7 @@ msgstr ""
 "Registres de comportament que heu creat per als alumnes actuals, com al "
 "mòdul Comportament de Gibbon."
 
-#: lib/screens/dashboard_screen.dart:892
+#: lib/screens/dashboard_screen.dart:909
 msgid "Browse staff profiles"
 msgstr "Consulteu els perfils del personal"
 
@@ -241,11 +241,11 @@ msgstr ""
 msgid "By Date"
 msgstr "Per data"
 
-#: lib/screens/dashboard_screen.dart:1308
+#: lib/screens/dashboard_screen.dart:1325
 msgid "By class"
 msgstr "Per classe"
 
-#: lib/screens/dashboard_screen.dart:1317
+#: lib/screens/dashboard_screen.dart:1334
 msgid "By student"
 msgstr "Per alumne"
 
@@ -317,7 +317,7 @@ msgstr "Matrícules a classes"
 msgid "Class Roster"
 msgstr "Llista de la classe"
 
-#: lib/screens/insights_screen.dart:2757
+#: lib/screens/insights_screen.dart:3220
 msgid "Class average"
 msgstr "Mitjana de la classe"
 
@@ -394,7 +394,7 @@ msgstr ""
 "Contingut de les lliçons: els vídeos o imatges que afegeix un docent (per "
 "exemple, de YouTube) es carreguen d'aquests llocs quan els obriu"
 
-#: lib/screens/admin_screen.dart:179
+#: lib/screens/admin_screen.dart:94
 msgid "Control what shows up in the app for everyone"
 msgstr "Decidiu què veu tothom a l'aplicació"
 
@@ -429,8 +429,8 @@ msgstr "No s'ha pogut generar el nom d'usuari"
 msgid "Could not load Form Groups"
 msgstr "No s'han pogut carregar els grups classe"
 
-#: lib/screens/insights_screen.dart:1291 lib/screens/insights_screen.dart:1515
-#: lib/screens/insights_screen.dart:172
+#: lib/screens/insights_screen.dart:1293 lib/screens/insights_screen.dart:1516
+#: lib/screens/insights_screen.dart:174
 msgid "Could not load Insights"
 msgstr "No s'han pogut carregar les estadístiques"
 
@@ -726,7 +726,18 @@ msgstr "No s'ha pogut canviar de curs escolar"
 msgid "Could not update"
 msgstr "No s'ha pogut actualitzar"
 
-#: lib/screens/insights_screen.dart:2003
+#: lib/screens/insights_screen.dart:2423
+msgid ""
+"Counted as in Gibbon's Manage Applications: applications for this school "
+"year, by the year they apply for, or the year they were received in when "
+"none was chosen. Applications started but not submitted are only counted."
+msgstr ""
+"Comptat com a «Gestiona les sol·licituds» de Gibbon: sol·licituds per a "
+"aquest curs, segons el curs al qual opten, o el curs en què es van rebre si "
+"no se'n va triar cap. Les sol·licituds començades però no enviades només es "
+"compten."
+
+#: lib/screens/insights_screen.dart:2072
 msgid ""
 "Counted as in Gibbon's reports: students today are enrolled this year with "
 "status Full; new students were not enrolled last year; students who left are"
@@ -756,7 +767,7 @@ msgstr "Crea la matrícula d'alumne vinculada"
 msgid "Current year"
 msgstr "Curs actual"
 
-#: lib/screens/dashboard_screen.dart:443
+#: lib/screens/dashboard_screen.dart:462
 #: lib/widgets/dashboard_home_action.dart:18
 msgid "Dashboard"
 msgstr "Inici"
@@ -794,7 +805,7 @@ msgid "Developed by High Point Education"
 msgstr "Desenvolupat per High Point Education"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1956
+#: lib/screens/insights_screen.dart:2025
 msgid "Did not return from {year}"
 msgstr "No han tornat de {year}"
 
@@ -834,7 +845,7 @@ msgstr "Correu: ha de ser únic"
 msgid "Enrolable Year Groups"
 msgstr "Nivells que es poden matricular"
 
-#: lib/screens/admin_screen.dart:79
+#: lib/screens/admin_screen.dart:59
 msgid "Enroll existing students into the active school year"
 msgstr "Matriculeu alumnes existents al curs escolar actual"
 
@@ -879,7 +890,7 @@ msgstr "Tractament formal per adreçar-se a les famílies"
 msgid "From a class register"
 msgstr "D’un registre de classe"
 
-#: lib/screens/insights_screen.dart:1208
+#: lib/screens/insights_screen.dart:1210
 msgid "From class registers: each lesson counts once."
 msgstr "De les llistes de classe: cada sessió compta una vegada."
 
@@ -913,13 +924,13 @@ msgstr ""
 "Inici de sessió amb Google, només si el vostre centre el fa servir i el "
 "trieu"
 
-#: lib/screens/dashboard_screen.dart:912
+#: lib/screens/dashboard_screen.dart:929
 #: lib/screens/student_grades_screen.dart:104
 #: lib/screens/student_profile_screen.dart:289
 msgid "Grades"
 msgstr "Notes"
 
-#: lib/screens/dashboard_screen.dart:1300
+#: lib/screens/dashboard_screen.dart:1317
 msgid "Grades, effort and comments for your classes"
 msgstr "Notes, esforç i comentaris de les vostres classes"
 
@@ -991,7 +1002,7 @@ msgstr ""
 "«Entra com a usuari» necessita el mòdul School Connect 1.16.09 o posterior "
 "al servidor del centre."
 
-#: lib/screens/dashboard_screen.dart:798 lib/screens/insights_screen.dart:130
+#: lib/screens/dashboard_screen.dart:815 lib/screens/insights_screen.dart:132
 msgid "Insights"
 msgstr "Estadístiques"
 
@@ -1029,11 +1040,11 @@ msgstr ""
 msgid "Large photos"
 msgstr "Fotos grans"
 
-#: lib/screens/class_detail_screen.dart:129
+#: lib/screens/class_detail_screen.dart:132
 msgid "Last 10 school days"
 msgstr "Últims 10 dies lectius"
 
-#: lib/screens/class_detail_screen.dart:129
+#: lib/screens/class_detail_screen.dart:132
 msgid "Last 10 school days — per period"
 msgstr "Últims 10 dies lectius — per sessió"
 
@@ -1041,34 +1052,34 @@ msgstr "Últims 10 dies lectius — per sessió"
 msgid "Last 20 school days"
 msgstr "Últims 20 dies lectius"
 
-#: lib/screens/insights_screen.dart:1439
+#: lib/screens/insights_screen.dart:1441
 msgid "Last absent"
 msgstr "Última absència"
 
-#: lib/screens/dashboard_screen.dart:1099
+#: lib/screens/dashboard_screen.dart:1116
 msgid "Last class of the day"
 msgstr "Última classe del dia"
 
-#: lib/screens/insights_screen.dart:2693
+#: lib/screens/insights_screen.dart:3156
 msgid "Last marked"
 msgstr "Última qualificació"
 
-#: lib/screens/insights_screen.dart:2160
+#: lib/screens/insights_screen.dart:2623
 msgid "Last school week"
 msgstr "Última setmana lectiva"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1432
+#: lib/screens/insights_screen.dart:1434
 msgid "Late {late} of {count} day"
 msgid_plural "Late {late} of {count} days"
 msgstr[0] "Retard {late} de {count} dia"
 msgstr[1] "Retard {late} de {count} dies"
 
-#: lib/screens/insights_screen.dart:1365
+#: lib/screens/insights_screen.dart:1367
 msgid "Lates"
 msgstr "Retards"
 
-#: lib/screens/insights_screen.dart:1222
+#: lib/screens/insights_screen.dart:1224
 msgid "Latest week"
 msgstr "Darrera setmana"
 
@@ -1076,7 +1087,7 @@ msgstr "Darrera setmana"
 msgid "Left (user status)"
 msgstr "Baixa"
 
-#: lib/screens/insights_screen.dart:1950 lib/screens/insights_screen.dart:1951
+#: lib/screens/insights_screen.dart:2019 lib/screens/insights_screen.dart:2020
 msgid "Left this year"
 msgstr "Han marxat aquest curs"
 
@@ -1084,7 +1095,7 @@ msgstr "Han marxat aquest curs"
 msgid "Lesson planning is coming soon"
 msgstr "La planificació de lliçons arribarà aviat"
 
-#: lib/screens/insights_screen.dart:2411
+#: lib/screens/insights_screen.dart:2874
 msgid "Lessons planned each week"
 msgstr "Sessions planificades cada setmana"
 
@@ -1092,7 +1103,7 @@ msgstr "Sessions planificades cada setmana"
 msgid "Licence check"
 msgstr "Comprovació de llicència"
 
-#: lib/screens/admin_screen.dart:67
+#: lib/screens/admin_screen.dart:54
 msgid "Link staff-role people to their staff record"
 msgstr "Vinculeu les persones amb rol de personal al seu registre de personal"
 
@@ -1106,7 +1117,7 @@ msgstr "Visible a partir del {date}"
 msgid "Live since {date}"
 msgstr "Visible des del {date}"
 
-#: lib/screens/dashboard_screen.dart:784
+#: lib/screens/dashboard_screen.dart:801
 #: lib/screens/log_behaviour_screen.dart:239
 msgid "Log Behaviour"
 msgstr "Registra comportament"
@@ -1115,7 +1126,7 @@ msgstr "Registra comportament"
 msgid "Logged in as"
 msgstr "Sessió iniciada com"
 
-#: lib/screens/dashboard_screen.dart:871
+#: lib/screens/dashboard_screen.dart:888
 msgid "Manage users and school settings"
 msgstr "Gestioneu usuaris i la configuració del centre"
 
@@ -1127,7 +1138,7 @@ msgstr "Marca-ho tot com a llegit"
 msgid "Mark as complete"
 msgstr "Marca com a fet"
 
-#: lib/screens/class_detail_screen.dart:260
+#: lib/screens/class_detail_screen.dart:263
 msgid "Mark attendance for today"
 msgstr "Passeu llista avui"
 
@@ -1136,16 +1147,16 @@ msgid "Mark read"
 msgstr "Marca com a llegit"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2796
+#: lib/screens/insights_screen.dart:3259
 msgid "Marked {date}"
 msgstr "Qualificat el {date}"
 
-#: lib/screens/dashboard_screen.dart:808
+#: lib/screens/dashboard_screen.dart:825
 #: lib/screens/master_timetable_screen.dart:116
 msgid "Master Timetable"
 msgstr "Horari general"
 
-#: lib/screens/insights_screen.dart:2590
+#: lib/screens/insights_screen.dart:3053
 msgid "Missing marks"
 msgstr "Notes que falten"
 
@@ -1161,8 +1172,8 @@ msgstr "L'actualització del mòdul no s'ha completat"
 msgid "Must be unique if set"
 msgstr "Si s'indica, ha de ser únic"
 
-#: lib/screens/dashboard_screen.dart:1141
-#: lib/screens/dashboard_screen.dart:901
+#: lib/screens/dashboard_screen.dart:1158
+#: lib/screens/dashboard_screen.dart:918
 #: lib/screens/form_groups_screen.dart:54
 msgid "My Form Groups"
 msgstr "Els meus grups classe"
@@ -1176,21 +1187,21 @@ msgstr "Les meves classes"
 msgid "Name and Short Name are required"
 msgstr "Cal indicar el nom i el nom curt"
 
-#: lib/screens/insights_screen.dart:1946 lib/screens/insights_screen.dart:1947
+#: lib/screens/insights_screen.dart:2015 lib/screens/insights_screen.dart:2016
 msgid "New this year"
 msgstr "Nous aquest curs"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:152
-#: lib/screens/dashboard_screen.dart:766
+#: lib/screens/dashboard_screen.dart:785
 msgid "Next class: {class}"
 msgstr "Classe següent: {class}"
 
-#: lib/screens/insights_screen.dart:2438
+#: lib/screens/insights_screen.dart:2901
 msgid "Next lesson without a plan"
 msgstr "Propera sessió sense pla"
 
-#: lib/screens/insights_screen.dart:2159
+#: lib/screens/insights_screen.dart:2622
 msgid "Next week"
 msgstr "La setmana vinent"
 
@@ -1218,11 +1229,15 @@ msgstr ""
 "Sense publicitat, analítiques, seguiment, informes d'errors ni serveis de "
 "notificacions push. L'aplicació mai no ven ni comparteix les vostres dades."
 
-#: lib/screens/insights_screen.dart:932
+#: lib/screens/insights_screen.dart:2354
+msgid "No applications for this school year yet."
+msgstr "Encara no hi ha sol·licituds per a aquest curs."
+
+#: lib/screens/insights_screen.dart:934
 msgid "No attendance has been recorded in this period yet."
 msgstr "Encara no s'ha registrat cap assistència en aquest període."
 
-#: lib/screens/insights_screen.dart:1580
+#: lib/screens/insights_screen.dart:1592
 msgid "No behaviour records in this period."
 msgstr "Cap registre de comportament en aquest període."
 
@@ -1238,11 +1253,11 @@ msgstr "No hi ha fills vinculats"
 msgid "No children linked to this account"
 msgstr "No hi ha fills vinculats a aquest compte"
 
-#: lib/screens/class_detail_screen.dart:206
+#: lib/screens/class_detail_screen.dart:209
 msgid "No class"
 msgstr "Sense classe"
 
-#: lib/screens/insights_screen.dart:432
+#: lib/screens/insights_screen.dart:434
 msgid "No classes are timetabled on this day."
 msgstr "No hi ha classes a l'horari aquest dia."
 
@@ -1256,7 +1271,7 @@ msgstr "No s'ha trobat cap classe"
 msgid "No classes in this room today"
 msgstr "Avui no hi ha classes en aquesta aula"
 
-#: lib/screens/insights_screen.dart:2607
+#: lib/screens/insights_screen.dart:3070
 msgid "No classes match this filter."
 msgstr "Cap classe coincideix amb aquest filtre."
 
@@ -1264,11 +1279,11 @@ msgstr "Cap classe coincideix amb aquest filtre."
 msgid "No classes scheduled"
 msgstr "No hi ha classes programades"
 
-#: lib/screens/dashboard_screen.dart:1069
+#: lib/screens/dashboard_screen.dart:1086
 msgid "No classes scheduled today"
 msgstr "Avui no hi ha classes programades"
 
-#: lib/screens/insights_screen.dart:2251 lib/screens/insights_screen.dart:2607
+#: lib/screens/insights_screen.dart:2714 lib/screens/insights_screen.dart:3070
 msgid "No classes to show."
 msgstr "No hi ha classes per mostrar."
 
@@ -1280,7 +1295,7 @@ msgstr "Encara no hi ha classes"
 msgid "No columns in this term."
 msgstr "No hi ha columnes en aquest trimestre."
 
-#: lib/screens/insights_screen.dart:2483 lib/screens/insights_screen.dart:2777
+#: lib/screens/insights_screen.dart:2946 lib/screens/insights_screen.dart:3240
 msgid "No columns this term"
 msgstr "Cap columna aquest trimestre"
 
@@ -1321,7 +1336,7 @@ msgstr "No s'ha trobat el registre de la família"
 msgid "No grades available"
 msgstr "No hi ha notes"
 
-#: lib/screens/class_detail_screen.dart:135
+#: lib/screens/class_detail_screen.dart:138
 #: lib/screens/form_group_detail_screen.dart:139
 msgid "No history available"
 msgstr "No hi ha historial"
@@ -1343,7 +1358,7 @@ msgstr "Encara no hi ha entrades al quadern de notes"
 msgid "No matches found"
 msgstr "No s'ha trobat cap coincidència"
 
-#: lib/screens/insights_screen.dart:1628
+#: lib/screens/insights_screen.dart:1839
 msgid "No negative records in this period."
 msgstr "Cap registre negatiu en aquest període."
 
@@ -1367,17 +1382,17 @@ msgstr "No s'ha trobat cap persona"
 msgid "No phone on record"
 msgstr "No hi ha cap telèfon"
 
-#: lib/screens/insights_screen.dart:1628
+#: lib/screens/insights_screen.dart:1839
 msgid "No positive records in this period."
 msgstr "Cap registre positiu en aquest període."
 
-#: lib/screens/insights_screen.dart:674 lib/screens/insights_screen.dart:755
+#: lib/screens/insights_screen.dart:676 lib/screens/insights_screen.dart:757
 #: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "Sense registre"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1793
+#: lib/screens/insights_screen.dart:1785
 msgid "No records: {list}"
 msgstr "Sense registres: {list}"
 
@@ -1404,11 +1419,11 @@ msgstr "Aquest curs no hi ha alumnes matriculats"
 msgid "No students found"
 msgstr "No s'ha trobat cap alumne"
 
-#: lib/screens/insights_screen.dart:1375
+#: lib/screens/insights_screen.dart:1377
 msgid "No students were absent in this period."
 msgstr "Cap alumne no ha faltat en aquest període."
 
-#: lib/screens/insights_screen.dart:1375
+#: lib/screens/insights_screen.dart:1377
 msgid "No students were late in this period."
 msgstr "Cap alumne no ha arribat tard en aquest període."
 
@@ -1424,17 +1439,21 @@ msgstr "No s'han trobat dades d'horari"
 msgid "No timetable for this day"
 msgstr "No hi ha horari per a aquest dia"
 
-#: lib/screens/dashboard_screen.dart:1063
+#: lib/screens/dashboard_screen.dart:1080
 msgid "No timetable for today"
 msgstr "Avui no hi ha horari"
 
-#: lib/screens/insights_screen.dart:2229
+#: lib/screens/insights_screen.dart:2692
 msgid "No timetabled lessons this term."
 msgstr "No hi ha sessions a l'horari aquest trimestre."
 
 #: lib/screens/user_list_screen.dart:342
 msgid "No users found"
 msgstr "No s'ha trobat cap usuari"
+
+#: lib/screens/insights_screen.dart:2371 lib/screens/insights_screen.dart:2375
+msgid "No year group"
+msgstr "Sense nivell"
 
 #: lib/screens/course_class_roster_screen.dart:403
 #: lib/screens/person_enrolment_screen.dart:391
@@ -1465,8 +1484,8 @@ msgstr "No matriculat actualment"
 msgid "Not enrolled in any classes yet"
 msgstr "Encara no està matriculat a cap classe"
 
-#: lib/screens/insights_screen.dart:2796 lib/screens/insights_screen.dart:391
-#: lib/screens/insights_screen.dart:489
+#: lib/screens/insights_screen.dart:3259 lib/screens/insights_screen.dart:393
+#: lib/screens/insights_screen.dart:491
 msgid "Not marked"
 msgstr "Sense marcar"
 
@@ -1499,11 +1518,11 @@ msgstr ""
 "Encara no està disponible aquí — matricular aquí no afegeix matèries "
 "automàticament. Si cal, completeu la matrícula de matèries al lloc web."
 
-#: lib/screens/insights_screen.dart:2589
+#: lib/screens/insights_screen.dart:3052
 msgid "Nothing marked"
 msgstr "Res qualificat"
 
-#: lib/screens/insights_screen.dart:2484
+#: lib/screens/insights_screen.dart:2947
 msgid "Nothing marked yet"
 msgstr "Encara res qualificat"
 
@@ -1516,7 +1535,7 @@ msgid "Notify administrators about module updates"
 msgstr "Avisa els administradors de les actualitzacions del mòdul"
 
 #: lib/screens/attendance_menu_screen.dart:164
-#: lib/screens/dashboard_screen.dart:1225
+#: lib/screens/dashboard_screen.dart:1242
 #: lib/screens/facility_timetable_screen.dart:393
 msgid "Now"
 msgstr "Ara"
@@ -1689,7 +1708,7 @@ msgstr "Els contactes amb prioritat 1 sempre reben totes les comunicacions."
 msgid "Qualified"
 msgstr "Titulat"
 
-#: lib/screens/dashboard_screen.dart:828
+#: lib/screens/dashboard_screen.dart:845
 msgid "Quick Access"
 msgstr "Accés ràpid"
 
@@ -1701,7 +1720,11 @@ msgstr "Llegiu la política de privadesa completa"
 msgid "Receipt ID"
 msgstr "Número de rebut"
 
-#: lib/screens/class_detail_screen.dart:126
+#: lib/screens/insights_screen.dart:2507
+msgid "Received each month"
+msgstr "Rebudes cada mes"
+
+#: lib/screens/class_detail_screen.dart:129
 #: lib/screens/form_group_detail_screen.dart:130
 msgid "Recent Attendance"
 msgstr "Assistència recent"
@@ -1710,7 +1733,7 @@ msgstr "Assistència recent"
 msgid "Recorded earlier today"
 msgstr "Registrat abans, avui"
 
-#: lib/screens/insights_screen.dart:1682
+#: lib/screens/insights_screen.dart:1667
 msgid "Records each week"
 msgstr "Registres per setmana"
 
@@ -1718,7 +1741,7 @@ msgstr "Registres per setmana"
 msgid "Registers"
 msgstr "Llistes"
 
-#: lib/screens/insights_screen.dart:481
+#: lib/screens/insights_screen.dart:483
 msgid "Registers taken"
 msgstr "Llistes passades"
 
@@ -1836,7 +1859,7 @@ msgstr ""
 "Les hores d'obertura, d'inici, de final i de tancament del centre no es "
 "configuren aquí — completeu-les al lloc web."
 
-#: lib/screens/dashboard_screen.dart:881
+#: lib/screens/dashboard_screen.dart:898
 msgid "Search and view student profiles"
 msgstr "Cerqueu i consulteu perfils dels alumnes"
 
@@ -1926,7 +1949,7 @@ msgstr "S'ha creat el registre de personal"
 msgid "Student *"
 msgstr "Alumne *"
 
-#: lib/screens/class_detail_screen.dart:227
+#: lib/screens/class_detail_screen.dart:230
 msgid "Student List"
 msgstr "Llista d'alumnes"
 
@@ -1955,7 +1978,7 @@ msgstr ""
 "Els alumnes poden veure aquestes notes (visibles des del {date}). Ocultes "
 "per als responsables."
 
-#: lib/screens/insights_screen.dart:2812
+#: lib/screens/insights_screen.dart:3275
 msgid "Students missing marks"
 msgstr "Alumnes amb notes que falten"
 
@@ -1976,12 +1999,12 @@ msgstr "Enviat"
 msgid "Surname *"
 msgstr "Cognoms *"
 
-#: lib/screens/dashboard_screen.dart:487
+#: lib/screens/dashboard_screen.dart:506
 #: lib/screens/parent_dashboard_screen.dart:234
 msgid "Switch Role"
 msgstr "Canvia de rol"
 
-#: lib/screens/dashboard_screen.dart:493
+#: lib/screens/dashboard_screen.dart:512
 #: lib/screens/parent_dashboard_screen.dart:239
 #: lib/screens/school_year_picker_screen.dart:87
 msgid "Switch School Year"
@@ -1991,14 +2014,14 @@ msgstr "Canvia de curs escolar"
 msgid "Take attendance for this class"
 msgstr "Passeu llista en aquesta classe"
 
-#: lib/screens/class_detail_screen.dart:198
+#: lib/screens/class_detail_screen.dart:201
 #: lib/screens/form_group_detail_screen.dart:169
 #: lib/screens/register_calendar.dart:230
 msgid "Taken"
 msgstr "Passada"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1162
+#: lib/screens/dashboard_screen.dart:1179
 msgid "Taken at {time}"
 msgstr "Passada a les {time}"
 
@@ -2107,15 +2130,15 @@ msgstr ""
 "S'esborraran totes les dades de matrícula i d'horari d'aquesta classe. No es"
 " pot desfer."
 
-#: lib/screens/insights_screen.dart:2435
+#: lib/screens/insights_screen.dart:2898
 msgid "This term"
 msgstr "Aquest trimestre"
 
-#: lib/screens/insights_screen.dart:2362
+#: lib/screens/insights_screen.dart:2825
 msgid "This term so far"
 msgstr "Aquest trimestre fins ara"
 
-#: lib/screens/insights_screen.dart:2630
+#: lib/screens/insights_screen.dart:3093
 msgid ""
 "This term's columns. A missing mark is a student in the class with no mark "
 "in a column marked complete. Averages are worked out as in Gibbon's "
@@ -2127,16 +2150,25 @@ msgstr ""
 "al Quadern de notes de Gibbon: l'escala d'avaluació per defecte, les notes "
 "numèriques i el pes de cada columna."
 
-#: lib/screens/insights_screen.dart:2161
+#: lib/screens/insights_screen.dart:2624
 msgid "This week"
 msgstr "Aquesta setmana"
 
-#: lib/screens/dashboard_screen.dart:817
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:2393
+msgid "Ticked on {count} open application (Pending or Waiting List)"
+msgid_plural "Ticked on {count} open applications (Pending or Waiting List)"
+msgstr[0] ""
+"Marcada en {count} sol·licitud oberta (pendent o en llista d'espera)"
+msgstr[1] ""
+"Marcada en {count} sol·licituds obertes (pendents o en llista d'espera)"
+
+#: lib/screens/dashboard_screen.dart:834
 #: lib/screens/facility_list_screen.dart:118
 msgid "Timetable by Facility"
 msgstr "Horari per aula"
 
-#: lib/screens/dashboard_screen.dart:1022
+#: lib/screens/dashboard_screen.dart:1039
 msgid "Today's Timetable"
 msgstr "Horari d'avui"
 
@@ -2144,22 +2176,22 @@ msgstr "Horari d'avui"
 msgid "Trends"
 msgstr "Tendències"
 
-#: lib/screens/dashboard_screen.dart:595
+#: lib/screens/dashboard_screen.dart:614
 msgid "Trial access"
 msgstr "Accés de prova"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:594
+#: lib/screens/dashboard_screen.dart:613
 msgid "Trial — {count} day left"
 msgid_plural "Trial — {count} days left"
 msgstr[0] "Període de prova — queda {count} dia"
 msgstr[1] "Període de prova — queden {count} dies"
 
-#: lib/screens/admin_screen.dart:167
+#: lib/screens/admin_screen.dart:89
 msgid "Troubleshoot by seeing the app as another user"
 msgstr "Resoleu problemes veient l'aplicació com un altre usuari"
 
-#: lib/screens/insights_screen.dart:193
+#: lib/screens/insights_screen.dart:195
 msgid "Try Again"
 msgstr "Torneu-ho a provar"
 
@@ -2278,7 +2310,7 @@ msgstr ""
 msgid "View Attendance"
 msgstr "Mostra l'assistència"
 
-#: lib/screens/dashboard_screen.dart:1041
+#: lib/screens/dashboard_screen.dart:1058
 #: lib/screens/parent_dashboard_screen.dart:591
 msgid "View Full Timetable"
 msgstr "Mostra l'horari complet"
@@ -2295,19 +2327,19 @@ msgstr "Mostra el calendari de deures"
 msgid "View Timetable"
 msgstr "Mostra l'horari"
 
-#: lib/screens/dashboard_screen.dart:903
+#: lib/screens/dashboard_screen.dart:920
 msgid "View and manage Form Groups"
 msgstr "Consulteu i gestioneu els grups classe"
 
-#: lib/screens/class_detail_screen.dart:244
+#: lib/screens/class_detail_screen.dart:247
 msgid "View class grades"
 msgstr "Mostra les notes de la classe"
 
-#: lib/screens/admin_screen.dart:53
+#: lib/screens/admin_screen.dart:49
 msgid "View families, contacts, and children"
 msgstr "Consulteu famílies, contactes i fills"
 
-#: lib/screens/class_detail_screen.dart:277
+#: lib/screens/class_detail_screen.dart:280
 msgid "View lesson plans for this class"
 msgstr "Mostra les lliçons d'aquesta classe"
 
@@ -2315,15 +2347,15 @@ msgstr "Mostra les lliçons d'aquesta classe"
 msgid "View photo"
 msgstr "Mostra la foto"
 
-#: lib/screens/class_detail_screen.dart:228
+#: lib/screens/class_detail_screen.dart:231
 msgid "View students in this class"
 msgstr "Mostra els alumnes d'aquesta classe"
 
-#: lib/screens/dashboard_screen.dart:914
+#: lib/screens/dashboard_screen.dart:931
 msgid "View your grades"
 msgstr "Consulteu les vostres notes"
 
-#: lib/screens/dashboard_screen.dart:932
+#: lib/screens/dashboard_screen.dart:949
 msgid "View your report cards"
 msgstr "Consulteu els vostres butlletins"
 
@@ -2336,7 +2368,7 @@ msgstr "Veient com a {name}"
 msgid "Virtual Classroom"
 msgstr "Aula virtual"
 
-#: lib/screens/insights_screen.dart:948
+#: lib/screens/insights_screen.dart:950
 msgid ""
 "Weekly attendance rate: present out of students marked present or absent. "
 "Days the school is closed are left out."
@@ -2345,7 +2377,7 @@ msgstr ""
 "presents o absents. No es compten els dies que l'escola és tancada."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:542
+#: lib/screens/dashboard_screen.dart:561
 msgid "Welcome, {name}!"
 msgstr "Benvingut/da, {name}!"
 
@@ -2357,7 +2389,7 @@ msgstr "Què no fa l'aplicació"
 msgid "What the app keeps on this device"
 msgstr "Què desa l'aplicació en aquest dispositiu"
 
-#: lib/screens/insights_screen.dart:927 lib/screens/insights_screen.dart:938
+#: lib/screens/insights_screen.dart:929 lib/screens/insights_screen.dart:940
 msgid "Whole School"
 msgstr "Tota l'escola"
 
@@ -2393,7 +2425,7 @@ msgstr ""
 msgid "You can use this section to record your own homework."
 msgstr "En aquesta secció podeu anotar els vostres propis deures."
 
-#: lib/screens/insights_screen.dart:134
+#: lib/screens/insights_screen.dart:136
 msgid "You don't have access to Insights."
 msgstr "No teniu accés a les estadístiques."
 
@@ -2473,14 +2505,14 @@ msgid "primary"
 msgstr "principal"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1594
+#: lib/screens/insights_screen.dart:1614
 msgid "recorded by {count} staff member"
 msgid_plural "recorded by {count} staff members"
 msgstr[0] "registrat per {count} membre del personal"
 msgstr[1] "registrats per {count} membres del personal"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1437
+#: lib/screens/insights_screen.dart:1439
 msgid "since {date}"
 msgstr "des del {date}"
 
@@ -2495,18 +2527,25 @@ msgid "{absent} absent of {total} sessions recorded"
 msgstr "{absent} absències de {total} sessions registrades"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1441
+#: lib/screens/insights_screen.dart:1443
 msgid "{count} absence"
 msgid_plural "{count} absences"
 msgstr[0] "{count} absència"
 msgstr[1] "{count} absències"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1163 lib/screens/insights_screen.dart:716
+#: lib/screens/dashboard_screen.dart:1180 lib/screens/insights_screen.dart:718
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} absent"
 msgstr[1] "{count} absents"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:2326 lib/screens/insights_screen.dart:2518
+msgid "{count} application"
+msgid_plural "{count} applications"
+msgstr[0] "{count} sol·licitud"
+msgstr[1] "{count} sol·licituds"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/homework_calendar_screen.dart:463
@@ -2532,21 +2571,21 @@ msgstr[0] "{count} classe"
 msgstr[1] "{count} classes"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1101
+#: lib/screens/dashboard_screen.dart:1118
 msgid "{count} class remaining · {done} done"
 msgid_plural "{count} classes remaining · {done} done"
 msgstr[0] "Queda {count} classe · fetes: {done}"
 msgstr[1] "Queden {count} classes · fetes: {done}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1103
+#: lib/screens/dashboard_screen.dart:1120
 msgid "{count} class today"
 msgid_plural "{count} classes today"
 msgstr[0] "{count} classe avui"
 msgstr[1] "{count} classes avui"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2576
+#: lib/screens/insights_screen.dart:3039
 msgid "{count} class with nothing marked"
 msgid_plural "{count} classes with nothing marked"
 msgstr[0] "{count} classe sense res qualificat"
@@ -2562,7 +2601,7 @@ msgstr[0] "{count} dia"
 msgstr[1] "{count} dies"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1437
+#: lib/screens/insights_screen.dart:1439
 msgid "{count} day in a row"
 msgid_plural "{count} days in a row"
 msgstr[0] "{count} dia seguit"
@@ -2604,43 +2643,50 @@ msgstr[0] "{count} element"
 msgstr[1] "{count} elements"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1164
+#: lib/screens/dashboard_screen.dart:1181
 msgid "{count} late"
 msgid_plural "{count} late"
 msgstr[0] "{count} retard"
 msgstr[1] "{count} retards"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2103
+#: lib/screens/insights_screen.dart:2172
 msgid "{count} left"
 msgid_plural "{count} left"
 msgstr[0] "{count} ha marxat"
 msgstr[1] "{count} han marxat"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2487 lib/screens/insights_screen.dart:2577
-#: lib/screens/insights_screen.dart:2797
+#: lib/screens/insights_screen.dart:2950 lib/screens/insights_screen.dart:3040
+#: lib/screens/insights_screen.dart:3260
 msgid "{count} missing mark"
 msgid_plural "{count} missing marks"
 msgstr[0] "{count} nota que falta"
 msgstr[1] "{count} notes que falten"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1097
+#: lib/screens/dashboard_screen.dart:1114
 msgid "{count} more class after this · {total} today"
 msgid_plural "{count} more classes after this · {total} today"
 msgstr[0] "{count} classe més després · {total} avui"
 msgstr[1] "{count} classes més després · {total} avui"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1827
+#: lib/screens/insights_screen.dart:2346
+msgid "{count} more started but not submitted"
+msgid_plural "{count} more started but not submitted"
+msgstr[0] "{count} més començada però no enviada"
+msgstr[1] "{count} més començades però no enviades"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1896
 msgid "{count} negative record"
 msgid_plural "{count} negative records"
 msgstr[0] "{count} registre negatiu"
 msgstr[1] "{count} registres negatius"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2102
+#: lib/screens/insights_screen.dart:2171
 msgid "{count} new"
 msgid_plural "{count} new"
 msgstr[0] "{count} nou"
@@ -2656,7 +2702,7 @@ msgstr[0] "{count} sense desar"
 msgstr[1] "{count} sense desar"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:441
+#: lib/screens/insights_screen.dart:443
 msgid "{count} not taken"
 msgid_plural "{count} not taken"
 msgstr[0] "{count} no passada"
@@ -2674,14 +2720,14 @@ msgid "{count} of {total} students saved"
 msgstr "{count} de {total} alumnes desats"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1828
+#: lib/screens/insights_screen.dart:1897
 msgid "{count} positive record"
 msgid_plural "{count} positive records"
 msgstr[0] "{count} registre positiu"
 msgstr[1] "{count} registres positius"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1580
+#: lib/screens/insights_screen.dart:1592
 msgid "{count} record"
 msgid_plural "{count} records"
 msgstr[0] "{count} registre"
@@ -2733,14 +2779,14 @@ msgstr[0] "{count} alumne matriculat"
 msgstr[1] "{count} alumnes matriculats"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1962
+#: lib/screens/insights_screen.dart:2031
 msgid "{count} student enrolled in {year}"
 msgid_plural "{count} students enrolled in {year}"
 msgstr[0] "{count} alumne matriculat el {year}"
 msgstr[1] "{count} alumnes matriculats el {year}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:493
+#: lib/screens/insights_screen.dart:495
 msgid "{count} student in registers not taken"
 msgid_plural "{count} students in registers not taken"
 msgstr[0] "{count} alumne en llistes no passades"
@@ -2761,7 +2807,7 @@ msgstr[0] "{count} usuari"
 msgstr[1] "{count} usuaris"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2331 lib/screens/insights_screen.dart:2370
+#: lib/screens/insights_screen.dart:2794 lib/screens/insights_screen.dart:2833
 msgid "{count} with homework"
 msgid_plural "{count} with homework"
 msgstr[0] "{count} amb deures"
@@ -2783,40 +2829,40 @@ msgid "{count}m ago"
 msgstr "fa {count} min"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2557
+#: lib/screens/insights_screen.dart:3020
 msgid "{done} of {count} class fully marked"
 msgid_plural "{done} of {count} classes fully marked"
 msgstr[0] "{done} de {count} classe totalment qualificada"
 msgstr[1] "{done} de {count} classes totalment qualificades"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1782
+#: lib/screens/insights_screen.dart:1771
 msgid "{done} of {count} student with a negative record"
 msgid_plural "{done} of {count} students with a negative record"
 msgstr[0] "{done} de {count} alumne amb un registre negatiu"
 msgstr[1] "{done} de {count} alumnes amb un registre negatiu"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2437 lib/screens/string_store.dart
+#: lib/screens/insights_screen.dart:2900 lib/screens/string_store.dart
 msgid "{label}: "
 msgstr "{label}: "
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2486
+#: lib/screens/insights_screen.dart:2949
 msgid "{marked} of {count} column marked"
 msgid_plural "{marked} of {count} columns marked"
 msgstr[0] "{marked} de {count} columna qualificada"
 msgstr[1] "{marked} de {count} columnes qualificades"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2141
+#: lib/screens/insights_screen.dart:2604
 msgid "{planned} of {count} lesson planned"
 msgid_plural "{planned} of {count} lessons planned"
 msgstr[0] "{planned} de {count} sessió planificada"
 msgstr[1] "{planned} de {count} sessions planificades"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:483
+#: lib/screens/insights_screen.dart:485
 msgid "{taken} of {total}"
 msgstr "{taken} de {total}"
 

@@ -442,4 +442,6 @@ FINAL = {
     'Columns': 'Colunas',   # Insights Markbook (app 1.16.29)
     'Weighting': 'Ponderação',   # Insights Markbook (app 1.16.29)
     'Observation': 'Observação',   # Insights Behaviour (app 1.16.30)
+    'Milestones': 'Etapas',   # Insights Admissions (app 1.16.34)
+    'Enrolment': 'Número de alunos',   # Insights Admissions (app 1.16.34)
 }

@@ -945,7 +945,47 @@ T = {'A punctuation mark or space': 'Een leesteken of een spatie',
                                                                                                                                                                                                  'vertrokken.',
  'Did not return from {year}': 'Niet teruggekomen uit {year}',
  'Left this year': 'Vertrokken dit jaar',
- 'New this year': 'Nieuw dit jaar'}
+ 'New this year': 'Nieuw dit jaar',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": 'Geteld '
+                                                                                                                                                                                                                                'zoals '
+                                                                                                                                                                                                                                'in '
+                                                                                                                                                                                                                                'Gibbons '
+                                                                                                                                                                                                                                '‘Aanmeldingen '
+                                                                                                                                                                                                                                'beheren’: '
+                                                                                                                                                                                                                                'aanmeldingen '
+                                                                                                                                                                                                                                'voor '
+                                                                                                                                                                                                                                'dit '
+                                                                                                                                                                                                                                'schooljaar, '
+                                                                                                                                                                                                                                'volgens '
+                                                                                                                                                                                                                                'het '
+                                                                                                                                                                                                                                'schooljaar '
+                                                                                                                                                                                                                                'waarvoor '
+                                                                                                                                                                                                                                'ze '
+                                                                                                                                                                                                                                'zich '
+                                                                                                                                                                                                                                'aanmelden, '
+                                                                                                                                                                                                                                'of '
+                                                                                                                                                                                                                                'het '
+                                                                                                                                                                                                                                'schooljaar '
+                                                                                                                                                                                                                                'waarin '
+                                                                                                                                                                                                                                'ze '
+                                                                                                                                                                                                                                'zijn '
+                                                                                                                                                                                                                                'ontvangen '
+                                                                                                                                                                                                                                'als '
+                                                                                                                                                                                                                                'er '
+                                                                                                                                                                                                                                'geen '
+                                                                                                                                                                                                                                'is '
+                                                                                                                                                                                                                                'gekozen. '
+                                                                                                                                                                                                                                'Begonnen '
+                                                                                                                                                                                                                                'maar '
+                                                                                                                                                                                                                                'niet '
+                                                                                                                                                                                                                                'ingediende '
+                                                                                                                                                                                                                                'aanmeldingen '
+                                                                                                                                                                                                                                'worden '
+                                                                                                                                                                                                                                'alleen '
+                                                                                                                                                                                                                                'geteld.',
+ 'No applications for this school year yet.': 'Nog geen aanmeldingen voor dit schooljaar.',
+ 'No year group': 'Geen jaargroep',
+ 'Received each month': 'Ontvangen per maand'}
 
 P = {'At least {count} character': ('Minstens {count} teken', 'Minstens {count} tekens'),
  'Behaviour records saved for {count} student!': ('Gedragsnotitie opgeslagen voor {count} leerling!', 'Gedragsnotities opgeslagen voor {count} leerlingen!'),
@@ -996,7 +1036,11 @@ P = {'At least {count} character': ('Minstens {count} teken', 'Minstens {count} 
  '{done} of {count} student with a negative record': ('{done} van {count} leerling met een negatieve registratie', '{done} van {count} leerlingen met een negatieve registratie'),
  '{count} left': ('{count} vertrokken', '{count} vertrokken'),
  '{count} new': ('{count} nieuw', '{count} nieuw'),
- '{count} student enrolled in {year}': ('{count} leerling ingeschreven in {year}', '{count} leerlingen ingeschreven in {year}')}
+ '{count} student enrolled in {year}': ('{count} leerling ingeschreven in {year}', '{count} leerlingen ingeschreven in {year}'),
+ '{count} application': ('{count} aanmelding', '{count} aanmeldingen'),
+ '{count} more started but not submitted': ('nog {count} begonnen maar niet ingediend', 'nog {count} begonnen maar niet ingediend'),
+ 'Ticked on {count} open application (Pending or Waiting List)': ('Aangevinkt bij {count} open aanmelding (in behandeling of wachtlijst)',
+                                                                  'Aangevinkt bij {count} open aanmeldingen (in behandeling of wachtlijst)')}
 
 EXTRA = {'Present - Late': 'Aanwezig - te laat', 'Present - Offsite': 'Aanwezig - buiten school',
          'Formative': 'Formatief', 'Summative': 'Summatief', 'Not Classified': 'Niet ingedeeld'}

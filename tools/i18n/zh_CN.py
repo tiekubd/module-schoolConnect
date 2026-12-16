@@ -547,7 +547,12 @@ T = {'A punctuation mark or space': '一个标点符号或空格',
                                                                                                                                                                                                  '报告的方式统计：今日学生为本学年注册且在读的学生；新生为上学年未注册的学生；离校学生为本学年注册但已标记离校的学生。',
  'Did not return from {year}': '{year} 未返校',
  'Left this year': '本学年离校',
- 'New this year': '本学年新生'}
+ 'New this year': '本学年新生',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": '按 '
+                                                                                                                                                                                                                                'Gibbon“管理申请”的方式统计：本学年的申请，按申请就读的学年；未选择学年的，按收到申请的学年。已开始但未提交的申请只计数。',
+ 'No applications for this school year yet.': '本学年暂无申请。',
+ 'No year group': '未选年级',
+ 'Received each month': '每月收到'}
 
 P = {'All {count} class done for today': ('今天全部 {count} 节已完成',),
  'At least {count} character': ('至少 {count} 个字符',),
@@ -598,7 +603,10 @@ P = {'All {count} class done for today': ('今天全部 {count} 节已完成',),
  '{done} of {count} student with a negative record': ('{count} 名学生中 {done} 名有负面记录',),
  '{count} left': ('{count} 名离校',),
  '{count} new': ('{count} 名新生',),
- '{count} student enrolled in {year}': ('{year} 注册学生 {count} 名',)}
+ '{count} student enrolled in {year}': ('{year} 注册学生 {count} 名',),
+ '{count} application': ('{count} 份申请',),
+ '{count} more started but not submitted': ('另有 {count} 份已开始但未提交',),
+ 'Ticked on {count} open application (Pending or Waiting List)': ('在 {count} 份未结申请中勾选（待处理或候补名单）',)}
 
 EXTRA = {'Formative': '进展性', 'Not Classified': '未分类', 'Present - Late': '出勤 - 迟到', 'Present - Offsite': '出勤 - 校外', 'Summative': '总结性'}
 

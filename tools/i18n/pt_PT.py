@@ -955,7 +955,48 @@ T = {'A punctuation mark or space': 'Um sinal de pontuação ou um espaço',
                                                                                                                                                                                                  'saído.',
  'Did not return from {year}': 'Não regressaram de {year}',
  'Left this year': 'Saíram este ano',
- 'New this year': 'Novos este ano'}
+ 'New this year': 'Novos este ano',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": 'Contado '
+                                                                                                                                                                                                                                'como '
+                                                                                                                                                                                                                                'em '
+                                                                                                                                                                                                                                '«Gerir '
+                                                                                                                                                                                                                                'candidaturas» '
+                                                                                                                                                                                                                                'do '
+                                                                                                                                                                                                                                'Gibbon: '
+                                                                                                                                                                                                                                'candidaturas '
+                                                                                                                                                                                                                                'para '
+                                                                                                                                                                                                                                'este '
+                                                                                                                                                                                                                                'ano '
+                                                                                                                                                                                                                                'letivo, '
+                                                                                                                                                                                                                                'pelo '
+                                                                                                                                                                                                                                'ano '
+                                                                                                                                                                                                                                'a '
+                                                                                                                                                                                                                                'que '
+                                                                                                                                                                                                                                'se '
+                                                                                                                                                                                                                                'candidatam, '
+                                                                                                                                                                                                                                'ou '
+                                                                                                                                                                                                                                'pelo '
+                                                                                                                                                                                                                                'ano '
+                                                                                                                                                                                                                                'em '
+                                                                                                                                                                                                                                'que '
+                                                                                                                                                                                                                                'foram '
+                                                                                                                                                                                                                                'recebidas '
+                                                                                                                                                                                                                                'se '
+                                                                                                                                                                                                                                'nenhum '
+                                                                                                                                                                                                                                'foi '
+                                                                                                                                                                                                                                'escolhido. '
+                                                                                                                                                                                                                                'As '
+                                                                                                                                                                                                                                'candidaturas '
+                                                                                                                                                                                                                                'iniciadas '
+                                                                                                                                                                                                                                'mas '
+                                                                                                                                                                                                                                'não '
+                                                                                                                                                                                                                                'submetidas '
+                                                                                                                                                                                                                                'são '
+                                                                                                                                                                                                                                'apenas '
+                                                                                                                                                                                                                                'contadas.',
+ 'No applications for this school year yet.': 'Ainda não há candidaturas para este ano letivo.',
+ 'No year group': 'Sem ano de escolaridade',
+ 'Received each month': 'Recebidas por mês'}
 
 P = {'At least {count} character': ('Pelo menos {count} caráter', 'Pelo menos {count} carateres'),
  'Behaviour records saved for {count} student!': ('Registo de comportamento guardado para {count} estudante!', 'Registos de comportamento guardados para {count} estudantes!'),
@@ -1006,7 +1047,11 @@ P = {'At least {count} character': ('Pelo menos {count} caráter', 'Pelo menos {
  '{done} of {count} student with a negative record': ('{done} de {count} estudante com um registo negativo', '{done} de {count} estudantes com um registo negativo'),
  '{count} left': ('{count} saiu', '{count} saíram'),
  '{count} new': ('{count} novo', '{count} novos'),
- '{count} student enrolled in {year}': ('{count} estudante matriculado em {year}', '{count} estudantes matriculados em {year}')}
+ '{count} student enrolled in {year}': ('{count} estudante matriculado em {year}', '{count} estudantes matriculados em {year}'),
+ '{count} application': ('{count} candidatura', '{count} candidaturas'),
+ '{count} more started but not submitted': ('mais {count} iniciada mas não submetida', 'mais {count} iniciadas mas não submetidas'),
+ 'Ticked on {count} open application (Pending or Waiting List)': ('Assinalado em {count} candidatura aberta (pendente ou lista de espera)',
+                                                                  'Assinalado em {count} candidaturas abertas (pendentes ou lista de espera)')}
 
 EXTRA = {'Present - Late': 'Presente - Atrasado', 'Present - Offsite': 'Presente - Fora da Escola',
          'Formative': 'Formativa', 'Summative': 'Sumativa', 'Not Classified': 'Não Classificada'}

@@ -904,7 +904,44 @@ T = {'A punctuation mark or space': 'Znak interpunkcyjny lub spacja',
                                                                                                                                                                                                  'skreśleni.',
  'Did not return from {year}': 'Nie wrócili z {year}',
  'Left this year': 'Odeszli w tym roku',
- 'New this year': 'Nowi w tym roku'}
+ 'New this year': 'Nowi w tym roku',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": 'Liczone '
+                                                                                                                                                                                                                                'jak '
+                                                                                                                                                                                                                                'w '
+                                                                                                                                                                                                                                '„Zarządzaj '
+                                                                                                                                                                                                                                'wnioskami” '
+                                                                                                                                                                                                                                'w '
+                                                                                                                                                                                                                                'Gibbonie: '
+                                                                                                                                                                                                                                'wnioski '
+                                                                                                                                                                                                                                'na '
+                                                                                                                                                                                                                                'ten '
+                                                                                                                                                                                                                                'rok '
+                                                                                                                                                                                                                                'szkolny, '
+                                                                                                                                                                                                                                'według '
+                                                                                                                                                                                                                                'roku, '
+                                                                                                                                                                                                                                'na '
+                                                                                                                                                                                                                                'który '
+                                                                                                                                                                                                                                'są '
+                                                                                                                                                                                                                                'składane, '
+                                                                                                                                                                                                                                'lub '
+                                                                                                                                                                                                                                'roku '
+                                                                                                                                                                                                                                'ich '
+                                                                                                                                                                                                                                'wpłynięcia, '
+                                                                                                                                                                                                                                'jeśli '
+                                                                                                                                                                                                                                'rok '
+                                                                                                                                                                                                                                'nie '
+                                                                                                                                                                                                                                'został '
+                                                                                                                                                                                                                                'wybrany. '
+                                                                                                                                                                                                                                'Wnioski '
+                                                                                                                                                                                                                                'rozpoczęte, '
+                                                                                                                                                                                                                                'ale '
+                                                                                                                                                                                                                                'niewysłane '
+                                                                                                                                                                                                                                'są '
+                                                                                                                                                                                                                                'tylko '
+                                                                                                                                                                                                                                'liczone.',
+ 'No applications for this school year yet.': 'Brak jeszcze wniosków na ten rok szkolny.',
+ 'No year group': 'Bez klasy',
+ 'Received each month': 'Wpłynęło w każdym miesiącu'}
 
 P = {'All {count} class done for today': ('Zakończono dzisiejszą lekcję',
                                       'Zakończono wszystkie dzisiejsze lekcje ({count})',
@@ -985,7 +1022,13 @@ P = {'All {count} class done for today': ('Zakończono dzisiejszą lekcję',
                                                       'Uczniowie z negatywnym wpisem: {done} z {count}'),
  '{count} left': ('Odeszli: {count}', 'Odeszli: {count}', 'Odeszli: {count}', 'Odeszli: {count}'),
  '{count} new': ('Nowi: {count}', 'Nowi: {count}', 'Nowi: {count}', 'Nowi: {count}'),
- '{count} student enrolled in {year}': ('Zapisani w {year}: {count}', 'Zapisani w {year}: {count}', 'Zapisani w {year}: {count}', 'Zapisani w {year}: {count}')}
+ '{count} student enrolled in {year}': ('Zapisani w {year}: {count}', 'Zapisani w {year}: {count}', 'Zapisani w {year}: {count}', 'Zapisani w {year}: {count}'),
+ '{count} application': ('Wnioski: {count}', 'Wnioski: {count}', 'Wnioski: {count}', 'Wnioski: {count}'),
+ '{count} more started but not submitted': ('Rozpoczęte, niewysłane: {count}', 'Rozpoczęte, niewysłane: {count}', 'Rozpoczęte, niewysłane: {count}', 'Rozpoczęte, niewysłane: {count}'),
+ 'Ticked on {count} open application (Pending or Waiting List)': ('Zaznaczone w otwartych wnioskach (oczekujące lub lista oczekujących): {count}',
+                                                                  'Zaznaczone w otwartych wnioskach (oczekujące lub lista oczekujących): {count}',
+                                                                  'Zaznaczone w otwartych wnioskach (oczekujące lub lista oczekujących): {count}',
+                                                                  'Zaznaczone w otwartych wnioskach (oczekujące lub lista oczekujących): {count}')}
 
 EXTRA = {'Present - Late': 'Obecność - spóźnienie', 'Present - Offsite': 'Obecność - poza szkołą',
          'Formative': 'Kształtujące', 'Summative': 'Podsumowujące', 'Not Classified': 'Niesklasyfikowane'}

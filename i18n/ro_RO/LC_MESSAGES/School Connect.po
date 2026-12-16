@@ -14,11 +14,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2);\n"
 
-#: lib/screens/insights_screen.dart:1327 lib/screens/insights_screen.dart:1534
+#: lib/screens/insights_screen.dart:1329 lib/screens/insights_screen.dart:1546
 msgid "4 Weeks"
 msgstr "4 săptămâni"
 
-#: lib/screens/insights_screen.dart:1399
+#: lib/screens/insights_screen.dart:1401
 msgid ""
 "A day counts as absent when the last mark that day is absent; Left counts as"
 " present. A late day is counted once, however many late marks it has. Days "
@@ -29,7 +29,7 @@ msgstr ""
 "marcaje de întârziere ar avea. Zilele în care școala este închisă nu se "
 "numără."
 
-#: lib/screens/insights_screen.dart:2283
+#: lib/screens/insights_screen.dart:2746
 msgid ""
 "A lesson on the timetable is planned when its class has a lesson plan in the"
 " Planner that day at an overlapping time, so one plan can cover a double "
@@ -54,13 +54,13 @@ msgstr ""
 "Un token de autentificare, păstrat în spațiul de stocare securizat al "
 "dispozitivului (iOS Keychain sau Android Keystore)"
 
-#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:946
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:963
 #: lib/screens/parent_dashboard_screen.dart:247
 msgid "About & Privacy"
 msgstr "Despre aplicație și confidențialitate"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1434
+#: lib/screens/insights_screen.dart:1436
 msgid "Absent {absent} of {count} day ({rate})"
 msgid_plural "Absent {absent} of {count} days ({rate})"
 msgstr[0] "Zile de absență: {absent} din {count} ({rate})"
@@ -84,11 +84,11 @@ msgstr "Adăugați un comentariu"
 msgid "Add homework?"
 msgstr "Adăugați teme pentru acasă?"
 
-#: lib/screens/admin_screen.dart:142
+#: lib/screens/admin_screen.dart:79
 msgid "Add, edit, and remove closures"
 msgstr "Adăugați, editați și ștergeți zilele în care școala este închisă"
 
-#: lib/screens/admin_screen.dart:44
+#: lib/screens/admin_screen.dart:46
 msgid "Add, edit, and remove user accounts"
 msgstr "Adăugați, editați și ștergeți conturi de utilizator"
 
@@ -115,12 +115,12 @@ msgstr "Toate tipurile"
 msgid "All Year Groups"
 msgstr "Toți anii de studiu"
 
-#: lib/screens/insights_screen.dart:2815
+#: lib/screens/insights_screen.dart:3278
 msgid "All marks are entered in the marked columns."
 msgstr "Toate notele sunt introduse în coloanele finalizate."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1105
+#: lib/screens/dashboard_screen.dart:1122
 msgid "All {count} class done for today"
 msgid_plural "All {count} classes done for today"
 msgstr[0] "Ora de azi s-a încheiat"
@@ -136,7 +136,7 @@ msgstr "O literă mare și una mică"
 msgid "App version"
 msgstr "Versiunea aplicației"
 
-#: lib/screens/dashboard_screen.dart:948
+#: lib/screens/dashboard_screen.dart:965
 msgid "App version, connected school and your data"
 msgstr "Versiunea aplicației, școala conectată și datele dvs."
 
@@ -175,15 +175,15 @@ msgstr "Prezență după grupă"
 msgid "Attendance This Year"
 msgstr "Prezența în acest an"
 
-#: lib/screens/insights_screen.dart:384
+#: lib/screens/insights_screen.dart:386
 msgid "Attendance not taken"
 msgstr "Prezență neluată"
 
-#: lib/screens/dashboard_screen.dart:1166
+#: lib/screens/dashboard_screen.dart:1183
 msgid "Attendance not taken yet today"
 msgstr "Prezența nu a fost încă luată astăzi"
 
-#: lib/screens/insights_screen.dart:668
+#: lib/screens/insights_screen.dart:670
 msgid "Attendance rate"
 msgstr "Rata de prezență"
 
@@ -192,11 +192,11 @@ msgstr "Rata de prezență"
 msgid "Attendance saved!"
 msgstr "Prezența a fost salvată!"
 
-#: lib/screens/insights_screen.dart:384
+#: lib/screens/insights_screen.dart:386
 msgid "Attendance taken"
 msgstr "Prezență luată"
 
-#: lib/screens/insights_screen.dart:1221
+#: lib/screens/insights_screen.dart:1223
 msgid "Average"
 msgstr "Medie"
 
@@ -204,7 +204,7 @@ msgstr "Medie"
 msgid "Behaviour record saved!"
 msgstr "Înregistrarea comportamentului a fost salvată!"
 
-#: lib/screens/insights_screen.dart:1652
+#: lib/screens/insights_screen.dart:1637
 msgid ""
 "Behaviour records of current students, as in Gibbon's Find Behaviour "
 "Patterns."
@@ -220,7 +220,7 @@ msgstr[0] "Comportamentul a fost salvat pentru {count} elev!"
 msgstr[1] "Comportamentul a fost salvat pentru {count} elevi!"
 msgstr[2] "Comportamentul a fost salvat pentru {count} de elevi!"
 
-#: lib/screens/insights_screen.dart:1651
+#: lib/screens/insights_screen.dart:1636
 msgid ""
 "Behaviour records you created for current students, as in Gibbon's Behaviour"
 " module."
@@ -228,7 +228,7 @@ msgstr ""
 "Înregistrări de comportament create de dvs. pentru elevii actuali, ca în "
 "modulul Comportament din Gibbon."
 
-#: lib/screens/dashboard_screen.dart:892
+#: lib/screens/dashboard_screen.dart:909
 msgid "Browse staff profiles"
 msgstr "Răsfoiți profilurile personalului"
 
@@ -249,11 +249,11 @@ msgstr ""
 msgid "By Date"
 msgstr "După dată"
 
-#: lib/screens/dashboard_screen.dart:1308
+#: lib/screens/dashboard_screen.dart:1325
 msgid "By class"
 msgstr "După grupă"
 
-#: lib/screens/dashboard_screen.dart:1317
+#: lib/screens/dashboard_screen.dart:1334
 msgid "By student"
 msgstr "După elev"
 
@@ -326,7 +326,7 @@ msgstr "Înscrieri în grupe"
 msgid "Class Roster"
 msgstr "Lista grupei"
 
-#: lib/screens/insights_screen.dart:2757
+#: lib/screens/insights_screen.dart:3220
 msgid "Class average"
 msgstr "Media clasei"
 
@@ -403,7 +403,7 @@ msgstr ""
 "Conținutul lecțiilor: videoclipurile sau imaginile adăugate de profesor (de "
 "exemplu de pe YouTube) se încarcă de pe acele site-uri când le deschideți"
 
-#: lib/screens/admin_screen.dart:179
+#: lib/screens/admin_screen.dart:94
 msgid "Control what shows up in the app for everyone"
 msgstr "Stabiliți ce apare în aplicație pentru toți"
 
@@ -438,8 +438,8 @@ msgstr "Generarea numelui de utilizator nu a reușit"
 msgid "Could not load Form Groups"
 msgstr "Nu s-au putut încărca clasele"
 
-#: lib/screens/insights_screen.dart:1291 lib/screens/insights_screen.dart:1515
-#: lib/screens/insights_screen.dart:172
+#: lib/screens/insights_screen.dart:1293 lib/screens/insights_screen.dart:1516
+#: lib/screens/insights_screen.dart:174
 msgid "Could not load Insights"
 msgstr "Nu s-au putut încărca statisticile"
 
@@ -735,7 +735,18 @@ msgstr "Schimbarea anului școlar nu a reușit"
 msgid "Could not update"
 msgstr "Actualizarea nu a reușit"
 
-#: lib/screens/insights_screen.dart:2003
+#: lib/screens/insights_screen.dart:2423
+msgid ""
+"Counted as in Gibbon's Manage Applications: applications for this school "
+"year, by the year they apply for, or the year they were received in when "
+"none was chosen. Applications started but not submitted are only counted."
+msgstr ""
+"Numărate ca în „Gestionare cereri” din Gibbon: cereri pentru acest an "
+"școlar, după anul pentru care se aplică sau anul în care au fost primite, "
+"dacă nu s-a ales niciunul. Cererile începute, dar netrimise sunt doar "
+"numărate."
+
+#: lib/screens/insights_screen.dart:2072
 msgid ""
 "Counted as in Gibbon's reports: students today are enrolled this year with "
 "status Full; new students were not enrolled last year; students who left are"
@@ -765,7 +776,7 @@ msgstr "Creează înscrierea de elev asociată"
 msgid "Current year"
 msgstr "Anul curent"
 
-#: lib/screens/dashboard_screen.dart:443
+#: lib/screens/dashboard_screen.dart:462
 #: lib/widgets/dashboard_home_action.dart:18
 msgid "Dashboard"
 msgstr "Acasă"
@@ -805,7 +816,7 @@ msgid "Developed by High Point Education"
 msgstr "Dezvoltat de High Point Education"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1956
+#: lib/screens/insights_screen.dart:2025
 msgid "Did not return from {year}"
 msgstr "Nu s-au întors din {year}"
 
@@ -845,7 +856,7 @@ msgstr "E-mail: trebuie să fie unic"
 msgid "Enrolable Year Groups"
 msgstr "Ani de studiu pentru înscriere"
 
-#: lib/screens/admin_screen.dart:79
+#: lib/screens/admin_screen.dart:59
 msgid "Enroll existing students into the active school year"
 msgstr "Înscrieți elevii existenți în anul școlar activ"
 
@@ -892,7 +903,7 @@ msgstr "Formula oficială de adresare către părinți"
 msgid "From a class register"
 msgstr "Din prezența unei grupe"
 
-#: lib/screens/insights_screen.dart:1208
+#: lib/screens/insights_screen.dart:1210
 msgid "From class registers: each lesson counts once."
 msgstr "Din prezențele grupelor: fiecare oră contează o dată."
 
@@ -924,13 +935,13 @@ msgstr ""
 msgid "Google Sign-In, only if your school uses it and you choose it"
 msgstr "Autentificarea cu Google, doar dacă școala o folosește și o alegeți"
 
-#: lib/screens/dashboard_screen.dart:912
+#: lib/screens/dashboard_screen.dart:929
 #: lib/screens/student_grades_screen.dart:104
 #: lib/screens/student_profile_screen.dart:289
 msgid "Grades"
 msgstr "Note"
 
-#: lib/screens/dashboard_screen.dart:1300
+#: lib/screens/dashboard_screen.dart:1317
 msgid "Grades, effort and comments for your classes"
 msgstr "Note, efort și comentarii pentru grupele dvs."
 
@@ -1003,7 +1014,7 @@ msgstr ""
 msgid "In"
 msgstr "Prezenți"
 
-#: lib/screens/dashboard_screen.dart:798 lib/screens/insights_screen.dart:130
+#: lib/screens/dashboard_screen.dart:815 lib/screens/insights_screen.dart:132
 msgid "Insights"
 msgstr "Statistici"
 
@@ -1041,11 +1052,11 @@ msgstr "\"Intră la ora online\" apare în orar și în planificare"
 msgid "Large photos"
 msgstr "Fotografii mari"
 
-#: lib/screens/class_detail_screen.dart:129
+#: lib/screens/class_detail_screen.dart:132
 msgid "Last 10 school days"
 msgstr "Ultimele 10 zile de școală"
 
-#: lib/screens/class_detail_screen.dart:129
+#: lib/screens/class_detail_screen.dart:132
 msgid "Last 10 school days — per period"
 msgstr "Ultimele 10 zile de școală — pe ore"
 
@@ -1053,35 +1064,35 @@ msgstr "Ultimele 10 zile de școală — pe ore"
 msgid "Last 20 school days"
 msgstr "Ultimele 20 de zile de școală"
 
-#: lib/screens/insights_screen.dart:1439
+#: lib/screens/insights_screen.dart:1441
 msgid "Last absent"
 msgstr "Ultima absență"
 
-#: lib/screens/dashboard_screen.dart:1099
+#: lib/screens/dashboard_screen.dart:1116
 msgid "Last class of the day"
 msgstr "Ultima oră a zilei"
 
-#: lib/screens/insights_screen.dart:2693
+#: lib/screens/insights_screen.dart:3156
 msgid "Last marked"
 msgstr "Ultima notare"
 
-#: lib/screens/insights_screen.dart:2160
+#: lib/screens/insights_screen.dart:2623
 msgid "Last school week"
 msgstr "Ultima săptămână de școală"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1432
+#: lib/screens/insights_screen.dart:1434
 msgid "Late {late} of {count} day"
 msgid_plural "Late {late} of {count} days"
 msgstr[0] "Zile cu întârziere: {late} din {count}"
 msgstr[1] "Zile cu întârziere: {late} din {count}"
 msgstr[2] "Zile cu întârziere: {late} din {count}"
 
-#: lib/screens/insights_screen.dart:1365
+#: lib/screens/insights_screen.dart:1367
 msgid "Lates"
 msgstr "Întârzieri"
 
-#: lib/screens/insights_screen.dart:1222
+#: lib/screens/insights_screen.dart:1224
 msgid "Latest week"
 msgstr "Ultima săptămână"
 
@@ -1089,7 +1100,7 @@ msgstr "Ultima săptămână"
 msgid "Left (user status)"
 msgstr "Plecat"
 
-#: lib/screens/insights_screen.dart:1950 lib/screens/insights_screen.dart:1951
+#: lib/screens/insights_screen.dart:2019 lib/screens/insights_screen.dart:2020
 msgid "Left this year"
 msgstr "Plecați anul acesta"
 
@@ -1097,7 +1108,7 @@ msgstr "Plecați anul acesta"
 msgid "Lesson planning is coming soon"
 msgstr "Planificarea lecțiilor va fi disponibilă în curând"
 
-#: lib/screens/insights_screen.dart:2411
+#: lib/screens/insights_screen.dart:2874
 msgid "Lessons planned each week"
 msgstr "Ore planificate în fiecare săptămână"
 
@@ -1105,7 +1116,7 @@ msgstr "Ore planificate în fiecare săptămână"
 msgid "Licence check"
 msgstr "Verificarea licenței"
 
-#: lib/screens/admin_screen.dart:67
+#: lib/screens/admin_screen.dart:54
 msgid "Link staff-role people to their staff record"
 msgstr "Asociați persoanele cu rol de personal cu fișa lor de angajat"
 
@@ -1119,7 +1130,7 @@ msgstr "Vizibil de la {date}"
 msgid "Live since {date}"
 msgstr "Vizibil din {date}"
 
-#: lib/screens/dashboard_screen.dart:784
+#: lib/screens/dashboard_screen.dart:801
 #: lib/screens/log_behaviour_screen.dart:239
 msgid "Log Behaviour"
 msgstr "Notează comportamentul"
@@ -1128,7 +1139,7 @@ msgstr "Notează comportamentul"
 msgid "Logged in as"
 msgstr "Conectat ca"
 
-#: lib/screens/dashboard_screen.dart:871
+#: lib/screens/dashboard_screen.dart:888
 msgid "Manage users and school settings"
 msgstr "Gestionați utilizatorii și setările școlii"
 
@@ -1140,7 +1151,7 @@ msgstr "Marchează toate ca citite"
 msgid "Mark as complete"
 msgstr "Marchează ca finalizată"
 
-#: lib/screens/class_detail_screen.dart:260
+#: lib/screens/class_detail_screen.dart:263
 msgid "Mark attendance for today"
 msgstr "Luați prezența pentru astăzi"
 
@@ -1149,16 +1160,16 @@ msgid "Mark read"
 msgstr "Marchează ca citit"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2796
+#: lib/screens/insights_screen.dart:3259
 msgid "Marked {date}"
 msgstr "Notat pe {date}"
 
-#: lib/screens/dashboard_screen.dart:808
+#: lib/screens/dashboard_screen.dart:825
 #: lib/screens/master_timetable_screen.dart:116
 msgid "Master Timetable"
 msgstr "Orar general"
 
-#: lib/screens/insights_screen.dart:2590
+#: lib/screens/insights_screen.dart:3053
 msgid "Missing marks"
 msgstr "Note lipsă"
 
@@ -1174,8 +1185,8 @@ msgstr "Actualizarea modulului nu este finalizată"
 msgid "Must be unique if set"
 msgstr "Trebuie să fie unic, dacă este completat"
 
-#: lib/screens/dashboard_screen.dart:1141
-#: lib/screens/dashboard_screen.dart:901
+#: lib/screens/dashboard_screen.dart:1158
+#: lib/screens/dashboard_screen.dart:918
 #: lib/screens/form_groups_screen.dart:54
 msgid "My Form Groups"
 msgstr "Clasele mele"
@@ -1189,21 +1200,21 @@ msgstr "Grupele mele"
 msgid "Name and Short Name are required"
 msgstr "Numele și numele scurt sunt obligatorii"
 
-#: lib/screens/insights_screen.dart:1946 lib/screens/insights_screen.dart:1947
+#: lib/screens/insights_screen.dart:2015 lib/screens/insights_screen.dart:2016
 msgid "New this year"
 msgstr "Noi anul acesta"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:152
-#: lib/screens/dashboard_screen.dart:766
+#: lib/screens/dashboard_screen.dart:785
 msgid "Next class: {class}"
 msgstr "Ora următoare: {class}"
 
-#: lib/screens/insights_screen.dart:2438
+#: lib/screens/insights_screen.dart:2901
 msgid "Next lesson without a plan"
 msgstr "Următoarea oră fără plan"
 
-#: lib/screens/insights_screen.dart:2159
+#: lib/screens/insights_screen.dart:2622
 msgid "Next week"
 msgstr "Săptămâna viitoare"
 
@@ -1232,11 +1243,15 @@ msgstr ""
 "servicii de notificări push. Aplicația nu vinde și nu partajează niciodată "
 "datele dvs."
 
-#: lib/screens/insights_screen.dart:932
+#: lib/screens/insights_screen.dart:2354
+msgid "No applications for this school year yet."
+msgstr "Încă nu există cereri pentru acest an școlar."
+
+#: lib/screens/insights_screen.dart:934
 msgid "No attendance has been recorded in this period yet."
 msgstr "Încă nu s-a înregistrat prezența în această perioadă."
 
-#: lib/screens/insights_screen.dart:1580
+#: lib/screens/insights_screen.dart:1592
 msgid "No behaviour records in this period."
 msgstr "Nicio înregistrare de comportament în această perioadă."
 
@@ -1252,11 +1267,11 @@ msgstr "Niciun copil asociat"
 msgid "No children linked to this account"
 msgstr "Niciun copil asociat cu acest cont"
 
-#: lib/screens/class_detail_screen.dart:206
+#: lib/screens/class_detail_screen.dart:209
 msgid "No class"
 msgstr "Fără grupă"
 
-#: lib/screens/insights_screen.dart:432
+#: lib/screens/insights_screen.dart:434
 msgid "No classes are timetabled on this day."
 msgstr "Nicio grupă în orar în această zi."
 
@@ -1270,7 +1285,7 @@ msgstr "Nu s-au găsit grupe"
 msgid "No classes in this room today"
 msgstr "Astăzi nu sunt ore în această sală"
 
-#: lib/screens/insights_screen.dart:2607
+#: lib/screens/insights_screen.dart:3070
 msgid "No classes match this filter."
 msgstr "Nicio clasă nu corespunde acestui filtru."
 
@@ -1278,11 +1293,11 @@ msgstr "Nicio clasă nu corespunde acestui filtru."
 msgid "No classes scheduled"
 msgstr "Nicio oră programată"
 
-#: lib/screens/dashboard_screen.dart:1069
+#: lib/screens/dashboard_screen.dart:1086
 msgid "No classes scheduled today"
 msgstr "Astăzi nu sunt ore programate"
 
-#: lib/screens/insights_screen.dart:2251 lib/screens/insights_screen.dart:2607
+#: lib/screens/insights_screen.dart:2714 lib/screens/insights_screen.dart:3070
 msgid "No classes to show."
 msgstr "Nicio clasă de afișat."
 
@@ -1294,7 +1309,7 @@ msgstr "Încă nu există grupe"
 msgid "No columns in this term."
 msgstr "Nu există coloane în acest semestru."
 
-#: lib/screens/insights_screen.dart:2483 lib/screens/insights_screen.dart:2777
+#: lib/screens/insights_screen.dart:2946 lib/screens/insights_screen.dart:3240
 msgid "No columns this term"
 msgstr "Nicio coloană în acest semestru"
 
@@ -1335,7 +1350,7 @@ msgstr "Nu s-a găsit nicio fișă de familie"
 msgid "No grades available"
 msgstr "Nu sunt note disponibile"
 
-#: lib/screens/class_detail_screen.dart:135
+#: lib/screens/class_detail_screen.dart:138
 #: lib/screens/form_group_detail_screen.dart:139
 msgid "No history available"
 msgstr "Nu există istoric"
@@ -1357,7 +1372,7 @@ msgstr "Încă nu există înregistrări în catalog"
 msgid "No matches found"
 msgstr "Nu s-a găsit nimic"
 
-#: lib/screens/insights_screen.dart:1628
+#: lib/screens/insights_screen.dart:1839
 msgid "No negative records in this period."
 msgstr "Nicio înregistrare negativă în această perioadă."
 
@@ -1381,17 +1396,17 @@ msgstr "Nu s-au găsit persoane"
 msgid "No phone on record"
 msgstr "Niciun telefon înregistrat"
 
-#: lib/screens/insights_screen.dart:1628
+#: lib/screens/insights_screen.dart:1839
 msgid "No positive records in this period."
 msgstr "Nicio înregistrare pozitivă în această perioadă."
 
-#: lib/screens/insights_screen.dart:674 lib/screens/insights_screen.dart:755
+#: lib/screens/insights_screen.dart:676 lib/screens/insights_screen.dart:757
 #: lib/screens/student_attendance_screen.dart:521
 msgid "No record"
 msgstr "Nicio înregistrare"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1793
+#: lib/screens/insights_screen.dart:1785
 msgid "No records: {list}"
 msgstr "Fără înregistrări: {list}"
 
@@ -1418,11 +1433,11 @@ msgstr "Niciun elev înscris în acest an"
 msgid "No students found"
 msgstr "Nu s-au găsit elevi"
 
-#: lib/screens/insights_screen.dart:1375
+#: lib/screens/insights_screen.dart:1377
 msgid "No students were absent in this period."
 msgstr "Niciun elev nu a absentat în această perioadă."
 
-#: lib/screens/insights_screen.dart:1375
+#: lib/screens/insights_screen.dart:1377
 msgid "No students were late in this period."
 msgstr "Niciun elev nu a întârziat în această perioadă."
 
@@ -1438,17 +1453,21 @@ msgstr "Nu s-au găsit date de orar"
 msgid "No timetable for this day"
 msgstr "Nu există orar pentru această zi"
 
-#: lib/screens/dashboard_screen.dart:1063
+#: lib/screens/dashboard_screen.dart:1080
 msgid "No timetable for today"
 msgstr "Nu există orar pentru astăzi"
 
-#: lib/screens/insights_screen.dart:2229
+#: lib/screens/insights_screen.dart:2692
 msgid "No timetabled lessons this term."
 msgstr "Nicio oră în orar în acest semestru."
 
 #: lib/screens/user_list_screen.dart:342
 msgid "No users found"
 msgstr "Nu s-au găsit utilizatori"
+
+#: lib/screens/insights_screen.dart:2371 lib/screens/insights_screen.dart:2375
+msgid "No year group"
+msgstr "Fără clasă"
 
 #: lib/screens/course_class_roster_screen.dart:403
 #: lib/screens/person_enrolment_screen.dart:391
@@ -1479,8 +1498,8 @@ msgstr "Neînscris în prezent"
 msgid "Not enrolled in any classes yet"
 msgstr "Încă nu este înscris în nicio grupă"
 
-#: lib/screens/insights_screen.dart:2796 lib/screens/insights_screen.dart:391
-#: lib/screens/insights_screen.dart:489
+#: lib/screens/insights_screen.dart:3259 lib/screens/insights_screen.dart:393
+#: lib/screens/insights_screen.dart:491
 msgid "Not marked"
 msgstr "Nemarcat"
 
@@ -1513,11 +1532,11 @@ msgstr ""
 "Încă nu este disponibil aici — înscrierea de aici nu adaugă automat "
 "materiile. Dacă elevul are nevoie, finalizați înscrierea la materii pe site."
 
-#: lib/screens/insights_screen.dart:2589
+#: lib/screens/insights_screen.dart:3052
 msgid "Nothing marked"
 msgstr "Nimic notat"
 
-#: lib/screens/insights_screen.dart:2484
+#: lib/screens/insights_screen.dart:2947
 msgid "Nothing marked yet"
 msgstr "Încă nimic notat"
 
@@ -1530,7 +1549,7 @@ msgid "Notify administrators about module updates"
 msgstr "Anunțați administratorii despre actualizările modulului"
 
 #: lib/screens/attendance_menu_screen.dart:164
-#: lib/screens/dashboard_screen.dart:1225
+#: lib/screens/dashboard_screen.dart:1242
 #: lib/screens/facility_timetable_screen.dart:393
 msgid "Now"
 msgstr "Acum"
@@ -1705,7 +1724,7 @@ msgstr ""
 msgid "Qualified"
 msgstr "Calificat"
 
-#: lib/screens/dashboard_screen.dart:828
+#: lib/screens/dashboard_screen.dart:845
 msgid "Quick Access"
 msgstr "Acces rapid"
 
@@ -1717,7 +1736,11 @@ msgstr "Citiți politica de confidențialitate completă"
 msgid "Receipt ID"
 msgstr "Număr chitanță"
 
-#: lib/screens/class_detail_screen.dart:126
+#: lib/screens/insights_screen.dart:2507
+msgid "Received each month"
+msgstr "Primite în fiecare lună"
+
+#: lib/screens/class_detail_screen.dart:129
 #: lib/screens/form_group_detail_screen.dart:130
 msgid "Recent Attendance"
 msgstr "Prezența recentă"
@@ -1730,7 +1753,7 @@ msgstr "Istoric recent"
 msgid "Recorded earlier today"
 msgstr "Înregistrat mai devreme azi"
 
-#: lib/screens/insights_screen.dart:1682
+#: lib/screens/insights_screen.dart:1667
 msgid "Records each week"
 msgstr "Înregistrări în fiecare săptămână"
 
@@ -1738,7 +1761,7 @@ msgstr "Înregistrări în fiecare săptămână"
 msgid "Registers"
 msgstr "Cataloage"
 
-#: lib/screens/insights_screen.dart:481
+#: lib/screens/insights_screen.dart:483
 msgid "Registers taken"
 msgstr "Prezențe luate"
 
@@ -1859,7 +1882,7 @@ msgstr ""
 "Orele de deschidere, începere, încheiere și închidere a școlii nu se setează"
 " aici — completați aceste detalii pe site."
 
-#: lib/screens/dashboard_screen.dart:881
+#: lib/screens/dashboard_screen.dart:898
 msgid "Search and view student profiles"
 msgstr "Căutați și vizualizați profilurile elevilor"
 
@@ -1948,7 +1971,7 @@ msgstr "Fișa de angajat a fost creată"
 msgid "Student *"
 msgstr "Elev *"
 
-#: lib/screens/class_detail_screen.dart:227
+#: lib/screens/class_detail_screen.dart:230
 msgid "Student List"
 msgstr "Lista elevilor"
 
@@ -1973,7 +1996,7 @@ msgid ""
 msgstr ""
 "Elevii pot vedea aceste note (vizibile din {date}). Ascunse pentru părinți."
 
-#: lib/screens/insights_screen.dart:2812
+#: lib/screens/insights_screen.dart:3275
 msgid "Students missing marks"
 msgstr "Elevi cu note lipsă"
 
@@ -1992,12 +2015,12 @@ msgstr "Trimis"
 msgid "Surname *"
 msgstr "Nume de familie *"
 
-#: lib/screens/dashboard_screen.dart:487
+#: lib/screens/dashboard_screen.dart:506
 #: lib/screens/parent_dashboard_screen.dart:234
 msgid "Switch Role"
 msgstr "Schimbă rolul"
 
-#: lib/screens/dashboard_screen.dart:493
+#: lib/screens/dashboard_screen.dart:512
 #: lib/screens/parent_dashboard_screen.dart:239
 #: lib/screens/school_year_picker_screen.dart:87
 msgid "Switch School Year"
@@ -2007,14 +2030,14 @@ msgstr "Schimbă anul școlar"
 msgid "Take attendance for this class"
 msgstr "Luați prezența la această grupă"
 
-#: lib/screens/class_detail_screen.dart:198
+#: lib/screens/class_detail_screen.dart:201
 #: lib/screens/form_group_detail_screen.dart:169
 #: lib/screens/register_calendar.dart:230
 msgid "Taken"
 msgstr "Luată"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1162
+#: lib/screens/dashboard_screen.dart:1179
 msgid "Taken at {time}"
 msgstr "Luată la {time}"
 
@@ -2132,15 +2155,15 @@ msgstr ""
 "Se șterg toate datele de înscriere și de orar pentru această grupă. Acțiunea"
 " nu poate fi anulată."
 
-#: lib/screens/insights_screen.dart:2435
+#: lib/screens/insights_screen.dart:2898
 msgid "This term"
 msgstr "Acest semestru"
 
-#: lib/screens/insights_screen.dart:2362
+#: lib/screens/insights_screen.dart:2825
 msgid "This term so far"
 msgstr "Acest semestru până acum"
 
-#: lib/screens/insights_screen.dart:2630
+#: lib/screens/insights_screen.dart:3093
 msgid ""
 "This term's columns. A missing mark is a student in the class with no mark "
 "in a column marked complete. Averages are worked out as in Gibbon's "
@@ -2152,16 +2175,27 @@ msgstr ""
 "din Gibbon: scala de evaluare implicită, notele numerice și ponderea "
 "fiecărei coloane."
 
-#: lib/screens/insights_screen.dart:2161
+#: lib/screens/insights_screen.dart:2624
 msgid "This week"
 msgstr "Săptămâna aceasta"
 
-#: lib/screens/dashboard_screen.dart:817
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:2393
+msgid "Ticked on {count} open application (Pending or Waiting List)"
+msgid_plural "Ticked on {count} open applications (Pending or Waiting List)"
+msgstr[0] ""
+"Bifate în cererile deschise (în așteptare sau listă de așteptare): {count}"
+msgstr[1] ""
+"Bifate în cererile deschise (în așteptare sau listă de așteptare): {count}"
+msgstr[2] ""
+"Bifate în cererile deschise (în așteptare sau listă de așteptare): {count}"
+
+#: lib/screens/dashboard_screen.dart:834
 #: lib/screens/facility_list_screen.dart:118
 msgid "Timetable by Facility"
 msgstr "Orar pe săli"
 
-#: lib/screens/dashboard_screen.dart:1022
+#: lib/screens/dashboard_screen.dart:1039
 msgid "Today's Timetable"
 msgstr "Orarul de azi"
 
@@ -2169,23 +2203,23 @@ msgstr "Orarul de azi"
 msgid "Trends"
 msgstr "Tendințe"
 
-#: lib/screens/dashboard_screen.dart:595
+#: lib/screens/dashboard_screen.dart:614
 msgid "Trial access"
 msgstr "Acces de probă"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:594
+#: lib/screens/dashboard_screen.dart:613
 msgid "Trial — {count} day left"
 msgid_plural "Trial — {count} days left"
 msgstr[0] "Perioadă de probă — a mai rămas {count} zi"
 msgstr[1] "Perioadă de probă — au mai rămas {count} zile"
 msgstr[2] "Perioadă de probă — au mai rămas {count} de zile"
 
-#: lib/screens/admin_screen.dart:167
+#: lib/screens/admin_screen.dart:89
 msgid "Troubleshoot by seeing the app as another user"
 msgstr "Depanați văzând aplicația ca alt utilizator"
 
-#: lib/screens/insights_screen.dart:193
+#: lib/screens/insights_screen.dart:195
 msgid "Try Again"
 msgstr "Încercați din nou"
 
@@ -2302,7 +2336,7 @@ msgstr "Vezi prezența"
 msgid "View Daily Attendance"
 msgstr "Vizualizare prezență zilnică"
 
-#: lib/screens/dashboard_screen.dart:1041
+#: lib/screens/dashboard_screen.dart:1058
 #: lib/screens/parent_dashboard_screen.dart:591
 msgid "View Full Timetable"
 msgstr "Vezi orarul complet"
@@ -2319,19 +2353,19 @@ msgstr "Vezi calendarul temelor"
 msgid "View Timetable"
 msgstr "Vezi orarul"
 
-#: lib/screens/dashboard_screen.dart:903
+#: lib/screens/dashboard_screen.dart:920
 msgid "View and manage Form Groups"
 msgstr "Vizualizați și gestionați clasele"
 
-#: lib/screens/class_detail_screen.dart:244
+#: lib/screens/class_detail_screen.dart:247
 msgid "View class grades"
 msgstr "Vizualizați notele grupei"
 
-#: lib/screens/admin_screen.dart:53
+#: lib/screens/admin_screen.dart:49
 msgid "View families, contacts, and children"
 msgstr "Vizualizați familiile, contactele și copiii"
 
-#: lib/screens/class_detail_screen.dart:277
+#: lib/screens/class_detail_screen.dart:280
 msgid "View lesson plans for this class"
 msgstr "Vizualizați planurile de lecție pentru această grupă"
 
@@ -2339,15 +2373,15 @@ msgstr "Vizualizați planurile de lecție pentru această grupă"
 msgid "View photo"
 msgstr "Vezi fotografia"
 
-#: lib/screens/class_detail_screen.dart:228
+#: lib/screens/class_detail_screen.dart:231
 msgid "View students in this class"
 msgstr "Vizualizați elevii din această grupă"
 
-#: lib/screens/dashboard_screen.dart:914
+#: lib/screens/dashboard_screen.dart:931
 msgid "View your grades"
 msgstr "Vizualizați-vă notele"
 
-#: lib/screens/dashboard_screen.dart:932
+#: lib/screens/dashboard_screen.dart:949
 msgid "View your report cards"
 msgstr "Vizualizați-vă situațiile școlare"
 
@@ -2360,7 +2394,7 @@ msgstr "Vizualizare ca {name}"
 msgid "Virtual Classroom"
 msgstr "Clasă virtuală"
 
-#: lib/screens/insights_screen.dart:948
+#: lib/screens/insights_screen.dart:950
 msgid ""
 "Weekly attendance rate: present out of students marked present or absent. "
 "Days the school is closed are left out."
@@ -2369,7 +2403,7 @@ msgstr ""
 "absenți. Zilele în care școala este închisă nu se iau în calcul."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:542
+#: lib/screens/dashboard_screen.dart:561
 msgid "Welcome, {name}!"
 msgstr "Bun venit, {name}!"
 
@@ -2381,7 +2415,7 @@ msgstr "Ce nu face aplicația"
 msgid "What the app keeps on this device"
 msgstr "Ce păstrează aplicația pe acest dispozitiv"
 
-#: lib/screens/insights_screen.dart:927 lib/screens/insights_screen.dart:938
+#: lib/screens/insights_screen.dart:929 lib/screens/insights_screen.dart:940
 msgid "Whole School"
 msgstr "Toată școala"
 
@@ -2417,7 +2451,7 @@ msgstr ""
 msgid "You can use this section to record your own homework."
 msgstr "În această secțiune vă puteți nota propriile teme."
 
-#: lib/screens/insights_screen.dart:134
+#: lib/screens/insights_screen.dart:136
 msgid "You don't have access to Insights."
 msgstr "Nu aveți acces la statistici."
 
@@ -2496,7 +2530,7 @@ msgid "primary"
 msgstr "principal"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1594
+#: lib/screens/insights_screen.dart:1614
 msgid "recorded by {count} staff member"
 msgid_plural "recorded by {count} staff members"
 msgstr[0] "Înregistrate de personal: {count}"
@@ -2504,7 +2538,7 @@ msgstr[1] "Înregistrate de personal: {count}"
 msgstr[2] "Înregistrate de personal: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1437
+#: lib/screens/insights_screen.dart:1439
 msgid "since {date}"
 msgstr "din {date}"
 
@@ -2519,7 +2553,7 @@ msgid "{absent} absent of {total} sessions recorded"
 msgstr "{absent} absențe din {total} ore înregistrate"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1441
+#: lib/screens/insights_screen.dart:1443
 msgid "{count} absence"
 msgid_plural "{count} absences"
 msgstr[0] "Absențe: {count}"
@@ -2527,12 +2561,20 @@ msgstr[1] "Absențe: {count}"
 msgstr[2] "Absențe: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1163 lib/screens/insights_screen.dart:716
+#: lib/screens/dashboard_screen.dart:1180 lib/screens/insights_screen.dart:718
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} absent"
 msgstr[1] "{count} absenți"
 msgstr[2] "{count} de absenți"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:2326 lib/screens/insights_screen.dart:2518
+msgid "{count} application"
+msgid_plural "{count} applications"
+msgstr[0] "Cereri: {count}"
+msgstr[1] "Cereri: {count}"
+msgstr[2] "Cereri: {count}"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/homework_calendar_screen.dart:463
@@ -2561,7 +2603,7 @@ msgstr[1] "{count} grupe"
 msgstr[2] "{count} de grupe"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1101
+#: lib/screens/dashboard_screen.dart:1118
 msgid "{count} class remaining · {done} done"
 msgid_plural "{count} classes remaining · {done} done"
 msgstr[0] "A mai rămas {count} oră · {done} încheiate"
@@ -2569,7 +2611,7 @@ msgstr[1] "Au mai rămas {count} ore · {done} încheiate"
 msgstr[2] "Au mai rămas {count} de ore · {done} încheiate"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1103
+#: lib/screens/dashboard_screen.dart:1120
 msgid "{count} class today"
 msgid_plural "{count} classes today"
 msgstr[0] "{count} oră azi"
@@ -2577,7 +2619,7 @@ msgstr[1] "{count} ore azi"
 msgstr[2] "{count} de ore azi"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2576
+#: lib/screens/insights_screen.dart:3039
 msgid "{count} class with nothing marked"
 msgid_plural "{count} classes with nothing marked"
 msgstr[0] "Clase fără note: {count}"
@@ -2595,7 +2637,7 @@ msgstr[1] "{count} zile"
 msgstr[2] "{count} de zile"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1437
+#: lib/screens/insights_screen.dart:1439
 msgid "{count} day in a row"
 msgid_plural "{count} days in a row"
 msgstr[0] "Zile la rând: {count}"
@@ -2643,7 +2685,7 @@ msgstr[1] "{count} elemente"
 msgstr[2] "{count} de elemente"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1164
+#: lib/screens/dashboard_screen.dart:1181
 msgid "{count} late"
 msgid_plural "{count} late"
 msgstr[0] "{count} întârziat"
@@ -2651,7 +2693,7 @@ msgstr[1] "{count} întârziați"
 msgstr[2] "{count} de întârziați"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2103
+#: lib/screens/insights_screen.dart:2172
 msgid "{count} left"
 msgid_plural "{count} left"
 msgstr[0] "Plecați: {count}"
@@ -2659,8 +2701,8 @@ msgstr[1] "Plecați: {count}"
 msgstr[2] "Plecați: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2487 lib/screens/insights_screen.dart:2577
-#: lib/screens/insights_screen.dart:2797
+#: lib/screens/insights_screen.dart:2950 lib/screens/insights_screen.dart:3040
+#: lib/screens/insights_screen.dart:3260
 msgid "{count} missing mark"
 msgid_plural "{count} missing marks"
 msgstr[0] "Note lipsă: {count}"
@@ -2668,7 +2710,7 @@ msgstr[1] "Note lipsă: {count}"
 msgstr[2] "Note lipsă: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1097
+#: lib/screens/dashboard_screen.dart:1114
 msgid "{count} more class after this · {total} today"
 msgid_plural "{count} more classes after this · {total} today"
 msgstr[0] "Încă {count} oră după aceasta · {total} azi"
@@ -2676,7 +2718,15 @@ msgstr[1] "Încă {count} ore după aceasta · {total} azi"
 msgstr[2] "Încă {count} de ore după aceasta · {total} azi"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1827
+#: lib/screens/insights_screen.dart:2346
+msgid "{count} more started but not submitted"
+msgid_plural "{count} more started but not submitted"
+msgstr[0] "Începute, dar netrimise: {count}"
+msgstr[1] "Începute, dar netrimise: {count}"
+msgstr[2] "Începute, dar netrimise: {count}"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1896
 msgid "{count} negative record"
 msgid_plural "{count} negative records"
 msgstr[0] "Înregistrări negative: {count}"
@@ -2684,7 +2734,7 @@ msgstr[1] "Înregistrări negative: {count}"
 msgstr[2] "Înregistrări negative: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2102
+#: lib/screens/insights_screen.dart:2171
 msgid "{count} new"
 msgid_plural "{count} new"
 msgstr[0] "Noi: {count}"
@@ -2702,7 +2752,7 @@ msgstr[1] "{count} nesalvate"
 msgstr[2] "{count} de nesalvate"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:441
+#: lib/screens/insights_screen.dart:443
 msgid "{count} not taken"
 msgid_plural "{count} not taken"
 msgstr[0] "Neluate: {count}"
@@ -2721,7 +2771,7 @@ msgid "{count} of {total} students saved"
 msgstr "Elevi salvați: {count} din {total}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1828
+#: lib/screens/insights_screen.dart:1897
 msgid "{count} positive record"
 msgid_plural "{count} positive records"
 msgstr[0] "Înregistrări pozitive: {count}"
@@ -2729,7 +2779,7 @@ msgstr[1] "Înregistrări pozitive: {count}"
 msgstr[2] "Înregistrări pozitive: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1580
+#: lib/screens/insights_screen.dart:1592
 msgid "{count} record"
 msgid_plural "{count} records"
 msgstr[0] "Înregistrări: {count}"
@@ -2788,7 +2838,7 @@ msgstr[1] "{count} elevi înscriși"
 msgstr[2] "{count} de elevi înscriși"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1962
+#: lib/screens/insights_screen.dart:2031
 msgid "{count} student enrolled in {year}"
 msgid_plural "{count} students enrolled in {year}"
 msgstr[0] "Înscriși în {year}: {count}"
@@ -2796,7 +2846,7 @@ msgstr[1] "Înscriși în {year}: {count}"
 msgstr[2] "Înscriși în {year}: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:493
+#: lib/screens/insights_screen.dart:495
 msgid "{count} student in registers not taken"
 msgid_plural "{count} students in registers not taken"
 msgstr[0] "Elevi din prezențe neluate: {count}"
@@ -2820,7 +2870,7 @@ msgstr[1] "{count} utilizatori"
 msgstr[2] "{count} de utilizatori"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2331 lib/screens/insights_screen.dart:2370
+#: lib/screens/insights_screen.dart:2794 lib/screens/insights_screen.dart:2833
 msgid "{count} with homework"
 msgid_plural "{count} with homework"
 msgstr[0] "Cu temă: {count}"
@@ -2843,7 +2893,7 @@ msgid "{count}m ago"
 msgstr "acum {count} min"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2557
+#: lib/screens/insights_screen.dart:3020
 msgid "{done} of {count} class fully marked"
 msgid_plural "{done} of {count} classes fully marked"
 msgstr[0] "Clase notate complet: {done} din {count}"
@@ -2851,7 +2901,7 @@ msgstr[1] "Clase notate complet: {done} din {count}"
 msgstr[2] "Clase notate complet: {done} din {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1782
+#: lib/screens/insights_screen.dart:1771
 msgid "{done} of {count} student with a negative record"
 msgid_plural "{done} of {count} students with a negative record"
 msgstr[0] "Elevi cu o înregistrare negativă: {done} din {count}"
@@ -2859,12 +2909,12 @@ msgstr[1] "Elevi cu o înregistrare negativă: {done} din {count}"
 msgstr[2] "Elevi cu o înregistrare negativă: {done} din {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2437 lib/screens/string_store.dart
+#: lib/screens/insights_screen.dart:2900 lib/screens/string_store.dart
 msgid "{label}: "
 msgstr "{label}: "
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2486
+#: lib/screens/insights_screen.dart:2949
 msgid "{marked} of {count} column marked"
 msgid_plural "{marked} of {count} columns marked"
 msgstr[0] "Coloane notate: {marked} din {count}"
@@ -2872,7 +2922,7 @@ msgstr[1] "Coloane notate: {marked} din {count}"
 msgstr[2] "Coloane notate: {marked} din {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2141
+#: lib/screens/insights_screen.dart:2604
 msgid "{planned} of {count} lesson planned"
 msgid_plural "{planned} of {count} lessons planned"
 msgstr[0] "Ore planificate: {planned} din {count}"
@@ -2880,7 +2930,7 @@ msgstr[1] "Ore planificate: {planned} din {count}"
 msgstr[2] "Ore planificate: {planned} din {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:483
+#: lib/screens/insights_screen.dart:485
 msgid "{taken} of {total}"
 msgstr "{taken} din {total}"
 
@@ -4208,6 +4258,10 @@ msgstr "Site web"
 # Gibbon core string: corrects Gibbon's translation for the app
 msgid "Wed"
 msgstr "Mie"
+
+# Gibbon core string: corrects Gibbon's translation for the app
+msgid "Withdrawn"
+msgstr "Retrase"
 
 # Gibbon core string: corrects Gibbon's translation for the app
 msgid "Work"

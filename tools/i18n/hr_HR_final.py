@@ -436,4 +436,5 @@ FINAL = {
     'Columns': 'Stupci',   # Insights Markbook (app 1.16.29)
     'Weighting': 'Težina',   # Insights Markbook (app 1.16.29)
     'Observation': 'Opažanje',   # Insights Behaviour (app 1.16.30)
+    'Milestones': 'Prekretnice',   # Insights Admissions (app 1.16.34)
 }

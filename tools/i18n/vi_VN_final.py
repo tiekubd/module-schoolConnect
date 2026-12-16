@@ -436,4 +436,6 @@ FINAL = {
     'Weighting': 'Trọng số',   # Insights Markbook (app 1.16.29)
     'Observation': 'Quan sát',   # Insights Behaviour (app 1.16.30)
     'Enrolment': 'Sĩ số',   # Insights Enrolment (app 1.16.31)
+    'Pending': 'Đang chờ',   # Insights Admissions (app 1.16.34)
+    'Withdrawn': 'Rút hồ sơ',   # Insights Admissions (app 1.16.34)
 }

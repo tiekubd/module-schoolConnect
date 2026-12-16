@@ -968,7 +968,46 @@ T = {'A punctuation mark or space': 'Një shenjë pikësimi ose hapësirë',
                                                                                                                                                                                                  'larguar.',
  'Did not return from {year}': 'Nuk u kthyen nga {year}',
  'Left this year': 'Të larguar këtë vit',
- 'New this year': 'Të rinj këtë vit'}
+ 'New this year': 'Të rinj këtë vit',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": 'Numëruar '
+                                                                                                                                                                                                                                'si '
+                                                                                                                                                                                                                                'te '
+                                                                                                                                                                                                                                '«Menaxho '
+                                                                                                                                                                                                                                'aplikimet» '
+                                                                                                                                                                                                                                'e '
+                                                                                                                                                                                                                                'Gibbon: '
+                                                                                                                                                                                                                                'aplikimet '
+                                                                                                                                                                                                                                'për '
+                                                                                                                                                                                                                                'këtë '
+                                                                                                                                                                                                                                'vit '
+                                                                                                                                                                                                                                'shkollor, '
+                                                                                                                                                                                                                                'sipas '
+                                                                                                                                                                                                                                'vitit '
+                                                                                                                                                                                                                                'për '
+                                                                                                                                                                                                                                'të '
+                                                                                                                                                                                                                                'cilin '
+                                                                                                                                                                                                                                'aplikojnë, '
+                                                                                                                                                                                                                                'ose '
+                                                                                                                                                                                                                                'vitit '
+                                                                                                                                                                                                                                'kur '
+                                                                                                                                                                                                                                'u '
+                                                                                                                                                                                                                                'morën '
+                                                                                                                                                                                                                                'nëse '
+                                                                                                                                                                                                                                'nuk '
+                                                                                                                                                                                                                                'u '
+                                                                                                                                                                                                                                'zgjodh '
+                                                                                                                                                                                                                                'asnjë. '
+                                                                                                                                                                                                                                'Aplikimet '
+                                                                                                                                                                                                                                'e '
+                                                                                                                                                                                                                                'nisura '
+                                                                                                                                                                                                                                'por '
+                                                                                                                                                                                                                                'të '
+                                                                                                                                                                                                                                'padërguara '
+                                                                                                                                                                                                                                'vetëm '
+                                                                                                                                                                                                                                'numërohen.',
+ 'No applications for this school year yet.': 'Ende nuk ka aplikime për këtë vit shkollor.',
+ 'No year group': 'Pa klasë',
+ 'Received each month': 'Të marra çdo muaj'}
 
 P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count} orët e sotme përfunduan'),
  'At least {count} character': ('Të paktën {count} karakter', 'Të paktën {count} karaktere'),
@@ -1019,7 +1058,11 @@ P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count}
  '{done} of {count} student with a negative record': ('{done} nga {count} nxënës me një të dhënë negative', '{done} nga {count} nxënës me një të dhënë negative'),
  '{count} left': ('{count} i larguar', '{count} të larguar'),
  '{count} new': ('{count} i ri', '{count} të rinj'),
- '{count} student enrolled in {year}': ('{count} nxënës i regjistruar në {year}', '{count} nxënës të regjistruar në {year}')}
+ '{count} student enrolled in {year}': ('{count} nxënës i regjistruar në {year}', '{count} nxënës të regjistruar në {year}'),
+ '{count} application': ('{count} aplikim', '{count} aplikime'),
+ '{count} more started but not submitted': ('edhe {count} i nisur por i padërguar', 'edhe {count} të nisura por të padërguara'),
+ 'Ticked on {count} open application (Pending or Waiting List)': ('Shënuar në {count} aplikim të hapur (në pritje ose në listën e pritjes)',
+                                                                  'Shënuar në {count} aplikime të hapura (në pritje ose në listën e pritjes)')}
 
 EXTRA = {'Present - Late': 'I pranishëm - Vonesë', 'Present - Offsite': 'I pranishëm - Jashtë shkollës',
          'Formative': 'Formuese', 'Summative': 'Përmbledhëse', 'Not Classified': 'E paklasifikuar'}

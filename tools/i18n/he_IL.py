@@ -833,7 +833,40 @@ T = {'A punctuation mark or space': 'סימן פיסוק או רווח',
                                                                                                                                                                                                  'כעוזבים.',
  'Did not return from {year}': 'לא חזרו מ־{year}',
  'Left this year': 'עזבו השנה',
- 'New this year': 'חדשים השנה'}
+ 'New this year': 'חדשים השנה',
+ "Counted as in Gibbon's Manage Applications: applications for this school year, by the year they apply for, or the year they were received in when none was chosen. Applications started but not submitted are only counted.": 'נספר '
+                                                                                                                                                                                                                                'כמו '
+                                                                                                                                                                                                                                'בדף '
+                                                                                                                                                                                                                                '"ניהול '
+                                                                                                                                                                                                                                'בקשות" '
+                                                                                                                                                                                                                                'של '
+                                                                                                                                                                                                                                'Gibbon: '
+                                                                                                                                                                                                                                'בקשות '
+                                                                                                                                                                                                                                'לשנת '
+                                                                                                                                                                                                                                'הלימודים '
+                                                                                                                                                                                                                                'הזו, '
+                                                                                                                                                                                                                                'לפי '
+                                                                                                                                                                                                                                'השנה '
+                                                                                                                                                                                                                                'שאליה '
+                                                                                                                                                                                                                                'מגישים, '
+                                                                                                                                                                                                                                'או '
+                                                                                                                                                                                                                                'לפי '
+                                                                                                                                                                                                                                'השנה '
+                                                                                                                                                                                                                                'שבה '
+                                                                                                                                                                                                                                'התקבלו '
+                                                                                                                                                                                                                                'אם '
+                                                                                                                                                                                                                                'לא '
+                                                                                                                                                                                                                                'נבחרה '
+                                                                                                                                                                                                                                'שנה. '
+                                                                                                                                                                                                                                'בקשות '
+                                                                                                                                                                                                                                'שהתחילו '
+                                                                                                                                                                                                                                'ולא '
+                                                                                                                                                                                                                                'נשלחו '
+                                                                                                                                                                                                                                'רק '
+                                                                                                                                                                                                                                'נספרות.',
+ 'No applications for this school year yet.': 'אין עדיין בקשות לשנת הלימודים הזו.',
+ 'No year group': 'ללא שכבה',
+ 'Received each month': 'התקבלו בכל חודש'}
 
 P = {'All {count} class done for today': ('השיעור של היום הסתיים', 'כל {count} השיעורים של היום הסתיימו'),
  'At least {count} character': ('לפחות תו אחד', 'לפחות {count} תווים'),
@@ -884,7 +917,10 @@ P = {'All {count} class done for today': ('השיעור של היום הסתיי
  '{done} of {count} student with a negative record': ('תלמידים עם רשומה שלילית: {done} מתוך {count}', 'תלמידים עם רשומה שלילית: {done} מתוך {count}'),
  '{count} left': ('עזבו: {count}', 'עזבו: {count}'),
  '{count} new': ('חדשים: {count}', 'חדשים: {count}'),
- '{count} student enrolled in {year}': ('רשומים ב־{year}: {count}', 'רשומים ב־{year}: {count}')}
+ '{count} student enrolled in {year}': ('רשומים ב־{year}: {count}', 'רשומים ב־{year}: {count}'),
+ '{count} application': ('בקשות: {count}', 'בקשות: {count}'),
+ '{count} more started but not submitted': ('התחילו ולא נשלחו: {count}', 'התחילו ולא נשלחו: {count}'),
+ 'Ticked on {count} open application (Pending or Waiting List)': ('מסומן בבקשות פתוחות (בהמתנה או ברשימת המתנה): {count}', 'מסומן בבקשות פתוחות (בהמתנה או ברשימת המתנה): {count}')}
 
 EXTRA = {'Present - Late': 'נוכחות - איחור', 'Present - Offsite': 'נוכחות - מחוץ לבית הספר',
          'Formative': 'מעצבת', 'Summative': 'מסכמת', 'Not Classified': 'לא מסווג'}
