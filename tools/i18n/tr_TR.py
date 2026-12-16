@@ -864,7 +864,9 @@ T = {'A punctuation mark or space': 'Bir noktalama işareti veya boşluk',
                                                                                                                                                                                                                                 'sayılır.',
  'No applications for this school year yet.': 'Bu öğretim yılı için henüz başvuru yok.',
  'No year group': 'Sınıf seviyesi yok',
- 'Received each month': 'Aylık alınan'}
+ 'Received each month': 'Aylık alınan',
+ 'View records': 'Kayıtları görüntüle',
+ 'Recorded by {name}': 'Kaydeden: {name}'}
 
 P = {'At least {count} character': ('En az {count} karakter', 'En az {count} karakter'),
  'Behaviour records saved for {count} student!': ('{count} öğrenci için davranış kaydı kaydedildi!', '{count} öğrenci için davranış kayıtları kaydedildi!'),
@@ -919,7 +921,8 @@ P = {'At least {count} character': ('En az {count} karakter', 'En az {count} kar
  '{count} application': ('{count} başvuru', '{count} başvuru'),
  '{count} more started but not submitted': ('{count} tane daha başlanmış ama gönderilmemiş', '{count} tane daha başlanmış ama gönderilmemiş'),
  'Ticked on {count} open application (Pending or Waiting List)': ('{count} açık başvuruda işaretli (beklemede veya bekleme listesinde)',
-                                                                  '{count} açık başvuruda işaretli (beklemede veya bekleme listesinde)')}
+                                                                  '{count} açık başvuruda işaretli (beklemede veya bekleme listesinde)'),
+ '{count} follow-up': ('{count} takip', '{count} takip')}
 
 EXTRA = {'Present - Late': 'Mevcut - Geç', 'Present - Offsite': 'Mevcut - Okul Dışında',
          'Formative': 'Biçimlendirici', 'Summative': 'Düzey Belirleyici', 'Not Classified': 'Sınıflandırılmamış'}

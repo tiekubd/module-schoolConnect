@@ -985,7 +985,9 @@ T = {'A punctuation mark or space': 'Een leesteken of een spatie',
                                                                                                                                                                                                                                 'geteld.',
  'No applications for this school year yet.': 'Nog geen aanmeldingen voor dit schooljaar.',
  'No year group': 'Geen jaargroep',
- 'Received each month': 'Ontvangen per maand'}
+ 'Received each month': 'Ontvangen per maand',
+ 'View records': 'Registraties bekijken',
+ 'Recorded by {name}': 'Vastgelegd door {name}'}
 
 P = {'At least {count} character': ('Minstens {count} teken', 'Minstens {count} tekens'),
  'Behaviour records saved for {count} student!': ('Gedragsnotitie opgeslagen voor {count} leerling!', 'Gedragsnotities opgeslagen voor {count} leerlingen!'),
@@ -1040,7 +1042,8 @@ P = {'At least {count} character': ('Minstens {count} teken', 'Minstens {count} 
  '{count} application': ('{count} aanmelding', '{count} aanmeldingen'),
  '{count} more started but not submitted': ('nog {count} begonnen maar niet ingediend', 'nog {count} begonnen maar niet ingediend'),
  'Ticked on {count} open application (Pending or Waiting List)': ('Aangevinkt bij {count} open aanmelding (in behandeling of wachtlijst)',
-                                                                  'Aangevinkt bij {count} open aanmeldingen (in behandeling of wachtlijst)')}
+                                                                  'Aangevinkt bij {count} open aanmeldingen (in behandeling of wachtlijst)'),
+ '{count} follow-up': ('{count} opvolging', '{count} opvolgingen')}
 
 EXTRA = {'Present - Late': 'Aanwezig - te laat', 'Present - Offsite': 'Aanwezig - buiten school',
          'Formative': 'Formatief', 'Summative': 'Summatief', 'Not Classified': 'Niet ingedeeld'}

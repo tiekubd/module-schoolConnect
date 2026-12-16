@@ -552,7 +552,9 @@ T = {'A punctuation mark or space': '一个标点符号或空格',
                                                                                                                                                                                                                                 'Gibbon“管理申请”的方式统计：本学年的申请，按申请就读的学年；未选择学年的，按收到申请的学年。已开始但未提交的申请只计数。',
  'No applications for this school year yet.': '本学年暂无申请。',
  'No year group': '未选年级',
- 'Received each month': '每月收到'}
+ 'Received each month': '每月收到',
+ 'View records': '查看记录',
+ 'Recorded by {name}': '记录人：{name}'}
 
 P = {'All {count} class done for today': ('今天全部 {count} 节已完成',),
  'At least {count} character': ('至少 {count} 个字符',),
@@ -606,7 +608,8 @@ P = {'All {count} class done for today': ('今天全部 {count} 节已完成',),
  '{count} student enrolled in {year}': ('{year} 注册学生 {count} 名',),
  '{count} application': ('{count} 份申请',),
  '{count} more started but not submitted': ('另有 {count} 份已开始但未提交',),
- 'Ticked on {count} open application (Pending or Waiting List)': ('在 {count} 份未结申请中勾选（待处理或候补名单）',)}
+ 'Ticked on {count} open application (Pending or Waiting List)': ('在 {count} 份未结申请中勾选（待处理或候补名单）',),
+ '{count} follow-up': ('{count} 条跟进',)}
 
 EXTRA = {'Formative': '进展性', 'Not Classified': '未分类', 'Present - Late': '出勤 - 迟到', 'Present - Offsite': '出勤 - 校外', 'Summative': '总结性'}
 

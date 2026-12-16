@@ -866,7 +866,9 @@ T = {'A punctuation mark or space': 'סימן פיסוק או רווח',
                                                                                                                                                                                                                                 'נספרות.',
  'No applications for this school year yet.': 'אין עדיין בקשות לשנת הלימודים הזו.',
  'No year group': 'ללא שכבה',
- 'Received each month': 'התקבלו בכל חודש'}
+ 'Received each month': 'התקבלו בכל חודש',
+ 'View records': 'הצגת הרשומות',
+ 'Recorded by {name}': 'נרשם על ידי {name}'}
 
 P = {'All {count} class done for today': ('השיעור של היום הסתיים', 'כל {count} השיעורים של היום הסתיימו'),
  'At least {count} character': ('לפחות תו אחד', 'לפחות {count} תווים'),
@@ -920,7 +922,8 @@ P = {'All {count} class done for today': ('השיעור של היום הסתיי
  '{count} student enrolled in {year}': ('רשומים ב־{year}: {count}', 'רשומים ב־{year}: {count}'),
  '{count} application': ('בקשות: {count}', 'בקשות: {count}'),
  '{count} more started but not submitted': ('התחילו ולא נשלחו: {count}', 'התחילו ולא נשלחו: {count}'),
- 'Ticked on {count} open application (Pending or Waiting List)': ('מסומן בבקשות פתוחות (בהמתנה או ברשימת המתנה): {count}', 'מסומן בבקשות פתוחות (בהמתנה או ברשימת המתנה): {count}')}
+ 'Ticked on {count} open application (Pending or Waiting List)': ('מסומן בבקשות פתוחות (בהמתנה או ברשימת המתנה): {count}', 'מסומן בבקשות פתוחות (בהמתנה או ברשימת המתנה): {count}'),
+ '{count} follow-up': ('פעולות המשך: {count}', 'פעולות המשך: {count}')}
 
 EXTRA = {'Present - Late': 'נוכחות - איחור', 'Present - Offsite': 'נוכחות - מחוץ לבית הספר',
          'Formative': 'מעצבת', 'Summative': 'מסכמת', 'Not Classified': 'לא מסווג'}

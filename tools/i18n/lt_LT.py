@@ -880,7 +880,9 @@ T = {'A punctuation mark or space': 'Skyrybos ženklas arba tarpas',
                                                                                                                                                                                                                                 'suskaičiuojami.',
  'No applications for this school year yet.': 'Šiems mokslo metams prašymų dar nėra.',
  'No year group': 'Be klasės',
- 'Received each month': 'Gauta kiekvieną mėnesį'}
+ 'Received each month': 'Gauta kiekvieną mėnesį',
+ 'View records': 'Peržiūrėti įrašus',
+ 'Recorded by {name}': 'Įrašė: {name}'}
 
 P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})'),
  'At least {count} character': ('Bent {count} simbolis', 'Bent {count} simboliai', 'Bent {count} simbolių'),
@@ -940,7 +942,8 @@ P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({c
  '{count} more started but not submitted': ('Pradėti, bet nepateikti: {count}', 'Pradėti, bet nepateikti: {count}', 'Pradėti, bet nepateikti: {count}'),
  'Ticked on {count} open application (Pending or Waiting List)': ('Pažymėta atviruose prašymuose (laukiama arba laukiančiųjų sąraše): {count}',
                                                                   'Pažymėta atviruose prašymuose (laukiama arba laukiančiųjų sąraše): {count}',
-                                                                  'Pažymėta atviruose prašymuose (laukiama arba laukiančiųjų sąraše): {count}')}
+                                                                  'Pažymėta atviruose prašymuose (laukiama arba laukiančiųjų sąraše): {count}'),
+ '{count} follow-up': ('Tolesni veiksmai: {count}', 'Tolesni veiksmai: {count}', 'Tolesni veiksmai: {count}')}
 
 EXTRA = {'Present - Late': 'Atvyko - pavėlavo', 'Present - Offsite': 'Atvyko - ne mokykloje',
          'Formative': 'Formuojamasis', 'Summative': 'Apibendrinamasis', 'Not Classified': 'Neklasifikuota'}

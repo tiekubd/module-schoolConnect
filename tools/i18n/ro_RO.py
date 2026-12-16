@@ -967,7 +967,9 @@ T = {'A punctuation mark or space': 'Un semn de punctuație sau un spațiu',
                                                                                                                                                                                                                                 'numărate.',
  'No applications for this school year yet.': 'Încă nu există cereri pentru acest an școlar.',
  'No year group': 'Fără clasă',
- 'Received each month': 'Primite în fiecare lună'}
+ 'Received each month': 'Primite în fiecare lună',
+ 'View records': 'Vezi înregistrările',
+ 'Recorded by {name}': 'Înregistrat de {name}'}
 
 P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cele {count} ore de azi s-au încheiat', 'Toate cele {count} de ore de azi s-au încheiat'),
  'At least {count} character': ('Cel puțin {count} caracter', 'Cel puțin {count} caractere', 'Cel puțin {count} de caractere'),
@@ -1029,7 +1031,8 @@ P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cel
  '{count} more started but not submitted': ('Începute, dar netrimise: {count}', 'Începute, dar netrimise: {count}', 'Începute, dar netrimise: {count}'),
  'Ticked on {count} open application (Pending or Waiting List)': ('Bifate în cererile deschise (în așteptare sau listă de așteptare): {count}',
                                                                   'Bifate în cererile deschise (în așteptare sau listă de așteptare): {count}',
-                                                                  'Bifate în cererile deschise (în așteptare sau listă de așteptare): {count}')}
+                                                                  'Bifate în cererile deschise (în așteptare sau listă de așteptare): {count}'),
+ '{count} follow-up': ('Urmăriri: {count}', 'Urmăriri: {count}', 'Urmăriri: {count}')}
 
 EXTRA = {'Present - Late': 'Prezent - Întârziat', 'Present - Offsite': 'Prezent - În afara școlii',
          'Formative': 'Formativă', 'Summative': 'Sumativă', 'Not Classified': 'Neclasificat'}

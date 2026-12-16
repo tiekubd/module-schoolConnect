@@ -992,7 +992,9 @@ T = {'A punctuation mark or space': 'Un signo de puntuación o un espacio',
                                                                                                                                                                                                                                 'cuentan.',
  'No applications for this school year yet.': 'Aún no hay solicitudes para este año escolar.',
  'No year group': 'Sin nivel',
- 'Received each month': 'Recibidas cada mes'}
+ 'Received each month': 'Recibidas cada mes',
+ 'View records': 'Ver registros',
+ 'Recorded by {name}': 'Registrado por {name}'}
 
 P = {'At least {count} character': ('Al menos {count} carácter', 'Al menos {count} caracteres'),
  'Behaviour records saved for {count} student!': ('¡Registro de comportamiento guardado para {count} estudiante!', '¡Registros de comportamiento guardados para {count} estudiantes!'),
@@ -1047,7 +1049,8 @@ P = {'At least {count} character': ('Al menos {count} carácter', 'Al menos {cou
  '{count} application': ('{count} solicitud', '{count} solicitudes'),
  '{count} more started but not submitted': ('{count} más iniciada pero no enviada', '{count} más iniciadas pero no enviadas'),
  'Ticked on {count} open application (Pending or Waiting List)': ('Marcado en {count} solicitud abierta (pendiente o en lista de espera)',
-                                                                  'Marcado en {count} solicitudes abiertas (pendientes o en lista de espera)')}
+                                                                  'Marcado en {count} solicitudes abiertas (pendientes o en lista de espera)'),
+ '{count} follow-up': ('{count} seguimiento', '{count} seguimientos')}
 
 EXTRA = {'Formative': 'Formativa', 'Not Classified': 'Sin clasificar', 'Present - Late': 'Presente - Tarde', 'Present - Offsite': 'Presente - Fuera del centro', 'Summative': 'Sumativa'}
 

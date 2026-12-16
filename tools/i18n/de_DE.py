@@ -953,7 +953,9 @@ T = {'A punctuation mark or space': 'Ein Satzzeichen oder ein Leerzeichen',
                                                                                                                                                                                                                                 'gezählt.',
  'No applications for this school year yet.': 'Noch keine Bewerbungen für dieses Schuljahr.',
  'No year group': 'Keine Jahrgangsstufe',
- 'Received each month': 'Eingang pro Monat'}
+ 'Received each month': 'Eingang pro Monat',
+ 'View records': 'Einträge anzeigen',
+ 'Recorded by {name}': 'Erfasst von {name}'}
 
 P = {'At least {count} character': ('Mindestens {count} Zeichen', 'Mindestens {count} Zeichen'),
  'Behaviour records saved for {count} student!': ('Verhaltenseintrag für {count} Schüler/in gespeichert!', 'Verhaltenseinträge für {count} Schüler/innen gespeichert!'),
@@ -1008,7 +1010,8 @@ P = {'At least {count} character': ('Mindestens {count} Zeichen', 'Mindestens {c
  '{count} application': ('{count} Bewerbung', '{count} Bewerbungen'),
  '{count} more started but not submitted': ('{count} weitere begonnen, aber nicht abgeschickt', '{count} weitere begonnen, aber nicht abgeschickt'),
  'Ticked on {count} open application (Pending or Waiting List)': ('Abgehakt bei {count} offenen Bewerbung (ausstehend oder Warteliste)',
-                                                                  'Abgehakt bei {count} offenen Bewerbungen (ausstehend oder Warteliste)')}
+                                                                  'Abgehakt bei {count} offenen Bewerbungen (ausstehend oder Warteliste)'),
+ '{count} follow-up': ('{count} Nachverfolgung', '{count} Nachverfolgungen')}
 
 EXTRA = {'Formative': 'Formativ', 'Not Classified': 'Nicht klassifiziert', 'Present - Late': 'Anwesend - Verspätet', 'Present - Offsite': 'Anwesend - Außer Haus', 'Summative': 'Summativ'}
 

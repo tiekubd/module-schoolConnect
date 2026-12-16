@@ -1068,7 +1068,9 @@ T = {'A punctuation mark or space': 'Một dấu câu hoặc khoảng trắng',
                                                                                                                                                                                                                                 'đếm.',
  'No applications for this school year yet.': 'Chưa có hồ sơ cho năm học này.',
  'No year group': 'Không có khối lớp',
- 'Received each month': 'Nhận theo tháng'}
+ 'Received each month': 'Nhận theo tháng',
+ 'View records': 'Xem các bản ghi',
+ 'Recorded by {name}': 'Người ghi: {name}'}
 
 P = {'All {count} class done for today': ('Đã xong cả {count} tiết học hôm nay',),
  'At least {count} character': ('Ít nhất {count} ký tự',),
@@ -1122,7 +1124,8 @@ P = {'All {count} class done for today': ('Đã xong cả {count} tiết học h
  '{count} student enrolled in {year}': ('{count} học sinh đăng ký năm {year}',),
  '{count} application': ('{count} hồ sơ',),
  '{count} more started but not submitted': ('thêm {count} hồ sơ đã bắt đầu nhưng chưa nộp',),
- 'Ticked on {count} open application (Pending or Waiting List)': ('Đã đánh dấu trên {count} hồ sơ đang mở (đang chờ hoặc danh sách chờ)',)}
+ 'Ticked on {count} open application (Pending or Waiting List)': ('Đã đánh dấu trên {count} hồ sơ đang mở (đang chờ hoặc danh sách chờ)',),
+ '{count} follow-up': ('{count} lần theo dõi tiếp',)}
 
 EXTRA = {'Present - Late': 'Có mặt - Đi muộn', 'Present - Offsite': 'Có mặt - Ngoài trường',
          'Formative': 'Thường xuyên', 'Summative': 'Định kỳ', 'Not Classified': 'Chưa phân loại'}

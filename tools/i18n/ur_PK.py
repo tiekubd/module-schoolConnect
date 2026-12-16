@@ -1053,7 +1053,9 @@ T = {'A punctuation mark or space': 'کوئی رموزِ اوقاف کا نشا�
                                                                                                                                                                                                                                 'ہیں۔',
  'No applications for this school year yet.': 'اس تعلیمی سال کے لیے ابھی کوئی درخواست نہیں۔',
  'No year group': 'کوئی جماعت نہیں',
- 'Received each month': 'ہر ماہ موصول'}
+ 'Received each month': 'ہر ماہ موصول',
+ 'View records': 'ریکارڈ دیکھیں',
+ 'Recorded by {name}': 'درج کنندہ: {name}'}
 
 P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل ہو گیا', 'آج کے تمام {count} پیریڈ مکمل ہو گئے'),
  'At least {count} character': ('کم از کم {count} حرف', 'کم از کم {count} حروف'),
@@ -1108,7 +1110,8 @@ P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل
  '{count} application': ('{count} درخواست', '{count} درخواستیں'),
  '{count} more started but not submitted': ('مزید {count} شروع کی گئی مگر جمع نہیں ہوئی', 'مزید {count} شروع کی گئیں مگر جمع نہیں ہوئیں'),
  'Ticked on {count} open application (Pending or Waiting List)': ('{count} کھلی درخواست پر نشان لگا (زیر التواء یا انتظار کی فہرست)',
-                                                                  '{count} کھلی درخواستوں پر نشان لگا (زیر التواء یا انتظار کی فہرست)')}
+                                                                  '{count} کھلی درخواستوں پر نشان لگا (زیر التواء یا انتظار کی فہرست)'),
+ '{count} follow-up': ('{count} فالو اپ', '{count} فالو اپ')}
 
 EXTRA = {'Present - Late': 'حاضر - دیر سے', 'Present - Offsite': 'حاضر - اسکول سے باہر',
          'Formative': 'تشکیلی', 'Summative': 'مجموعی', 'Not Classified': 'غیر درجہ بند'}

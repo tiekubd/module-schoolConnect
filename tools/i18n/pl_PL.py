@@ -941,7 +941,9 @@ T = {'A punctuation mark or space': 'Znak interpunkcyjny lub spacja',
                                                                                                                                                                                                                                 'liczone.',
  'No applications for this school year yet.': 'Brak jeszcze wniosków na ten rok szkolny.',
  'No year group': 'Bez klasy',
- 'Received each month': 'Wpłynęło w każdym miesiącu'}
+ 'Received each month': 'Wpłynęło w każdym miesiącu',
+ 'View records': 'Zobacz wpisy',
+ 'Recorded by {name}': 'Wpisał(a): {name}'}
 
 P = {'All {count} class done for today': ('Zakończono dzisiejszą lekcję',
                                       'Zakończono wszystkie dzisiejsze lekcje ({count})',
@@ -1028,7 +1030,8 @@ P = {'All {count} class done for today': ('Zakończono dzisiejszą lekcję',
  'Ticked on {count} open application (Pending or Waiting List)': ('Zaznaczone w otwartych wnioskach (oczekujące lub lista oczekujących): {count}',
                                                                   'Zaznaczone w otwartych wnioskach (oczekujące lub lista oczekujących): {count}',
                                                                   'Zaznaczone w otwartych wnioskach (oczekujące lub lista oczekujących): {count}',
-                                                                  'Zaznaczone w otwartych wnioskach (oczekujące lub lista oczekujących): {count}')}
+                                                                  'Zaznaczone w otwartych wnioskach (oczekujące lub lista oczekujących): {count}'),
+ '{count} follow-up': ('Dalsze działania: {count}', 'Dalsze działania: {count}', 'Dalsze działania: {count}', 'Dalsze działania: {count}')}
 
 EXTRA = {'Present - Late': 'Obecność - spóźnienie', 'Present - Offsite': 'Obecność - poza szkołą',
          'Formative': 'Kształtujące', 'Summative': 'Podsumowujące', 'Not Classified': 'Niesklasyfikowane'}

@@ -633,7 +633,9 @@ T = {'A punctuation mark or space': 'เครื่องหมายวรร�
                                                                                                                                                                                                                                 'ใบสมัครที่เริ่มแต่ยังไม่ส่งจะนับไว้เท่านั้น',
  'No applications for this school year yet.': 'ยังไม่มีใบสมัครสำหรับปีการศึกษานี้',
  'No year group': 'ไม่ระบุระดับชั้น',
- 'Received each month': 'ได้รับในแต่ละเดือน'}
+ 'Received each month': 'ได้รับในแต่ละเดือน',
+ 'View records': 'ดูบันทึก',
+ 'Recorded by {name}': 'บันทึกโดย {name}'}
 
 P = {'All {count} class done for today': ('วันนี้เรียนครบทั้ง {count} คาบแล้ว',),
  'At least {count} character': ('อย่างน้อย {count} ตัวอักษร',),
@@ -687,7 +689,8 @@ P = {'All {count} class done for today': ('วันนี้เรียนค�
  '{count} student enrolled in {year}': ('นักเรียนที่ลงทะเบียนใน {year} {count} คน',),
  '{count} application': ('ใบสมัคร {count} ฉบับ',),
  '{count} more started but not submitted': ('เริ่มแต่ยังไม่ส่งอีก {count} ฉบับ',),
- 'Ticked on {count} open application (Pending or Waiting List)': ('จากใบสมัครที่ยังเปิดอยู่ {count} ฉบับ (รอดำเนินการหรือรายการรอ)',)}
+ 'Ticked on {count} open application (Pending or Waiting List)': ('จากใบสมัครที่ยังเปิดอยู่ {count} ฉบับ (รอดำเนินการหรือรายการรอ)',),
+ '{count} follow-up': ('การติดตามผล {count} ครั้ง',)}
 
 EXTRA = {'Present - Late': 'มาสาย', 'Present - Offsite': 'มาเรียน - นอกสถานที่',
          'Formative': 'ระหว่างเรียน', 'Summative': 'ปลายภาค', 'Not Classified': 'ไม่ได้จัดประเภท'}

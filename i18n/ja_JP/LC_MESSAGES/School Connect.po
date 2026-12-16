@@ -26,7 +26,7 @@ msgid ""
 msgstr ""
 "その日の最後の記録が欠席の場合、その日を欠席として数えます。退出は出席として数えます。遅刻の記録が複数あっても、遅刻の日は1日として数えます。学校が休みの日は含みません。"
 
-#: lib/screens/insights_screen.dart:2746
+#: lib/screens/insights_screen.dart:2905
 msgid ""
 "A lesson on the timetable is planned when its class has a lesson plan in the"
 " Planner that day at an overlapping time, so one plan can cover a double "
@@ -105,7 +105,7 @@ msgstr "すべての種類"
 msgid "All Year Groups"
 msgstr "すべての学年"
 
-#: lib/screens/insights_screen.dart:3278
+#: lib/screens/insights_screen.dart:3437
 msgid "All marks are entered in the marked columns."
 msgstr "完了した列の評価はすべて入力済みです。"
 
@@ -184,7 +184,7 @@ msgstr "平均"
 msgid "Behaviour record saved!"
 msgstr "行動記録を保存しました！"
 
-#: lib/screens/insights_screen.dart:1637
+#: lib/screens/insights_screen.dart:1672
 msgid ""
 "Behaviour records of current students, as in Gibbon's Find Behaviour "
 "Patterns."
@@ -196,7 +196,7 @@ msgid "Behaviour records saved for {count} student!"
 msgid_plural "Behaviour records saved for {count} students!"
 msgstr[0] "{count}人の生徒の行動記録を保存しました！"
 
-#: lib/screens/insights_screen.dart:1636
+#: lib/screens/insights_screen.dart:1671
 msgid ""
 "Behaviour records you created for current students, as in Gibbon's Behaviour"
 " module."
@@ -295,7 +295,7 @@ msgstr "クラスの登録"
 msgid "Class Roster"
 msgstr "クラス名簿"
 
-#: lib/screens/insights_screen.dart:3220
+#: lib/screens/insights_screen.dart:3379
 msgid "Class average"
 msgstr "クラス平均"
 
@@ -696,7 +696,7 @@ msgstr "年度を切り替えられませんでした"
 msgid "Could not update"
 msgstr "更新できませんでした"
 
-#: lib/screens/insights_screen.dart:2423
+#: lib/screens/insights_screen.dart:2582
 msgid ""
 "Counted as in Gibbon's Manage Applications: applications for this school "
 "year, by the year they apply for, or the year they were received in when "
@@ -704,7 +704,7 @@ msgid ""
 msgstr ""
 "Gibbonの「出願の管理」と同じ数え方です：この学年度の出願（出願先の学年度、未選択の場合は受付日の学年度）。開始したが未提出の出願は件数のみ表示します。"
 
-#: lib/screens/insights_screen.dart:2072
+#: lib/screens/insights_screen.dart:2231
 msgid ""
 "Counted as in Gibbon's reports: students today are enrolled this year with "
 "status Full; new students were not enrolled last year; students who left are"
@@ -768,7 +768,7 @@ msgid "Developed by High Point Education"
 msgstr "開発：High Point Education"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2025
+#: lib/screens/insights_screen.dart:2184
 msgid "Did not return from {year}"
 msgstr "{year}から戻らなかった生徒"
 
@@ -1005,11 +1005,11 @@ msgstr "最終欠席日"
 msgid "Last class of the day"
 msgstr "本日最後の授業"
 
-#: lib/screens/insights_screen.dart:3156
+#: lib/screens/insights_screen.dart:3315
 msgid "Last marked"
 msgstr "最終評価日"
 
-#: lib/screens/insights_screen.dart:2623
+#: lib/screens/insights_screen.dart:2782
 msgid "Last school week"
 msgstr "最後の授業週"
 
@@ -1031,7 +1031,7 @@ msgstr "直近の週"
 msgid "Left (user status)"
 msgstr "退籍"
 
-#: lib/screens/insights_screen.dart:2019 lib/screens/insights_screen.dart:2020
+#: lib/screens/insights_screen.dart:2178 lib/screens/insights_screen.dart:2179
 msgid "Left this year"
 msgstr "今年度の退学者"
 
@@ -1039,7 +1039,7 @@ msgstr "今年度の退学者"
 msgid "Lesson planning is coming soon"
 msgstr "授業計画は近日対応予定です"
 
-#: lib/screens/insights_screen.dart:2874
+#: lib/screens/insights_screen.dart:3033
 msgid "Lessons planned each week"
 msgstr "週ごとの計画済み授業"
 
@@ -1091,7 +1091,7 @@ msgid "Mark read"
 msgstr "既読にする"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3259
+#: lib/screens/insights_screen.dart:3418
 msgid "Marked {date}"
 msgstr "{date}に評価"
 
@@ -1100,7 +1100,7 @@ msgstr "{date}に評価"
 msgid "Master Timetable"
 msgstr "全体時間割"
 
-#: lib/screens/insights_screen.dart:3053
+#: lib/screens/insights_screen.dart:3212
 msgid "Missing marks"
 msgstr "未入力の評価"
 
@@ -1131,7 +1131,7 @@ msgstr "マイクラス"
 msgid "Name and Short Name are required"
 msgstr "名称と略称は必須です"
 
-#: lib/screens/insights_screen.dart:2015 lib/screens/insights_screen.dart:2016
+#: lib/screens/insights_screen.dart:2174 lib/screens/insights_screen.dart:2175
 msgid "New this year"
 msgstr "今年度の新入生"
 
@@ -1141,11 +1141,11 @@ msgstr "今年度の新入生"
 msgid "Next class: {class}"
 msgstr "次の授業：{class}"
 
-#: lib/screens/insights_screen.dart:2901
+#: lib/screens/insights_screen.dart:3060
 msgid "Next lesson without a plan"
 msgstr "計画のない次の授業"
 
-#: lib/screens/insights_screen.dart:2622
+#: lib/screens/insights_screen.dart:2781
 msgid "Next week"
 msgstr "来週"
 
@@ -1172,7 +1172,7 @@ msgid ""
 msgstr ""
 "広告、分析、トラッキング、クラッシュレポート、プッシュ通知サービスは一切ありません。アプリがあなたのデータを販売・共有することはありません。"
 
-#: lib/screens/insights_screen.dart:2354
+#: lib/screens/insights_screen.dart:2513
 msgid "No applications for this school year yet."
 msgstr "この学年度の出願はまだありません。"
 
@@ -1180,7 +1180,7 @@ msgstr "この学年度の出願はまだありません。"
 msgid "No attendance has been recorded in this period yet."
 msgstr "この期間の出欠はまだ記録されていません。"
 
-#: lib/screens/insights_screen.dart:1592
+#: lib/screens/insights_screen.dart:1604
 msgid "No behaviour records in this period."
 msgstr "この期間の行動記録はありません。"
 
@@ -1214,7 +1214,7 @@ msgstr "クラスが見つかりません"
 msgid "No classes in this room today"
 msgstr "本日この教室での授業はありません"
 
-#: lib/screens/insights_screen.dart:3070
+#: lib/screens/insights_screen.dart:3229
 msgid "No classes match this filter."
 msgstr "このフィルターに一致するクラスはありません。"
 
@@ -1226,7 +1226,7 @@ msgstr "予定されている授業はありません"
 msgid "No classes scheduled today"
 msgstr "本日予定されている授業はありません"
 
-#: lib/screens/insights_screen.dart:2714 lib/screens/insights_screen.dart:3070
+#: lib/screens/insights_screen.dart:2873 lib/screens/insights_screen.dart:3229
 msgid "No classes to show."
 msgstr "表示するクラスはありません。"
 
@@ -1238,7 +1238,7 @@ msgstr "まだクラスはありません"
 msgid "No columns in this term."
 msgstr "この学期には列がありません。"
 
-#: lib/screens/insights_screen.dart:2946 lib/screens/insights_screen.dart:3240
+#: lib/screens/insights_screen.dart:3105 lib/screens/insights_screen.dart:3399
 msgid "No columns this term"
 msgstr "今学期の列なし"
 
@@ -1301,7 +1301,7 @@ msgstr "成績簿にまだ記録はありません"
 msgid "No matches found"
 msgstr "一致する結果はありません"
 
-#: lib/screens/insights_screen.dart:1839
+#: lib/screens/insights_screen.dart:1874
 msgid "No negative records in this period."
 msgstr "この期間のネガティブな記録はありません。"
 
@@ -1325,7 +1325,7 @@ msgstr "人物が見つかりません"
 msgid "No phone on record"
 msgstr "登録されている電話番号はありません"
 
-#: lib/screens/insights_screen.dart:1839
+#: lib/screens/insights_screen.dart:1874
 msgid "No positive records in this period."
 msgstr "この期間のポジティブな記録はありません。"
 
@@ -1335,7 +1335,7 @@ msgid "No record"
 msgstr "記録なし"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1785
+#: lib/screens/insights_screen.dart:1820
 msgid "No records: {list}"
 msgstr "記録なし：{list}"
 
@@ -1386,7 +1386,7 @@ msgstr "この日の時間割はありません"
 msgid "No timetable for today"
 msgstr "本日の時間割はありません"
 
-#: lib/screens/insights_screen.dart:2692
+#: lib/screens/insights_screen.dart:2851
 msgid "No timetabled lessons this term."
 msgstr "今学期、時間割に授業はありません。"
 
@@ -1394,7 +1394,7 @@ msgstr "今学期、時間割に授業はありません。"
 msgid "No users found"
 msgstr "ユーザーが見つかりません"
 
-#: lib/screens/insights_screen.dart:2371 lib/screens/insights_screen.dart:2375
+#: lib/screens/insights_screen.dart:2530 lib/screens/insights_screen.dart:2534
 msgid "No year group"
 msgstr "学年なし"
 
@@ -1425,7 +1425,7 @@ msgstr "現在登録されていません"
 msgid "Not enrolled in any classes yet"
 msgstr "まだどのクラスにも登録されていません"
 
-#: lib/screens/insights_screen.dart:3259 lib/screens/insights_screen.dart:393
+#: lib/screens/insights_screen.dart:3418 lib/screens/insights_screen.dart:393
 #: lib/screens/insights_screen.dart:491
 msgid "Not marked"
 msgstr "未入力"
@@ -1455,11 +1455,11 @@ msgid ""
 "course enrolment on the website if this student needs it."
 msgstr "ここではまだ対応していません — ここで登録しても科目は自動で追加されません。必要な場合は、ウェブサイトで科目の登録を完了してください。"
 
-#: lib/screens/insights_screen.dart:3052
+#: lib/screens/insights_screen.dart:3211
 msgid "Nothing marked"
 msgstr "評価なし"
 
-#: lib/screens/insights_screen.dart:2947
+#: lib/screens/insights_screen.dart:3106
 msgid "Nothing marked yet"
 msgstr "まだ評価なし"
 
@@ -1644,7 +1644,7 @@ msgstr "プライバシーポリシー全文を読む"
 msgid "Receipt ID"
 msgstr "領収書番号"
 
-#: lib/screens/insights_screen.dart:2507
+#: lib/screens/insights_screen.dart:2666
 msgid "Received each month"
 msgstr "月別の受付数"
 
@@ -1653,11 +1653,16 @@ msgstr "月別の受付数"
 msgid "Recent Attendance"
 msgstr "最近の出欠"
 
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1941
+msgid "Recorded by {name}"
+msgstr "記録者: {name}"
+
 #: lib/screens/attendance_status.dart:70
 msgid "Recorded earlier today"
 msgstr "今日すでに記録済み"
 
-#: lib/screens/insights_screen.dart:1667
+#: lib/screens/insights_screen.dart:1702
 msgid "Records each week"
 msgstr "週ごとの記録"
 
@@ -1888,7 +1893,7 @@ msgid ""
 "Students can see these grades (live since {date}). Hidden from parents."
 msgstr "生徒はこの成績を見られます（{date}から公開中）。保護者には非公開。"
 
-#: lib/screens/insights_screen.dart:3275
+#: lib/screens/insights_screen.dart:3434
 msgid "Students missing marks"
 msgstr "評価が未入力の生徒"
 
@@ -2025,15 +2030,15 @@ msgid ""
 " undone."
 msgstr "このクラスの登録と時間割のデータがすべて削除されます。元に戻すことはできません。"
 
-#: lib/screens/insights_screen.dart:2898
+#: lib/screens/insights_screen.dart:3057
 msgid "This term"
 msgstr "今学期"
 
-#: lib/screens/insights_screen.dart:2825
+#: lib/screens/insights_screen.dart:2984
 msgid "This term so far"
 msgstr "今学期これまで"
 
-#: lib/screens/insights_screen.dart:3093
+#: lib/screens/insights_screen.dart:3252
 msgid ""
 "This term's columns. A missing mark is a student in the class with no mark "
 "in a column marked complete. Averages are worked out as in Gibbon's "
@@ -2042,12 +2047,12 @@ msgid ""
 msgstr ""
 "今学期の列です。未入力の評価とは、完了とした列に評価がないクラスの生徒です。平均はGibbonの成績簿と同じ方法で計算します：デフォルトの評価尺度、数値の評価、各列の重み付け。"
 
-#: lib/screens/insights_screen.dart:2624
+#: lib/screens/insights_screen.dart:2783
 msgid "This week"
 msgstr "今週"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2393
+#: lib/screens/insights_screen.dart:2552
 msgid "Ticked on {count} open application (Pending or Waiting List)"
 msgid_plural "Ticked on {count} open applications (Pending or Waiting List)"
 msgstr[0] "未決の出願 {count}件（審査中・補欠）のうち"
@@ -2225,6 +2230,10 @@ msgstr "このクラスの授業計画を見る"
 msgid "View photo"
 msgstr "写真を見る"
 
+#: lib/screens/insights_screen.dart:1646
+msgid "View records"
+msgstr "記録を見る"
+
 #: lib/screens/class_detail_screen.dart:231
 msgid "View students in this class"
 msgstr "このクラスの生徒を見る"
@@ -2369,7 +2378,7 @@ msgid "primary"
 msgstr "主"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1614
+#: lib/screens/insights_screen.dart:1629
 msgid "recorded by {count} staff member"
 msgid_plural "recorded by {count} staff members"
 msgstr[0] "記録した職員 {count}人"
@@ -2402,7 +2411,7 @@ msgid_plural "{count} absent"
 msgstr[0] "欠席 {count}人"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2326 lib/screens/insights_screen.dart:2518
+#: lib/screens/insights_screen.dart:2485 lib/screens/insights_screen.dart:2677
 msgid "{count} application"
 msgid_plural "{count} applications"
 msgstr[0] "出願 {count}件"
@@ -2440,7 +2449,7 @@ msgid_plural "{count} classes today"
 msgstr[0] "本日の授業 {count}コマ"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3039
+#: lib/screens/insights_screen.dart:3198
 msgid "{count} class with nothing marked"
 msgid_plural "{count} classes with nothing marked"
 msgstr[0] "評価なしのクラス {count}"
@@ -2484,6 +2493,12 @@ msgid_plural "{count} families"
 msgstr[0] "{count}家族"
 
 #. Keep {placeholders} exactly as they are.
+#: lib/screens/insights_screen.dart:1949
+msgid "{count} follow-up"
+msgid_plural "{count} follow-ups"
+msgstr[0] "フォローアップ {count}件"
+
+#. Keep {placeholders} exactly as they are.
 #: lib/screens/homework_calendar_screen.dart:465
 msgid "{count} item"
 msgid_plural "{count} items"
@@ -2496,14 +2511,14 @@ msgid_plural "{count} late"
 msgstr[0] "遅刻 {count}人"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2172
+#: lib/screens/insights_screen.dart:2331
 msgid "{count} left"
 msgid_plural "{count} left"
 msgstr[0] "退学 {count}人"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2950 lib/screens/insights_screen.dart:3040
-#: lib/screens/insights_screen.dart:3260
+#: lib/screens/insights_screen.dart:3109 lib/screens/insights_screen.dart:3199
+#: lib/screens/insights_screen.dart:3419
 msgid "{count} missing mark"
 msgid_plural "{count} missing marks"
 msgstr[0] "未入力の評価 {count}件"
@@ -2515,19 +2530,19 @@ msgid_plural "{count} more classes after this · {total} today"
 msgstr[0] "このあと{count}コマ · 本日{total}コマ"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2346
+#: lib/screens/insights_screen.dart:2505
 msgid "{count} more started but not submitted"
 msgid_plural "{count} more started but not submitted"
 msgstr[0] "ほかに開始・未提出 {count}件"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1896
+#: lib/screens/insights_screen.dart:2055
 msgid "{count} negative record"
 msgid_plural "{count} negative records"
 msgstr[0] "ネガティブ {count}件"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2171
+#: lib/screens/insights_screen.dart:2330
 msgid "{count} new"
 msgid_plural "{count} new"
 msgstr[0] "新入 {count}人"
@@ -2558,13 +2573,13 @@ msgid "{count} of {total} students saved"
 msgstr "{total}人中{count}人を保存"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1897
+#: lib/screens/insights_screen.dart:2056
 msgid "{count} positive record"
 msgid_plural "{count} positive records"
 msgstr[0] "ポジティブ {count}件"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1592
+#: lib/screens/insights_screen.dart:1604 lib/screens/insights_screen.dart:2012
 msgid "{count} record"
 msgid_plural "{count} records"
 msgstr[0] "{count}件の記録"
@@ -2609,7 +2624,7 @@ msgid_plural "{count} students enrolled"
 msgstr[0] "登録生徒 {count}人"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2031
+#: lib/screens/insights_screen.dart:2190
 msgid "{count} student enrolled in {year}"
 msgid_plural "{count} students enrolled in {year}"
 msgstr[0] "{year}の在籍者 {count}人"
@@ -2633,7 +2648,7 @@ msgid_plural "{count} users"
 msgstr[0] "ユーザー {count}人"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2794 lib/screens/insights_screen.dart:2833
+#: lib/screens/insights_screen.dart:2953 lib/screens/insights_screen.dart:2992
 msgid "{count} with homework"
 msgid_plural "{count} with homework"
 msgstr[0] "宿題あり {count}件"
@@ -2654,30 +2669,30 @@ msgid "{count}m ago"
 msgstr "{count}分前"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3020
+#: lib/screens/insights_screen.dart:3179
 msgid "{done} of {count} class fully marked"
 msgid_plural "{done} of {count} classes fully marked"
 msgstr[0] "全評価済みのクラス {done} / {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1771
+#: lib/screens/insights_screen.dart:1806
 msgid "{done} of {count} student with a negative record"
 msgid_plural "{done} of {count} students with a negative record"
 msgstr[0] "ネガティブな記録のある生徒 {count}人中{done}人"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2900 lib/screens/string_store.dart
+#: lib/screens/insights_screen.dart:3059 lib/screens/string_store.dart
 msgid "{label}: "
 msgstr "{label}："
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2949
+#: lib/screens/insights_screen.dart:3108
 msgid "{marked} of {count} column marked"
 msgid_plural "{marked} of {count} columns marked"
 msgstr[0] "評価済みの列 {marked} / {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2604
+#: lib/screens/insights_screen.dart:2763
 msgid "{planned} of {count} lesson planned"
 msgid_plural "{planned} of {count} lessons planned"
 msgstr[0] "{count}件中{planned}件の授業が計画済み"
