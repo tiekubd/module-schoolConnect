@@ -991,7 +991,9 @@ T = {'A punctuation mark or space': 'Ένα σημείο στίξης ή κεν�
                                                                                                                                                                                                                                 'μετρώνται.',
  'No applications for this school year yet.': 'Δεν υπάρχουν ακόμη αιτήσεις για αυτό το σχολικό έτος.',
  'No year group': 'Χωρίς τάξη',
- 'Received each month': 'Παραλαβές ανά μήνα'}
+ 'Received each month': 'Παραλαβές ανά μήνα',
+ 'View records': 'Προβολή καταχωρίσεων',
+ 'Recorded by {name}': 'Καταχωρίστηκε από {name}'}
 
 P = {'All {count} class done for today': ('Το σημερινό μάθημα ολοκληρώθηκε', 'Και τα {count} σημερινά μαθήματα ολοκληρώθηκαν'),
  'At least {count} character': ('Τουλάχιστον {count} χαρακτήρας', 'Τουλάχιστον {count} χαρακτήρες'),
@@ -1046,7 +1048,8 @@ P = {'All {count} class done for today': ('Το σημερινό μάθημα ο
  '{count} application': ('{count} αίτηση', '{count} αιτήσεις'),
  '{count} more started but not submitted': ('{count} ακόμη ξεκίνησε αλλά δεν υποβλήθηκε', '{count} ακόμη ξεκίνησαν αλλά δεν υποβλήθηκαν'),
  'Ticked on {count} open application (Pending or Waiting List)': ('Επιλεγμένο σε {count} ανοιχτή αίτηση (σε εκκρεμότητα ή σε λίστα αναμονής)',
-                                                                  'Επιλεγμένο σε {count} ανοιχτές αιτήσεις (σε εκκρεμότητα ή σε λίστα αναμονής)')}
+                                                                  'Επιλεγμένο σε {count} ανοιχτές αιτήσεις (σε εκκρεμότητα ή σε λίστα αναμονής)'),
+ '{count} follow-up': ('{count} ενέργεια συνέχειας', '{count} ενέργειες συνέχειας')}
 
 EXTRA = {'Present - Late': 'Παρών/ούσα - Καθυστέρηση', 'Present - Offsite': 'Παρών/ούσα - Εκτός σχολείου',
          'Formative': 'Διαμορφωτική', 'Summative': 'Τελική', 'Not Classified': 'Χωρίς κατάταξη'}

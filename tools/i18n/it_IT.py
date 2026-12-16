@@ -984,7 +984,9 @@ T = {'A punctuation mark or space': 'Un segno di punteggiatura o uno spazio',
                                                                                                                                                                                                                                 'contate.',
  'No applications for this school year yet.': 'Ancora nessuna domanda per questo anno scolastico.',
  'No year group': 'Nessuna classe',
- 'Received each month': 'Ricevute ogni mese'}
+ 'Received each month': 'Ricevute ogni mese',
+ 'View records': 'Visualizza le note',
+ 'Recorded by {name}': 'Registrata da {name}'}
 
 P = {'At least {count} character': ('Almeno {count} carattere', 'Almeno {count} caratteri'),
  'Behaviour records saved for {count} student!': ('Nota di comportamento salvata per {count} studente!', 'Note di comportamento salvate per {count} studenti!'),
@@ -1038,7 +1040,8 @@ P = {'At least {count} character': ('Almeno {count} carattere', 'Almeno {count} 
  '{count} student enrolled in {year}': ('{count} studente iscritto nel {year}', '{count} studenti iscritti nel {year}'),
  '{count} application': ('{count} domanda', '{count} domande'),
  '{count} more started but not submitted': ('altra {count} iniziata ma non inviata', 'altre {count} iniziate ma non inviate'),
- 'Ticked on {count} open application (Pending or Waiting List)': ("Spuntata su {count} domanda aperta (in attesa o lista d'attesa)", "Spuntata su {count} domande aperte (in attesa o lista d'attesa)")}
+ 'Ticked on {count} open application (Pending or Waiting List)': ("Spuntata su {count} domanda aperta (in attesa o lista d'attesa)", "Spuntata su {count} domande aperte (in attesa o lista d'attesa)"),
+ '{count} follow-up': ('{count} azione successiva', '{count} azioni successive')}
 
 EXTRA = {'Present - Late': 'Presente - In Ritardo', 'Present - Offsite': 'Presente - Fuori Sede',
          'Formative': 'Formativa', 'Summative': 'Sommativa', 'Not Classified': 'Non Classificata'}

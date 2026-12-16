@@ -890,7 +890,9 @@ T = {'A punctuation mark or space': 'علامة ترقيم أو مسافة',
                                                                                                                                                                                                                                 'فقط.',
  'No applications for this school year yet.': 'لا توجد طلبات لهذا العام الدراسي بعد.',
  'No year group': 'دون صف دراسي',
- 'Received each month': 'المستلمة كل شهر'}
+ 'Received each month': 'المستلمة كل شهر',
+ 'View records': 'عرض السجلات',
+ 'Recorded by {name}': 'سجّله: {name}'}
 
 P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف واحد على الأقل', 'حرفان على الأقل', '{count} أحرف على الأقل', '{count} حرفًا على الأقل', '{count} حرف على الأقل'),
  'Behaviour records saved for {count} student!': ('تم حفظ سجلات السلوك لـ {count} طالب!',
@@ -1049,7 +1051,8 @@ P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف 
                                                                   'محدد في الطلبات المفتوحة (معلق أو قائمة الانتظار): {count}',
                                                                   'محدد في الطلبات المفتوحة (معلق أو قائمة الانتظار): {count}',
                                                                   'محدد في الطلبات المفتوحة (معلق أو قائمة الانتظار): {count}',
-                                                                  'محدد في الطلبات المفتوحة (معلق أو قائمة الانتظار): {count}')}
+                                                                  'محدد في الطلبات المفتوحة (معلق أو قائمة الانتظار): {count}'),
+ '{count} follow-up': ('المتابعات: {count}', 'المتابعات: {count}', 'المتابعات: {count}', 'المتابعات: {count}', 'المتابعات: {count}', 'المتابعات: {count}')}
 
 GAPS = {'Auto-Enrol Courses?': 'التسجيل التلقائي في المناهج؟',
  'Data Updates': 'تحديثات البيانات',

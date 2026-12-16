@@ -992,7 +992,9 @@ T = {'A punctuation mark or space': 'Un signe de puntuació o un espai',
                                                                                                                                                                                                                                 'compten.',
  'No applications for this school year yet.': 'Encara no hi ha sol·licituds per a aquest curs.',
  'No year group': 'Sense nivell',
- 'Received each month': 'Rebudes cada mes'}
+ 'Received each month': 'Rebudes cada mes',
+ 'View records': 'Mostra els registres',
+ 'Recorded by {name}': 'Registrat per {name}'}
 
 P = {'All {count} class done for today': ("S'ha acabat la classe d'avui", "S'han acabat les {count} classes d'avui"),
  'At least {count} character': ('Com a mínim {count} caràcter', 'Com a mínim {count} caràcters'),
@@ -1047,7 +1049,8 @@ P = {'All {count} class done for today': ("S'ha acabat la classe d'avui", "S'han
  '{count} application': ('{count} sol·licitud', '{count} sol·licituds'),
  '{count} more started but not submitted': ('{count} més començada però no enviada', '{count} més començades però no enviades'),
  'Ticked on {count} open application (Pending or Waiting List)': ("Marcada en {count} sol·licitud oberta (pendent o en llista d'espera)",
-                                                                  "Marcada en {count} sol·licituds obertes (pendents o en llista d'espera)")}
+                                                                  "Marcada en {count} sol·licituds obertes (pendents o en llista d'espera)"),
+ '{count} follow-up': ('{count} seguiment', '{count} seguiments')}
 
 EXTRA = {'Present - Late': 'Present - Retard', 'Present - Offsite': 'Present - Fora del centre',
          'Formative': 'Formativa', 'Summative': 'Sumativa', 'Not Classified': 'Sense classificar'}

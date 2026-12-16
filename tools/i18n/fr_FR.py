@@ -1007,7 +1007,9 @@ T = {'A punctuation mark or space': 'Un signe de ponctuation ou une espace',
                                                                                                                                                                                                                                 'comptées.',
  'No applications for this school year yet.': "Aucune candidature pour cette année scolaire pour l'instant.",
  'No year group': 'Sans niveau',
- 'Received each month': 'Reçues chaque mois'}
+ 'Received each month': 'Reçues chaque mois',
+ 'View records': 'Voir les saisies',
+ 'Recorded by {name}': 'Saisie par {name}'}
 
 P = {'At least {count} character': ('Au moins {count} caractère', 'Au moins {count} caractères'),
  'Behaviour records saved for {count} student!': ('Fiche de comportement enregistrée pour {count} élève\xa0!', 'Fiches de comportement enregistrées pour {count} élèves\xa0!'),
@@ -1062,7 +1064,8 @@ P = {'At least {count} character': ('Au moins {count} caractère', 'Au moins {co
  '{count} application': ('{count} candidature', '{count} candidatures'),
  '{count} more started but not submitted': ('{count} autre commencée mais non envoyée', '{count} autres commencées mais non envoyées'),
  'Ticked on {count} open application (Pending or Waiting List)': ("Cochée sur {count} candidature ouverte (en attente ou liste d'attente)",
-                                                                  "Cochée sur {count} candidatures ouvertes (en attente ou liste d'attente)")}
+                                                                  "Cochée sur {count} candidatures ouvertes (en attente ou liste d'attente)"),
+ '{count} follow-up': ('{count} suivi', '{count} suivis')}
 
 GAPS = {'By Form Group': 'Par classe',
  'Course': 'Matière',

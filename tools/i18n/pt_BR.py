@@ -976,7 +976,9 @@ T = {'A punctuation mark or space': 'Um sinal de pontuação ou um espaço',
                                                                                                                                                                                                                                 'contadas.',
  'No applications for this school year yet.': 'Ainda não há inscrições para este ano letivo.',
  'No year group': 'Sem série',
- 'Received each month': 'Recebidas por mês'}
+ 'Received each month': 'Recebidas por mês',
+ 'View records': 'Ver registros',
+ 'Recorded by {name}': 'Registrado por {name}'}
 
 P = {'At least {count} character': ('Pelo menos {count} caractere', 'Pelo menos {count} caracteres'),
  'Behaviour records saved for {count} student!': ('Registro de comportamento salvo para {count} aluno!', 'Registros de comportamento salvos para {count} alunos!'),
@@ -1031,7 +1033,8 @@ P = {'At least {count} character': ('Pelo menos {count} caractere', 'Pelo menos 
  '{count} application': ('{count} inscrição', '{count} inscrições'),
  '{count} more started but not submitted': ('mais {count} iniciada mas não enviada', 'mais {count} iniciadas mas não enviadas'),
  'Ticked on {count} open application (Pending or Waiting List)': ('Marcado em {count} inscrição aberta (pendente ou lista de espera)',
-                                                                  'Marcado em {count} inscrições abertas (pendentes ou lista de espera)')}
+                                                                  'Marcado em {count} inscrições abertas (pendentes ou lista de espera)'),
+ '{count} follow-up': ('{count} acompanhamento', '{count} acompanhamentos')}
 
 GAPS = {'Exclude from coverage?': 'Excluir da substituição?',
  'Impersonate User': 'Acessar como usuário',

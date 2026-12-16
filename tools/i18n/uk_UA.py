@@ -913,7 +913,9 @@ T = {'A punctuation mark or space': 'Розділовий знак або про
                                                                                                                                                                                                                                 'враховуються.',
  'No applications for this school year yet.': 'Ще немає заяв на цей навчальний рік.',
  'No year group': 'Без класу',
- 'Received each month': 'Отримано щомісяця'}
+ 'Received each month': 'Отримано щомісяця',
+ 'View records': 'Переглянути записи',
+ 'Recorded by {name}': 'Записав(ла): {name}'}
 
 P = {'All {count} class done for today': ('Усі уроки на сьогодні завершено ({count})',
                                       'Усі уроки на сьогодні завершено ({count})',
@@ -1006,7 +1008,8 @@ P = {'All {count} class done for today': ('Усі уроки на сьогодн
  'Ticked on {count} open application (Pending or Waiting List)': ('Позначено у відкритих заявах (очікують або в листі очікування): {count}',
                                                                   'Позначено у відкритих заявах (очікують або в листі очікування): {count}',
                                                                   'Позначено у відкритих заявах (очікують або в листі очікування): {count}',
-                                                                  'Позначено у відкритих заявах (очікують або в листі очікування): {count}')}
+                                                                  'Позначено у відкритих заявах (очікують або в листі очікування): {count}'),
+ '{count} follow-up': ('Подальші дії: {count}', 'Подальші дії: {count}', 'Подальші дії: {count}', 'Подальші дії: {count}')}
 
 EXTRA = {'Present - Late': 'Присутність - запізнення', 'Present - Offsite': 'Присутність - поза школою',
          'Formative': 'Формувальне', 'Summative': 'Підсумкове', 'Not Classified': 'Не класифіковано'}

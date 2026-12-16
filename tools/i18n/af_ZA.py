@@ -968,7 +968,9 @@ T = {'A punctuation mark or space': "'n Leesteken of spasie",
                                                                                                                                                                                                                                 'getel.',
  'No applications for this school year yet.': 'Nog geen aansoeke vir hierdie skooljaar nie.',
  'No year group': 'Geen jaargroep',
- 'Received each month': 'Elke maand ontvang'}
+ 'Received each month': 'Elke maand ontvang',
+ 'View records': 'Bekyk rekords',
+ 'Recorded by {name}': 'Aangeteken deur {name}'}
 
 P = {'All {count} class done for today': ('Vandag se klas is klaar', 'Al {count} klasse vir vandag is klaar'),
  'At least {count} character': ('Minstens {count} karakter', 'Minstens {count} karakters'),
@@ -1022,7 +1024,8 @@ P = {'All {count} class done for today': ('Vandag se klas is klaar', 'Al {count}
  '{count} student enrolled in {year}': ('{count} leerder ingeskryf in {year}', '{count} leerders ingeskryf in {year}'),
  '{count} application': ('{count} aansoek', '{count} aansoeke'),
  '{count} more started but not submitted': ('nog {count} begin maar nie ingedien nie', 'nog {count} begin maar nie ingedien nie'),
- 'Ticked on {count} open application (Pending or Waiting List)': ('Gemerk op {count} oop aansoek (Hangende of Waglys)', 'Gemerk op {count} oop aansoeke (Hangende of Waglys)')}
+ 'Ticked on {count} open application (Pending or Waiting List)': ('Gemerk op {count} oop aansoek (Hangende of Waglys)', 'Gemerk op {count} oop aansoeke (Hangende of Waglys)'),
+ '{count} follow-up': ('{count} opvolg', '{count} opvolge')}
 
 EXTRA = {'Present - Late': 'Aanwesig - Laat', 'Present - Offsite': 'Aanwesig - Buite die skool',
          'Formative': 'Formatief', 'Summative': 'Summatief', 'Not Classified': 'Ongeklassifiseer'}

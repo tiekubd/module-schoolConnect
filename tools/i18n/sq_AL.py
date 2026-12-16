@@ -1007,7 +1007,9 @@ T = {'A punctuation mark or space': 'Një shenjë pikësimi ose hapësirë',
                                                                                                                                                                                                                                 'numërohen.',
  'No applications for this school year yet.': 'Ende nuk ka aplikime për këtë vit shkollor.',
  'No year group': 'Pa klasë',
- 'Received each month': 'Të marra çdo muaj'}
+ 'Received each month': 'Të marra çdo muaj',
+ 'View records': 'Shiko regjistrimet',
+ 'Recorded by {name}': 'Regjistruar nga {name}'}
 
 P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count} orët e sotme përfunduan'),
  'At least {count} character': ('Të paktën {count} karakter', 'Të paktën {count} karaktere'),
@@ -1062,7 +1064,8 @@ P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count}
  '{count} application': ('{count} aplikim', '{count} aplikime'),
  '{count} more started but not submitted': ('edhe {count} i nisur por i padërguar', 'edhe {count} të nisura por të padërguara'),
  'Ticked on {count} open application (Pending or Waiting List)': ('Shënuar në {count} aplikim të hapur (në pritje ose në listën e pritjes)',
-                                                                  'Shënuar në {count} aplikime të hapura (në pritje ose në listën e pritjes)')}
+                                                                  'Shënuar në {count} aplikime të hapura (në pritje ose në listën e pritjes)'),
+ '{count} follow-up': ('{count} ndjekje', '{count} ndjekje')}
 
 EXTRA = {'Present - Late': 'I pranishëm - Vonesë', 'Present - Offsite': 'I pranishëm - Jashtë shkollës',
          'Formative': 'Formuese', 'Summative': 'Përmbledhëse', 'Not Classified': 'E paklasifikuar'}
