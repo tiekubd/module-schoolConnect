@@ -43,7 +43,12 @@ try {
     // groups that take attendance. Without the scope (browsing Form Groups)
     // nothing changes: Administrators every group, others their own.
     $attendanceScope = (($input['scope'] ?? '') === 'attendance');
-    $listAll = $role === 'Administrator';
+    // 1.16.34: every group for staff with School Admin > Manage Form Groups
+    // (whatever the role is called); others the groups they tutor. Not View
+    // Form Groups_all, which Gibbon gives teachers too: in the app teachers
+    // keep to their own groups (Tieku, 16 Dec 2026).
+    $listAll = ($authUser['category'] ?? '') === 'Staff'
+        && gibbonConnectCanAction($pdo, $authUser['roleID'] ?? '', 'School Admin', 'Manage Form Groups');
     $fgAccess = 'all';
     if ($attendanceScope) {
         $fgAccess = gibbonConnectAttendanceAccess($pdo, $authUser)['formGroup'];

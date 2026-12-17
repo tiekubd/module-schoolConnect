@@ -35,8 +35,15 @@ try {
     // copy such as "Admin2") to the student query below, so My Classes came
     // back empty. Gibbon's role category is fixed whatever the role is
     // called (see auth.php). Administrator keeps its "every class" list.
-    if ($role !== 'Administrator' && ($authUser['category'] ?? '') === 'Staff') {
-        $role = 'Teacher';
+    // 1.16.34: every class for staff with Timetable Admin > Manage Courses &
+    // Classes (whatever their role is called), as Admin > Courses; any other
+    // staff role their own classes; students by category, not role name.
+    $category = $authUser['category'] ?? '';
+    if ($category === 'Staff') {
+        $role = gibbonConnectCanAction($pdo, $authUser['roleID'] ?? '', 'Timetable Admin', 'Manage Courses & Classes')
+            ? 'Administrator' : 'Teacher';
+    } elseif ($category === 'Student') {
+        $role = 'Student';
     }
 
     // Attendance menu's By Class (scope 'attendance', module 1.16.23+): as

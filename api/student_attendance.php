@@ -28,10 +28,12 @@ try {
 
     require_once __DIR__ . '/auth.php';
     $authUser = gibbonConnectRequireAuth($pdo);
-    $role     = $authUser['role'];
+    // Role category, not the role's name (1.16.34): any staff role (a school's
+    // own "School Administrator" too) and any Parent role, whatever it's called.
+    $role     = $authUser['category'] ?? '';
 
     // ── Access control ────────────────────────────────────────────────────────
-    if (in_array($role, ['Administrator', 'Teacher', 'Support Staff'], true)) {
+    if ($role === 'Staff') {
         // can view anyone
     } elseif ($role === 'Parent') {
         $parentCheck = $pdo->prepare("

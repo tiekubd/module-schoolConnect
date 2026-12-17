@@ -29,7 +29,7 @@ try {
 
 $authUser = gibbonConnectRequireAuth($pdo);
 
-if ($authUser['role'] !== 'Parent') {
+if (($authUser['category'] ?? '') !== 'Parent') {  // role category (1.16.34): any Parent role, whatever its name
     echo json_encode(['success' => false, 'message' => 'Only Parent accounts can view children\'s reports.']);
     exit;
 }

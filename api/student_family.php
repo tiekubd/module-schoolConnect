@@ -40,10 +40,12 @@ try {
 
     require_once __DIR__ . '/auth.php';
     $authUser = gibbonConnectRequireAuth($pdo);
-    $role     = $authUser['role'];
+    // Role category, not the role's name (1.16.34): any staff role (a school's
+    // own "School Administrator" too) and any Parent role, whatever it's called.
+    $role     = $authUser['category'] ?? '';
 
     // ── Access control — identical pattern to student_attendance.php ────────
-    if (in_array($role, ['Administrator', 'Teacher', 'Support Staff'], true)) {
+    if ($role === 'Staff') {
         // can view anyone
     } elseif ($role === 'Parent') {
         $parentCheck = $pdo->prepare("
@@ -67,7 +69,7 @@ try {
     // spirit of core's finer-grained permission categories
     // (fullEditAllNotes/full/fullNoNotes), simplified to our app's role
     // model: Parent/Student never see these regardless of who's viewing.
-    $canSeeComments = in_array($role, ['Administrator', 'Teacher', 'Support Staff'], true);
+    $canSeeComments = $role === 'Staff';
 
     // ── Every family this student belongs to (core: ordered by name) ─────────
     $familyStmt = $pdo->prepare("

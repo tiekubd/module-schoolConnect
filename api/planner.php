@@ -42,7 +42,8 @@ try {
         $authUser,
         $pdo
     );
-    $viewingRole = $authUser['role'];
+    // Role category (1.16.34): 'Staff', 'Student', 'Parent' or 'Other', whatever the role is called.
+    $viewingRole = $authUser['category'] ?? '';
 
     // ── LIST CLASSES (for the "Choose a Class" picker) ──────────────────────
     if ($action === 'get_classes') {
@@ -209,7 +210,7 @@ try {
     // meeting once a day, but won't distinguish multiple same-day periods.
     if ($action === 'get_today_lessons') {
         $today = date('Y-m-d');
-        $isStaff = in_array($viewingRole, ['Administrator', 'Teacher', 'Support Staff']);
+        $isStaff = $viewingRole === 'Staff';
 
         $visibilityClause = '';
         if ($viewingRole === 'Student') $visibilityClause = "AND pe.viewableStudents = 'Y'";
