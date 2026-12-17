@@ -15,7 +15,7 @@ $description = "Mobile app API for School Connect, an app for Gibbon — provide
 $entryURL    = "index.php";
 $type        = "Additional";
 $category    = "Other";
-$version     = "1.16.33"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
+$version     = "1.16.34"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
                           // bump this whenever a change on the PHP side ships, matching
                           // whichever app version it was released alongside. Not every
                           // Flutter build number needs a bump here, just PHP module
@@ -355,6 +355,22 @@ $version     = "1.16.33"; // Tracks the Flutter app's marketing version (pubspec
                           // comment, follow-ups, recorded by) for the app's
                           // records list. Translations in all languages. No
                           // schema change.
+                          //
+                          // 1.16.34: Insights Parents tab (User Admin > Manage
+                          // Families): families of this year's students who
+                          // signed in (website or app) this term, earlier,
+                          // never, or can't sign in; parent sign-ins each week
+                          // over 12 months; by form group; parents who are also
+                          // staff left out. Role categories and Gibbon
+                          // permissions instead of role names: parent screens
+                          // for any Parent role, Student Profile details for any
+                          // staff role, every class with Manage Courses &
+                          // Classes, every form group with Manage Form Groups,
+                          // school-wide My Timetable with View Master Timetable,
+                          // Other Registers setting by Manage School Connect;
+                          // role switch returns the role's category. Attendance
+                          // and homework calendars open on the term that just
+                          // ended between terms (#3). No schema change.
 $author      = "Tieku Bortei-Doku / High Point Education";
 $url         = "https://highpointedu.com";
 
