@@ -26,7 +26,7 @@ try {
     require_once __DIR__ . '/auth.php';
     $authUser = gibbonConnectRequireAuth($pdo);
 
-    if ($authUser['role'] !== 'Parent') {
+    if (($authUser['category'] ?? '') !== 'Parent') {  // role category (1.16.34)
         http_response_code(403);
         echo json_encode(['success' => false, 'message' => 'Not permitted']);
         exit;

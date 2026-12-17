@@ -292,16 +292,8 @@ try {
     $terms = $termStmt->fetchAll(PDO::FETCH_ASSOC);
 
     $today = date('Y-m-d');
-    $currentTermID = null;
-    foreach ($terms as $t) {
-        if ($today >= $t['firstDay'] && $today <= $t['lastDay']) {
-            $currentTermID = $t['gibbonSchoolYearTermID'];
-            break;
-        }
-    }
-    if (!$currentTermID && !empty($terms)) {
-        $currentTermID = end($terms)['gibbonSchoolYearTermID'];
-    }
+    // Between terms: the term that just ended, not the year's last (auth.php).
+    $currentTermID = gibbonConnectDefaultTermID($terms, $today);
 
     $dowStmt = $pdo->query("SELECT sequenceNumber FROM gibbonDaysOfWeek WHERE schoolDay='Y'");
     $schoolDayNumbers = array_column($dowStmt->fetchAll(PDO::FETCH_ASSOC), 'sequenceNumber');

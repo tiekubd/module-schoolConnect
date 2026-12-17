@@ -37,7 +37,7 @@ try {
     // never trust a client-sent role, since that determines which query branch
     // (and therefore which classes) gets returned.
     $roleLookup = $pdo->prepare("
-        SELECT gibbonRole.name, gibbonRole.category
+        SELECT gibbonRole.gibbonRoleID, gibbonRole.name, gibbonRole.category
         FROM gibbonPerson
         JOIN gibbonRole ON (gibbonRole.gibbonRoleID = gibbonPerson.gibbonRoleIDPrimary)
         WHERE gibbonPerson.gibbonPersonID = ?
@@ -51,8 +51,16 @@ try {
     // (the classes they teach). By name alone, a school's own staff roles
     // ("Principal", "Admin2", "Support Staff"…) matched no branch below and
     // got an empty timetable. Same rule as courses.php.
-    if ($role !== 'Administrator' && ($roleRow['category'] ?? '') === 'Staff') {
-        $role = 'Teacher';
+    // 1.16.34: by the role's category and Gibbon permissions, not its name.
+    // Staff with Timetable > View Master Timetable who teach nothing get the
+    // school-wide list (as Administrator did); other staff a teacher's
+    // timetable; students and parents by category.
+    $category = $roleRow['category'] ?? 'Student';
+    if ($category === 'Staff') {
+        $role = gibbonConnectCanAction($pdo, $roleRow['gibbonRoleID'] ?? '', 'Timetable', 'View Master Timetable')
+            ? 'Administrator' : 'Teacher';
+    } elseif ($category === 'Student' || $category === 'Parent') {
+        $role = $category;
     }
 
     // ── Get active school year ──────────────────────────────────────────────

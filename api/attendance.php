@@ -315,7 +315,11 @@ function gibbonConnectDailyOverview(PDO $pdo, array $authUser, string $today): a
     // them here; the permissions themselves (and the website) are unchanged.
     $adminOnly = $pdo->prepare("SELECT value FROM gibbonSetting WHERE scope = 'School Connect' AND name = 'otherRegistersAdminOnly'");
     $adminOnly->execute();
-    if ($adminOnly->fetchColumn() === 'Y' && ($authUser['role'] ?? '') !== 'Administrator') {
+    // 1.16.34: "administrators" = staff who may change School Connect's own
+    // settings (School Connect > Manage School Connect), whatever the role is called.
+    if ($adminOnly->fetchColumn() === 'Y'
+        && !(($authUser['category'] ?? '') === 'Staff'
+             && gibbonConnectCanAction($pdo, $authUser['roleID'] ?? '', 'School Connect', 'Manage School Connect'))) {
         $otherRegisters = ['classes' => false, 'formGroups' => false];
     }
     return ['date' => $today, 'schoolOpen' => $open, 'formGroups' => $formGroups, 'classes' => $classes,

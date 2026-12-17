@@ -28,10 +28,12 @@ try {
 
     require_once __DIR__ . '/auth.php';
     $authUser = gibbonConnectRequireAuth($pdo);
-    $role     = $authUser['role'];
+    // Role category, not the role's name (1.16.34): any staff role (a school's
+    // own "School Administrator" too) and any Parent role, whatever it's called.
+    $role     = $authUser['category'] ?? '';
 
     // ── Access control ────────────────────────────────────────────────────────
-    if (in_array($role, ['Administrator', 'Teacher', 'Support Staff'], true)) {
+    if ($role === 'Staff') {
         // can view anyone
     } elseif ($role === 'Parent') {
         $parentCheck = $pdo->prepare("
@@ -78,18 +80,8 @@ try {
     $terms = $termStmt->fetchAll(PDO::FETCH_ASSOC);
 
     $today = date('Y-m-d');
-    $currentTermID = null;
-    foreach ($terms as $t) {
-        if ($today >= $t['firstDay'] && $today <= $t['lastDay']) {
-            $currentTermID = $t['gibbonSchoolYearTermID'];
-            break;
-        }
-    }
-    if (!$currentTermID && !empty($terms)) {
-        // Viewing a past year (or no term matches today) — default to the
-        // most recent term in that year rather than leaving this null.
-        $currentTermID = end($terms)['gibbonSchoolYearTermID'];
-    }
+    // Between terms: the term that just ended, not the year's last (auth.php).
+    $currentTermID = gibbonConnectDefaultTermID($terms, $today);
 
     // ── Helper: attendance totals for a date range ────────────────────────────
     // Present/Partial/Absent classification ported from Gibbon core's

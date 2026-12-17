@@ -98,7 +98,7 @@ try {
             exit;
         }
 
-        $roleStmt = $pdo->prepare("SELECT name FROM gibbonRole WHERE gibbonRoleID = ? LIMIT 1");
+        $roleStmt = $pdo->prepare("SELECT name, category FROM gibbonRole WHERE gibbonRoleID = ? LIMIT 1");
         $roleStmt->execute([$roleID]);
         $role = $roleStmt->fetch(PDO::FETCH_ASSOC);
         if (!$role) {
@@ -121,6 +121,7 @@ try {
             'success'  => true,
             'roleID'   => $roleID,
             'roleName' => $role['name'],
+            'roleCategory' => $role['category'],  // 1.16.34: the app routes by category
         ]);
         exit;
     }

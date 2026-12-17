@@ -187,6 +187,23 @@ function gibbonConnectRequireFeature(PDO $pdo, array $authUser, string $feature,
     }
 }
 
+/**
+ * The term a term picker opens on (1.16.34): the term containing today; between
+ * terms, the latest term that has begun (so after Term 1 ends it stays on Term 1
+ * until Term 2 starts, not the year's last term); before the first term, the
+ * first. A past year therefore opens on its last term, as before. $terms: rows
+ * with gibbonSchoolYearTermID, firstDay, lastDay, in firstDay order.
+ */
+function gibbonConnectDefaultTermID(array $terms, string $today): ?string
+{
+    $started = null;
+    foreach ($terms as $t) {
+        if ($today >= $t['firstDay'] && $today <= $t['lastDay']) return (string) $t['gibbonSchoolYearTermID'];
+        if ($t['firstDay'] <= $today) $started = (string) $t['gibbonSchoolYearTermID'];
+    }
+    return $started ?? (isset($terms[0]) ? (string) $terms[0]['gibbonSchoolYearTermID'] : null);
+}
+
 function gibbonConnectCanTakeFormGroup(array $access, $formGroupID): bool
 {
     if ($access['formGroup'] === 'all') return true;
