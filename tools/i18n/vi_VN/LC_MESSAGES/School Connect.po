@@ -14,11 +14,19 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: lib/screens/insights_screen.dart:1334 lib/screens/insights_screen.dart:1551
+#: lib/screens/insights_screen.dart:1335 lib/screens/insights_screen.dart:1552
 msgid "4 Weeks"
 msgstr "4 tuần"
 
-#: lib/screens/insights_screen.dart:1406
+#: lib/server_messages.dart:14
+msgid "A class with this name or short name already exists for this course"
+msgstr "Môn học này đã có lớp học trùng tên hoặc tên viết tắt"
+
+#: lib/server_messages.dart:14
+msgid "A course with this name already exists this year"
+msgstr "Năm nay đã có môn học trùng tên"
+
+#: lib/screens/insights_screen.dart:1407
 msgid ""
 "A day counts as absent when the last mark that day is absent; Left counts as"
 " present. A late day is counted once, however many late marks it has. Days "
@@ -28,7 +36,7 @@ msgstr ""
 "Rời trường được tính là có mặt. Một ngày đi muộn chỉ tính một lần, dù có bao"
 " nhiêu lần đánh dấu đi muộn. Không tính những ngày trường nghỉ."
 
-#: lib/screens/insights_screen.dart:3343
+#: lib/screens/insights_screen.dart:3344
 msgid ""
 "A lesson on the timetable is planned when its class has a lesson plan in the"
 " Planner that day at an overlapping time, so one plan can cover a double "
@@ -40,10 +48,18 @@ msgstr ""
 "giáo án có thể bao gồm một tiết đôi. Ngày trường nghỉ và lớp học ngoài thời "
 "khóa biểu không được tính. Tiết có hai giáo viên được tính cho mỗi người."
 
-#: lib/screens/user_edit_screen.dart:149
-#: lib/screens/user_password_screen.dart:110
+#: lib/screens/user_edit_screen.dart:150
+#: lib/screens/user_password_screen.dart:111
 msgid "A punctuation mark or space"
 msgstr "Một dấu câu hoặc khoảng trắng"
+
+#: lib/server_messages.dart:14
+msgid "A server error occurred."
+msgstr "Đã xảy ra lỗi máy chủ."
+
+#: lib/server_messages.dart:14
+msgid "A server error occurred. Please try again later."
+msgstr "Đã xảy ra lỗi máy chủ. Vui lòng thử lại sau."
 
 #: lib/screens/about_screen.dart:261
 msgid ""
@@ -53,31 +69,39 @@ msgstr ""
 "Mã đăng nhập, được lưu trong bộ nhớ an toàn của thiết bị (iOS Keychain hoặc "
 "Android Keystore)"
 
-#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:963
-#: lib/screens/parent_dashboard_screen.dart:247
+#: lib/server_messages.dart:14
+msgid "A special day already exists on this date"
+msgstr "Ngày này đã có ngày đặc biệt"
+
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:964
+#: lib/screens/parent_dashboard_screen.dart:250
 msgid "About & Privacy"
 msgstr "Giới thiệu và quyền riêng tư"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1441
+#: lib/screens/insights_screen.dart:1442
 msgid "Absent {absent} of {count} day ({rate})"
 msgid_plural "Absent {absent} of {count} days ({rate})"
 msgstr[0] "Vắng {absent}/{count} ngày ({rate})"
+
+#: lib/server_messages.dart:14
+msgid "Account is no longer active"
+msgstr "Tài khoản này không còn hoạt động"
 
 #: lib/screens/log_behaviour_screen.dart:291
 msgid "Add More"
 msgstr "Thêm nữa"
 
-#: lib/screens/course_class_roster_screen.dart:247
+#: lib/screens/course_class_roster_screen.dart:248
 msgid "Add Participant"
 msgstr "Thêm người tham gia"
 
-#: lib/screens/markbook_entry_screen.dart:733
-#: lib/screens/student_marks_screen.dart:547
+#: lib/screens/markbook_entry_screen.dart:734
+#: lib/screens/student_marks_screen.dart:548
 msgid "Add a comment"
 msgstr "Thêm nhận xét"
 
-#: lib/screens/student_homework_section.dart:280
+#: lib/screens/student_homework_section.dart:281
 msgid "Add homework?"
 msgstr "Thêm bài tập về nhà?"
 
@@ -89,45 +113,45 @@ msgstr "Thêm, sửa và xóa ngày nghỉ"
 msgid "Add, edit, and remove user accounts"
 msgstr "Thêm, sửa và xóa tài khoản người dùng"
 
-#: lib/screens/course_manage_list_screen.dart:305
+#: lib/screens/course_manage_list_screen.dart:306
 msgid "Adjusts arrangement of courses in reports."
 msgstr "Sắp xếp thứ tự các môn học trên phiếu báo điểm."
 
-#: lib/screens/family_detail_screen.dart:178
+#: lib/screens/family_detail_screen.dart:179
 msgid "Adult settings updated"
 msgstr "Đã cập nhật cài đặt của người lớn"
 
-#: lib/screens/enter_marks_screen.dart:219
+#: lib/screens/enter_marks_screen.dart:220
 msgid "All I can mark"
 msgstr "Tất cả học sinh tôi được chấm điểm"
 
-#: lib/screens/facility_list_screen.dart:163
-#: lib/screens/facility_list_screen.dart:177
-#: lib/screens/staff_directory_screen.dart:142
+#: lib/screens/facility_list_screen.dart:164
+#: lib/screens/facility_list_screen.dart:178
+#: lib/screens/staff_directory_screen.dart:144
 msgid "All Types"
 msgstr "Tất cả các loại"
 
-#: lib/screens/course_manage_list_screen.dart:120
-#: lib/screens/courses_screen.dart:146 lib/screens/courses_screen.dart:156
+#: lib/screens/course_manage_list_screen.dart:121
+#: lib/screens/courses_screen.dart:147 lib/screens/courses_screen.dart:157
 msgid "All Year Groups"
 msgstr "Tất cả các khối"
 
-#: lib/screens/insights_screen.dart:3875
+#: lib/screens/insights_screen.dart:3876
 msgid "All marks are entered in the marked columns."
 msgstr "Đã nhập đủ điểm trong các cột đã hoàn thành."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1122
+#: lib/screens/dashboard_screen.dart:1123
 msgid "All {count} class done for today"
 msgid_plural "All {count} classes done for today"
 msgstr[0] "Đã xong cả {count} tiết học hôm nay"
 
-#: lib/screens/user_edit_screen.dart:140
-#: lib/screens/user_password_screen.dart:101
+#: lib/screens/user_edit_screen.dart:141
+#: lib/screens/user_password_screen.dart:102
 msgid "An uppercase and a lowercase letter"
 msgstr "Một chữ hoa và một chữ thường"
 
-#: lib/screens/insights_screen.dart:3015
+#: lib/screens/insights_screen.dart:3016
 msgid "App"
 msgstr "Ứng dụng"
 
@@ -135,11 +159,16 @@ msgstr "Ứng dụng"
 msgid "App version"
 msgstr "Phiên bản ứng dụng"
 
-#: lib/screens/dashboard_screen.dart:965
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/school_url_screen.dart:328
+msgid "App version {version} ({build})"
+msgstr "Phiên bản ứng dụng {version} ({build})"
+
+#: lib/screens/dashboard_screen.dart:966
 msgid "App version, connected school and your data"
 msgstr "Phiên bản ứng dụng, trường đã kết nối và dữ liệu của bạn"
 
-#: lib/screens/student_marks_screen.dart:352
+#: lib/screens/student_marks_screen.dart:353
 msgid ""
 "Assessment Complete and the Go Live Date apply to the whole class, so they "
 "are set from the class page."
@@ -147,49 +176,53 @@ msgstr ""
 "“Đánh giá đã hoàn thành?” và ngày công bố áp dụng cho cả lớp học, nên được "
 "đặt từ trang của lớp học."
 
-#: lib/screens/homework_calendar_screen.dart:205
-#: lib/screens/homework_calendar_screen.dart:255
+#: lib/screens/homework_calendar_screen.dart:206
+#: lib/screens/homework_calendar_screen.dart:256
 msgid "Assessments"
 msgstr "Bài đánh giá"
 
-#: lib/screens/user_edit_screen.dart:144
-#: lib/screens/user_password_screen.dart:105
+#: lib/screens/user_edit_screen.dart:145
+#: lib/screens/user_password_screen.dart:106
 msgid "At least one number"
 msgstr "Ít nhất một chữ số"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/user_edit_screen.dart:135
-#: lib/screens/user_password_screen.dart:96
+#: lib/screens/user_edit_screen.dart:136
+#: lib/screens/user_password_screen.dart:97
 msgid "At least {count} character"
 msgid_plural "At least {count} characters"
 msgstr[0] "Ít nhất {count} ký tự"
 
-#: lib/screens/student_profile_screen.dart:192
+#: lib/screens/student_profile_screen.dart:194
 msgid "Attendance This Year"
 msgstr "Điểm danh năm nay"
 
-#: lib/screens/insights_screen.dart:391
+#: lib/screens/insights_screen.dart:392
 msgid "Attendance not taken"
 msgstr "Chưa điểm danh"
 
-#: lib/screens/dashboard_screen.dart:1183
+#: lib/screens/dashboard_screen.dart:1184
 msgid "Attendance not taken yet today"
 msgstr "Hôm nay chưa điểm danh"
 
-#: lib/screens/insights_screen.dart:675
+#: lib/screens/insights_screen.dart:676
 msgid "Attendance rate"
 msgstr "Tỷ lệ chuyên cần"
 
-#: lib/screens/attendance_screen.dart:136
-#: lib/screens/form_group_attendance_screen.dart:131
+#: lib/server_messages.dart:14
+msgid "Attendance saved successfully"
+msgstr "Đã lưu điểm danh"
+
+#: lib/screens/attendance_screen.dart:137
+#: lib/screens/form_group_attendance_screen.dart:132
 msgid "Attendance saved!"
 msgstr "Đã lưu điểm danh!"
 
-#: lib/screens/insights_screen.dart:391
+#: lib/screens/insights_screen.dart:392
 msgid "Attendance taken"
 msgstr "Đã điểm danh"
 
-#: lib/screens/insights_screen.dart:1228
+#: lib/screens/insights_screen.dart:1229
 msgid "Average"
 msgstr "Trung bình"
 
@@ -197,7 +230,7 @@ msgstr "Trung bình"
 msgid "Behaviour record saved!"
 msgstr "Đã lưu ghi nhận hành vi!"
 
-#: lib/screens/insights_screen.dart:1677
+#: lib/screens/insights_screen.dart:1678
 msgid ""
 "Behaviour records of current students, as in Gibbon's Find Behaviour "
 "Patterns."
@@ -211,7 +244,7 @@ msgid "Behaviour records saved for {count} student!"
 msgid_plural "Behaviour records saved for {count} students!"
 msgstr[0] "Đã lưu ghi nhận hành vi cho {count} học sinh!"
 
-#: lib/screens/insights_screen.dart:1676
+#: lib/screens/insights_screen.dart:1677
 msgid ""
 "Behaviour records you created for current students, as in Gibbon's Behaviour"
 " module."
@@ -219,16 +252,16 @@ msgstr ""
 "Bản ghi hành vi bạn đã tạo cho học sinh hiện tại, như trong mô-đun Hành vi "
 "của Gibbon."
 
-#: lib/screens/dashboard_screen.dart:909
+#: lib/screens/dashboard_screen.dart:910
 msgid "Browse staff profiles"
 msgstr "Xem hồ sơ nhân viên"
 
 #: lib/screens/attendance_menu_screen.dart:114
-#: lib/screens/planner_list_screen.dart:130
+#: lib/screens/planner_list_screen.dart:131
 msgid "By Class"
 msgstr "Theo lớp học"
 
-#: lib/screens/admin_settings_screen.dart:218
+#: lib/screens/admin_settings_screen.dart:219
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -236,15 +269,15 @@ msgstr ""
 "\"Theo lớp học\" và \"Theo lớp chủ nhiệm\" trong \"Xem Người Tham Gia Hàng "
 "Ngày\" tuân theo quyền điểm danh của từng vai trò, như trên trang web."
 
-#: lib/screens/planner_list_screen.dart:122
+#: lib/screens/planner_list_screen.dart:123
 msgid "By Date"
 msgstr "Theo ngày"
 
-#: lib/screens/dashboard_screen.dart:1325
+#: lib/screens/dashboard_screen.dart:1326
 msgid "By class"
 msgstr "Theo lớp học"
 
-#: lib/screens/dashboard_screen.dart:1334
+#: lib/screens/dashboard_screen.dart:1335
 msgid "By student"
 msgstr "Theo học sinh"
 
@@ -256,27 +289,31 @@ msgstr ""
 "Máy ảnh và ảnh: chỉ khi bạn chọn đính kèm ảnh vào yêu cầu cập nhật dữ liệu. "
 "Ứng dụng sẽ hỏi trước và bạn có thể từ chối."
 
-#: lib/screens/insights_screen.dart:3148
+#: lib/screens/insights_screen.dart:3149
 msgid "Can't sign in"
 msgstr "Không thể đăng nhập"
 
-#: lib/screens/special_days_screen.dart:552
+#: lib/screens/special_days_screen.dart:553
 msgid "Cancel Bookings?"
 msgstr "Hủy đặt chỗ?"
 
-#: lib/screens/special_days_screen.dart:549
+#: lib/screens/special_days_screen.dart:550
 msgid "Cancel Classes?"
 msgstr "Hủy các tiết học?"
 
-#: lib/screens/special_days_screen.dart:551
+#: lib/screens/special_days_screen.dart:552
 msgid "Cancel Staff Duty?"
 msgstr "Hủy ca trực của nhân viên?"
 
-#: lib/screens/data_medical_edit_screen.dart:250
+#: lib/screens/data_medical_edit_screen.dart:251
 msgid "Cancel new condition"
 msgstr "Hủy bệnh lý mới"
 
-#: lib/screens/facility_list_screen.dart:278
+#: lib/server_messages.dart:14
+msgid "Cannot login during maintenance mode."
+msgstr "Không thể đăng nhập trong thời gian bảo trì."
+
+#: lib/screens/facility_list_screen.dart:279
 msgid "Cap"
 msgstr "Sức chứa"
 
@@ -284,11 +321,11 @@ msgstr "Sức chứa"
 msgid "Check for an app update"
 msgstr "Hãy kiểm tra bản cập nhật ứng dụng"
 
-#: lib/screens/data_personal_edit_screen.dart:434
+#: lib/screens/data_personal_edit_screen.dart:435
 msgid "Chinese or other character-based name"
 msgstr "Tên bằng chữ Hán hoặc chữ tượng hình khác"
 
-#: lib/screens/planner_list_screen.dart:189
+#: lib/screens/planner_list_screen.dart:190
 msgid "Choose a class above"
 msgstr "Chọn một lớp học ở trên"
 
@@ -308,30 +345,42 @@ msgstr "Hãy chọn ít nhất một học sinh trước"
 msgid "Choose one of your Form Groups"
 msgstr "Chọn một lớp chủ nhiệm của bạn"
 
-#: lib/screens/student_attendance_screen.dart:208
+#: lib/screens/student_attendance_screen.dart:209
 msgid "Class Absences"
 msgstr "Vắng mặt theo tiết"
 
-#: lib/screens/person_enrolment_screen.dart:97
+#: lib/screens/person_enrolment_screen.dart:98
 msgid "Class Enrolments"
 msgstr "Ghi danh lớp học"
 
-#: lib/screens/course_class_roster_screen.dart:97
+#: lib/screens/course_class_roster_screen.dart:98
 msgid "Class Roster"
 msgstr "Danh sách lớp"
 
-#: lib/screens/insights_screen.dart:3817
+#: lib/screens/insights_screen.dart:3818
 msgid "Class average"
 msgstr "Điểm trung bình lớp"
+
+#: lib/server_messages.dart:14
+msgid "Class not found"
+msgstr "Không tìm thấy lớp học"
+
+#: lib/server_messages.dart:14
+msgid "Class not found."
+msgstr "Không tìm thấy lớp học."
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:151
 msgid "Class now: {class}"
 msgstr "Đang học: {class}"
 
-#: lib/screens/enter_marks_screen.dart:156
+#: lib/screens/enter_marks_screen.dart:157
 msgid "Classes I teach"
 msgstr "Lớp học tôi dạy"
+
+#: lib/screens/school_url_screen.dart:158
+msgid "Clear recent schools?"
+msgstr "Xóa danh sách trường gần đây?"
 
 #: lib/screens/about_screen.dart:117
 msgid "Click Update next to School Connect in System Admin > Manage Modules."
@@ -343,7 +392,7 @@ msgstr ""
 msgid "Closed at"
 msgstr "Đóng lúc"
 
-#: lib/screens/markbook_columns_screen.dart:124
+#: lib/screens/markbook_columns_screen.dart:125
 msgid ""
 "Columns are created and edited on the Gibbon website. Choose a column to "
 "enter grades."
@@ -351,7 +400,7 @@ msgstr ""
 "Các cột được tạo và sửa trên trang web Gibbon. Chọn một cột để nhập điểm."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/course_detail_screen.dart:360
+#: lib/screens/course_detail_screen.dart:361
 msgid ""
 "Combined short name \"{name}\" is longer than 16 characters — this may cause"
 " display issues on the timetable and in dropdowns."
@@ -359,17 +408,21 @@ msgstr ""
 "Tên viết tắt kết hợp \"{name}\" dài hơn 16 ký tự — có thể hiển thị không "
 "đúng trên thời khóa biểu và trong danh sách chọn."
 
-#: lib/screens/course_detail_screen.dart:212
+#: lib/screens/course_detail_screen.dart:213
 msgid "Combined short name exceeds 16 characters"
 msgstr "Tên viết tắt kết hợp dài hơn 16 ký tự"
 
-#: lib/screens/data_finance_edit_screen.dart:272
+#: lib/screens/data_finance_edit_screen.dart:273
 msgid "Comma-separated list of email addresses"
 msgstr "Các địa chỉ email, cách nhau bằng dấu phẩy"
 
-#: lib/screens/user_edit_screen.dart:735
+#: lib/screens/user_edit_screen.dart:736
 msgid "Confirm Password *"
 msgstr "Xác nhận mật khẩu *"
+
+#: lib/screens/school_url_screen.dart:323
+msgid "Connect"
+msgstr "Kết nối"
 
 #: lib/screens/about_screen.dart:192
 msgid "Connected school"
@@ -379,12 +432,12 @@ msgstr "Trường đã kết nối"
 msgid "Connecting..."
 msgstr "Đang kết nối..."
 
-#: lib/screens/family_detail_screen.dart:505
+#: lib/screens/family_detail_screen.dart:506
 msgid "Contact Info"
 msgstr "Thông tin liên hệ"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_emergency_screen.dart:209
+#: lib/screens/student_emergency_screen.dart:210
 msgid "Contact {number} — not on record"
 msgstr "Người liên hệ {number} — chưa có thông tin"
 
@@ -400,268 +453,332 @@ msgstr ""
 msgid "Control what shows up in the app for everyone"
 msgstr "Quyết định những gì mọi người thấy trong ứng dụng"
 
-#: lib/screens/course_class_roster_screen.dart:224
-#: lib/screens/course_class_roster_screen.dart:227
-#: lib/screens/person_enrolment_screen.dart:215
+#: lib/screens/course_class_roster_screen.dart:225
+#: lib/screens/course_class_roster_screen.dart:228
+#: lib/screens/person_enrolment_screen.dart:216
 msgid "Could not add"
 msgstr "Không thể thêm"
 
-#: lib/screens/family_detail_screen.dart:100
+#: lib/screens/family_detail_screen.dart:101
 msgid "Could not add adult"
 msgstr "Không thể thêm người lớn"
 
-#: lib/screens/family_detail_screen.dart:118
+#: lib/screens/family_detail_screen.dart:119
 msgid "Could not add child"
 msgstr "Không thể thêm con"
 
-#: lib/screens/user_list_screen.dart:224 lib/screens/user_list_screen.dart:233
+#: lib/screens/login_screen.dart:150
+msgid "Could not connect to server"
+msgstr "Không thể kết nối với máy chủ"
+
+#: lib/screens/user_list_screen.dart:225 lib/screens/user_list_screen.dart:234
 msgid "Could not delete user"
 msgstr "Không thể xóa người dùng"
 
-#: lib/screens/report_pdf_viewer_screen.dart:117
-#: lib/screens/report_pdf_viewer_screen.dart:146
+#: lib/screens/report_pdf_viewer_screen.dart:118
+#: lib/screens/report_pdf_viewer_screen.dart:147
 msgid "Could not download report"
 msgstr "Không thể tải phiếu báo điểm"
 
-#: lib/screens/user_edit_screen.dart:179 lib/screens/user_edit_screen.dart:188
+#: lib/screens/user_edit_screen.dart:180 lib/screens/user_edit_screen.dart:189
 msgid "Could not generate username"
 msgstr "Không thể tạo tên đăng nhập"
 
-#: lib/screens/form_groups_screen.dart:46
+#: lib/screens/login_screen.dart:170
+msgid "Could not get Google credentials"
+msgstr "Không thể lấy thông tin đăng nhập Google"
+
+#: lib/screens/virtual_classroom_api.dart:59
+msgid "Could not get join link"
+msgstr "Không thể lấy liên kết tham gia"
+
+#: lib/screens/form_groups_screen.dart:47
 msgid "Could not load Form Groups"
 msgstr "Không thể tải các lớp chủ nhiệm"
 
-#: lib/screens/insights_screen.dart:1298 lib/screens/insights_screen.dart:1521
-#: lib/screens/insights_screen.dart:179
+#: lib/screens/insights_screen.dart:1299 lib/screens/insights_screen.dart:1522
+#: lib/screens/insights_screen.dart:180
 msgid "Could not load Insights"
 msgstr "Không thể tải thống kê"
 
-#: lib/screens/parent_dashboard_screen.dart:386
+#: lib/screens/parent_dashboard_screen.dart:389
 msgid "Could not load activities"
 msgstr "Không thể tải các hoạt động"
 
-#: lib/screens/student_attendance_screen.dart:68
+#: lib/screens/student_attendance_screen.dart:69
 msgid "Could not load attendance"
 msgstr "Không thể tải dữ liệu điểm danh"
 
-#: lib/screens/view_reports_screen.dart:47
+#: lib/screens/view_reports_screen.dart:48
 msgid "Could not load children"
 msgstr "Không thể tải danh sách con"
 
-#: lib/screens/course_enrolment_by_class_screen.dart:50
+#: lib/server_messages.dart:14
+msgid "Could not load children."
+msgstr "Không thể tải danh sách con."
+
+#: lib/screens/course_enrolment_by_class_screen.dart:51
 msgid "Could not load classes"
 msgstr "Không thể tải các lớp học"
 
-#: lib/screens/course_detail_screen.dart:57
+#: lib/screens/course_detail_screen.dart:58
 msgid "Could not load course"
 msgstr "Không thể tải môn học"
 
-#: lib/screens/course_manage_list_screen.dart:64
-#: lib/screens/courses_screen.dart:63
+#: lib/screens/course_manage_list_screen.dart:65
+#: lib/screens/courses_screen.dart:64
 msgid "Could not load courses"
 msgstr "Không thể tải các môn học"
 
-#: lib/screens/attendance_screen.dart:120
-#: lib/screens/form_group_attendance_screen.dart:115
+#: lib/screens/attendance_screen.dart:121
+#: lib/screens/form_group_attendance_screen.dart:116
 msgid "Could not load data"
 msgstr "Không thể tải dữ liệu"
 
-#: lib/screens/data_updates_screen.dart:65
+#: lib/screens/data_updates_screen.dart:66
 msgid "Could not load data updates"
 msgstr "Không thể tải các cập nhật dữ liệu"
 
-#: lib/screens/days_of_week_screen.dart:39
+#: lib/server_messages.dart:14
+msgid "Could not load data updates."
+msgstr "Không thể tải các cập nhật dữ liệu."
+
+#: lib/screens/days_of_week_screen.dart:40
 msgid "Could not load days of the week"
 msgstr "Không thể tải các ngày trong tuần"
 
-#: lib/screens/student_emergency_screen.dart:59
+#: lib/screens/student_emergency_screen.dart:60
 msgid "Could not load emergency contacts"
 msgstr "Không thể tải người liên hệ khẩn cấp"
 
-#: lib/screens/person_enrolment_screen.dart:43
+#: lib/screens/person_enrolment_screen.dart:44
 msgid "Could not load enrolment"
 msgstr "Không thể tải thông tin ghi danh"
 
-#: lib/screens/student_enrolment_list_screen.dart:55
+#: lib/screens/student_enrolment_list_screen.dart:56
 msgid "Could not load enrolments"
 msgstr "Không thể tải danh sách ghi danh"
 
-#: lib/screens/facility_list_screen.dart:83
+#: lib/screens/facility_list_screen.dart:84
 msgid "Could not load facilities"
 msgstr "Không thể tải các phòng học"
 
-#: lib/screens/family_list_screen.dart:54
+#: lib/screens/family_list_screen.dart:55
 msgid "Could not load families"
 msgstr "Không thể tải các gia đình"
 
-#: lib/screens/family_detail_screen.dart:51
-#: lib/screens/student_family_screen.dart:83
+#: lib/screens/family_detail_screen.dart:52
+#: lib/screens/student_family_screen.dart:84
 msgid "Could not load family"
 msgstr "Không thể tải gia đình"
 
-#: lib/screens/data_family_edit_screen.dart:97
+#: lib/screens/data_family_edit_screen.dart:98
 msgid "Could not load family data"
 msgstr "Không thể tải dữ liệu gia đình"
 
-#: lib/screens/data_finance_edit_screen.dart:92
+#: lib/server_messages.dart:14
+msgid "Could not load family data."
+msgstr "Không thể tải dữ liệu gia đình."
+
+#: lib/screens/data_finance_edit_screen.dart:93
 msgid "Could not load finance data"
 msgstr "Không thể tải dữ liệu tài chính"
 
-#: lib/screens/staff_edit_screen.dart:137
-#: lib/screens/student_enrolment_edit_screen.dart:106
-#: lib/screens/user_edit_screen.dart:343
+#: lib/server_messages.dart:14
+msgid "Could not load finance data."
+msgstr "Không thể tải dữ liệu tài chính."
+
+#: lib/screens/staff_edit_screen.dart:138
+#: lib/screens/student_enrolment_edit_screen.dart:107
+#: lib/screens/user_edit_screen.dart:344
 msgid "Could not load form"
 msgstr "Không thể tải biểu mẫu"
 
-#: lib/screens/student_enrolment_edit_screen.dart:61
-#: lib/screens/user_edit_screen.dart:259
+#: lib/screens/student_enrolment_edit_screen.dart:62
+#: lib/screens/user_edit_screen.dart:260
 msgid "Could not load form data"
 msgstr "Không thể tải dữ liệu biểu mẫu"
 
-#: lib/screens/student_grades_screen.dart:87
+#: lib/screens/student_grades_screen.dart:88
 msgid "Could not load grades"
 msgstr "Không thể tải điểm"
 
-#: lib/screens/student_homework_section.dart:117
-#: lib/screens/student_homework_section.dart:87
+#: lib/screens/student_homework_section.dart:118
+#: lib/screens/student_homework_section.dart:88
 msgid "Could not load homework"
 msgstr "Không thể tải bài tập về nhà"
 
-#: lib/screens/homework_calendar_screen.dart:138
+#: lib/screens/homework_calendar_screen.dart:139
 msgid "Could not load homework calendar"
 msgstr "Không thể tải lịch bài tập về nhà"
 
-#: lib/screens/finance_invoice_detail_screen.dart:59
+#: lib/screens/finance_invoice_detail_screen.dart:60
 msgid "Could not load invoice"
 msgstr "Không thể tải hóa đơn"
 
-#: lib/screens/finance_invoices_screen.dart:69
+#: lib/server_messages.dart:14
+msgid "Could not load invoice detail."
+msgstr "Không thể tải chi tiết hóa đơn."
+
+#: lib/screens/finance_invoices_screen.dart:70
 msgid "Could not load invoices"
 msgstr "Không thể tải các hóa đơn"
 
-#: lib/screens/planner_view_screen.dart:90
+#: lib/server_messages.dart:14
+msgid "Could not load invoices."
+msgstr "Không thể tải hóa đơn."
+
+#: lib/screens/planner_view_screen.dart:91
 msgid "Could not load lesson"
 msgstr "Không thể tải bài học"
 
-#: lib/screens/planner_list_screen.dart:73
+#: lib/screens/planner_list_screen.dart:74
 msgid "Could not load lessons"
 msgstr "Không thể tải các bài học"
 
-#: lib/screens/class_markbook_screen.dart:91
-#: lib/screens/enter_marks_screen.dart:64
-#: lib/screens/enter_marks_screen.dart:70
+#: lib/screens/class_markbook_screen.dart:92
+#: lib/screens/enter_marks_screen.dart:65
+#: lib/screens/enter_marks_screen.dart:71
 msgid "Could not load markbook"
 msgstr "Không thể tải sổ điểm"
 
-#: lib/screens/master_timetable_screen.dart:103
+#: lib/screens/master_timetable_screen.dart:104
 msgid "Could not load master timetable"
 msgstr "Không thể tải thời khóa biểu chung"
 
-#: lib/screens/data_medical_edit_screen.dart:177
+#: lib/screens/data_medical_edit_screen.dart:178
 msgid "Could not load medical data"
 msgstr "Không thể tải dữ liệu y tế"
 
-#: lib/screens/message_wall_screen.dart:67
+#: lib/server_messages.dart:14
+msgid "Could not load medical data."
+msgstr "Không thể tải dữ liệu y tế."
+
+#: lib/server_messages.dart:14
+msgid "Could not load message count."
+msgstr "Không thể tải số lượng tin nhắn."
+
+#: lib/screens/message_wall_screen.dart:68
 msgid "Could not load messages"
 msgstr "Không thể tải tin nhắn"
 
-#: lib/screens/notifications_screen.dart:56
+#: lib/server_messages.dart:14
+msgid "Could not load messages."
+msgstr "Không thể tải tin nhắn."
+
+#: lib/screens/notifications_screen.dart:57
 msgid "Could not load notifications"
 msgstr "Không thể tải thông báo"
 
-#: lib/screens/user_password_screen.dart:79
-#: lib/screens/user_password_screen.dart:84
+#: lib/screens/user_password_screen.dart:80
+#: lib/screens/user_password_screen.dart:85
 msgid "Could not load password policy"
 msgstr "Không thể tải quy định mật khẩu"
 
-#: lib/screens/course_enrolment_by_person_screen.dart:50
+#: lib/screens/course_enrolment_by_person_screen.dart:51
 msgid "Could not load people"
 msgstr "Không thể tải danh sách người"
 
-#: lib/screens/data_personal_edit_screen.dart:138
+#: lib/screens/data_personal_edit_screen.dart:139
 msgid "Could not load personal data"
 msgstr "Không thể tải dữ liệu cá nhân"
 
-#: lib/screens/student_personal_screen.dart:54
+#: lib/server_messages.dart:14
+msgid "Could not load personal data."
+msgstr "Không thể tải dữ liệu cá nhân."
+
+#: lib/screens/student_personal_screen.dart:55
 msgid "Could not load personal information"
 msgstr "Không thể tải thông tin cá nhân"
 
-#: lib/screens/staff_directory_screen.dart:342
-#: lib/screens/student_profile_screen.dart:62
+#: lib/screens/staff_directory_screen.dart:344
+#: lib/screens/student_profile_screen.dart:64
 msgid "Could not load profile"
 msgstr "Không thể tải hồ sơ"
 
-#: lib/screens/report_pdf_viewer_screen.dart:100
-#: lib/screens/report_pdf_viewer_screen.dart:86
+#: lib/screens/report_pdf_viewer_screen.dart:101
+#: lib/screens/report_pdf_viewer_screen.dart:87
 msgid "Could not load report"
 msgstr "Không thể tải phiếu báo điểm"
 
-#: lib/screens/student_reports_screen.dart:55
+#: lib/server_messages.dart:14
+msgid "Could not load report file."
+msgstr "Không thể tải tệp phiếu báo điểm."
+
+#: lib/screens/student_reports_screen.dart:56
 msgid "Could not load reports"
 msgstr "Không thể tải các phiếu báo điểm"
 
-#: lib/screens/role_picker_screen.dart:50
+#: lib/server_messages.dart:14
+msgid "Could not load reports."
+msgstr "Không thể tải phiếu báo điểm."
+
+#: lib/screens/role_picker_screen.dart:51
 msgid "Could not load roles"
 msgstr "Không thể tải các vai trò"
 
-#: lib/screens/course_class_roster_screen.dart:43
+#: lib/screens/course_class_roster_screen.dart:44
 msgid "Could not load roster"
 msgstr "Không thể tải danh sách lớp"
 
-#: lib/screens/school_year_picker_screen.dart:42
-#: lib/screens/school_years_screen.dart:39
+#: lib/screens/school_year_picker_screen.dart:43
+#: lib/screens/school_years_screen.dart:40
 msgid "Could not load school years"
 msgstr "Không thể tải các năm học"
 
-#: lib/screens/admin_settings_screen.dart:60
+#: lib/screens/admin_settings_screen.dart:61
 msgid "Could not load settings"
 msgstr "Không thể tải cài đặt"
 
-#: lib/screens/special_days_screen.dart:407
+#: lib/screens/special_days_screen.dart:408
 msgid "Could not load special day"
 msgstr "Không thể tải ngày đặc biệt"
 
-#: lib/screens/staff_directory_screen.dart:61
-#: lib/screens/staff_manage_list_screen.dart:57
+#: lib/screens/staff_directory_screen.dart:63
+#: lib/screens/staff_manage_list_screen.dart:58
 msgid "Could not load staff"
 msgstr "Không thể tải danh sách nhân viên"
 
-#: lib/screens/data_staff_edit_screen.dart:92
+#: lib/screens/data_staff_edit_screen.dart:93
 msgid "Could not load staff data"
 msgstr "Không thể tải dữ liệu nhân viên"
 
-#: lib/screens/enter_marks_screen.dart:90
-#: lib/screens/enter_marks_screen.dart:97
-#: lib/screens/form_group_detail_screen.dart:90
+#: lib/server_messages.dart:14
+msgid "Could not load staff data."
+msgstr "Không thể tải dữ liệu nhân viên."
+
+#: lib/screens/enter_marks_screen.dart:91
+#: lib/screens/enter_marks_screen.dart:98
+#: lib/screens/form_group_detail_screen.dart:91
 msgid "Could not load students"
 msgstr "Không thể tải danh sách học sinh"
 
-#: lib/screens/special_days_screen.dart:76 lib/screens/terms_screen.dart:39
+#: lib/screens/special_days_screen.dart:77 lib/screens/terms_screen.dart:40
 msgid "Could not load terms"
 msgstr "Không thể tải các học kỳ"
 
-#: lib/screens/facility_timetable_screen.dart:81
-#: lib/screens/my_timetable_screen.dart:153
+#: lib/screens/facility_timetable_screen.dart:82
+#: lib/screens/my_timetable_screen.dart:154
 msgid "Could not load timetable"
 msgstr "Không thể tải thời khóa biểu"
 
-#: lib/screens/master_timetable_screen.dart:73
+#: lib/screens/master_timetable_screen.dart:74
 msgid "Could not load timetables"
 msgstr "Không thể tải các thời khóa biểu"
 
-#: lib/screens/user_edit_screen.dart:280
+#: lib/screens/user_edit_screen.dart:281
 msgid "Could not load user"
 msgstr "Không thể tải người dùng"
 
-#: lib/screens/user_list_screen.dart:80
+#: lib/screens/user_list_screen.dart:81
 msgid "Could not load users"
 msgstr "Không thể tải danh sách người dùng"
 
-#: lib/screens/parent_dashboard_screen.dart:99
+#: lib/screens/parent_dashboard_screen.dart:101
 msgid "Could not load your children"
 msgstr "Không thể tải danh sách con của bạn"
 
-#: lib/screens/finance_invoices_screen.dart:108
+#: lib/screens/finance_invoices_screen.dart:109
 msgid "Could not open payment page"
 msgstr "Không thể mở trang thanh toán"
 
@@ -669,23 +786,23 @@ msgstr "Không thể mở trang thanh toán"
 msgid "Could not open the video call"
 msgstr "Không thể mở cuộc gọi video"
 
-#: lib/screens/family_detail_screen.dart:148
+#: lib/screens/family_detail_screen.dart:149
 msgid "Could not remove"
 msgstr "Không thể xóa"
 
-#: lib/screens/user_password_screen.dart:163
-#: lib/screens/user_password_screen.dart:170
+#: lib/screens/user_password_screen.dart:164
+#: lib/screens/user_password_screen.dart:171
 msgid "Could not reset password"
 msgstr "Không thể đặt lại mật khẩu"
 
-#: lib/screens/attendance_screen.dart:136
-#: lib/screens/course_class_roster_screen.dart:368
-#: lib/screens/course_class_roster_screen.dart:371
+#: lib/screens/attendance_screen.dart:137
+#: lib/screens/course_class_roster_screen.dart:369
+#: lib/screens/course_class_roster_screen.dart:372
 msgid "Could not save"
 msgstr "Không thể lưu"
 
-#: lib/screens/attendance_screen.dart:149
-#: lib/screens/form_group_attendance_screen.dart:144
+#: lib/screens/attendance_screen.dart:150
+#: lib/screens/form_group_attendance_screen.dart:145
 msgid "Could not save attendance"
 msgstr "Không thể lưu điểm danh"
 
@@ -694,41 +811,63 @@ msgstr "Không thể lưu điểm danh"
 msgid "Could not save for: {names}"
 msgstr "Không thể lưu cho: {names}"
 
-#: lib/screens/admin_settings_screen.dart:119
-#: lib/screens/admin_settings_screen.dart:129
-#: lib/screens/admin_settings_screen.dart:151
+#: lib/screens/admin_settings_screen.dart:120
+#: lib/screens/admin_settings_screen.dart:130
+#: lib/screens/admin_settings_screen.dart:152
 msgid "Could not save setting"
 msgstr "Không thể lưu cài đặt"
 
-#: lib/screens/user_edit_screen.dart:442 lib/screens/user_edit_screen.dart:450
+#: lib/screens/user_edit_screen.dart:443 lib/screens/user_edit_screen.dart:451
 msgid "Could not save user"
 msgstr "Không thể lưu người dùng"
 
-#: lib/screens/impersonate_user_screen.dart:134
-#: lib/screens/impersonate_user_screen.dart:171
+#: lib/screens/impersonate_user_screen.dart:136
+#: lib/screens/impersonate_user_screen.dart:173
 msgid "Could not start impersonating this user"
 msgstr "Không thể đăng nhập với tư cách người dùng này"
 
-#: lib/screens/data_family_edit_screen.dart:130
-#: lib/screens/data_family_edit_screen.dart:138
-#: lib/screens/data_finance_edit_screen.dart:126
+#: lib/server_messages.dart:14
+msgid "Could not submit family data update."
+msgstr "Không thể gửi cập nhật dữ liệu gia đình."
+
+#: lib/server_messages.dart:14
+msgid "Could not submit finance data update."
+msgstr "Không thể gửi cập nhật dữ liệu tài chính."
+
+#: lib/server_messages.dart:14
+msgid "Could not submit medical data update."
+msgstr "Không thể gửi cập nhật dữ liệu y tế."
+
+#: lib/server_messages.dart:14
+msgid "Could not submit personal data update."
+msgstr "Không thể gửi cập nhật dữ liệu cá nhân."
+
+#: lib/server_messages.dart:14
+msgid "Could not submit staff data update."
+msgstr "Không thể gửi cập nhật dữ liệu nhân viên."
+
+#: lib/screens/data_family_edit_screen.dart:131
+#: lib/screens/data_family_edit_screen.dart:139
+#: lib/screens/data_finance_edit_screen.dart:127
 msgid "Could not submit update"
 msgstr "Không thể gửi cập nhật"
 
-#: lib/screens/role_picker_screen.dart:89
+#: lib/screens/role_picker_screen.dart:87
+#: lib/screens/role_picker_screen.dart:96
 msgid "Could not switch role"
 msgstr "Không thể chuyển vai trò"
 
-#: lib/screens/school_year_picker_screen.dart:67
-#: lib/screens/school_year_picker_screen.dart:76
+#: lib/screens/school_year_picker_screen.dart:68
+#: lib/screens/school_year_picker_screen.dart:77
 msgid "Could not switch school year"
 msgstr "Không thể chuyển năm học"
 
-#: lib/screens/student_homework_section.dart:185
+#: lib/screens/student_homework_section.dart:178
+#: lib/screens/student_homework_section.dart:186
 msgid "Could not update"
 msgstr "Không thể cập nhật"
 
-#: lib/screens/insights_screen.dart:2587
+#: lib/screens/insights_screen.dart:2588
 msgid ""
 "Counted as in Gibbon's Manage Applications: applications for this school "
 "year, by the year they apply for, or the year they were received in when "
@@ -738,7 +877,7 @@ msgstr ""
 "học đăng ký, hoặc năm nhận hồ sơ nếu không chọn năm. Hồ sơ đã bắt đầu nhưng "
 "chưa nộp chỉ được đếm."
 
-#: lib/screens/insights_screen.dart:2236
+#: lib/screens/insights_screen.dart:2237
 msgid ""
 "Counted as in Gibbon's reports: students today are enrolled this year with "
 "status Full; new students were not enrolled last year; students who left are"
@@ -748,54 +887,58 @@ msgstr ""
 "nay và đang học; học sinh mới là những em không đăng ký năm ngoái; học sinh "
 "đã nghỉ là những em đăng ký năm nay nhưng được đánh dấu là đã nghỉ."
 
-#: lib/screens/staff_edit_screen.dart:288
+#: lib/screens/staff_edit_screen.dart:289
 msgid "Country of Origin"
 msgstr "Quốc gia xuất thân"
 
-#: lib/screens/staff_edit_screen.dart:312
+#: lib/server_messages.dart:14
+msgid "Course not found"
+msgstr "Không tìm thấy môn học"
+
+#: lib/screens/staff_edit_screen.dart:313
 msgid "Coverage Priority"
 msgstr "Ưu tiên dạy thay"
 
-#: lib/screens/user_edit_screen.dart:660
+#: lib/screens/user_edit_screen.dart:661
 msgid "Create linked staff record"
 msgstr "Tạo hồ sơ nhân viên liên kết"
 
-#: lib/screens/user_edit_screen.dart:686
+#: lib/screens/user_edit_screen.dart:687
 msgid "Create linked student enrolment"
 msgstr "Tạo ghi danh học sinh liên kết"
 
-#: lib/screens/school_year_picker_screen.dart:114
+#: lib/screens/school_year_picker_screen.dart:115
 msgid "Current year"
 msgstr "Năm hiện tại"
 
-#: lib/screens/dashboard_screen.dart:462
-#: lib/widgets/dashboard_home_action.dart:18
+#: lib/screens/dashboard_screen.dart:463
+#: lib/widgets/dashboard_home_action.dart:19
 msgid "Dashboard"
 msgstr "Trang chủ"
 
-#: lib/screens/student_profile_screen.dart:200
+#: lib/screens/student_profile_screen.dart:202
 msgid "Day Absent"
 msgid_plural "Days Absent"
 msgstr[0] "Ngày vắng mặt"
 
-#: lib/screens/student_profile_screen.dart:198
+#: lib/screens/student_profile_screen.dart:200
 msgid "Day Present"
 msgid_plural "Days Present"
 msgstr[0] "Ngày có mặt"
 
-#: lib/screens/course_detail_screen.dart:124
+#: lib/screens/course_detail_screen.dart:125
 msgid "Delete Class"
 msgstr "Xóa lớp học"
 
-#: lib/screens/course_detail_screen.dart:74
+#: lib/screens/course_detail_screen.dart:75
 msgid "Delete Course"
 msgstr "Xóa môn học"
 
-#: lib/screens/special_days_screen.dart:449
+#: lib/screens/special_days_screen.dart:450
 msgid "Delete Special Day"
 msgstr "Xóa ngày đặc biệt"
 
-#: lib/screens/user_list_screen.dart:201
+#: lib/screens/user_list_screen.dart:202
 msgid "Delete User"
 msgstr "Xóa người dùng"
 
@@ -804,47 +947,56 @@ msgid "Developed by High Point Education"
 msgstr "Phát triển bởi High Point Education"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2189
+#: lib/screens/insights_screen.dart:2190
 msgid "Did not return from {year}"
 msgstr "Không quay lại từ {year}"
 
-#: lib/screens/markbook_entry_screen.dart:311
-#: lib/screens/student_marks_screen.dart:162
+#: lib/screens/markbook_entry_screen.dart:312
+#: lib/screens/student_marks_screen.dart:163
 msgid "Discard"
 msgstr "Bỏ"
 
-#: lib/screens/markbook_entry_screen.dart:307
-#: lib/screens/student_marks_screen.dart:158
+#: lib/screens/markbook_entry_screen.dart:308
+#: lib/screens/student_marks_screen.dart:159
 msgid "Discard changes?"
 msgstr "Bỏ các thay đổi?"
 
-#: lib/screens/my_timetable_screen.dart:238
-#: lib/screens/student_search_screen.dart:245
+#: lib/screens/my_timetable_screen.dart:239
+#: lib/screens/student_search_screen.dart:246
 msgid "Done"
 msgstr "Xong"
 
-#: lib/screens/homework_calendar_screen.dart:245
-#: lib/screens/student_homework_section.dart:251
+#: lib/screens/homework_calendar_screen.dart:246
+#: lib/screens/student_homework_section.dart:252
 msgid "Due"
 msgstr "Hạn nộp"
 
-#: lib/screens/student_homework_section.dart:124
+#: lib/screens/student_homework_section.dart:125
 msgid "Due date and details are required."
 msgstr "Cần nhập hạn nộp và nội dung."
 
-#: lib/screens/family_detail_screen.dart:544
+#: lib/server_messages.dart:14
+msgid "Duplicate homework records found — please contact your school admin"
+msgstr ""
+"Phát hiện bài tập về nhà bị trùng: vui lòng liên hệ văn phòng nhà trường"
+
+#: lib/screens/family_detail_screen.dart:545
 msgid "Editable"
 msgstr "Có thể sửa"
 
-#: lib/screens/user_password_screen.dart:349
+#: lib/server_messages.dart:14
+msgid "Effort is not on the scale"
+msgstr "Mức nỗ lực không có trong thang điểm"
+
+#: lib/screens/user_password_screen.dart:350
 msgid "Email: Must be unique"
 msgstr "Email: không được trùng"
 
-#: lib/screens/insights_screen.dart:3051
+#: lib/screens/insights_screen.dart:3052
 msgid "End of term"
 msgstr "Cuối học kỳ"
 
-#: lib/screens/course_manage_list_screen.dart:324
+#: lib/screens/course_manage_list_screen.dart:325
 msgid "Enrolable Year Groups"
 msgstr "Các khối có thể ghi danh"
 
@@ -852,7 +1004,15 @@ msgstr "Các khối có thể ghi danh"
 msgid "Enroll existing students into the active school year"
 msgstr "Ghi danh học sinh hiện có vào năm học hiện tại"
 
-#: lib/screens/admin_settings_screen.dart:234
+#: lib/server_messages.dart:14
+msgid "Enrolment not found"
+msgstr "Không tìm thấy thông tin nhập học"
+
+#: lib/screens/school_url_screen.dart:235
+msgid "Enter your school's Gibbon URL to get started"
+msgstr "Nhập địa chỉ Gibbon của trường để bắt đầu"
+
+#: lib/screens/admin_settings_screen.dart:235
 msgid ""
 "Everyone who can manage modules in Gibbon gets a notification when a new "
 "School Connect module is released."
@@ -860,7 +1020,11 @@ msgstr ""
 "Những người quản lý module trong Gibbon sẽ nhận thông báo khi có module "
 "School Connect mới."
 
-#: lib/screens/insights_screen.dart:2962
+#: lib/server_messages.dart:14
+msgid "Facility not found"
+msgstr "Không tìm thấy phòng"
+
+#: lib/screens/insights_screen.dart:2963
 msgid ""
 "Families of this year's students. A family has signed in when a parent "
 "signed in to Gibbon or School Connect, or used the app. Parents who are also"
@@ -872,36 +1036,46 @@ msgstr ""
 "huynh đồng thời là nhân viên không được tính, vì họ đăng nhập để làm việc. "
 "Số lượt đăng nhập mỗi tuần lấy từ nhật ký của Gibbon."
 
-#: lib/screens/insights_screen.dart:2900
+#: lib/screens/insights_screen.dart:2901
 msgid "Families using the app"
 msgstr "Gia đình dùng ứng dụng"
 
-#: lib/screens/data_personal_edit_screen.dart:430
+#: lib/screens/data_personal_edit_screen.dart:431
 msgid "Family name as shown in ID documents"
 msgstr "Họ như trên giấy tờ tùy thân"
 
-#: lib/screens/user_edit_screen.dart:161
+#: lib/server_messages.dart:14
+msgid "Family not found"
+msgstr "Không tìm thấy gia đình"
+
+#: lib/screens/user_edit_screen.dart:162
 msgid "Fill in First Name, Surname, Preferred Name, and Primary Role first"
 msgstr "Hãy điền tên, họ, tên gọi và vai trò chính trước"
 
-#: lib/screens/course_manage_list_screen.dart:115
+#: lib/screens/course_manage_list_screen.dart:116
 msgid "Filter by Year Group"
 msgstr "Lọc theo khối"
 
-#: lib/screens/user_edit_screen.dart:497
+#: lib/screens/user_edit_screen.dart:498
 msgid "First Name *"
 msgstr "Tên *"
 
-#: lib/screens/data_personal_edit_screen.dart:431
+#: lib/screens/data_personal_edit_screen.dart:432
 msgid "First name as shown in ID documents"
 msgstr "Tên như trên giấy tờ tùy thân"
 
-#: lib/screens/student_enrolment_edit_screen.dart:225
-#: lib/screens/user_edit_screen.dart:695
+#: lib/server_messages.dart:14
+msgid ""
+"First name, surname, preferred name, and role are needed to generate a "
+"username"
+msgstr "Cần tên, họ, tên thường gọi và vai trò để tạo tên đăng nhập"
+
+#: lib/screens/student_enrolment_edit_screen.dart:226
+#: lib/screens/user_edit_screen.dart:696
 msgid "Form Group *"
 msgstr "Lớp chủ nhiệm *"
 
-#: lib/screens/data_family_edit_screen.dart:190
+#: lib/screens/data_family_edit_screen.dart:191
 msgid "Formal name to address parents with"
 msgstr "Cách xưng hô trang trọng với phụ huynh"
 
@@ -909,7 +1083,7 @@ msgstr "Cách xưng hô trang trọng với phụ huynh"
 msgid "From a class register"
 msgstr "Từ điểm danh lớp học"
 
-#: lib/screens/insights_screen.dart:1215
+#: lib/screens/insights_screen.dart:1216
 msgid "From class registers: each lesson counts once."
 msgstr "Từ điểm danh lớp học: mỗi tiết được tính một lần."
 
@@ -917,15 +1091,15 @@ msgstr "Từ điểm danh lớp học: mỗi tiết được tính một lần."
 msgid "From the form group register"
 msgstr "Từ điểm danh lớp chủ nhiệm"
 
-#: lib/screens/data_personal_edit_screen.dart:433
+#: lib/screens/data_personal_edit_screen.dart:434
 msgid "Full name as shown in ID documents"
 msgstr "Họ và tên như trên giấy tờ tùy thân"
 
-#: lib/screens/finance_invoice_detail_screen.dart:320
+#: lib/screens/finance_invoice_detail_screen.dart:321
 msgid "Gateway"
 msgstr "Cổng thanh toán"
 
-#: lib/screens/user_edit_screen.dart:505
+#: lib/screens/user_edit_screen.dart:506
 msgid "Gender *"
 msgstr "Giới tính *"
 
@@ -941,13 +1115,30 @@ msgstr ""
 msgid "Google Sign-In, only if your school uses it and you choose it"
 msgstr "Đăng nhập bằng Google, chỉ khi trường bạn dùng và bạn chọn"
 
-#: lib/screens/dashboard_screen.dart:929
-#: lib/screens/student_grades_screen.dart:104
-#: lib/screens/student_profile_screen.dart:289
+#: lib/server_messages.dart:14
+msgid "Google email is not verified"
+msgstr "Email Google chưa được xác minh"
+
+#: lib/screens/login_screen.dart:197
+msgid "Google sign-in failed"
+msgstr "Đăng nhập bằng Google không thành công"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/login_screen.dart:204
+msgid "Google sign-in failed on this device ({error})"
+msgstr "Đăng nhập bằng Google không thành công trên thiết bị này ({error})"
+
+#: lib/server_messages.dart:14
+msgid "Grade is not on the scale"
+msgstr "Điểm không có trong thang điểm"
+
+#: lib/screens/dashboard_screen.dart:930
+#: lib/screens/student_grades_screen.dart:105
+#: lib/screens/student_profile_screen.dart:291
 msgid "Grades"
 msgstr "Điểm"
 
-#: lib/screens/dashboard_screen.dart:1317
+#: lib/screens/dashboard_screen.dart:1318
 msgid "Grades, effort and comments for your classes"
 msgstr "Điểm, nỗ lực và nhận xét cho các lớp học của bạn"
 
@@ -955,46 +1146,46 @@ msgstr "Điểm, nỗ lực và nhận xét cho các lớp học của bạn"
 msgid "Hidden from students and parents"
 msgstr "Ẩn với học sinh và phụ huynh"
 
-#: lib/screens/markbook_entry_screen.dart:539
+#: lib/screens/markbook_entry_screen.dart:540
 msgid "Hidden from students and parents. This is set on the Gibbon website."
 msgstr "Ẩn với học sinh và phụ huynh. Mục này được đặt trên trang web Gibbon."
 
-#: lib/screens/staff_edit_screen.dart:292
+#: lib/screens/staff_edit_screen.dart:293
 msgid "Higher numbers move staff up the order within their grouping."
 msgstr "Số lớn hơn sẽ đưa nhân viên lên cao hơn trong nhóm."
 
-#: lib/screens/student_enrolment_list_screen.dart:159
+#: lib/screens/student_enrolment_list_screen.dart:160
 msgid ""
 "Highlighted in red: marked 'Full' but outside their start/end date range."
 msgstr ""
 "Tô đỏ: có trạng thái \"Đang học/làm\" nhưng nằm ngoài khoảng ngày bắt "
 "đầu/kết thúc."
 
-#: lib/screens/homework_calendar_screen.dart:389
-#: lib/screens/homework_calendar_screen.dart:477
-#: lib/screens/student_attendance_screen.dart:457
+#: lib/screens/homework_calendar_screen.dart:390
+#: lib/screens/homework_calendar_screen.dart:478
+#: lib/screens/student_attendance_screen.dart:458
 msgid "Holiday"
 msgstr "Ngày nghỉ"
 
-#: lib/screens/homework_calendar_screen.dart:28
+#: lib/screens/homework_calendar_screen.dart:29
 msgid "Homework Calendar"
 msgstr "Lịch bài tập về nhà"
 
-#: lib/screens/homework_calendar_screen.dart:202
 #: lib/screens/homework_calendar_screen.dart:203
-#: lib/screens/homework_calendar_screen.dart:382
+#: lib/screens/homework_calendar_screen.dart:204
+#: lib/screens/homework_calendar_screen.dart:383
 msgid "Homework due"
 msgstr "Hạn nộp bài tập về nhà"
 
-#: lib/screens/student_homework_section.dart:151
+#: lib/screens/student_homework_section.dart:152
 msgid "Homework removed."
 msgstr "Đã xóa bài tập về nhà."
 
-#: lib/screens/student_homework_section.dart:151
+#: lib/screens/student_homework_section.dart:152
 msgid "Homework saved."
 msgstr "Đã lưu bài tập về nhà."
 
-#: lib/screens/data_finance_edit_screen.dart:212
+#: lib/screens/data_finance_edit_screen.dart:213
 msgid ""
 "If you choose Family, future invoices will be sent according to your "
 "family's contact preferences. If you choose Company, you can choose for all "
@@ -1004,11 +1195,11 @@ msgstr ""
 " đình bạn đã chọn. Nếu chọn \"Công ty\", bạn có thể chọn công ty chi trả "
 "toàn bộ hoặc chỉ một số khoản phí."
 
-#: lib/screens/impersonate_user_screen.dart:116
+#: lib/screens/impersonate_user_screen.dart:118
 msgid "Impersonate"
 msgstr "Đăng nhập thay"
 
-#: lib/screens/impersonate_user_screen.dart:69
+#: lib/screens/impersonate_user_screen.dart:71
 msgid ""
 "Impersonate User needs School Connect module 1.16.09 or later on the school "
 "server."
@@ -1016,7 +1207,7 @@ msgstr ""
 "Tính năng \"Đăng nhập với tư cách người dùng\" cần mô-đun School Connect "
 "phiên bản 1.16.09 trở lên trên máy chủ của trường."
 
-#: lib/screens/dashboard_screen.dart:815 lib/screens/insights_screen.dart:137
+#: lib/screens/dashboard_screen.dart:816 lib/screens/insights_screen.dart:138
 msgid "Insights"
 msgstr "Thống kê"
 
@@ -1025,7 +1216,15 @@ msgstr "Thống kê"
 msgid "Installed version is {version}."
 msgstr "Phiên bản đã cài: {version}."
 
-#: lib/screens/impersonate_user_screen.dart:112
+#: lib/server_messages.dart:14
+msgid "Invalid credentials"
+msgstr "Thông tin đăng nhập không hợp lệ"
+
+#: lib/server_messages.dart:14
+msgid "Invalid or expired Google credentials"
+msgstr "Thông tin đăng nhập Google không hợp lệ hoặc đã hết hạn"
+
+#: lib/screens/impersonate_user_screen.dart:114
 msgid ""
 "It ends after 2 hours. Use Return to my account at the top of the screen to "
 "come back sooner."
@@ -1033,7 +1232,7 @@ msgstr ""
 "Sẽ kết thúc sau 2 giờ. Để quay lại sớm hơn, hãy nhấn \"Quay về tài khoản của"
 " tôi\" ở đầu màn hình."
 
-#: lib/screens/admin_settings_screen.dart:198
+#: lib/screens/admin_settings_screen.dart:199
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -1041,11 +1240,11 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "Vào lớp học trực tuyến"
 
-#: lib/screens/admin_settings_screen.dart:202
+#: lib/screens/admin_settings_screen.dart:203
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr "Nút \"Vào lớp học trực tuyến\" bị ẩn ở mọi nơi"
 
-#: lib/screens/admin_settings_screen.dart:201
+#: lib/screens/admin_settings_screen.dart:202
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr ""
 "Nút \"Vào lớp học trực tuyến\" hiện trên thời khóa biểu và kế hoạch bài dạy"
@@ -1062,42 +1261,42 @@ msgstr "10 ngày học gần nhất"
 msgid "Last 10 school days — per period"
 msgstr "10 ngày học gần nhất — theo tiết"
 
-#: lib/screens/form_group_detail_screen.dart:133
+#: lib/screens/form_group_detail_screen.dart:134
 msgid "Last 20 school days"
 msgstr "20 ngày học gần nhất"
 
-#: lib/screens/insights_screen.dart:1446
+#: lib/screens/insights_screen.dart:1447
 msgid "Last absent"
 msgstr "Vắng gần nhất"
 
-#: lib/screens/dashboard_screen.dart:1116
+#: lib/screens/dashboard_screen.dart:1117
 msgid "Last class of the day"
 msgstr "Tiết cuối của ngày"
 
-#: lib/screens/insights_screen.dart:3753
+#: lib/screens/insights_screen.dart:3754
 msgid "Last marked"
 msgstr "Chấm lần cuối"
 
-#: lib/screens/insights_screen.dart:3220
+#: lib/screens/insights_screen.dart:3221
 msgid "Last school week"
 msgstr "Tuần học cuối cùng"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3147
+#: lib/screens/insights_screen.dart:3148
 msgid "Last signed in {date}"
 msgstr "Đăng nhập gần nhất {date}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1439
+#: lib/screens/insights_screen.dart:1440
 msgid "Late {late} of {count} day"
 msgid_plural "Late {late} of {count} days"
 msgstr[0] "Đi muộn {late}/{count} ngày"
 
-#: lib/screens/insights_screen.dart:1372
+#: lib/screens/insights_screen.dart:1373
 msgid "Lates"
 msgstr "Đi muộn"
 
-#: lib/screens/insights_screen.dart:1229
+#: lib/screens/insights_screen.dart:1230
 msgid "Latest week"
 msgstr "Tuần gần nhất"
 
@@ -1105,15 +1304,19 @@ msgstr "Tuần gần nhất"
 msgid "Left (user status)"
 msgstr "Rời trường"
 
-#: lib/screens/insights_screen.dart:2183 lib/screens/insights_screen.dart:2184
+#: lib/screens/insights_screen.dart:2184 lib/screens/insights_screen.dart:2185
 msgid "Left this year"
 msgstr "Nghỉ trong năm nay"
 
-#: lib/screens/my_timetable_screen.dart:601
+#: lib/server_messages.dart:14
+msgid "Lesson not found, or not accessible"
+msgstr "Không tìm thấy bài học hoặc không thể truy cập"
+
+#: lib/screens/my_timetable_screen.dart:602
 msgid "Lesson planning is coming soon"
 msgstr "Tính năng soạn kế hoạch bài dạy sắp ra mắt"
 
-#: lib/screens/insights_screen.dart:3471
+#: lib/screens/insights_screen.dart:3472
 msgid "Lessons planned each week"
 msgstr "Số tiết có kế hoạch mỗi tuần"
 
@@ -1135,7 +1338,7 @@ msgstr "Hiển thị từ {date}"
 msgid "Live since {date}"
 msgstr "Hiển thị từ {date}"
 
-#: lib/screens/dashboard_screen.dart:801
+#: lib/screens/dashboard_screen.dart:802
 #: lib/screens/log_behaviour_screen.dart:239
 msgid "Log Behaviour"
 msgstr "Ghi nhận hành vi"
@@ -1144,15 +1347,27 @@ msgstr "Ghi nhận hành vi"
 msgid "Logged in as"
 msgstr "Đăng nhập với tư cách"
 
-#: lib/screens/dashboard_screen.dart:888
+#: lib/screens/login_screen.dart:116
+msgid "Login failed"
+msgstr "Đăng nhập không thành công"
+
+#: lib/server_messages.dart:14
+msgid "Login not permitted for this account"
+msgstr "Tài khoản này không được phép đăng nhập"
+
+#: lib/server_messages.dart:14
+msgid "Login not permitted for your role"
+msgstr "Vai trò của bạn không được phép đăng nhập"
+
+#: lib/screens/dashboard_screen.dart:889
 msgid "Manage users and school settings"
 msgstr "Quản lý người dùng và cài đặt của trường"
 
-#: lib/screens/notifications_screen.dart:118
+#: lib/screens/notifications_screen.dart:119
 msgid "Mark all read"
 msgstr "Đánh dấu tất cả là đã đọc"
 
-#: lib/screens/student_homework_section.dart:317
+#: lib/screens/student_homework_section.dart:318
 msgid "Mark as complete"
 msgstr "Đánh dấu đã hoàn thành"
 
@@ -1160,21 +1375,25 @@ msgstr "Đánh dấu đã hoàn thành"
 msgid "Mark attendance for today"
 msgstr "Điểm danh hôm nay"
 
-#: lib/screens/notifications_screen.dart:266
+#: lib/server_messages.dart:14
+msgid "Mark must be a number"
+msgstr "Điểm phải là một số"
+
+#: lib/screens/notifications_screen.dart:267
 msgid "Mark read"
 msgstr "Đánh dấu đã đọc"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3856
+#: lib/screens/insights_screen.dart:3857
 msgid "Marked {date}"
 msgstr "Đã chấm {date}"
 
-#: lib/screens/dashboard_screen.dart:825
-#: lib/screens/master_timetable_screen.dart:116
+#: lib/screens/dashboard_screen.dart:826
+#: lib/screens/master_timetable_screen.dart:117
 msgid "Master Timetable"
 msgstr "Thời khóa biểu chung"
 
-#: lib/screens/insights_screen.dart:3650
+#: lib/screens/insights_screen.dart:3651
 msgid "Missing marks"
 msgstr "Điểm còn thiếu"
 
@@ -1186,60 +1405,80 @@ msgstr "Cần cập nhật module"
 msgid "Module update not finished"
 msgstr "Chưa hoàn tất cập nhật module"
 
-#: lib/screens/data_staff_edit_screen.dart:198
+#: lib/server_messages.dart:14
+msgid ""
+"More than one account uses this Google email. Please sign in with your "
+"username."
+msgstr ""
+"Có nhiều tài khoản dùng email Google này. Vui lòng đăng nhập bằng tên đăng "
+"nhập."
+
+#: lib/screens/data_staff_edit_screen.dart:199
 msgid "Must be unique if set"
 msgstr "Nếu có, không được trùng"
 
-#: lib/screens/dashboard_screen.dart:1158
-#: lib/screens/dashboard_screen.dart:918
-#: lib/screens/form_groups_screen.dart:54
+#: lib/screens/dashboard_screen.dart:1159
+#: lib/screens/dashboard_screen.dart:919
+#: lib/screens/form_groups_screen.dart:55
 msgid "My Form Groups"
 msgstr "Các lớp chủ nhiệm của tôi"
 
-#: lib/screens/enter_marks_screen.dart:210
+#: lib/screens/enter_marks_screen.dart:211
 msgid "My classes"
 msgstr "Lớp học của tôi"
 
-#: lib/screens/course_detail_screen.dart:298
-#: lib/screens/course_manage_list_screen.dart:232
+#: lib/screens/course_detail_screen.dart:299
+#: lib/screens/course_manage_list_screen.dart:233
 msgid "Name and Short Name are required"
 msgstr "Cần nhập tên và tên viết tắt"
 
-#: lib/screens/insights_screen.dart:2776 lib/screens/insights_screen.dart:3148
+#: lib/screens/insights_screen.dart:2777 lib/screens/insights_screen.dart:3149
 msgid "Never signed in"
 msgstr "Chưa từng đăng nhập"
 
-#: lib/screens/insights_screen.dart:2179 lib/screens/insights_screen.dart:2180
+#: lib/screens/insights_screen.dart:2180 lib/screens/insights_screen.dart:2181
 msgid "New this year"
 msgstr "Mới trong năm nay"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:152
-#: lib/screens/dashboard_screen.dart:785
+#: lib/screens/dashboard_screen.dart:786
 msgid "Next class: {class}"
 msgstr "Tiết tiếp theo: {class}"
 
-#: lib/screens/insights_screen.dart:3498
+#: lib/screens/insights_screen.dart:3499
 msgid "Next lesson without a plan"
 msgstr "Tiết tiếp theo chưa có kế hoạch"
 
-#: lib/screens/insights_screen.dart:3219
+#: lib/screens/insights_screen.dart:3220
 msgid "Next week"
 msgstr "Tuần sau"
 
-#: lib/screens/form_groups_screen.dart:63
+#: lib/screens/form_groups_screen.dart:64
 msgid "No Form Groups found"
 msgstr "Không tìm thấy lớp chủ nhiệm"
 
-#: lib/screens/course_manage_list_screen.dart:143
+#: lib/screens/course_manage_list_screen.dart:144
 msgid "No Learning Area"
 msgstr "Không có lĩnh vực học tập"
 
-#: lib/screens/parent_dashboard_screen.dart:495
+#: lib/screens/login_screen.dart:332
+msgid "No account found"
+msgstr "Không tìm thấy tài khoản"
+
+#: lib/server_messages.dart:14
+msgid "No active school year"
+msgstr "Không có năm học hiện tại"
+
+#: lib/server_messages.dart:14
+msgid "No active school year found"
+msgstr "Không tìm thấy năm học hiện tại"
+
+#: lib/screens/parent_dashboard_screen.dart:498
 msgid "No activities on record"
 msgstr "Chưa có hoạt động"
 
-#: lib/screens/family_detail_screen.dart:281
+#: lib/screens/family_detail_screen.dart:282
 msgid "No adults linked"
 msgstr "Chưa liên kết người lớn"
 
@@ -1252,27 +1491,27 @@ msgstr ""
 " dịch vụ thông báo đẩy. Ứng dụng không bao giờ bán hay chia sẻ dữ liệu của "
 "bạn."
 
-#: lib/screens/insights_screen.dart:2518
+#: lib/screens/insights_screen.dart:2519
 msgid "No applications for this school year yet."
 msgstr "Chưa có hồ sơ cho năm học này."
 
-#: lib/screens/insights_screen.dart:939
+#: lib/screens/insights_screen.dart:940
 msgid "No attendance has been recorded in this period yet."
 msgstr "Chưa có dữ liệu điểm danh trong khoảng thời gian này."
 
-#: lib/screens/insights_screen.dart:1609
+#: lib/screens/insights_screen.dart:1610
 msgid "No behaviour records in this period."
 msgstr "Không có bản ghi hành vi nào trong khoảng thời gian này."
 
-#: lib/screens/view_reports_screen.dart:64
+#: lib/screens/view_reports_screen.dart:65
 msgid "No children found"
 msgstr "Không tìm thấy con"
 
-#: lib/screens/family_detail_screen.dart:345
+#: lib/screens/family_detail_screen.dart:346
 msgid "No children linked"
 msgstr "Chưa liên kết con"
 
-#: lib/screens/parent_dashboard_screen.dart:269
+#: lib/screens/parent_dashboard_screen.dart:272
 msgid "No children linked to this account"
 msgstr "Chưa có con nào liên kết với tài khoản này"
 
@@ -1280,218 +1519,226 @@ msgstr "Chưa có con nào liên kết với tài khoản này"
 msgid "No class"
 msgstr "Không có tiết học"
 
-#: lib/screens/insights_screen.dart:439
+#: lib/screens/insights_screen.dart:440
 msgid "No classes are timetabled on this day."
 msgstr "Không có lớp học nào trong thời khóa biểu vào ngày này."
 
-#: lib/screens/course_enrolment_by_class_screen.dart:92
-#: lib/screens/courses_screen.dart:191
-#: lib/screens/student_profile_screen.dart:337
+#: lib/screens/course_enrolment_by_class_screen.dart:93
+#: lib/screens/courses_screen.dart:192
+#: lib/screens/student_profile_screen.dart:339
 msgid "No classes found"
 msgstr "Không tìm thấy lớp học"
 
-#: lib/screens/facility_timetable_screen.dart:204
+#: lib/screens/facility_timetable_screen.dart:205
 msgid "No classes in this room today"
 msgstr "Hôm nay phòng này không có tiết học"
 
-#: lib/screens/insights_screen.dart:3667
+#: lib/screens/insights_screen.dart:3668
 msgid "No classes match this filter."
 msgstr "Không có lớp nào khớp với bộ lọc này."
 
-#: lib/screens/master_timetable_screen.dart:290
+#: lib/screens/master_timetable_screen.dart:291
 msgid "No classes scheduled"
 msgstr "Không có tiết học nào theo lịch"
 
-#: lib/screens/dashboard_screen.dart:1086
+#: lib/screens/dashboard_screen.dart:1087
 msgid "No classes scheduled today"
 msgstr "Hôm nay không có tiết học nào"
 
-#: lib/screens/insights_screen.dart:3311 lib/screens/insights_screen.dart:3667
+#: lib/screens/insights_screen.dart:3312 lib/screens/insights_screen.dart:3668
 msgid "No classes to show."
 msgstr "Không có lớp nào để hiển thị."
 
-#: lib/screens/course_detail_screen.dart:185
+#: lib/screens/course_detail_screen.dart:186
 msgid "No classes yet"
 msgstr "Chưa có lớp học"
 
-#: lib/screens/student_marks_screen.dart:388
+#: lib/screens/student_marks_screen.dart:389
 msgid "No columns in this term."
 msgstr "Không có cột nào trong học kỳ này."
 
-#: lib/screens/insights_screen.dart:3543 lib/screens/insights_screen.dart:3837
+#: lib/screens/insights_screen.dart:3544 lib/screens/insights_screen.dart:3838
 msgid "No columns this term"
 msgstr "Không có cột nào trong học kỳ này"
 
-#: lib/screens/course_manage_list_screen.dart:133
+#: lib/screens/course_manage_list_screen.dart:134
 msgid "No courses found"
 msgstr "Không tìm thấy môn học"
 
-#: lib/screens/homework_calendar_screen.dart:340
-#: lib/screens/student_attendance_screen.dart:402
+#: lib/screens/homework_calendar_screen.dart:341
+#: lib/screens/student_attendance_screen.dart:403
 msgid "No data for this term"
 msgstr "Không có dữ liệu cho học kỳ này"
 
-#: lib/screens/data_updates_screen.dart:188
+#: lib/screens/data_updates_screen.dart:189
 msgid "No data updates found"
 msgstr "Không tìm thấy cập nhật dữ liệu"
 
-#: lib/screens/courses_screen.dart:218
+#: lib/screens/courses_screen.dart:219
 msgid "No department"
 msgstr "Không có tổ bộ môn"
 
-#: lib/screens/facility_list_screen.dart:220
+#: lib/screens/facility_list_screen.dart:221
 msgid "No facilities found"
 msgstr "Không tìm thấy phòng học"
 
-#: lib/screens/family_list_screen.dart:124
+#: lib/screens/family_list_screen.dart:125
 msgid "No families found"
 msgstr "Không tìm thấy gia đình"
 
-#: lib/screens/student_emergency_screen.dart:121
+#: lib/screens/student_emergency_screen.dart:122
 msgid "No family members on record"
 msgstr "Chưa có thành viên gia đình"
 
-#: lib/screens/student_family_screen.dart:135
+#: lib/screens/student_family_screen.dart:136
 msgid "No family record found"
 msgstr "Không tìm thấy hồ sơ gia đình"
 
-#: lib/screens/insights_screen.dart:2944 lib/screens/insights_screen.dart:2949
+#: lib/screens/insights_screen.dart:2945 lib/screens/insights_screen.dart:2950
 msgid "No form group"
 msgstr "Không có lớp chủ nhiệm"
 
-#: lib/screens/student_grades_screen.dart:123
+#: lib/screens/student_grades_screen.dart:124
 msgid "No grades available"
 msgstr "Chưa có điểm"
 
 #: lib/screens/class_detail_screen.dart:138
-#: lib/screens/form_group_detail_screen.dart:139
+#: lib/screens/form_group_detail_screen.dart:140
 msgid "No history available"
 msgstr "Chưa có lịch sử"
 
-#: lib/screens/student_homework_section.dart:246
+#: lib/server_messages.dart:14
+msgid "No homework record found to update"
+msgstr "Không tìm thấy bài tập về nhà để cập nhật"
+
+#: lib/screens/student_homework_section.dart:247
 msgid "No homework recorded."
 msgstr "Chưa có bài tập về nhà."
 
-#: lib/screens/finance_invoices_screen.dart:126
+#: lib/screens/finance_invoices_screen.dart:127
 msgid "No invoices to display"
 msgstr "Không có hóa đơn"
 
-#: lib/screens/class_markbook_screen.dart:135
+#: lib/screens/class_markbook_screen.dart:136
 msgid "No markbook entries yet"
 msgstr "Sổ điểm chưa có mục nào"
 
 #: lib/screens/family_person_picker.dart:93
-#: lib/screens/impersonate_user_screen.dart:242
+#: lib/screens/impersonate_user_screen.dart:244
 msgid "No matches found"
 msgstr "Không tìm thấy kết quả"
 
-#: lib/screens/insights_screen.dart:1879
+#: lib/server_messages.dart:14
+msgid "No matching account found for this Google email"
+msgstr "Không tìm thấy tài khoản nào khớp với email Google này"
+
+#: lib/screens/insights_screen.dart:1880
 msgid "No negative records in this period."
 msgstr "Không có bản ghi tiêu cực nào trong khoảng thời gian này."
 
-#: lib/screens/notifications_screen.dart:136
+#: lib/screens/notifications_screen.dart:137
 msgid "No notifications"
 msgstr "Không có thông báo"
 
-#: lib/screens/admin_settings_screen.dart:235
+#: lib/screens/admin_settings_screen.dart:236
 msgid "No notifications about new School Connect module versions."
 msgstr "Không thông báo về phiên bản module School Connect mới."
 
-#: lib/screens/insights_screen.dart:2777
+#: lib/screens/insights_screen.dart:2778
 msgid "No parent can sign in"
 msgstr "Không phụ huynh nào đăng nhập được"
 
-#: lib/screens/course_class_roster_screen.dart:112
+#: lib/screens/course_class_roster_screen.dart:113
 msgid "No participants yet"
 msgstr "Chưa có người tham gia"
 
-#: lib/screens/course_enrolment_by_person_screen.dart:85
+#: lib/screens/course_enrolment_by_person_screen.dart:86
 msgid "No people found"
 msgstr "Không tìm thấy ai"
 
-#: lib/screens/student_emergency_screen.dart:172
+#: lib/screens/student_emergency_screen.dart:173
 msgid "No phone on record"
 msgstr "Chưa có số điện thoại"
 
-#: lib/screens/insights_screen.dart:1879
+#: lib/screens/insights_screen.dart:1880
 msgid "No positive records in this period."
 msgstr "Không có bản ghi tích cực nào trong khoảng thời gian này."
 
-#: lib/screens/insights_screen.dart:681 lib/screens/insights_screen.dart:762
-#: lib/screens/student_attendance_screen.dart:521
+#: lib/screens/insights_screen.dart:682 lib/screens/insights_screen.dart:763
+#: lib/screens/student_attendance_screen.dart:522
 msgid "No record"
 msgstr "Chưa có dữ liệu"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1825
+#: lib/screens/insights_screen.dart:1826
 msgid "No records: {list}"
 msgstr "Không có bản ghi: {list}"
 
-#: lib/screens/student_reports_screen.dart:82
+#: lib/screens/student_reports_screen.dart:83
 msgid "No reports available yet"
 msgstr "Chưa có phiếu báo điểm"
 
-#: lib/screens/my_timetable_screen.dart:314
+#: lib/screens/my_timetable_screen.dart:315
 msgid "No school days this week"
 msgstr "Tuần này không có ngày học"
 
-#: lib/screens/staff_directory_screen.dart:215
-#: lib/screens/staff_manage_list_screen.dart:194
+#: lib/screens/staff_directory_screen.dart:217
+#: lib/screens/staff_manage_list_screen.dart:195
 msgid "No staff found"
 msgstr "Không tìm thấy nhân viên"
 
-#: lib/screens/student_enrolment_list_screen.dart:170
+#: lib/screens/student_enrolment_list_screen.dart:171
 msgid "No students enrolled this year"
 msgstr "Năm nay chưa có học sinh ghi danh"
 
-#: lib/screens/form_group_detail_screen.dart:232
-#: lib/screens/student_search_screen.dart:338
-#: lib/screens/students_screen.dart:116
+#: lib/screens/form_group_detail_screen.dart:233
+#: lib/screens/student_search_screen.dart:339
+#: lib/screens/students_screen.dart:118
 msgid "No students found"
 msgstr "Không tìm thấy học sinh"
 
-#: lib/screens/insights_screen.dart:1382
+#: lib/screens/insights_screen.dart:1383
 msgid "No students were absent in this period."
 msgstr "Không có học sinh nào vắng mặt trong khoảng thời gian này."
 
-#: lib/screens/insights_screen.dart:1382
+#: lib/screens/insights_screen.dart:1383
 msgid "No students were late in this period."
 msgstr "Không có học sinh nào đi muộn trong khoảng thời gian này."
 
-#: lib/screens/special_days_screen.dart:178
+#: lib/screens/special_days_screen.dart:179
 msgid "No terms found for this school year"
 msgstr "Không tìm thấy học kỳ nào trong năm học này"
 
-#: lib/screens/master_timetable_screen.dart:192
+#: lib/screens/master_timetable_screen.dart:193
 msgid "No timetable data found"
 msgstr "Không tìm thấy dữ liệu thời khóa biểu"
 
-#: lib/screens/facility_timetable_screen.dart:203
+#: lib/screens/facility_timetable_screen.dart:204
 msgid "No timetable for this day"
 msgstr "Ngày này không có thời khóa biểu"
 
-#: lib/screens/dashboard_screen.dart:1080
+#: lib/screens/dashboard_screen.dart:1081
 msgid "No timetable for today"
 msgstr "Hôm nay không có thời khóa biểu"
 
-#: lib/screens/insights_screen.dart:3289
+#: lib/screens/insights_screen.dart:3290
 msgid "No timetabled lessons this term."
 msgstr "Không có tiết nào trong thời khóa biểu học kỳ này."
 
-#: lib/screens/user_list_screen.dart:342
+#: lib/screens/user_list_screen.dart:343
 msgid "No users found"
 msgstr "Không tìm thấy người dùng"
 
-#: lib/screens/insights_screen.dart:2535 lib/screens/insights_screen.dart:2539
+#: lib/screens/insights_screen.dart:2536 lib/screens/insights_screen.dart:2540
 msgid "No year group"
 msgstr "Không có khối lớp"
 
-#: lib/screens/course_class_roster_screen.dart:403
-#: lib/screens/person_enrolment_screen.dart:391
+#: lib/screens/course_class_roster_screen.dart:404
+#: lib/screens/person_enrolment_screen.dart:392
 msgid "Non-reportable participants won't display in reports."
 msgstr "Người tham gia không đưa vào phiếu báo điểm sẽ không hiện trên đó."
 
-#: lib/screens/special_days_screen.dart:209
+#: lib/screens/special_days_screen.dart:210
 msgid "Non-school day"
 msgstr "Ngày không đi học"
 
@@ -1503,29 +1750,73 @@ msgstr ""
 "Không có mã điểm danh nào dành cho vai trò của bạn, nên bạn không thể điểm "
 "danh lớp này."
 
-#: lib/screens/days_of_week_screen.dart:82
+#: lib/screens/days_of_week_screen.dart:83
 msgid "Not a School Day"
 msgstr "Không phải ngày học"
 
-#: lib/screens/student_search_screen.dart:375
+#: lib/server_messages.dart:14
+msgid "Not a student in this class"
+msgstr "Không phải học sinh của lớp học này"
+
+#: lib/screens/student_search_screen.dart:376
 msgid "Not currently enrolled"
 msgstr "Hiện chưa ghi danh"
 
-#: lib/screens/person_enrolment_screen.dart:112
+#: lib/screens/person_enrolment_screen.dart:113
 msgid "Not enrolled in any classes yet"
 msgstr "Chưa ghi danh vào lớp học nào"
 
-#: lib/screens/insights_screen.dart:3856 lib/screens/insights_screen.dart:398
-#: lib/screens/insights_screen.dart:496
+#: lib/screens/insights_screen.dart:3857 lib/screens/insights_screen.dart:399
+#: lib/screens/insights_screen.dart:497
 msgid "Not marked"
 msgstr "Chưa đánh dấu"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted"
+msgstr "Không được phép"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to change School Connect settings."
+msgstr "Bạn không được phép thay đổi cài đặt của School Connect."
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to enter grades for this class"
+msgstr "Bạn không được phép nhập điểm cho lớp học này"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to log behaviour records"
+msgstr "Bạn không được phép ghi nhận hành vi"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to search students"
+msgstr "Bạn không được phép tìm kiếm học sinh"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to view markbook"
+msgstr "Bạn không được phép xem sổ điểm"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to view the master timetable"
+msgstr "Bạn không được phép xem thời khóa biểu chung"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to view this child"
+msgstr "Bạn không được phép xem thông tin của con này"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to view this markbook"
+msgstr "Bạn không được phép xem sổ điểm này"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to view this student"
+msgstr "Bạn không được phép xem học sinh này"
 
 #: lib/screens/about_screen.dart:90
 msgid "Not reported: update the School Connect module"
 msgstr "Chưa có dữ liệu: hãy cập nhật mô-đun School Connect"
 
-#: lib/screens/markbook_entry_screen.dart:640
-#: lib/screens/student_marks_screen.dart:437
+#: lib/screens/markbook_entry_screen.dart:641
+#: lib/screens/student_marks_screen.dart:438
 msgid "Not saved yet"
 msgstr "Chưa lưu"
 
@@ -1541,7 +1832,7 @@ msgstr ""
 msgid "Not taken yet today"
 msgstr "Hôm nay chưa điểm danh"
 
-#: lib/screens/student_enrolment_edit_screen.dart:263
+#: lib/screens/student_enrolment_edit_screen.dart:264
 msgid ""
 "Not wired up here yet — enrolling here does not auto-add courses. Finish "
 "course enrolment on the website if this student needs it."
@@ -1549,29 +1840,29 @@ msgstr ""
 "Chưa hỗ trợ ở đây — ghi danh tại đây không tự động thêm môn học. Nếu cần, "
 "hãy hoàn tất ghi danh môn học trên trang web."
 
-#: lib/screens/insights_screen.dart:3649
+#: lib/screens/insights_screen.dart:3650
 msgid "Nothing marked"
 msgstr "Chưa chấm điểm"
 
-#: lib/screens/insights_screen.dart:3544
+#: lib/screens/insights_screen.dart:3545
 msgid "Nothing marked yet"
 msgstr "Chưa chấm điểm gì"
 
-#: lib/screens/my_timetable_screen.dart:440
+#: lib/screens/my_timetable_screen.dart:441
 msgid "Nothing scheduled"
 msgstr "Không có lịch"
 
-#: lib/screens/admin_settings_screen.dart:231
+#: lib/screens/admin_settings_screen.dart:232
 msgid "Notify administrators about module updates"
 msgstr "Thông báo cho quản trị viên về bản cập nhật module"
 
 #: lib/screens/attendance_menu_screen.dart:164
-#: lib/screens/dashboard_screen.dart:1242
-#: lib/screens/facility_timetable_screen.dart:393
+#: lib/screens/dashboard_screen.dart:1243
+#: lib/screens/facility_timetable_screen.dart:394
 msgid "Now"
 msgstr "Bây giờ"
 
-#: lib/screens/user_edit_screen.dart:501
+#: lib/screens/user_edit_screen.dart:502
 msgid "Official Name *"
 msgstr "Họ tên chính thức *"
 
@@ -1583,7 +1874,7 @@ msgstr ""
 "Mỗi ngày một lần, máy chủ của trường chỉ gửi cho High Point địa chỉ web của "
 "trường để xác nhận gói đăng ký. Không có thông tin cá nhân nào được gửi."
 
-#: lib/screens/admin_settings_screen.dart:217
+#: lib/screens/admin_settings_screen.dart:218
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1591,12 +1882,36 @@ msgstr ""
 "Chỉ quản trị viên mới thấy \"Theo lớp học\" và \"Theo lớp chủ nhiệm\" trong "
 "\"Xem Người Tham Gia Hàng Ngày\". Quyền trên trang web không thay đổi."
 
-#: lib/screens/staff_edit_screen.dart:251
+#: lib/server_messages.dart:14
+msgid "Only Parent accounts can update family data."
+msgstr "Chỉ tài khoản phụ huynh mới cập nhật được dữ liệu gia đình."
+
+#: lib/server_messages.dart:14
+msgid "Only Parent accounts can update finance data."
+msgstr "Chỉ tài khoản phụ huynh mới cập nhật được dữ liệu tài chính."
+
+#: lib/server_messages.dart:14
+msgid "Only Parent accounts can update medical data."
+msgstr "Chỉ tài khoản phụ huynh mới cập nhật được dữ liệu y tế."
+
+#: lib/server_messages.dart:14
+msgid "Only Parent accounts can view children's reports."
+msgstr "Chỉ tài khoản phụ huynh mới xem được phiếu báo điểm của con."
+
+#: lib/server_messages.dart:14
+msgid "Only Parent accounts can view invoices."
+msgstr "Chỉ tài khoản phụ huynh mới xem được hóa đơn."
+
+#: lib/server_messages.dart:14
+msgid "Only Staff accounts can update staff data."
+msgstr "Chỉ tài khoản nhân viên mới cập nhật được dữ liệu nhân viên."
+
+#: lib/screens/staff_edit_screen.dart:252
 msgid "Only includes people with a Staff role not already staff."
 msgstr ""
 "Chỉ gồm những người có vai trò nhân viên nhưng chưa có hồ sơ nhân viên."
 
-#: lib/screens/student_enrolment_edit_screen.dart:207
+#: lib/screens/student_enrolment_edit_screen.dart:208
 msgid "Only includes students not enrolled in this school year."
 msgstr "Chỉ gồm học sinh chưa ghi danh vào năm học này."
 
@@ -1608,11 +1923,11 @@ msgstr "Mở lúc"
 msgid "Other Registers"
 msgstr "Sổ điểm danh khác"
 
-#: lib/screens/admin_settings_screen.dart:214
+#: lib/screens/admin_settings_screen.dart:215
 msgid "Other Registers for Administrators only"
 msgstr "Sổ điểm danh khác chỉ dành cho quản trị viên"
 
-#: lib/screens/enter_marks_screen.dart:158
+#: lib/screens/enter_marks_screen.dart:159
 msgid "Other classes"
 msgstr "Lớp học khác"
 
@@ -1620,53 +1935,58 @@ msgstr "Lớp học khác"
 msgid "Other services you may see"
 msgstr "Các dịch vụ khác bạn có thể thấy"
 
-#: lib/screens/insights_screen.dart:2778
+#: lib/screens/insights_screen.dart:2779
 msgid "Parents are staff"
 msgstr "Phụ huynh là nhân viên"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:562
+#: lib/screens/markbook_entry_screen.dart:563
 msgid ""
 "Parents can see these grades (live since {date}). Hidden from students."
 msgstr ""
 "Phụ huynh xem được các điểm này (hiển thị từ {date}). Ẩn với học sinh."
 
-#: lib/screens/insights_screen.dart:3001
+#: lib/screens/insights_screen.dart:3002
 msgid "Parents signing in each week"
 msgstr "Phụ huynh đăng nhập mỗi tuần"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:561
+#: lib/screens/markbook_entry_screen.dart:562
 msgid "Parents will see these grades from {date}. Hidden from students."
 msgstr "Phụ huynh sẽ xem được các điểm này từ {date}. Ẩn với học sinh."
 
-#: lib/screens/user_edit_screen.dart:598
+#: lib/screens/user_edit_screen.dart:599
 msgid "Password *"
 msgstr "Mật khẩu *"
 
-#: lib/screens/user_password_screen.dart:148
+#: lib/screens/user_password_screen.dart:149
 msgid "Password must be filled in and match"
 msgstr "Mật khẩu phải được nhập và trùng khớp"
 
-#: lib/screens/user_list_screen.dart:409
+#. Keep {placeholders} exactly as they are.
+#: lib/server_messages.dart:14
+msgid "Password must contain {requirements}."
+msgstr "Mật khẩu phải có {requirements}."
+
+#: lib/screens/user_list_screen.dart:410
 msgid "Password reset successfully"
 msgstr "Đã đặt lại mật khẩu"
 
-#: lib/screens/user_edit_screen.dart:774
-#: lib/screens/user_password_screen.dart:300
+#: lib/screens/user_edit_screen.dart:775
+#: lib/screens/user_password_screen.dart:301
 msgid "Passwords do not match"
 msgstr "Mật khẩu không khớp"
 
-#: lib/screens/user_edit_screen.dart:384
+#: lib/screens/user_edit_screen.dart:385
 msgid "Passwords must be filled in and match"
 msgstr "Mật khẩu phải được nhập và trùng khớp"
 
-#: lib/screens/user_list_screen.dart:202
+#: lib/screens/user_list_screen.dart:203
 msgid "Permanently delete"
 msgstr "Xóa vĩnh viễn"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/course_detail_screen.dart:75
+#: lib/screens/course_detail_screen.dart:76
 msgid "Permanently delete \"{name}\" and all of its classes?"
 msgstr "Xóa vĩnh viễn \"{name}\" cùng tất cả các lớp học của môn này?"
 
@@ -1674,15 +1994,19 @@ msgstr "Xóa vĩnh viễn \"{name}\" cùng tất cả các lớp học của mô
 msgid "Permissions"
 msgstr "Quyền"
 
-#: lib/screens/staff_edit_screen.dart:251
+#: lib/screens/staff_edit_screen.dart:252
 msgid "Person *"
 msgstr "Người *"
 
-#: lib/screens/user_edit_screen.dart:389
+#: lib/server_messages.dart:14
+msgid "Person not found"
+msgstr "Không tìm thấy người này"
+
+#: lib/screens/user_edit_screen.dart:390
 msgid "Please enter a Staff Type"
 msgstr "Hãy nhập loại nhân viên"
 
-#: lib/screens/user_edit_screen.dart:379
+#: lib/screens/user_edit_screen.dart:380
 msgid ""
 "Please fill in all required fields (name, official name, gender, role, "
 "username)"
@@ -1690,32 +2014,32 @@ msgstr ""
 "Hãy điền tất cả các trường bắt buộc (tên, họ tên chính thức, giới tính, vai "
 "trò, tên đăng nhập)"
 
-#: lib/screens/staff_edit_screen.dart:172
+#: lib/screens/staff_edit_screen.dart:173
 msgid "Please select a Type"
 msgstr "Hãy chọn loại"
 
-#: lib/screens/student_enrolment_edit_screen.dart:134
-#: lib/screens/user_edit_screen.dart:393
+#: lib/screens/student_enrolment_edit_screen.dart:135
+#: lib/screens/user_edit_screen.dart:394
 msgid "Please select a Year Group and Form Group"
 msgstr "Hãy chọn khối và lớp chủ nhiệm"
 
-#: lib/screens/person_enrolment_screen.dart:200
+#: lib/screens/person_enrolment_screen.dart:201
 msgid "Please select a class and a role"
 msgstr "Hãy chọn lớp học và vai trò"
 
-#: lib/screens/staff_edit_screen.dart:168
+#: lib/screens/staff_edit_screen.dart:169
 msgid "Please select a person"
 msgstr "Hãy chọn một người"
 
-#: lib/screens/course_class_roster_screen.dart:209
+#: lib/screens/course_class_roster_screen.dart:210
 msgid "Please select a person and a role"
 msgstr "Hãy chọn một người và vai trò"
 
-#: lib/screens/student_enrolment_edit_screen.dart:130
+#: lib/screens/student_enrolment_edit_screen.dart:131
 msgid "Please select a student"
 msgstr "Hãy chọn một học sinh"
 
-#: lib/screens/data_updates_screen.dart:174
+#: lib/screens/data_updates_screen.dart:175
 msgid ""
 "Please take a moment to review the required updates below. Even if nothing "
 "has changed, submitting confirms your data is correct."
@@ -1727,23 +2051,23 @@ msgstr ""
 msgid "Powered by Gibbon"
 msgstr "Hoạt động trên nền Gibbon"
 
-#: lib/screens/user_edit_screen.dart:499
+#: lib/screens/user_edit_screen.dart:500
 msgid "Preferred Name *"
 msgstr "Tên gọi *"
 
-#: lib/screens/user_edit_screen.dart:559
+#: lib/screens/user_edit_screen.dart:560
 msgid "Primary Role *"
 msgstr "Vai trò chính *"
 
-#: lib/screens/family_detail_screen.dart:597
+#: lib/screens/family_detail_screen.dart:598
 msgid "Priority 1 contacts always receive all contact types."
 msgstr "Người liên hệ ưu tiên 1 luôn nhận mọi hình thức liên lạc."
 
-#: lib/screens/staff_directory_screen.dart:462
+#: lib/screens/staff_directory_screen.dart:464
 msgid "Qualified"
 msgstr "Đủ điều kiện"
 
-#: lib/screens/dashboard_screen.dart:845
+#: lib/screens/dashboard_screen.dart:846
 msgid "Quick Access"
 msgstr "Truy cập nhanh"
 
@@ -1751,21 +2075,25 @@ msgstr "Truy cập nhanh"
 msgid "Read the full privacy policy"
 msgstr "Đọc toàn bộ chính sách quyền riêng tư"
 
-#: lib/screens/finance_invoice_detail_screen.dart:324
+#: lib/screens/finance_invoice_detail_screen.dart:325
 msgid "Receipt ID"
 msgstr "Số biên lai"
 
-#: lib/screens/insights_screen.dart:2671
+#: lib/screens/insights_screen.dart:2672
 msgid "Received each month"
 msgstr "Nhận theo tháng"
 
+#: lib/screens/school_url_screen.dart:244
+msgid "Recent"
+msgstr "Gần đây"
+
 #: lib/screens/class_detail_screen.dart:129
-#: lib/screens/form_group_detail_screen.dart:130
+#: lib/screens/form_group_detail_screen.dart:131
 msgid "Recent Attendance"
 msgstr "Điểm danh gần đây"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1946
+#: lib/screens/insights_screen.dart:1947
 msgid "Recorded by {name}"
 msgstr "Người ghi: {name}"
 
@@ -1773,66 +2101,74 @@ msgstr "Người ghi: {name}"
 msgid "Recorded earlier today"
 msgstr "Đã ghi nhận trước đó hôm nay"
 
-#: lib/screens/insights_screen.dart:1707
+#: lib/screens/insights_screen.dart:1708
 msgid "Records each week"
 msgstr "Bản ghi mỗi tuần"
 
-#: lib/screens/insights_screen.dart:116
+#: lib/screens/insights_screen.dart:117
 msgid "Registers"
 msgstr "Sổ điểm danh"
 
-#: lib/screens/insights_screen.dart:488
+#: lib/screens/insights_screen.dart:489
 msgid "Registers taken"
 msgstr "Đã điểm danh"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/special_days_screen.dart:450
+#: lib/screens/special_days_screen.dart:451
 msgid "Remove \"{name}\" from the calendar?"
 msgstr "Xóa \"{name}\" khỏi lịch?"
 
-#: lib/screens/family_detail_screen.dart:127
+#: lib/screens/family_detail_screen.dart:128
 msgid "Remove Adult"
 msgstr "Xóa người lớn"
 
-#: lib/screens/family_detail_screen.dart:127
+#: lib/screens/family_detail_screen.dart:128
 msgid "Remove Child"
 msgstr "Xóa con"
 
-#: lib/screens/person_enrolment_screen.dart:74
+#: lib/screens/person_enrolment_screen.dart:75
 msgid "Remove Class"
 msgstr "Xóa lớp học"
 
-#: lib/screens/student_enrolment_list_screen.dart:85
+#: lib/screens/student_enrolment_list_screen.dart:86
 msgid "Remove Enrolment"
 msgstr "Xóa ghi danh"
 
-#: lib/screens/staff_manage_list_screen.dart:88
+#: lib/screens/staff_manage_list_screen.dart:89
 msgid "Remove Staff Record"
 msgstr "Xóa hồ sơ nhân viên"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/person_enrolment_screen.dart:75
+#: lib/screens/person_enrolment_screen.dart:76
 msgid "Remove enrolment in {class}?"
 msgstr "Xóa ghi danh vào {class}?"
 
-#: lib/screens/course_class_roster_screen.dart:74
+#: lib/screens/course_class_roster_screen.dart:75
 msgid "Remove from Class"
 msgstr "Xóa khỏi lớp học"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/staff_manage_list_screen.dart:89
+#: lib/screens/staff_manage_list_screen.dart:90
 msgid "Remove {name} from staff?"
 msgstr "Xóa {name} khỏi danh sách nhân viên?"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/course_class_roster_screen.dart:75
+#: lib/screens/course_class_roster_screen.dart:76
 msgid "Remove {name} from this class?"
 msgstr "Xóa {name} khỏi lớp học này?"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/family_detail_screen.dart:128
+#: lib/screens/family_detail_screen.dart:129
 msgid "Remove {name} from this family?"
 msgstr "Xóa {name} khỏi gia đình này?"
+
+#: lib/server_messages.dart:14
+msgid "Report file is missing on the server."
+msgstr "Thiếu tệp phiếu báo điểm trên máy chủ."
+
+#: lib/server_messages.dart:14
+msgid "Report not found."
+msgstr "Không tìm thấy phiếu báo điểm."
 
 #: lib/screens/about_screen.dart:263
 msgid "Report-card PDFs, only while you view or share them"
@@ -1842,15 +2178,20 @@ msgstr "Phiếu báo điểm dạng PDF, chỉ khi bạn xem hoặc chia sẻ"
 msgid "Return to my account"
 msgstr "Quay về tài khoản của tôi"
 
-#: lib/screens/user_password_screen.dart:346
+#: lib/server_messages.dart:14
+msgid "Role not found"
+msgstr "Không tìm thấy vai trò"
+
+#: lib/screens/user_password_screen.dart:347
 msgid "Role: Can Login"
 msgstr "Vai trò: có thể đăng nhập"
 
-#: lib/screens/student_enrolment_list_screen.dart:208
+#: lib/screens/student_enrolment_list_screen.dart:209
 msgid "Roll"
 msgstr "STT"
 
-#: lib/screens/student_homework_section.dart:158
+#: lib/screens/student_homework_section.dart:146
+#: lib/screens/student_homework_section.dart:159
 msgid "Save failed"
 msgstr "Lưu không thành công"
 
@@ -1890,7 +2231,7 @@ msgstr ""
 "trường qua kết nối được mã hóa (HTTPS). High Point Education không nhận, "
 "không lưu trữ và không xem những thông tin này."
 
-#: lib/screens/special_days_screen.dart:540
+#: lib/screens/special_days_screen.dart:541
 msgid ""
 "School Opens/Starts/Ends/Closes times aren't set here — finish those details"
 " on the website."
@@ -1898,60 +2239,72 @@ msgstr ""
 "Giờ mở cửa, vào học, tan học và đóng cửa của trường không được cài đặt ở đây"
 " — hãy hoàn tất trên trang web."
 
-#: lib/screens/dashboard_screen.dart:898
+#: lib/screens/school_url_screen.dart:301
+msgid "School URL"
+msgstr "Địa chỉ của trường"
+
+#: lib/server_messages.dart:14
+msgid "School year not found"
+msgstr "Không tìm thấy năm học"
+
+#: lib/screens/dashboard_screen.dart:899
 msgid "Search and view student profiles"
 msgstr "Tìm và xem hồ sơ học sinh"
 
-#: lib/screens/course_manage_list_screen.dart:97
+#: lib/screens/course_manage_list_screen.dart:98
 msgid "Search by course name..."
 msgstr "Tìm theo tên môn học..."
 
-#: lib/screens/course_enrolment_by_class_screen.dart:76
-#: lib/screens/person_enrolment_screen.dart:257
+#: lib/screens/course_enrolment_by_class_screen.dart:77
+#: lib/screens/person_enrolment_screen.dart:258
 msgid "Search by course or class name..."
 msgstr "Tìm theo tên môn học hoặc lớp học..."
 
-#: lib/screens/family_list_screen.dart:99
+#: lib/screens/family_list_screen.dart:100
 msgid "Search by family name..."
 msgstr "Tìm theo tên gia đình..."
 
-#: lib/screens/staff_directory_screen.dart:120
+#: lib/screens/staff_directory_screen.dart:122
 msgid "Search by name or initials..."
 msgstr "Tìm theo tên hoặc tên viết tắt..."
 
-#: lib/screens/student_search_screen.dart:265
+#: lib/screens/student_search_screen.dart:266
 msgid "Search by name or student ID..."
 msgstr "Tìm theo tên hoặc mã học sinh..."
 
-#: lib/screens/course_class_roster_screen.dart:269
-#: lib/screens/course_enrolment_by_person_screen.dart:69
+#: lib/screens/course_class_roster_screen.dart:270
+#: lib/screens/course_enrolment_by_person_screen.dart:70
 #: lib/screens/family_person_picker.dart:76
 msgid "Search by name or username..."
 msgstr "Tìm theo tên hoặc tên đăng nhập..."
 
-#: lib/screens/user_list_screen.dart:274
+#: lib/screens/user_list_screen.dart:275
 msgid "Search by name, username, email, student ID..."
 msgstr "Tìm theo tên, tên đăng nhập, email, mã học sinh..."
 
-#: lib/screens/courses_screen.dart:128
+#: lib/screens/courses_screen.dart:129
 msgid "Search classes..."
 msgstr "Tìm lớp học..."
 
-#: lib/screens/facility_list_screen.dart:139
+#: lib/screens/facility_list_screen.dart:140
 msgid "Search rooms..."
 msgstr "Tìm phòng..."
 
-#: lib/screens/enter_marks_screen.dart:197
-#: lib/screens/form_group_detail_screen.dart:211
-#: lib/screens/students_screen.dart:95
+#: lib/screens/enter_marks_screen.dart:198
+#: lib/screens/form_group_detail_screen.dart:212
+#: lib/screens/students_screen.dart:97
 msgid "Search students..."
 msgstr "Tìm học sinh..."
 
-#: lib/screens/student_search_screen.dart:234
+#: lib/screens/student_search_screen.dart:235
 msgid "Select Student"
 msgstr "Chọn học sinh"
 
-#: lib/screens/student_attendance_screen.dart:212
+#: lib/server_messages.dart:14
+msgid "Session expired, please log in again"
+msgstr "Phiên đã hết hạn, vui lòng đăng nhập lại"
+
+#: lib/screens/student_attendance_screen.dart:213
 msgid "Sessions marked Out this year"
 msgstr "Số tiết vắng mặt năm nay"
 
@@ -1959,23 +2312,31 @@ msgstr "Số tiết vắng mặt năm nay"
 msgid "Set in advance"
 msgstr "Đã đặt trước"
 
-#: lib/screens/finance_invoice_detail_screen.dart:165
+#: lib/screens/finance_invoice_detail_screen.dart:166
 msgid "Share"
 msgstr "Chia sẻ"
 
-#: lib/screens/insights_screen.dart:2775
+#: lib/screens/login_screen.dart:233
+msgid "Sign In"
+msgstr "Đăng nhập"
+
+#: lib/screens/login_screen.dart:308
+msgid "Sign in with Google"
+msgstr "Đăng nhập bằng Google"
+
+#: lib/screens/insights_screen.dart:2776
 msgid "Signed in before this school year"
 msgstr "Đăng nhập trước năm học này"
 
-#: lib/screens/insights_screen.dart:2775
+#: lib/screens/insights_screen.dart:2776
 msgid "Signed in before this term"
 msgstr "Đăng nhập trước học kỳ này"
 
-#: lib/screens/insights_screen.dart:2774
+#: lib/screens/insights_screen.dart:2775
 msgid "Signed in this school year"
 msgstr "Đăng nhập trong năm học này"
 
-#: lib/screens/insights_screen.dart:2774
+#: lib/screens/insights_screen.dart:2775
 msgid "Signed in this term"
 msgstr "Đăng nhập trong học kỳ này"
 
@@ -1987,19 +2348,31 @@ msgstr ""
 "Khi đăng xuất, mã đăng nhập, tên đăng nhập và các phiếu báo điểm đã tải sẽ "
 "bị xóa. Gỡ ứng dụng sẽ xóa mọi thứ còn lại."
 
-#: lib/screens/staff_directory_screen.dart:350
+#: lib/screens/login_screen.dart:152
+msgid "Something went wrong while signing in. Please try again."
+msgstr "Đã xảy ra sự cố khi đăng nhập. Vui lòng thử lại."
+
+#: lib/screens/staff_directory_screen.dart:352
 msgid "Staff Profile"
 msgstr "Hồ sơ nhân viên"
 
-#: lib/screens/user_edit_screen.dart:665
+#: lib/screens/user_edit_screen.dart:666
 msgid "Staff Type *"
 msgstr "Loại nhân viên *"
 
-#: lib/screens/staff_manage_list_screen.dart:126
+#: lib/server_messages.dart:14
+msgid "Staff member not found"
+msgstr "Không tìm thấy nhân viên"
+
+#: lib/screens/staff_manage_list_screen.dart:127
 msgid "Staff record created"
 msgstr "Đã tạo hồ sơ nhân viên"
 
-#: lib/screens/student_enrolment_edit_screen.dart:207
+#: lib/server_messages.dart:14
+msgid "Staff record not found"
+msgstr "Không tìm thấy hồ sơ nhân viên"
+
+#: lib/screens/student_enrolment_edit_screen.dart:208
 msgid "Student *"
 msgstr "Học sinh *"
 
@@ -2007,54 +2380,66 @@ msgstr "Học sinh *"
 msgid "Student List"
 msgstr "Danh sách học sinh"
 
-#: lib/screens/student_enrolment_list_screen.dart:123
+#: lib/screens/student_enrolment_list_screen.dart:124
 msgid "Student enrolled successfully"
 msgstr "Đã ghi danh học sinh"
 
+#: lib/server_messages.dart:14
+msgid "Student not found"
+msgstr "Không tìm thấy học sinh"
+
+#: lib/server_messages.dart:14
+msgid "Student not found in this school year"
+msgstr "Không tìm thấy học sinh trong năm học này"
+
+#: lib/server_messages.dart:14
+msgid "Student not found or not active"
+msgstr "Không tìm thấy học sinh hoặc học sinh không còn theo học"
+
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:553
+#: lib/screens/markbook_entry_screen.dart:554
 msgid "Students and parents can see these grades (live since {date})."
 msgstr "Học sinh và phụ huynh xem được các điểm này (hiển thị từ {date})."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:552
+#: lib/screens/markbook_entry_screen.dart:553
 msgid "Students and parents will see these grades from {date}."
 msgstr "Học sinh và phụ huynh sẽ xem được các điểm này từ {date}."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:558
+#: lib/screens/markbook_entry_screen.dart:559
 msgid ""
 "Students can see these grades (live since {date}). Hidden from parents."
 msgstr ""
 "Học sinh xem được các điểm này (hiển thị từ {date}). Ẩn với phụ huynh."
 
-#: lib/screens/insights_screen.dart:3872
+#: lib/screens/insights_screen.dart:3873
 msgid "Students missing marks"
 msgstr "Học sinh còn thiếu điểm"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:557
+#: lib/screens/markbook_entry_screen.dart:558
 msgid "Students will see these grades from {date}. Hidden from parents."
 msgstr "Học sinh sẽ xem được các điểm này từ {date}. Ẩn với phụ huynh."
 
-#: lib/screens/data_family_edit_screen.dart:126
-#: lib/screens/data_finance_edit_screen.dart:122
-#: lib/screens/data_medical_edit_screen.dart:205
+#: lib/screens/data_family_edit_screen.dart:127
+#: lib/screens/data_finance_edit_screen.dart:123
+#: lib/screens/data_medical_edit_screen.dart:206
 msgid "Submitted"
 msgstr "Đã gửi"
 
-#: lib/screens/user_edit_screen.dart:495
+#: lib/screens/user_edit_screen.dart:496
 msgid "Surname *"
 msgstr "Họ *"
 
-#: lib/screens/dashboard_screen.dart:506
-#: lib/screens/parent_dashboard_screen.dart:234
+#: lib/screens/dashboard_screen.dart:507
+#: lib/screens/parent_dashboard_screen.dart:237
 msgid "Switch Role"
 msgstr "Chuyển vai trò"
 
-#: lib/screens/dashboard_screen.dart:512
-#: lib/screens/parent_dashboard_screen.dart:239
-#: lib/screens/school_year_picker_screen.dart:87
+#: lib/screens/dashboard_screen.dart:513
+#: lib/screens/parent_dashboard_screen.dart:242
+#: lib/screens/school_year_picker_screen.dart:88
 msgid "Switch School Year"
 msgstr "Chuyển năm học"
 
@@ -2063,13 +2448,13 @@ msgid "Take attendance for this class"
 msgstr "Điểm danh lớp học này"
 
 #: lib/screens/class_detail_screen.dart:201
-#: lib/screens/form_group_detail_screen.dart:169
+#: lib/screens/form_group_detail_screen.dart:170
 #: lib/screens/register_calendar.dart:230
 msgid "Taken"
 msgstr "Đã điểm danh"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1179
+#: lib/screens/dashboard_screen.dart:1180
 msgid "Taken at {time}"
 msgstr "Đã điểm danh lúc {time}"
 
@@ -2083,12 +2468,57 @@ msgstr "Điểm danh lúc {time} bởi {name}"
 msgid "Taken today at {time}. Tap to review or change"
 msgstr "Đã điểm danh hôm nay lúc {time}. Chạm để xem hoặc sửa"
 
-#: lib/screens/data_updates_screen.dart:105
+#: lib/screens/data_updates_screen.dart:106
 msgid "Tap to edit"
 msgstr "Chạm để sửa"
 
-#: lib/screens/markbook_entry_screen.dart:308
-#: lib/screens/student_marks_screen.dart:159
+#: lib/server_messages.dart:14
+msgid "Term not found"
+msgstr "Không tìm thấy học kỳ"
+
+#: lib/server_messages.dart:14
+msgid ""
+"Thanks — your data is unchanged, so this has been recorded as reviewed and "
+"confirmed correct."
+msgstr ""
+"Cảm ơn: dữ liệu của bạn không thay đổi, nên đã được ghi nhận là đã xem lại "
+"và xác nhận đúng."
+
+#: lib/screens/login_screen.dart:338
+msgid ""
+"That Google account isn't linked to a School Connect account yet. Make sure "
+"you picked the Google account matching your school email, or sign in with "
+"your username and password instead. If this keeps happening, contact your "
+"school's admin office."
+msgstr ""
+"Tài khoản Google này chưa được liên kết với tài khoản School Connect. Hãy "
+"chắc rằng bạn đã chọn tài khoản Google ứng với email của trường, hoặc đăng "
+"nhập bằng tên đăng nhập và mật khẩu. Nếu vẫn tiếp tục xảy ra, hãy liên hệ "
+"văn phòng nhà trường."
+
+#: lib/server_messages.dart:14
+msgid "That email is already in use"
+msgstr "Email này đã được sử dụng"
+
+#: lib/server_messages.dart:14
+msgid "That roll order is already used in this form group"
+msgstr "Số thứ tự này đã được dùng trong lớp chủ nhiệm này"
+
+#: lib/server_messages.dart:14
+msgid "That user could not be found."
+msgstr "Không tìm thấy người dùng đó."
+
+#: lib/server_messages.dart:14
+msgid "That username is already taken"
+msgstr "Tên đăng nhập này đã được sử dụng"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/server_messages.dart:14
+msgid "The attendance code \"{code}\" isn't available to your role."
+msgstr "Mã điểm danh \"{code}\" không dành cho vai trò của bạn."
+
+#: lib/screens/markbook_entry_screen.dart:309
+#: lib/screens/student_marks_screen.dart:160
 msgid "The grades you entered have not been saved."
 msgstr "Điểm bạn đã nhập chưa được lưu."
 
@@ -2100,29 +2530,63 @@ msgstr ""
 "khoản của mình."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:711
-#: lib/screens/student_marks_screen.dart:525
+#: lib/screens/markbook_entry_screen.dart:712
+#: lib/screens/student_marks_screen.dart:526
 msgid "The mark works out to {grade}"
 msgstr "Quy đổi thành {grade}"
 
-#: lib/screens/family_detail_screen.dart:579
+#: lib/screens/family_detail_screen.dart:580
 msgid "The order in which the school should contact family members."
 msgstr "Thứ tự nhà trường liên hệ với các thành viên trong gia đình."
 
-#: lib/screens/staff_manage_list_screen.dart:89
-#: lib/screens/student_enrolment_list_screen.dart:86
+#: lib/screens/login_screen.dart:147
+msgid "The school server gave an unexpected answer. Please try again later."
+msgstr "Máy chủ của trường trả lời không như mong đợi. Vui lòng thử lại sau."
+
+#: lib/server_messages.dart:14
+msgid "The selected column does not exist, or you do not have access to it."
+msgstr "Cột đã chọn không tồn tại, hoặc bạn không có quyền truy cập."
+
+#: lib/server_messages.dart:14
+msgid "The selected student could not be found."
+msgstr "Không tìm thấy học sinh đã chọn."
+
+#. Keep {placeholders} exactly as they are.
+#: lib/server_messages.dart:14
+msgid "The virtual classroom closed at {time}."
+msgstr "Lớp học trực tuyến đã đóng lúc {time}."
+
+#: lib/server_messages.dart:14
+msgid "The virtual classroom feature is disabled for this school."
+msgstr "Lớp học trực tuyến đã bị tắt ở trường này."
+
+#. Keep {placeholders} exactly as they are.
+#: lib/server_messages.dart:14
+msgid "The virtual classroom opens 10 minutes before class starts, at {time}."
+msgstr "Lớp học trực tuyến mở 10 phút trước khi giờ học bắt đầu, lúc {time}."
+
+#: lib/screens/staff_manage_list_screen.dart:90
+#: lib/screens/student_enrolment_list_screen.dart:87
 msgid "Their user account is not affected."
 msgstr "Tài khoản người dùng của họ không bị ảnh hưởng."
 
-#: lib/screens/message_wall_screen.dart:165
+#: lib/screens/message_wall_screen.dart:166
 msgid "There are no messages to display."
 msgstr "Không có tin nhắn nào."
 
-#: lib/screens/special_days_screen.dart:548
+#: lib/server_messages.dart:14
+msgid ""
+"This account uses two-step verification, which the app does not support yet."
+" Please sign in on the school website."
+msgstr ""
+"Tài khoản này dùng xác minh hai bước, mà ứng dụng chưa hỗ trợ. Vui lòng đăng"
+" nhập trên trang web của trường."
+
+#: lib/screens/special_days_screen.dart:549
 msgid "This affects the timetable:"
 msgstr "Điều này ảnh hưởng đến thời khóa biểu:"
 
-#: lib/screens/course_detail_screen.dart:76
+#: lib/screens/course_detail_screen.dart:77
 msgid ""
 "This also removes all enrolment and timetable data for those classes. This "
 "cannot be undone."
@@ -2134,31 +2598,35 @@ msgstr ""
 msgid "This app is built for module"
 msgstr "Ứng dụng này được làm cho module"
 
-#: lib/screens/user_list_screen.dart:202
+#: lib/screens/user_list_screen.dart:203
 msgid "This cannot be undone."
 msgstr "Không thể hoàn tác."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/attendance_screen.dart:239
+#: lib/screens/attendance_screen.dart:240
 msgid ""
 "This class is not scheduled on {date}. You can still save attendance if "
 "needed."
 msgstr ""
 "Lớp học này không có lịch vào {date}. Bạn vẫn có thể lưu điểm danh nếu cần."
 
-#: lib/screens/markbook_entry_screen.dart:385
-#: lib/screens/student_marks_screen.dart:471
+#: lib/screens/markbook_entry_screen.dart:386
+#: lib/screens/student_marks_screen.dart:472
 msgid "This column uses a rubric. Mark the rubric on the Gibbon website."
 msgstr ""
 "Cột này dùng thang đánh giá (rubric). Hãy chấm theo rubric trên trang web "
 "Gibbon."
 
-#: lib/screens/family_detail_screen.dart:128
+#: lib/screens/family_detail_screen.dart:129
 msgid "This does not delete their user account."
 msgstr "Thao tác này không xóa tài khoản người dùng của họ."
 
-#: lib/screens/impersonate_user_screen.dart:111
-#: lib/screens/impersonate_user_screen.dart:216
+#: lib/server_messages.dart:14
+msgid "This is not an impersonation session."
+msgstr "Đây không phải phiên đăng nhập dưới danh nghĩa người khác."
+
+#: lib/screens/impersonate_user_screen.dart:113
+#: lib/screens/impersonate_user_screen.dart:218
 msgid ""
 "This option enables Administrators to impersonate another account in the "
 "system for troubleshooting and testing purposes. The selected user will "
@@ -2168,7 +2636,15 @@ msgstr ""
 "xử lý sự cố và kiểm tra. Người dùng được chọn vẫn có thể đăng nhập và đăng "
 "xuất tài khoản của mình."
 
-#: lib/screens/course_detail_screen.dart:125
+#: lib/server_messages.dart:14
+msgid "This person is already linked to this family"
+msgstr "Người này đã được liên kết với gia đình này"
+
+#: lib/server_messages.dart:14
+msgid "This person is already staff, or those initials are taken"
+msgstr "Người này đã là nhân viên, hoặc chữ cái đầu này đã được dùng"
+
+#: lib/screens/course_detail_screen.dart:126
 msgid ""
 "This removes all enrolment and timetable data for this class. This cannot be"
 " undone."
@@ -2176,15 +2652,30 @@ msgstr ""
 "Thao tác này xóa toàn bộ dữ liệu ghi danh và thời khóa biểu của lớp học này."
 " Không thể hoàn tác."
 
-#: lib/screens/insights_screen.dart:3495
+#: lib/screens/school_url_screen.dart:160
+msgid ""
+"This removes every school from the list and signs this device out of them."
+msgstr ""
+"Thao tác này xóa tất cả các trường khỏi danh sách và đăng xuất thiết bị này "
+"khỏi tất cả."
+
+#: lib/server_messages.dart:14
+msgid "This report is not yet available."
+msgstr "Phiếu báo điểm này chưa có."
+
+#: lib/server_messages.dart:14
+msgid "This student is already enrolled in this school year"
+msgstr "Học sinh này đã nhập học trong năm học này"
+
+#: lib/screens/insights_screen.dart:3496
 msgid "This term"
 msgstr "Học kỳ này"
 
-#: lib/screens/insights_screen.dart:3422
+#: lib/screens/insights_screen.dart:3423
 msgid "This term so far"
 msgstr "Học kỳ này đến nay"
 
-#: lib/screens/insights_screen.dart:3690
+#: lib/screens/insights_screen.dart:3691
 msgid ""
 "This term's columns. A missing mark is a student in the class with no mark "
 "in a column marked complete. Averages are worked out as in Gibbon's "
@@ -2195,36 +2686,52 @@ msgstr ""
 "một cột đã đánh dấu hoàn thành. Điểm trung bình được tính như trong Sổ điểm "
 "của Gibbon: thang đánh giá mặc định, điểm dạng số và trọng số của từng cột."
 
-#: lib/screens/insights_screen.dart:3221
+#: lib/screens/insights_screen.dart:3222
 msgid "This week"
 msgstr "Tuần này"
 
+#: lib/server_messages.dart:14
+msgid "Those initials are already taken"
+msgstr "Chữ cái đầu này đã được dùng"
+
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2557
+#: lib/screens/insights_screen.dart:2558
 msgid "Ticked on {count} open application (Pending or Waiting List)"
 msgid_plural "Ticked on {count} open applications (Pending or Waiting List)"
 msgstr[0] ""
 "Đã đánh dấu trên {count} hồ sơ đang mở (đang chờ hoặc danh sách chờ)"
 
-#: lib/screens/dashboard_screen.dart:834
-#: lib/screens/facility_list_screen.dart:118
+#: lib/screens/dashboard_screen.dart:835
+#: lib/screens/facility_list_screen.dart:119
 msgid "Timetable by Facility"
 msgstr "Thời khóa biểu theo phòng"
 
-#: lib/screens/dashboard_screen.dart:1039
+#: lib/server_messages.dart:14
+msgid "Timetable not found"
+msgstr "Không tìm thấy thời khóa biểu"
+
+#: lib/screens/dashboard_screen.dart:1040
 msgid "Today's Timetable"
 msgstr "Thời khóa biểu hôm nay"
 
-#: lib/screens/insights_screen.dart:120
+#: lib/server_messages.dart:14
+msgid ""
+"Too many failed logins: please reset your password on the school website "
+"(Forgot Password), or ask your school's Gibbon administrator."
+msgstr ""
+"Đăng nhập không thành công quá nhiều lần: hãy đặt lại mật khẩu trên trang "
+"web của trường (Quên mật khẩu?) hoặc hỏi quản trị viên Gibbon của trường."
+
+#: lib/screens/insights_screen.dart:121
 msgid "Trends"
 msgstr "Xu hướng"
 
-#: lib/screens/dashboard_screen.dart:614
+#: lib/screens/dashboard_screen.dart:615
 msgid "Trial access"
 msgstr "Truy cập dùng thử"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:613
+#: lib/screens/dashboard_screen.dart:614
 msgid "Trial — {count} day left"
 msgid_plural "Trial — {count} days left"
 msgstr[0] "Dùng thử — còn {count} ngày"
@@ -2233,20 +2740,20 @@ msgstr[0] "Dùng thử — còn {count} ngày"
 msgid "Troubleshoot by seeing the app as another user"
 msgstr "Xử lý sự cố bằng cách xem ứng dụng như người dùng khác"
 
-#: lib/screens/insights_screen.dart:200
+#: lib/screens/insights_screen.dart:201
 msgid "Try Again"
 msgstr "Thử lại"
 
-#: lib/screens/student_personal_screen.dart:119
-#: lib/screens/student_profile_screen.dart:179
+#: lib/screens/student_personal_screen.dart:120
+#: lib/screens/student_profile_screen.dart:181
 msgid "Tutor 2"
 msgstr "Giáo viên chủ nhiệm 2"
 
-#: lib/screens/staff_edit_screen.dart:260
+#: lib/screens/staff_edit_screen.dart:261
 msgid "Type *"
 msgstr "Loại *"
 
-#: lib/screens/special_days_screen.dart:413
+#: lib/screens/special_days_screen.dart:414
 msgid "Type and Name are required"
 msgstr "Cần nhập loại và tên"
 
@@ -2254,32 +2761,36 @@ msgstr "Cần nhập loại và tên"
 msgid "Type at least 2 characters"
 msgstr "Nhập ít nhất 2 ký tự"
 
-#: lib/screens/data_personal_edit_screen.dart:310
+#: lib/server_messages.dart:14
+msgid "Type must be Positive or Negative."
+msgstr "Loại phải là Tích cực hoặc Tiêu cực."
+
+#: lib/screens/data_personal_edit_screen.dart:311
 msgid "Type, country code, number"
 msgstr "Loại, mã quốc gia, số"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_enrolment_list_screen.dart:86
+#: lib/screens/student_enrolment_list_screen.dart:87
 msgid "Unenroll {name} from this school year?"
 msgstr "Hủy ghi danh {name} khỏi năm học này?"
 
-#: lib/screens/terms_screen.dart:49
+#: lib/screens/terms_screen.dart:50
 msgid "Unknown Year"
 msgstr "Năm không xác định"
 
-#: lib/screens/markbook_entry_screen.dart:544
+#: lib/screens/markbook_entry_screen.dart:545
 msgid "Unmarked: parents do not see these grades yet. Hidden from students."
 msgstr "Chưa chấm: phụ huynh chưa xem được các điểm này. Ẩn với học sinh."
 
-#: lib/screens/markbook_entry_screen.dart:542
+#: lib/screens/markbook_entry_screen.dart:543
 msgid "Unmarked: students and parents do not see these grades yet."
 msgstr "Chưa chấm: học sinh và phụ huynh chưa xem được các điểm này."
 
-#: lib/screens/markbook_entry_screen.dart:543
+#: lib/screens/markbook_entry_screen.dart:544
 msgid "Unmarked: students do not see these grades yet. Hidden from parents."
 msgstr "Chưa chấm: học sinh chưa xem được các điểm này. Ẩn với phụ huynh."
 
-#: lib/screens/facility_list_screen.dart:272
+#: lib/screens/facility_list_screen.dart:273
 msgid "Unused"
 msgstr "Không dùng"
 
@@ -2293,43 +2804,47 @@ msgid "Update the School Connect module to {version} for all features."
 msgstr ""
 "Hãy cập nhật module School Connect lên {version} để dùng đầy đủ tính năng."
 
-#: lib/screens/admin_settings_screen.dart:227
+#: lib/screens/admin_settings_screen.dart:228
 msgid "Updates"
 msgstr "Cập nhật"
 
-#: lib/screens/staff_edit_screen.dart:291
+#: lib/screens/staff_edit_screen.dart:292
 msgid "Used to group staff in a staff directory."
 msgstr "Dùng để nhóm nhân viên trong danh bạ nhân viên."
 
-#: lib/screens/user_list_screen.dart:255
+#: lib/screens/user_list_screen.dart:256
 msgid "User created successfully"
 msgstr "Đã tạo người dùng"
 
-#: lib/screens/user_list_screen.dart:427
+#: lib/server_messages.dart:14
+msgid "User not found"
+msgstr "Không tìm thấy người dùng"
+
+#: lib/screens/user_list_screen.dart:428
 msgid "User updated successfully"
 msgstr "Đã cập nhật người dùng"
 
-#: lib/screens/user_password_screen.dart:345
+#: lib/screens/user_password_screen.dart:346
 msgid "User: Can Login"
 msgstr "Người dùng: có thể đăng nhập"
 
-#: lib/screens/user_password_screen.dart:344
+#: lib/screens/user_password_screen.dart:345
 msgid "User: Failed Logins"
 msgstr "Người dùng: số lần đăng nhập lỗi"
 
-#: lib/screens/user_password_screen.dart:343
+#: lib/screens/user_password_screen.dart:344
 msgid "User: Status"
 msgstr "Người dùng: trạng thái"
 
-#: lib/screens/user_edit_screen.dart:567
+#: lib/screens/user_edit_screen.dart:568
 msgid "Username *"
 msgstr "Tên đăng nhập *"
 
-#: lib/screens/user_edit_screen.dart:589
+#: lib/screens/user_edit_screen.dart:590
 msgid "Username already taken"
 msgstr "Tên đăng nhập đã được dùng"
 
-#: lib/screens/user_edit_screen.dart:589
+#: lib/screens/user_edit_screen.dart:590
 msgid "Username available"
 msgstr "Tên đăng nhập có thể dùng"
 
@@ -2341,16 +2856,16 @@ msgstr ""
 "Bài học video: lớp học trực tuyến dùng dịch vụ video do trường chọn (mặc "
 "định là dịch vụ Jitsi Meet công cộng)"
 
-#: lib/screens/parent_dashboard_screen.dart:620
+#: lib/screens/parent_dashboard_screen.dart:623
 msgid "View Attendance"
 msgstr "Xem điểm danh"
 
-#: lib/screens/dashboard_screen.dart:1058
-#: lib/screens/parent_dashboard_screen.dart:591
+#: lib/screens/dashboard_screen.dart:1059
+#: lib/screens/parent_dashboard_screen.dart:594
 msgid "View Full Timetable"
 msgstr "Xem toàn bộ thời khóa biểu"
 
-#: lib/screens/parent_dashboard_screen.dart:641
+#: lib/screens/parent_dashboard_screen.dart:644
 msgid "View Grades"
 msgstr "Xem điểm"
 
@@ -2358,11 +2873,11 @@ msgstr "Xem điểm"
 msgid "View Homework Calendar"
 msgstr "Xem lịch bài tập về nhà"
 
-#: lib/screens/staff_directory_screen.dart:488
+#: lib/screens/staff_directory_screen.dart:489
 msgid "View Timetable"
 msgstr "Xem thời khóa biểu"
 
-#: lib/screens/dashboard_screen.dart:920
+#: lib/screens/dashboard_screen.dart:921
 msgid "View and manage Form Groups"
 msgstr "Xem và quản lý các lớp chủ nhiệm"
 
@@ -2382,7 +2897,7 @@ msgstr "Xem kế hoạch bài dạy của lớp học này"
 msgid "View photo"
 msgstr "Xem ảnh"
 
-#: lib/screens/insights_screen.dart:1651
+#: lib/screens/insights_screen.dart:1652
 msgid "View records"
 msgstr "Xem các bản ghi"
 
@@ -2390,11 +2905,11 @@ msgstr "Xem các bản ghi"
 msgid "View students in this class"
 msgstr "Xem học sinh trong lớp học này"
 
-#: lib/screens/dashboard_screen.dart:931
+#: lib/screens/dashboard_screen.dart:932
 msgid "View your grades"
 msgstr "Xem điểm của bạn"
 
-#: lib/screens/dashboard_screen.dart:949
+#: lib/screens/dashboard_screen.dart:950
 msgid "View your report cards"
 msgstr "Xem phiếu báo điểm của bạn"
 
@@ -2403,11 +2918,15 @@ msgstr "Xem phiếu báo điểm của bạn"
 msgid "Viewing as {name}"
 msgstr "Đang xem với tư cách {name}"
 
-#: lib/screens/admin_settings_screen.dart:192
+#: lib/screens/admin_settings_screen.dart:193
 msgid "Virtual Classroom"
 msgstr "Lớp học trực tuyến"
 
-#: lib/screens/insights_screen.dart:955
+#: lib/server_messages.dart:14
+msgid "Virtual classroom is not configured for this school yet"
+msgstr "Lớp học trực tuyến chưa được thiết lập cho trường này"
+
+#: lib/screens/insights_screen.dart:956
 msgid ""
 "Weekly attendance rate: present out of students marked present or absent. "
 "Days the school is closed are left out."
@@ -2416,7 +2935,7 @@ msgstr ""
 "hoặc vắng mặt. Không tính những ngày trường nghỉ."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:561
+#: lib/screens/dashboard_screen.dart:562
 msgid "Welcome, {name}!"
 msgstr "Xin chào, {name}!"
 
@@ -2428,16 +2947,16 @@ msgstr "Những gì ứng dụng không làm"
 msgid "What the app keeps on this device"
 msgstr "Những gì ứng dụng lưu trên thiết bị này"
 
-#: lib/screens/insights_screen.dart:934 lib/screens/insights_screen.dart:945
+#: lib/screens/insights_screen.dart:935 lib/screens/insights_screen.dart:946
 msgid "Whole School"
 msgstr "Toàn trường"
 
-#: lib/screens/student_enrolment_edit_screen.dart:221
-#: lib/screens/user_edit_screen.dart:691
+#: lib/screens/student_enrolment_edit_screen.dart:222
+#: lib/screens/user_edit_screen.dart:692
 msgid "Year Group *"
 msgstr "Khối *"
 
-#: lib/screens/special_days_screen.dart:539
+#: lib/screens/special_days_screen.dart:540
 msgid ""
 "Year Group / Form Group targeting isn't set here — this will apply broadly "
 "until finished on the website."
@@ -2445,9 +2964,21 @@ msgstr ""
 "Không chọn khối và lớp chủ nhiệm ở đây — cho đến khi hoàn tất trên trang "
 "web, mục này sẽ áp dụng cho tất cả."
 
+#: lib/server_messages.dart:14
+msgid "You are already signed in as this user."
+msgstr "Bạn đã đăng nhập với tư cách người dùng này."
+
 #: lib/screens/impersonation_banner.dart:75
 msgid "You are back in your own account."
 msgstr "Bạn đã quay về tài khoản của mình."
+
+#: lib/server_messages.dart:14
+msgid "You are not enrolled as a student in this lesson"
+msgstr "Bạn không có tên là học sinh trong bài học này"
+
+#: lib/server_messages.dart:14
+msgid "You are not enrolled in this class"
+msgstr "Bạn không có tên trong lớp học này"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/school_year_banner.dart:31
@@ -2460,15 +2991,47 @@ msgstr ""
 "hoàn toàn chính xác (ví dụ: học sinh đã rời trường sẽ không hiện trong các "
 "năm trước)."
 
-#: lib/screens/student_homework_section.dart:226
+#: lib/screens/student_homework_section.dart:227
 msgid "You can use this section to record your own homework."
 msgstr "Bạn có thể dùng mục này để tự ghi bài tập về nhà."
 
-#: lib/screens/insights_screen.dart:141
+#: lib/server_messages.dart:14
+msgid "You cannot delete your own account"
+msgstr "Bạn không thể xóa tài khoản của chính mình"
+
+#: lib/server_messages.dart:14
+msgid "You do not have access to this report."
+msgstr "Bạn không có quyền truy cập phiếu báo điểm này."
+
+#: lib/server_messages.dart:14
+msgid "You do not have access to this student's profile."
+msgstr "Bạn không có quyền truy cập hồ sơ của học sinh này."
+
+#: lib/server_messages.dart:14
+msgid "You do not have access to this student's reports."
+msgstr "Bạn không có quyền truy cập phiếu báo điểm của học sinh này."
+
+#: lib/server_messages.dart:14
+msgid "You do not hold that role"
+msgstr "Bạn không có vai trò đó"
+
+#: lib/screens/insights_screen.dart:142 lib/server_messages.dart:14
 msgid "You don't have access to Insights."
 msgstr "Bạn không có quyền xem thống kê."
 
-#: lib/screens/data_family_edit_screen.dart:183
+#: lib/server_messages.dart:14
+msgid "You don't have access to this class."
+msgstr "Bạn không có quyền truy cập lớp học này."
+
+#: lib/server_messages.dart:14
+msgid "You don't have access to this form group."
+msgstr "Bạn không có quyền truy cập lớp chủ nhiệm này."
+
+#: lib/server_messages.dart:14
+msgid "You don't have access to this insight."
+msgstr "Bạn không có quyền truy cập thống kê này."
+
+#: lib/screens/data_family_edit_screen.dart:184
 msgid ""
 "You have already submitted a request, which is awaiting review by an "
 "administrator. You can still make changes below, but your data won't appear "
@@ -2478,9 +3041,9 @@ msgstr ""
 " thay đổi bên dưới, nhưng dữ liệu chỉ xuất hiện trong hệ thống sau khi được "
 "xử lý."
 
-#: lib/screens/data_finance_edit_screen.dart:197
-#: lib/screens/data_medical_edit_screen.dart:354
-#: lib/screens/data_personal_edit_screen.dart:420
+#: lib/screens/data_finance_edit_screen.dart:198
+#: lib/screens/data_medical_edit_screen.dart:355
+#: lib/screens/data_personal_edit_screen.dart:421
 msgid ""
 "You have already submitted a request, which is awaiting review by an "
 "administrator. You can still make changes below."
@@ -2488,7 +3051,15 @@ msgstr ""
 "Bạn đã gửi yêu cầu và yêu cầu đang chờ quản trị viên xem xét. Bạn vẫn có thể"
 " thay đổi bên dưới."
 
-#: lib/screens/data_updates_screen.dart:175
+#: lib/screens/login_screen.dart:143
+msgid ""
+"You're signed in, but this device couldn't save your sign-in. Please try "
+"again."
+msgstr ""
+"Bạn đã đăng nhập, nhưng thiết bị này không lưu được thông tin đăng nhập. Vui"
+" lòng thử lại."
+
+#: lib/screens/data_updates_screen.dart:176
 msgid "Your data is up to date."
 msgstr "Dữ liệu của bạn đã được cập nhật."
 
@@ -2503,6 +3074,24 @@ msgid ""
 msgstr ""
 "Tên đăng nhập gần nhất và ba địa chỉ trường gần nhất bạn đã dùng, để bạn "
 "không phải nhập lại"
+
+#: lib/server_messages.dart:14
+msgid ""
+"Your request was completed successfully. An administrator will process your "
+"request as soon as possible. You will not see the updated data in the system"
+" until it has been processed."
+msgstr ""
+"Yêu cầu của bạn đã được gửi thành công. Quản trị viên sẽ xử lý sớm nhất có "
+"thể. Bạn sẽ không thấy dữ liệu đã cập nhật trong hệ thống cho đến khi yêu "
+"cầu được xử lý."
+
+#: lib/server_messages.dart:14
+msgid ""
+"Your request was submitted, but the new condition wasn't saved — both a name"
+" and a risk level are required to add one."
+msgstr ""
+"Yêu cầu đã được gửi, nhưng bệnh lý mới chưa được lưu: cần cả tên và mức độ "
+"rủi ro để thêm."
 
 #: lib/screens/about_screen.dart:310
 msgid "Your rights and questions"
@@ -2520,7 +3109,7 @@ msgstr ""
 "trường. Nếu có câu hỏi về ứng dụng, hãy liên hệ {email}."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/impersonate_user_screen.dart:110
+#: lib/screens/impersonate_user_screen.dart:112
 msgid "Your session will be switched to {name} ({role})."
 msgstr "Phiên của bạn sẽ chuyển sang {name} ({role})."
 
@@ -2528,9 +3117,32 @@ msgstr "Phiên của bạn sẽ chuyển sang {name} ({role})."
 msgid "a previous year"
 msgstr "một năm trước đó"
 
-#: lib/screens/about_screen.dart:176
+#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:231
 msgid "an app for Gibbon™"
 msgstr "ứng dụng dành cho Gibbon™"
+
+#: lib/server_messages.dart:14
+msgid "at least one number"
+msgstr "ít nhất một chữ số"
+
+#: lib/server_messages.dart:14
+msgid "at least one punctuation mark or space"
+msgstr "ít nhất một dấu câu hoặc khoảng trắng"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/server_messages.dart:155
+msgid "at least {count} character"
+msgid_plural "at least {count} characters"
+msgstr[0] "ít nhất {count} ký tự"
+
+#: lib/server_messages.dart:14
+msgid "both an uppercase and a lowercase letter"
+msgstr "chữ hoa và chữ thường"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/school_url_screen.dart:302
+msgid "e.g. {example}"
+msgstr "vd: {example}"
 
 #: lib/screens/log_behaviour_screen.dart:342
 #: lib/screens/log_behaviour_screen.dart:359
@@ -2538,18 +3150,26 @@ msgstr "ứng dụng dành cho Gibbon™"
 msgid "optional"
 msgstr "không bắt buộc"
 
-#: lib/screens/user_edit_screen.dart:861
+#: lib/screens/login_screen.dart:295
+msgid "or"
+msgstr "hoặc"
+
+#: lib/screens/school_url_screen.dart:287
+msgid "or enter a URL"
+msgstr "hoặc nhập địa chỉ"
+
+#: lib/screens/user_edit_screen.dart:862
 msgid "primary"
 msgstr "chính"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1634
+#: lib/screens/insights_screen.dart:1635
 msgid "recorded by {count} staff member"
 msgid_plural "recorded by {count} staff members"
 msgstr[0] "do {count} nhân viên ghi nhận"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1444
+#: lib/screens/insights_screen.dart:1445
 msgid "since {date}"
 msgstr "từ {date}"
 
@@ -2558,267 +3178,267 @@ msgstr "từ {date}"
 msgid "until {time}"
 msgstr "đến {time}"
 
-#: lib/screens/insights_screen.dart:3151
+#: lib/screens/insights_screen.dart:3152
 msgid "uses the app"
 msgstr "dùng ứng dụng"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:247
+#: lib/screens/student_attendance_screen.dart:248
 msgid "{absent} absent of {total} sessions recorded"
 msgstr "Vắng {absent} trên {total} tiết đã ghi"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1448
+#: lib/screens/insights_screen.dart:1449
 msgid "{count} absence"
 msgid_plural "{count} absences"
 msgstr[0] "{count} lần vắng"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1180 lib/screens/insights_screen.dart:723
+#: lib/screens/dashboard_screen.dart:1181 lib/screens/insights_screen.dart:724
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} vắng"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2490 lib/screens/insights_screen.dart:2682
+#: lib/screens/insights_screen.dart:2491 lib/screens/insights_screen.dart:2683
 msgid "{count} application"
 msgid_plural "{count} applications"
 msgstr[0] "{count} hồ sơ"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:463
+#: lib/screens/homework_calendar_screen.dart:464
 msgid "{count} assess."
 msgid_plural "{count} assess."
 msgstr[0] "{count} bài ĐG"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/class_markbook_screen.dart:142
-#: lib/screens/student_grades_screen.dart:156
+#: lib/screens/class_markbook_screen.dart:143
+#: lib/screens/student_grades_screen.dart:157
 msgid "{count} assessment"
 msgid_plural "{count} assessments"
 msgstr[0] "{count} bài đánh giá"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/course_manage_list_screen.dart:143
-#: lib/screens/courses_screen.dart:185 lib/screens/enter_marks_screen.dart:256
+#: lib/screens/course_manage_list_screen.dart:144
+#: lib/screens/courses_screen.dart:186 lib/screens/enter_marks_screen.dart:257
 msgid "{count} class"
 msgid_plural "{count} classes"
 msgstr[0] "{count} lớp học"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1118
+#: lib/screens/dashboard_screen.dart:1119
 msgid "{count} class remaining · {done} done"
 msgid_plural "{count} classes remaining · {done} done"
 msgstr[0] "Còn {count} tiết · đã xong {done}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1120
+#: lib/screens/dashboard_screen.dart:1121
 msgid "{count} class today"
 msgid_plural "{count} classes today"
 msgstr[0] "{count} tiết học hôm nay"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3636
+#: lib/screens/insights_screen.dart:3637
 msgid "{count} class with nothing marked"
 msgid_plural "{count} classes with nothing marked"
 msgstr[0] "{count} lớp chưa chấm điểm"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:363
-#: lib/screens/student_attendance_screen.dart:366
-#: lib/screens/student_attendance_screen.dart:370
+#: lib/screens/student_attendance_screen.dart:364
+#: lib/screens/student_attendance_screen.dart:367
+#: lib/screens/student_attendance_screen.dart:371
 msgid "{count} day"
 msgid_plural "{count} days"
 msgstr[0] "{count} ngày"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1444
+#: lib/screens/insights_screen.dart:1445
 msgid "{count} day in a row"
 msgid_plural "{count} days in a row"
 msgstr[0] "{count} ngày liên tiếp"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:461
+#: lib/screens/homework_calendar_screen.dart:462
 msgid "{count} due"
 msgid_plural "{count} due"
 msgstr[0] "{count} đến hạn"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_columns_screen.dart:151
+#: lib/screens/markbook_columns_screen.dart:152
 msgid "{count} entered"
 msgid_plural "{count} entered"
 msgstr[0] "Đã nhập {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/facility_list_screen.dart:211
+#: lib/screens/facility_list_screen.dart:212
 msgid "{count} facility"
 msgid_plural "{count} facilities"
 msgstr[0] "{count} phòng"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/family_list_screen.dart:114
-#: lib/screens/insights_screen.dart:2876
+#: lib/screens/family_list_screen.dart:115
+#: lib/screens/insights_screen.dart:2877
 msgid "{count} family"
 msgid_plural "{count} families"
 msgstr[0] "{count} gia đình"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2910
+#: lib/screens/insights_screen.dart:2911
 msgid "{count} family uses the app"
 msgid_plural "{count} families use the app"
 msgstr[0] "{count} gia đình dùng ứng dụng"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1954
+#: lib/screens/insights_screen.dart:1955
 msgid "{count} follow-up"
 msgid_plural "{count} follow-ups"
 msgstr[0] "{count} lần theo dõi tiếp"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:465
+#: lib/screens/homework_calendar_screen.dart:466
 msgid "{count} item"
 msgid_plural "{count} items"
 msgstr[0] "{count} mục"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1181
+#: lib/screens/dashboard_screen.dart:1182
 msgid "{count} late"
 msgid_plural "{count} late"
 msgstr[0] "{count} đi muộn"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2336
+#: lib/screens/insights_screen.dart:2337
 msgid "{count} left"
 msgid_plural "{count} left"
 msgstr[0] "{count} nghỉ"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3547 lib/screens/insights_screen.dart:3637
-#: lib/screens/insights_screen.dart:3857
+#: lib/screens/insights_screen.dart:3548 lib/screens/insights_screen.dart:3638
+#: lib/screens/insights_screen.dart:3858
 msgid "{count} missing mark"
 msgid_plural "{count} missing marks"
 msgstr[0] "{count} điểm còn thiếu"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1114
+#: lib/screens/dashboard_screen.dart:1115
 msgid "{count} more class after this · {total} today"
 msgid_plural "{count} more classes after this · {total} today"
 msgstr[0] "Sau tiết này còn {count} tiết · hôm nay có {total}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2510
+#: lib/screens/insights_screen.dart:2511
 msgid "{count} more started but not submitted"
 msgid_plural "{count} more started but not submitted"
 msgstr[0] "thêm {count} hồ sơ đã bắt đầu nhưng chưa nộp"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2060
+#: lib/screens/insights_screen.dart:2061
 msgid "{count} negative record"
 msgid_plural "{count} negative records"
 msgstr[0] "{count} bản ghi tiêu cực"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2335
+#: lib/screens/insights_screen.dart:2336
 msgid "{count} new"
 msgid_plural "{count} new"
 msgstr[0] "{count} mới"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:376
-#: lib/screens/student_marks_screen.dart:345
-#: lib/screens/student_marks_screen.dart:379
+#: lib/screens/markbook_entry_screen.dart:377
+#: lib/screens/student_marks_screen.dart:346
+#: lib/screens/student_marks_screen.dart:380
 msgid "{count} not saved yet"
 msgid_plural "{count} not saved yet"
 msgstr[0] "{count} chưa lưu"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:448
+#: lib/screens/insights_screen.dart:449
 msgid "{count} not taken"
 msgid_plural "{count} not taken"
 msgstr[0] "{count} chưa điểm danh"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_marks_screen.dart:340
-#: lib/screens/student_marks_screen.dart:378
+#: lib/screens/student_marks_screen.dart:341
+#: lib/screens/student_marks_screen.dart:379
 msgid "{count} of {total} saved"
 msgstr "Đã lưu {count}/{total}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:366
+#: lib/screens/markbook_entry_screen.dart:367
 msgid "{count} of {total} students saved"
 msgstr "Đã lưu {count}/{total} học sinh"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3013
+#: lib/screens/insights_screen.dart:3014
 msgid "{count} parent"
 msgid_plural "{count} parents"
 msgstr[0] "{count} phụ huynh"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2061
+#: lib/screens/insights_screen.dart:2062
 msgid "{count} positive record"
 msgid_plural "{count} positive records"
 msgstr[0] "{count} bản ghi tích cực"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1609 lib/screens/insights_screen.dart:2017
+#: lib/screens/insights_screen.dart:1610 lib/screens/insights_screen.dart:2018
 msgid "{count} record"
 msgid_plural "{count} records"
 msgstr[0] "{count} bản ghi"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:380
+#: lib/screens/student_attendance_screen.dart:381
 msgid "{count} school day in term"
 msgid_plural "{count} school days in term"
 msgstr[0] "{count} ngày học trong học kỳ"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:379
+#: lib/screens/student_attendance_screen.dart:380
 msgid "{count} school day in the school year"
 msgid_plural "{count} school days in the school year"
 msgstr[0] "{count} ngày học trong năm học"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/facility_list_screen.dart:264
+#: lib/screens/facility_list_screen.dart:265
 msgid "{count} session"
 msgid_plural "{count} sessions"
 msgstr[0] "{count} tiết"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/staff_directory_screen.dart:204
-#: lib/screens/staff_manage_list_screen.dart:184
+#: lib/screens/staff_directory_screen.dart:206
+#: lib/screens/staff_manage_list_screen.dart:185
 msgid "{count} staff member"
 msgid_plural "{count} staff members"
 msgstr[0] "{count} nhân viên"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/attendance_screen.dart:219
-#: lib/screens/class_markbook_screen.dart:142
-#: lib/screens/courses_screen.dart:223
+#: lib/screens/attendance_screen.dart:220
+#: lib/screens/class_markbook_screen.dart:143
+#: lib/screens/courses_screen.dart:224
 msgid "{count} student"
 msgid_plural "{count} students"
 msgstr[0] "{count} học sinh"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_enrolment_list_screen.dart:152
+#: lib/screens/student_enrolment_list_screen.dart:153
 msgid "{count} student enrolled"
 msgid_plural "{count} students enrolled"
 msgstr[0] "{count} học sinh đã ghi danh"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2195
+#: lib/screens/insights_screen.dart:2196
 msgid "{count} student enrolled in {year}"
 msgid_plural "{count} students enrolled in {year}"
 msgstr[0] "{count} học sinh đăng ký năm {year}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:500
+#: lib/screens/insights_screen.dart:501
 msgid "{count} student in registers not taken"
 msgid_plural "{count} students in registers not taken"
 msgstr[0] "{count} học sinh thuộc sổ chưa điểm danh"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2920
+#: lib/screens/insights_screen.dart:2921
 msgid ""
 "{count} student this year is not in a family, so their parents are not "
 "counted."
@@ -2830,73 +3450,73 @@ msgstr[0] ""
 "không được tính."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:253
+#: lib/screens/notifications_screen.dart:254
 msgid "{count} time"
 msgid_plural "{count} times"
 msgstr[0] "{count} lần"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/user_list_screen.dart:332
+#: lib/screens/user_list_screen.dart:333
 msgid "{count} user"
 msgid_plural "{count} users"
 msgstr[0] "{count} người dùng"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3391 lib/screens/insights_screen.dart:3430
+#: lib/screens/insights_screen.dart:3392 lib/screens/insights_screen.dart:3431
 msgid "{count} with homework"
 msgid_plural "{count} with homework"
 msgstr[0] "{count} có bài tập về nhà"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:100
+#: lib/screens/notifications_screen.dart:101
 msgid "{count}d ago"
 msgstr "{count} ngày trước"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:99
+#: lib/screens/notifications_screen.dart:100
 msgid "{count}h ago"
 msgstr "{count} giờ trước"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:98
+#: lib/screens/notifications_screen.dart:99
 msgid "{count}m ago"
 msgstr "{count} phút trước"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3617
+#: lib/screens/insights_screen.dart:3618
 msgid "{done} of {count} class fully marked"
 msgid_plural "{done} of {count} classes fully marked"
 msgstr[0] "{done}/{count} lớp đã chấm đủ"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1811
+#: lib/screens/insights_screen.dart:1812
 msgid "{done} of {count} student with a negative record"
 msgid_plural "{done} of {count} students with a negative record"
 msgstr[0] "{done}/{count} học sinh có bản ghi tiêu cực"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3497 lib/screens/string_store.dart
+#: lib/screens/insights_screen.dart:3498 lib/screens/string_store.dart
 msgid "{label}: "
 msgstr "{label}: "
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3546
+#: lib/screens/insights_screen.dart:3547
 msgid "{marked} of {count} column marked"
 msgid_plural "{marked} of {count} columns marked"
 msgstr[0] "Đã chấm {marked}/{count} cột"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3201
+#: lib/screens/insights_screen.dart:3202
 msgid "{planned} of {count} lesson planned"
 msgid_plural "{planned} of {count} lessons planned"
 msgstr[0] "{planned}/{count} tiết đã có kế hoạch"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:490
+#: lib/screens/insights_screen.dart:491
 msgid "{taken} of {total}"
 msgstr "{taken}/{total}"
 
-#: lib/screens/course_manage_list_screen.dart:283
+#: lib/screens/course_manage_list_screen.dart:284
 msgid "— None —"
 msgstr "— Không có —"
 

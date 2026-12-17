@@ -917,7 +917,181 @@ T = {'A punctuation mark or space': 'Bir noktalama işareti veya boşluk',
  'Signed in before this term': 'Bu dönemden önce giriş yaptı',
  'Signed in this school year': 'Bu öğretim yılı giriş yaptı',
  'Signed in this term': 'Bu dönem giriş yaptı',
- 'uses the app': 'uygulamayı kullanıyor'}
+ 'uses the app': 'uygulamayı kullanıyor',
+ 'A class with this name or short name already exists for this course': 'Bu derste bu ad veya kısa adla bir sınıf zaten var',
+ 'A course with this name already exists this year': 'Bu yıl bu adla bir ders zaten var',
+ 'A server error occurred.': 'Sunucuda bir hata oluştu.',
+ 'A server error occurred. Please try again later.': 'Sunucuda bir hata oluştu. Lütfen daha sonra tekrar deneyin.',
+ 'A special day already exists on this date': 'Bu tarihte zaten özel bir gün var',
+ 'Account is no longer active': 'Bu hesap artık etkin değil',
+ 'App version {version} ({build})': 'Uygulama sürümü {version} ({build})',
+ 'Attendance saved successfully': 'Yoklama kaydedildi',
+ 'Class not found': 'Sınıf bulunamadı',
+ 'Class not found.': 'Sınıf bulunamadı.',
+ 'Clear recent schools?': 'Son kullanılan okullar temizlensin mi?',
+ 'Connect': 'Bağlan',
+ 'Could not connect to server': 'Sunucuya bağlanılamadı',
+ 'Could not get Google credentials': 'Google kimlik bilgileri alınamadı',
+ 'Could not get join link': 'Katılım bağlantısı alınamadı',
+ 'Could not load children.': 'Çocuklar yüklenemedi.',
+ 'Could not load data updates.': 'Veri güncellemeleri yüklenemedi.',
+ 'Could not load family data.': 'Aile bilgileri yüklenemedi.',
+ 'Could not load finance data.': 'Mali bilgiler yüklenemedi.',
+ 'Could not load invoice detail.': 'Fatura ayrıntıları yüklenemedi.',
+ 'Could not load invoices.': 'Faturalar yüklenemedi.',
+ 'Could not load medical data.': 'Sağlık bilgileri yüklenemedi.',
+ 'Could not load message count.': 'Mesaj sayısı yüklenemedi.',
+ 'Could not load messages.': 'Mesajlar yüklenemedi.',
+ 'Could not load personal data.': 'Kişisel bilgiler yüklenemedi.',
+ 'Could not load report file.': 'Karne dosyası yüklenemedi.',
+ 'Could not load reports.': 'Karneler yüklenemedi.',
+ 'Could not load staff data.': 'Personel bilgileri yüklenemedi.',
+ 'Could not submit family data update.': 'Aile bilgileri güncellemesi gönderilemedi.',
+ 'Could not submit finance data update.': 'Mali bilgiler güncellemesi gönderilemedi.',
+ 'Could not submit medical data update.': 'Sağlık bilgileri güncellemesi gönderilemedi.',
+ 'Could not submit personal data update.': 'Kişisel bilgiler güncellemesi gönderilemedi.',
+ 'Could not submit staff data update.': 'Personel bilgileri güncellemesi gönderilemedi.',
+ 'Course not found': 'Ders bulunamadı',
+ 'Duplicate homework records found — please contact your school admin': 'Yinelenen ödev kayıtları bulundu: lütfen okul idaresiyle iletişime geçin',
+ 'Effort is not on the scale': 'Çaba ölçekte yok',
+ 'Enrolment not found': 'Kayıt bulunamadı',
+ "Enter your school's Gibbon URL to get started": 'Başlamak için okulunuzun Gibbon adresini girin',
+ 'Facility not found': 'Mekân bulunamadı',
+ 'Family not found': 'Aile bulunamadı',
+ 'First name, surname, preferred name, and role are needed to generate a username': 'Kullanıcı adı oluşturmak için ad, soyadı, tercih edilen ad ve rol gerekir',
+ 'Google email is not verified': 'Google e-posta adresi doğrulanmamış',
+ 'Google sign-in failed': 'Google ile giriş başarısız oldu',
+ 'Google sign-in failed on this device ({error})': 'Bu cihazda Google ile giriş başarısız oldu ({error})',
+ 'Grade is not on the scale': 'Not ölçekte yok',
+ 'Invalid credentials': 'Geçersiz giriş bilgileri',
+ 'Invalid or expired Google credentials': 'Geçersiz veya süresi dolmuş Google kimlik bilgileri',
+ 'Lesson not found, or not accessible': 'Ders bulunamadı veya erişilemiyor',
+ 'Login failed': 'Giriş başarısız oldu',
+ 'Login not permitted for this account': 'Bu hesabın giriş yapmasına izin verilmiyor',
+ 'Login not permitted for your role': 'Rolünüzün giriş yapmasına izin verilmiyor',
+ 'Mark must be a number': 'Not bir sayı olmalıdır',
+ 'More than one account uses this Google email. Please sign in with your username.': 'Bu Google e-posta adresini birden fazla hesap kullanıyor. Lütfen kullanıcı adınızla giriş yapın.',
+ 'No account found': 'Hesap bulunamadı',
+ 'No active school year': 'Etkin eğitim öğretim yılı yok',
+ 'No active school year found': 'Etkin eğitim öğretim yılı bulunamadı',
+ 'No homework record found to update': 'Güncellenecek ödev kaydı bulunamadı',
+ 'No matching account found for this Google email': 'Bu Google e-posta adresiyle eşleşen hesap bulunamadı',
+ 'Not a student in this class': 'Bu sınıfın öğrencisi değil',
+ 'Not permitted': 'İzin verilmiyor',
+ 'Not permitted to change School Connect settings.': 'School Connect ayarlarını değiştirme izniniz yok.',
+ 'Not permitted to enter grades for this class': 'Bu sınıfa not girme izniniz yok',
+ 'Not permitted to log behaviour records': 'Davranış kaydı girme izniniz yok',
+ 'Not permitted to search students': 'Öğrenci arama izniniz yok',
+ 'Not permitted to view markbook': 'Puan defterini görme izniniz yok',
+ 'Not permitted to view the master timetable': 'Genel ders programını görme izniniz yok',
+ 'Not permitted to view this child': 'Bu çocuğu görme izniniz yok',
+ 'Not permitted to view this markbook': 'Bu puan defterini görme izniniz yok',
+ 'Not permitted to view this student': 'Bu öğrenciyi görme izniniz yok',
+ 'Only Parent accounts can update family data.': 'Aile bilgilerini yalnızca veli hesapları güncelleyebilir.',
+ 'Only Parent accounts can update finance data.': 'Mali bilgileri yalnızca veli hesapları güncelleyebilir.',
+ 'Only Parent accounts can update medical data.': 'Sağlık bilgilerini yalnızca veli hesapları güncelleyebilir.',
+ "Only Parent accounts can view children's reports.": 'Çocukların karnelerini yalnızca veli hesapları görebilir.',
+ 'Only Parent accounts can view invoices.': 'Faturaları yalnızca veli hesapları görebilir.',
+ 'Only Staff accounts can update staff data.': 'Personel bilgilerini yalnızca personel hesapları güncelleyebilir.',
+ 'Password must contain {requirements}.': 'Şifre şunları içermelidir: {requirements}.',
+ 'Person not found': 'Kişi bulunamadı',
+ 'Recent': 'Son kullanılanlar',
+ 'Report file is missing on the server.': 'Karne dosyası sunucuda yok.',
+ 'Report not found.': 'Karne bulunamadı.',
+ 'Role not found': 'Rol bulunamadı',
+ 'School URL': 'Okul adresi',
+ 'School year not found': 'Eğitim öğretim yılı bulunamadı',
+ 'Session expired, please log in again': 'Oturumun süresi doldu, lütfen tekrar giriş yapın',
+ 'Sign In': 'Giriş yap',
+ 'Sign in with Google': 'Google ile giriş yap',
+ 'Something went wrong while signing in. Please try again.': 'Giriş yapılırken bir sorun oluştu. Lütfen tekrar deneyin.',
+ 'Staff member not found': 'Personel bulunamadı',
+ 'Staff record not found': 'Personel kaydı bulunamadı',
+ 'Student not found': 'Öğrenci bulunamadı',
+ 'Student not found in this school year': 'Öğrenci bu eğitim öğretim yılında bulunamadı',
+ 'Student not found or not active': 'Öğrenci bulunamadı veya etkin değil',
+ 'Term not found': 'Dönem bulunamadı',
+ 'Thanks — your data is unchanged, so this has been recorded as reviewed and confirmed correct.': 'Teşekkürler: bilgileriniz değişmedi, bu nedenle gözden geçirilmiş ve doğru olarak onaylanmış '
+                                                                                                  'şekilde kaydedildi.',
+ "That Google account isn't linked to a School Connect account yet. Make sure you picked the Google account matching your school email, or sign in with your username and password instead. If this keeps happening, contact your school's admin office.": 'Bu '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'hesabı '
+                                                                                                                                                                                                                                                           'henüz '
+                                                                                                                                                                                                                                                           'bir '
+                                                                                                                                                                                                                                                           'School '
+                                                                                                                                                                                                                                                           'Connect '
+                                                                                                                                                                                                                                                           'hesabına '
+                                                                                                                                                                                                                                                           'bağlı '
+                                                                                                                                                                                                                                                           'değil. '
+                                                                                                                                                                                                                                                           'Okul '
+                                                                                                                                                                                                                                                           'e-posta '
+                                                                                                                                                                                                                                                           'adresinize '
+                                                                                                                                                                                                                                                           'ait '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'hesabını '
+                                                                                                                                                                                                                                                           'seçtiğinizden '
+                                                                                                                                                                                                                                                           'emin '
+                                                                                                                                                                                                                                                           'olun '
+                                                                                                                                                                                                                                                           'veya '
+                                                                                                                                                                                                                                                           'kullanıcı '
+                                                                                                                                                                                                                                                           'adınız '
+                                                                                                                                                                                                                                                           've '
+                                                                                                                                                                                                                                                           'şifrenizle '
+                                                                                                                                                                                                                                                           'giriş '
+                                                                                                                                                                                                                                                           'yapın. '
+                                                                                                                                                                                                                                                           'Sorun '
+                                                                                                                                                                                                                                                           'devam '
+                                                                                                                                                                                                                                                           'ederse '
+                                                                                                                                                                                                                                                           'okul '
+                                                                                                                                                                                                                                                           'idaresiyle '
+                                                                                                                                                                                                                                                           'iletişime '
+                                                                                                                                                                                                                                                           'geçin.',
+ 'That email is already in use': 'Bu e-posta adresi zaten kullanılıyor',
+ 'That roll order is already used in this form group': 'Bu sınıf listesi numarası bu şubede zaten kullanılıyor',
+ 'That user could not be found.': 'Bu kullanıcı bulunamadı.',
+ 'That username is already taken': 'Bu kullanıcı adı zaten alınmış',
+ 'The attendance code "{code}" isn\'t available to your role.': '"{code}" yoklama kodu rolünüz için kullanılamıyor.',
+ 'The school server gave an unexpected answer. Please try again later.': 'Okulun sunucusu beklenmeyen bir yanıt verdi. Lütfen daha sonra tekrar deneyin.',
+ 'The selected student could not be found.': 'Seçilen öğrenci bulunamadı.',
+ 'The virtual classroom closed at {time}.': 'Sanal sınıf saat {time} itibarıyla kapandı.',
+ 'The virtual classroom feature is disabled for this school.': 'Sanal sınıf bu okul için kapalı.',
+ 'The virtual classroom opens 10 minutes before class starts, at {time}.': 'Sanal sınıf, ders başlamadan 10 dakika önce, saat {time} itibarıyla açılır.',
+ 'This account uses two-step verification, which the app does not support yet. Please sign in on the school website.': 'Bu hesap iki adımlı doğrulama kullanıyor ve uygulama bunu henüz desteklemiyor. '
+                                                                                                                       'Lütfen okulun web sitesinden giriş yapın.',
+ 'This is not an impersonation session.': 'Bu, başka biri olarak giriş yapılan bir oturum değil.',
+ 'This person is already linked to this family': 'Bu kişi zaten bu aileye bağlı',
+ 'This person is already staff, or those initials are taken': 'Bu kişi zaten personel veya bu baş harfler zaten kullanılıyor',
+ 'This removes every school from the list and signs this device out of them.': 'Bu işlem tüm okulları listeden kaldırır ve bu cihazın hepsindeki oturumunu kapatır.',
+ 'This report is not yet available.': 'Bu karne henüz hazır değil.',
+ 'This student is already enrolled in this school year': 'Bu öğrenci bu eğitim öğretim yılına zaten kayıtlı',
+ 'Those initials are already taken': 'Bu baş harfler zaten kullanılıyor',
+ 'Timetable not found': 'Ders programı bulunamadı',
+ "Too many failed logins: please reset your password on the school website (Forgot Password), or ask your school's Gibbon administrator.": 'Çok fazla başarısız giriş denemesi: şifrenizi okulun web '
+                                                                                                                                           'sitesinden sıfırlayın (Parolanızı mı unuttunuz?) veya '
+                                                                                                                                           'okulunuzun Gibbon yöneticisine başvurun.',
+ 'Type must be Positive or Negative.': 'Tür Olumlu veya Olumsuz olmalıdır.',
+ 'User not found': 'Kullanıcı bulunamadı',
+ 'Virtual classroom is not configured for this school yet': 'Sanal sınıf bu okul için henüz ayarlanmadı',
+ 'You are already signed in as this user.': 'Zaten bu kullanıcı olarak giriş yaptınız.',
+ 'You are not enrolled as a student in this lesson': 'Bu derse öğrenci olarak kayıtlı değilsiniz',
+ 'You are not enrolled in this class': 'Bu sınıfa kayıtlı değilsiniz',
+ 'You cannot delete your own account': 'Kendi hesabınızı silemezsiniz',
+ 'You do not have access to this report.': 'Bu karneye erişiminiz yok.',
+ "You do not have access to this student's profile.": 'Bu öğrencinin profiline erişiminiz yok.',
+ "You do not have access to this student's reports.": 'Bu öğrencinin karnelerine erişiminiz yok.',
+ 'You do not hold that role': 'Bu role sahip değilsiniz',
+ "You don't have access to this class.": 'Bu sınıfa erişiminiz yok.',
+ "You don't have access to this form group.": 'Bu şubeye erişiminiz yok.',
+ "You don't have access to this insight.": 'Bu istatistiğe erişiminiz yok.',
+ "You're signed in, but this device couldn't save your sign-in. Please try again.": 'Giriş yaptınız ancak bu cihaz girişinizi kaydedemedi. Lütfen tekrar deneyin.',
+ "Your request was submitted, but the new condition wasn't saved — both a name and a risk level are required to add one.": 'Talebiniz gönderildi ancak yeni sağlık durumu kaydedilmedi: eklemek için '
+                                                                                                                           'hem ad hem de risk düzeyi gerekir.',
+ 'at least one number': 'en az bir rakam',
+ 'at least one punctuation mark or space': 'en az bir noktalama işareti veya boşluk',
+ 'both an uppercase and a lowercase letter': 'bir büyük ve bir küçük harf',
+ 'e.g. {example}': 'örn. {example}',
+ 'or': 'veya',
+ 'or enter a URL': 'veya bir adres girin'}
 
 P = {'At least {count} character': ('En az {count} karakter', 'En az {count} karakter'),
  'Behaviour records saved for {count} student!': ('{count} öğrenci için davranış kaydı kaydedildi!', '{count} öğrenci için davranış kayıtları kaydedildi!'),
@@ -977,7 +1151,8 @@ P = {'At least {count} character': ('En az {count} karakter', 'En az {count} kar
  '{count} family uses the app': ('{count} aile uygulamayı kullanıyor', '{count} aile uygulamayı kullanıyor'),
  '{count} parent': ('{count} veli', '{count} veli'),
  '{count} student this year is not in a family, so their parents are not counted.': ('Bu yılın {count} öğrencisi hiçbir ailede değil, bu yüzden velileri sayılmıyor.',
-                                                                                     'Bu yılın {count} öğrencisi hiçbir ailede değil, bu yüzden velileri sayılmıyor.')}
+                                                                                     'Bu yılın {count} öğrencisi hiçbir ailede değil, bu yüzden velileri sayılmıyor.'),
+ 'at least {count} character': ('en az {count} karakter', 'en az {count} karakter')}
 
 EXTRA = {'Present - Late': 'Mevcut - Geç', 'Present - Offsite': 'Mevcut - Okul Dışında',
          'Formative': 'Biçimlendirici', 'Summative': 'Düzey Belirleyici', 'Not Classified': 'Sınıflandırılmamış'}

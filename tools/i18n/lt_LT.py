@@ -936,7 +936,180 @@ T = {'A punctuation mark or space': 'Skyrybos ženklas arba tarpas',
  'Signed in before this term': 'Prisijungė iki šio trimestro',
  'Signed in this school year': 'Prisijungė šiais mokslo metais',
  'Signed in this term': 'Prisijungė šį trimestrą',
- 'uses the app': 'naudojasi programėle'}
+ 'uses the app': 'naudojasi programėle',
+ 'A class with this name or short name already exists for this course': 'Šiam dalykui jau yra grupė tokiu pavadinimu ar trumpiniu',
+ 'A course with this name already exists this year': 'Šiais metais jau yra dalykas tokiu pavadinimu',
+ 'A server error occurred.': 'Serveryje įvyko klaida.',
+ 'A server error occurred. Please try again later.': 'Serveryje įvyko klaida. Bandykite vėliau.',
+ 'A special day already exists on this date': 'Šiai datai jau yra ypatinga diena',
+ 'Account is no longer active': 'Ši paskyra nebeaktyvi',
+ 'App version {version} ({build})': 'Programėlės versija {version} ({build})',
+ 'Attendance saved successfully': 'Lankomumas išsaugotas',
+ 'Class not found': 'Grupė nerasta',
+ 'Class not found.': 'Grupė nerasta.',
+ 'Clear recent schools?': 'Išvalyti paskutines mokyklas?',
+ 'Connect': 'Prisijungti',
+ 'Could not connect to server': 'Nepavyko prisijungti prie serverio',
+ 'Could not get Google credentials': 'Nepavyko gauti „Google“ prisijungimo duomenų',
+ 'Could not get join link': 'Nepavyko gauti prisijungimo nuorodos',
+ 'Could not load children.': 'Nepavyko įkelti vaikų.',
+ 'Could not load data updates.': 'Nepavyko įkelti duomenų atnaujinimų.',
+ 'Could not load family data.': 'Nepavyko įkelti šeimos duomenų.',
+ 'Could not load finance data.': 'Nepavyko įkelti finansinių duomenų.',
+ 'Could not load invoice detail.': 'Nepavyko įkelti sąskaitos faktūros išsamios informacijos.',
+ 'Could not load invoices.': 'Nepavyko įkelti sąskaitų faktūrų.',
+ 'Could not load medical data.': 'Nepavyko įkelti medicininių duomenų.',
+ 'Could not load message count.': 'Nepavyko įkelti žinučių skaičiaus.',
+ 'Could not load messages.': 'Nepavyko įkelti žinučių.',
+ 'Could not load personal data.': 'Nepavyko įkelti asmens duomenų.',
+ 'Could not load report file.': 'Nepavyko įkelti ataskaitos failo.',
+ 'Could not load reports.': 'Nepavyko įkelti pažangos ataskaitų.',
+ 'Could not load staff data.': 'Nepavyko įkelti darbuotojo duomenų.',
+ 'Could not submit family data update.': 'Nepavyko pateikti šeimos duomenų atnaujinimo.',
+ 'Could not submit finance data update.': 'Nepavyko pateikti finansinių duomenų atnaujinimo.',
+ 'Could not submit medical data update.': 'Nepavyko pateikti medicininių duomenų atnaujinimo.',
+ 'Could not submit personal data update.': 'Nepavyko pateikti asmens duomenų atnaujinimo.',
+ 'Could not submit staff data update.': 'Nepavyko pateikti darbuotojo duomenų atnaujinimo.',
+ 'Course not found': 'Dalykas nerastas',
+ 'Duplicate homework records found — please contact your school admin': 'Rasta pasikartojančių namų darbų: kreipkitės į mokyklos administraciją',
+ 'Effort is not on the scale': 'Pastangų nėra skalėje',
+ 'Enrolment not found': 'Įrašas nerastas',
+ "Enter your school's Gibbon URL to get started": 'Norėdami pradėti, įveskite savo mokyklos Gibbon adresą',
+ 'Facility not found': 'Objektas nerastas',
+ 'Family not found': 'Šeima nerasta',
+ 'First name, surname, preferred name, and role are needed to generate a username': 'Prisijungimo vardui sukurti reikia vardo, pavardės, pageidaujamo vardo ir vaidmens',
+ 'Google email is not verified': '„Google“ el. pašto adresas nepatvirtintas',
+ 'Google sign-in failed': 'Nepavyko prisijungti per „Google“',
+ 'Google sign-in failed on this device ({error})': 'Šiame įrenginyje nepavyko prisijungti per „Google“ ({error})',
+ 'Grade is not on the scale': 'Įvertinimo nėra skalėje',
+ 'Invalid credentials': 'Neteisingi prisijungimo duomenys',
+ 'Invalid or expired Google credentials': 'Neteisingi arba pasibaigę „Google“ prisijungimo duomenys',
+ 'Lesson not found, or not accessible': 'Pamoka nerasta arba nepasiekiama',
+ 'Login failed': 'Nepavyko prisijungti',
+ 'Login not permitted for this account': 'Šiai paskyrai prisijungti neleidžiama',
+ 'Login not permitted for your role': 'Jūsų vaidmeniui prisijungti neleidžiama',
+ 'Mark must be a number': 'Pažymys turi būti skaičius',
+ 'More than one account uses this Google email. Please sign in with your username.': 'Šį „Google“ el. pašto adresą naudoja kelios paskyros. Prisijunkite savo prisijungimo vardu.',
+ 'No account found': 'Paskyra nerasta',
+ 'No active school year': 'Nėra aktyvių mokslo metų',
+ 'No active school year found': 'Aktyvūs mokslo metai nerasti',
+ 'No homework record found to update': 'Nerasta namų darbų, kuriuos būtų galima atnaujinti',
+ 'No matching account found for this Google email': 'Nerasta paskyros su šiuo „Google“ el. pašto adresu',
+ 'Not a student in this class': 'Ne šios grupės mokinys',
+ 'Not permitted': 'Neleidžiama',
+ 'Not permitted to change School Connect settings.': 'Jums neleidžiama keisti „School Connect“ nustatymų.',
+ 'Not permitted to enter grades for this class': 'Jums neleidžiama rašyti pažymių šiai grupei',
+ 'Not permitted to log behaviour records': 'Jums neleidžiama registruoti elgesio',
+ 'Not permitted to search students': 'Jums neleidžiama ieškoti mokinių',
+ 'Not permitted to view markbook': 'Jums neleidžiama peržiūrėti pažymių dienyno',
+ 'Not permitted to view the master timetable': 'Jums neleidžiama peržiūrėti bendro tvarkaraščio',
+ 'Not permitted to view this child': 'Jums neleidžiama peržiūrėti šio vaiko',
+ 'Not permitted to view this markbook': 'Jums neleidžiama peržiūrėti šio pažymių dienyno',
+ 'Not permitted to view this student': 'Jums neleidžiama peržiūrėti šio mokinio',
+ 'Only Parent accounts can update family data.': 'Šeimos duomenis gali atnaujinti tik tėvų paskyros.',
+ 'Only Parent accounts can update finance data.': 'Finansinius duomenis gali atnaujinti tik tėvų paskyros.',
+ 'Only Parent accounts can update medical data.': 'Medicininius duomenis gali atnaujinti tik tėvų paskyros.',
+ "Only Parent accounts can view children's reports.": 'Vaikų pažangos ataskaitas gali peržiūrėti tik tėvų paskyros.',
+ 'Only Parent accounts can view invoices.': 'Sąskaitas faktūras gali peržiūrėti tik tėvų paskyros.',
+ 'Only Staff accounts can update staff data.': 'Darbuotojų duomenis gali atnaujinti tik darbuotojų paskyros.',
+ 'Password must contain {requirements}.': 'Slaptažodyje turi būti {requirements}.',
+ 'Person not found': 'Asmuo nerastas',
+ 'Recent': 'Paskutinės',
+ 'Report file is missing on the server.': 'Serveryje trūksta ataskaitos failo.',
+ 'Report not found.': 'Pažangos ataskaita nerasta.',
+ 'Role not found': 'Vaidmuo nerastas',
+ 'School URL': 'Mokyklos adresas',
+ 'School year not found': 'Mokslo metai nerasti',
+ 'Session expired, please log in again': 'Sesija baigėsi, prisijunkite iš naujo',
+ 'Sign In': 'Prisijungti',
+ 'Sign in with Google': 'Prisijungti per „Google“',
+ 'Something went wrong while signing in. Please try again.': 'Jungiantis kažkas nepavyko. Bandykite dar kartą.',
+ 'Staff member not found': 'Darbuotojas nerastas',
+ 'Staff record not found': 'Darbuotojo įrašas nerastas',
+ 'Student not found': 'Mokinys nerastas',
+ 'Student not found in this school year': 'Mokinys šiais mokslo metais nerastas',
+ 'Student not found or not active': 'Mokinys nerastas arba neaktyvus',
+ 'Term not found': 'Pusmetis nerastas',
+ 'Thanks — your data is unchanged, so this has been recorded as reviewed and confirmed correct.': 'Ačiū: jūsų duomenys nepasikeitė, todėl užregistruota, kad jie peržiūrėti ir patvirtinti kaip '
+                                                                                                  'teisingi.',
+ "That Google account isn't linked to a School Connect account yet. Make sure you picked the Google account matching your school email, or sign in with your username and password instead. If this keeps happening, contact your school's admin office.": 'Ši '
+                                                                                                                                                                                                                                                           '„Google“ '
+                                                                                                                                                                                                                                                           'paskyra '
+                                                                                                                                                                                                                                                           'dar '
+                                                                                                                                                                                                                                                           'nesusieta '
+                                                                                                                                                                                                                                                           'su '
+                                                                                                                                                                                                                                                           '„School '
+                                                                                                                                                                                                                                                           'Connect“ '
+                                                                                                                                                                                                                                                           'paskyra. '
+                                                                                                                                                                                                                                                           'Įsitikinkite, '
+                                                                                                                                                                                                                                                           'kad '
+                                                                                                                                                                                                                                                           'pasirinkote '
+                                                                                                                                                                                                                                                           '„Google“ '
+                                                                                                                                                                                                                                                           'paskyrą '
+                                                                                                                                                                                                                                                           'su '
+                                                                                                                                                                                                                                                           'mokyklos '
+                                                                                                                                                                                                                                                           'el. '
+                                                                                                                                                                                                                                                           'pašto '
+                                                                                                                                                                                                                                                           'adresu, '
+                                                                                                                                                                                                                                                           'arba '
+                                                                                                                                                                                                                                                           'prisijunkite '
+                                                                                                                                                                                                                                                           'prisijungimo '
+                                                                                                                                                                                                                                                           'vardu '
+                                                                                                                                                                                                                                                           'ir '
+                                                                                                                                                                                                                                                           'slaptažodžiu. '
+                                                                                                                                                                                                                                                           'Jei '
+                                                                                                                                                                                                                                                           'tai '
+                                                                                                                                                                                                                                                           'kartojasi, '
+                                                                                                                                                                                                                                                           'kreipkitės '
+                                                                                                                                                                                                                                                           'į '
+                                                                                                                                                                                                                                                           'mokyklos '
+                                                                                                                                                                                                                                                           'raštinę.',
+ 'That email is already in use': 'Šis el. pašto adresas jau naudojamas',
+ 'That roll order is already used in this form group': 'Šis eilės numeris dienyne šioje klasėje jau naudojamas',
+ 'That user could not be found.': 'Šis naudotojas nerastas.',
+ 'That username is already taken': 'Šis prisijungimo vardas jau užimtas',
+ 'The attendance code "{code}" isn\'t available to your role.': 'Lankomumo kodas „{code}“ jūsų vaidmeniui neprieinamas.',
+ 'The school server gave an unexpected answer. Please try again later.': 'Mokyklos serveris pateikė netikėtą atsakymą. Bandykite vėliau.',
+ 'The selected student could not be found.': 'Pasirinktas mokinys nerastas.',
+ 'The virtual classroom closed at {time}.': 'Virtuali klasė užsidarė {time}.',
+ 'The virtual classroom feature is disabled for this school.': 'Virtuali klasė šioje mokykloje išjungta.',
+ 'The virtual classroom opens 10 minutes before class starts, at {time}.': 'Virtuali klasė atsidaro likus 10 minučių iki pamokos pradžios, {time}.',
+ 'This account uses two-step verification, which the app does not support yet. Please sign in on the school website.': 'Ši paskyra naudoja dviejų veiksmų patvirtinimą, kurio programėlė dar '
+                                                                                                                       'nepalaiko. Prisijunkite mokyklos svetainėje.',
+ 'This is not an impersonation session.': 'Tai ne sesija, kurioje esate prisijungę kito asmens vardu.',
+ 'This person is already linked to this family': 'Šis asmuo jau susietas su šia šeima',
+ 'This person is already staff, or those initials are taken': 'Šis asmuo jau yra darbuotojas arba šie inicialai jau užimti',
+ 'This removes every school from the list and signs this device out of them.': 'Visos mokyklos bus pašalintos iš sąrašo, o šis įrenginys bus atjungtas nuo jų visų.',
+ 'This report is not yet available.': 'Ši pažangos ataskaita dar neprieinama.',
+ 'This student is already enrolled in this school year': 'Šis mokinys šiais mokslo metais jau įrašytas',
+ 'Those initials are already taken': 'Šie inicialai jau užimti',
+ 'Timetable not found': 'Tvarkaraštis nerastas',
+ "Too many failed logins: please reset your password on the school website (Forgot Password), or ask your school's Gibbon administrator.": 'Per daug nepavykusių bandymų prisijungti: atkurkite '
+                                                                                                                                           'slaptažodį mokyklos svetainėje (Pamiršote slaptažodį?) '
+                                                                                                                                           'arba kreipkitės į savo mokyklos Gibbon administratorių.',
+ 'Type must be Positive or Negative.': 'Tipas turi būti Teigiamas arba Neigiamas.',
+ 'User not found': 'Naudotojas nerastas',
+ 'Virtual classroom is not configured for this school yet': 'Virtuali klasė šiai mokyklai dar nenustatyta',
+ 'You are already signed in as this user.': 'Jau esate prisijungę kaip šis naudotojas.',
+ 'You are not enrolled as a student in this lesson': 'Nesate įrašytas kaip šios pamokos mokinys',
+ 'You are not enrolled in this class': 'Nesate įrašytas į šią grupę',
+ 'You cannot delete your own account': 'Negalite ištrinti savo paskyros',
+ 'You do not have access to this report.': 'Neturite prieigos prie šios pažangos ataskaitos.',
+ "You do not have access to this student's profile.": 'Neturite prieigos prie šio mokinio profilio.',
+ "You do not have access to this student's reports.": 'Neturite prieigos prie šio mokinio pažangos ataskaitų.',
+ 'You do not hold that role': 'Neturite šio vaidmens',
+ "You don't have access to this class.": 'Neturite prieigos prie šios grupės.',
+ "You don't have access to this form group.": 'Neturite prieigos prie šios klasės.',
+ "You don't have access to this insight.": 'Neturite prieigos prie šios įžvalgos.',
+ "You're signed in, but this device couldn't save your sign-in. Please try again.": 'Prisijungėte, bet šiam įrenginiui nepavyko išsaugoti prisijungimo. Bandykite dar kartą.',
+ "Your request was submitted, but the new condition wasn't saved — both a name and a risk level are required to add one.": 'Prašymas pateiktas, bet nauja liga neišsaugota: jai pridėti reikia '
+                                                                                                                           'pavadinimo ir rizikos lygio.',
+ 'at least one number': 'bent vieną skaitmenį',
+ 'at least one punctuation mark or space': 'bent vieną skyrybos ženklą arba tarpą',
+ 'both an uppercase and a lowercase letter': 'didžiąją ir mažąją raidę',
+ 'e.g. {example}': 'pvz., {example}',
+ 'or': 'arba',
+ 'or enter a URL': 'arba įveskite adresą'}
 
 P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})'),
  'At least {count} character': ('Bent {count} simbolis', 'Bent {count} simboliai', 'Bent {count} simbolių'),
@@ -1002,7 +1175,8 @@ P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({c
  '{count} parent': ('Tėvai: {count}', 'Tėvai: {count}', 'Tėvai: {count}'),
  '{count} student this year is not in a family, so their parents are not counted.': ('Šių metų mokiniai be šeimos: {count}, todėl jų tėvai neskaičiuojami.',
                                                                                      'Šių metų mokiniai be šeimos: {count}, todėl jų tėvai neskaičiuojami.',
-                                                                                     'Šių metų mokiniai be šeimos: {count}, todėl jų tėvai neskaičiuojami.')}
+                                                                                     'Šių metų mokiniai be šeimos: {count}, todėl jų tėvai neskaičiuojami.'),
+ 'at least {count} character': ('bent {count} simbolį', 'bent {count} simbolius', 'bent {count} simbolių')}
 
 EXTRA = {'Present - Late': 'Atvyko - pavėlavo', 'Present - Offsite': 'Atvyko - ne mokykloje',
          'Formative': 'Formuojamasis', 'Summative': 'Apibendrinamasis', 'Not Classified': 'Neklasifikuota'}

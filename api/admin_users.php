@@ -128,22 +128,34 @@ function gibbonConnectPasswordPolicy(PDO $pdo): array {
 // Mirrors Gibbon's own doesPasswordMatchPolicy() logic exactly (alpha =
 // needs both an uppercase AND lowercase letter; numeric = needs a digit;
 // punctuation = needs a non-alphanumeric character OR a space). Returns a
-// list of unmet requirements — empty means the password passes.
+// list of unmet requirements — empty means the password passes. Each is
+// ['text' => English, 'key' => what the app translates (1.16.35), 'count'
+// for the length rule].
 function gibbonConnectPasswordErrors(string $password, array $policy): array {
     $errors = [];
     if (strlen($password) < $policy['minLength']) {
-        $errors[] = "at least {$policy['minLength']} characters";
+        $errors[] = ['text' => "at least {$policy['minLength']} characters", 'key' => 'at least {count} character', 'count' => (int) $policy['minLength']];
     }
     if ($policy['alpha'] && (!preg_match('/[A-Z]/', $password) || !preg_match('/[a-z]/', $password))) {
-        $errors[] = 'both an uppercase and a lowercase letter';
+        $errors[] = ['text' => 'both an uppercase and a lowercase letter', 'key' => 'both an uppercase and a lowercase letter'];
     }
     if ($policy['numeric'] && !preg_match('/[0-9]/', $password)) {
-        $errors[] = 'at least one number';
+        $errors[] = ['text' => 'at least one number', 'key' => 'at least one number'];
     }
     if ($policy['punctuation'] && !preg_match('/[^a-zA-Z0-9]/', $password) && strpos($password, ' ') === false) {
-        $errors[] = 'at least one punctuation mark or space';
+        $errors[] = ['text' => 'at least one punctuation mark or space', 'key' => 'at least one punctuation mark or space'];
     }
     return $errors;
+}
+
+/** The JSON error for a password that doesn't meet the policy. */
+function gibbonConnectPasswordError(array $errors): array {
+    return [
+        'success' => false,
+        'message' => 'Password must contain ' . implode(', ', array_column($errors, 'text')),
+        'messageKey' => 'Password must contain {requirements}.',
+        'messageParams' => ['requirements' => array_map(fn($e) => array_intersect_key($e, ['key' => 1, 'count' => 1]), $errors)],
+    ];
 }
 
 // ── Build gibbonRoleIDAll safely from client input ─────────────────────────
@@ -627,7 +639,7 @@ try {
         }
         $passwordErrors = gibbonConnectPasswordErrors($password, gibbonConnectPasswordPolicy($pdo));
         if (!empty($passwordErrors)) {
-            echo json_encode(['success' => false, 'message' => 'Password must contain ' . implode(', ', $passwordErrors)]);
+            echo json_encode(gibbonConnectPasswordError($passwordErrors));
             exit;
         }
 
@@ -948,7 +960,7 @@ try {
         }
         $passwordErrors = gibbonConnectPasswordErrors($newPassword, gibbonConnectPasswordPolicy($pdo));
         if (!empty($passwordErrors)) {
-            echo json_encode(['success' => false, 'message' => 'Password must contain ' . implode(', ', $passwordErrors)]);
+            echo json_encode(gibbonConnectPasswordError($passwordErrors));
             exit;
         }
 

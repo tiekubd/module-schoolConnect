@@ -947,7 +947,193 @@ T = {'A punctuation mark or space': 'علامة ترقيم أو مسافة',
  'Signed in before this term': 'سجّل الدخول قبل هذا الفصل الدراسي',
  'Signed in this school year': 'سجّل الدخول هذا العام الدراسي',
  'Signed in this term': 'سجّل الدخول هذا الفصل الدراسي',
- 'uses the app': 'يستخدم التطبيق'}
+ 'uses the app': 'يستخدم التطبيق',
+ 'A class with this name or short name already exists for this course': 'توجد بالفعل شعبة بهذا الاسم أو الاسم المختصر في هذا المنهج',
+ 'A course with this name already exists this year': 'يوجد بالفعل منهج بهذا الاسم هذا العام',
+ 'A server error occurred.': 'حدث خطأ في الخادم.',
+ 'A server error occurred. Please try again later.': 'حدث خطأ في الخادم. يُرجى المحاولة لاحقًا.',
+ 'A special day already exists on this date': 'يوجد بالفعل يوم خاص في هذا التاريخ',
+ 'Account is no longer active': 'هذا الحساب لم يعد نشطًا',
+ 'App version {version} ({build})': 'إصدار التطبيق {version} ({build})',
+ 'Attendance saved successfully': 'تم حفظ الحضور',
+ 'Class not found': 'لم يتم العثور على الشعبة',
+ 'Class not found.': 'لم يتم العثور على الشعبة.',
+ 'Clear recent schools?': 'مسح المدارس الأخيرة؟',
+ 'Connect': 'اتصال',
+ 'Could not connect to server': 'تعذّر الاتصال بالخادم',
+ 'Could not get Google credentials': 'تعذّر الحصول على بيانات اعتماد Google',
+ 'Could not get join link': 'تعذّر الحصول على رابط الانضمام',
+ 'Could not load children.': 'تعذّر تحميل الأبناء.',
+ 'Could not load data updates.': 'تعذّر تحميل تحديثات البيانات.',
+ 'Could not load family data.': 'تعذّر تحميل بيانات العائلة.',
+ 'Could not load finance data.': 'تعذّر تحميل البيانات المالية.',
+ 'Could not load invoice detail.': 'تعذّر تحميل تفاصيل الفاتورة.',
+ 'Could not load invoices.': 'تعذّر تحميل الفواتير.',
+ 'Could not load medical data.': 'تعذّر تحميل البيانات الطبية.',
+ 'Could not load message count.': 'تعذّر تحميل عدد الرسائل.',
+ 'Could not load messages.': 'تعذّر تحميل الرسائل.',
+ 'Could not load personal data.': 'تعذّر تحميل البيانات الشخصية.',
+ 'Could not load report file.': 'تعذّر تحميل ملف التقرير.',
+ 'Could not load reports.': 'تعذّر تحميل التقارير.',
+ 'Could not load staff data.': 'تعذّر تحميل بيانات الموظف.',
+ 'Could not submit family data update.': 'تعذّر إرسال تحديث بيانات العائلة.',
+ 'Could not submit finance data update.': 'تعذّر إرسال تحديث البيانات المالية.',
+ 'Could not submit medical data update.': 'تعذّر إرسال تحديث البيانات الطبية.',
+ 'Could not submit personal data update.': 'تعذّر إرسال تحديث البيانات الشخصية.',
+ 'Could not submit staff data update.': 'تعذّر إرسال تحديث بيانات الموظف.',
+ 'Course not found': 'لم يتم العثور على المنهج',
+ 'Duplicate homework records found — please contact your school admin': 'تم العثور على واجبات منزلية مكررة: يُرجى التواصل مع إدارة المدرسة',
+ 'Effort is not on the scale': 'الجهد ليس ضمن المقياس',
+ 'Enrolment not found': 'لم يتم العثور على التسجيل',
+ "Enter your school's Gibbon URL to get started": 'أدخل عنوان Gibbon الخاص بمدرستك للبدء',
+ 'Facility not found': 'لم يتم العثور على المرفق',
+ 'Family not found': 'لم يتم العثور على العائلة',
+ 'First name, surname, preferred name, and role are needed to generate a username': 'لإنشاء اسم مستخدم يلزم الاسم الأول واسم العائلة والاسم المفضل والدور',
+ 'Google email is not verified': 'البريد الإلكتروني في Google غير موثّق',
+ 'Google sign-in failed': 'فشل تسجيل الدخول باستخدام Google',
+ 'Google sign-in failed on this device ({error})': 'فشل تسجيل الدخول باستخدام Google على هذا الجهاز ({error})',
+ 'Grade is not on the scale': 'الدرجة ليست ضمن المقياس',
+ 'Invalid credentials': 'بيانات الدخول غير صحيحة',
+ 'Invalid or expired Google credentials': 'بيانات اعتماد Google غير صحيحة أو منتهية الصلاحية',
+ 'Lesson not found, or not accessible': 'لم يتم العثور على الدرس أو لا يمكن الوصول إليه',
+ 'Login failed': 'فشل تسجيل الدخول',
+ 'Login not permitted for this account': 'لا يُسمح بتسجيل الدخول لهذا الحساب',
+ 'Login not permitted for your role': 'لا يُسمح بتسجيل الدخول لدورك',
+ 'Mark must be a number': 'يجب أن تكون العلامة رقمًا',
+ 'More than one account uses this Google email. Please sign in with your username.': 'يستخدم أكثر من حساب هذا البريد الإلكتروني في Google. يُرجى تسجيل الدخول باسم المستخدم.',
+ 'No account found': 'لم يتم العثور على حساب',
+ 'No active school year': 'لا توجد سنة دراسية نشطة',
+ 'No active school year found': 'لم يتم العثور على سنة دراسية نشطة',
+ 'No homework record found to update': 'لم يتم العثور على واجب منزلي لتحديثه',
+ 'No matching account found for this Google email': 'لم يتم العثور على حساب بهذا البريد الإلكتروني في Google',
+ 'Not a student in this class': 'ليس طالبًا في هذه الشعبة',
+ 'Not permitted': 'غير مسموح',
+ 'Not permitted to change School Connect settings.': 'غير مسموح لك بتغيير إعدادات School Connect.',
+ 'Not permitted to enter grades for this class': 'غير مسموح لك بإدخال الدرجات لهذه الشعبة',
+ 'Not permitted to log behaviour records': 'غير مسموح لك بتسجيل السلوك',
+ 'Not permitted to search students': 'غير مسموح لك بالبحث عن الطلاب',
+ 'Not permitted to view markbook': 'غير مسموح لك بعرض سجل الدرجات',
+ 'Not permitted to view the master timetable': 'غير مسموح لك بعرض الجدول المدرسي العام',
+ 'Not permitted to view this child': 'غير مسموح لك بعرض هذا الابن',
+ 'Not permitted to view this markbook': 'غير مسموح لك بعرض سجل الدرجات هذا',
+ 'Not permitted to view this student': 'غير مسموح لك بعرض هذا الطالب',
+ 'Only Parent accounts can update family data.': 'يمكن لحسابات أولياء الأمور فقط تحديث بيانات العائلة.',
+ 'Only Parent accounts can update finance data.': 'يمكن لحسابات أولياء الأمور فقط تحديث البيانات المالية.',
+ 'Only Parent accounts can update medical data.': 'يمكن لحسابات أولياء الأمور فقط تحديث البيانات الطبية.',
+ "Only Parent accounts can view children's reports.": 'يمكن لحسابات أولياء الأمور فقط عرض تقارير الأبناء.',
+ 'Only Parent accounts can view invoices.': 'يمكن لحسابات أولياء الأمور فقط عرض الفواتير.',
+ 'Only Staff accounts can update staff data.': 'يمكن لحسابات الموظفين فقط تحديث بيانات الموظفين.',
+ 'Password must contain {requirements}.': 'يجب أن تحتوي كلمة المرور على {requirements}.',
+ 'Person not found': 'لم يتم العثور على الشخص',
+ 'Recent': 'الأخيرة',
+ 'Report file is missing on the server.': 'ملف التقرير غير موجود على الخادم.',
+ 'Report not found.': 'لم يتم العثور على التقرير.',
+ 'Role not found': 'لم يتم العثور على الدور',
+ 'School URL': 'عنوان المدرسة',
+ 'School year not found': 'لم يتم العثور على السنة الدراسية',
+ 'Session expired, please log in again': 'انتهت الجلسة، يُرجى تسجيل الدخول مرة أخرى',
+ 'Sign In': 'تسجيل الدخول',
+ 'Sign in with Google': 'تسجيل الدخول باستخدام Google',
+ 'Something went wrong while signing in. Please try again.': 'حدث خطأ أثناء تسجيل الدخول. يُرجى المحاولة مرة أخرى.',
+ 'Staff member not found': 'لم يتم العثور على الموظف',
+ 'Staff record not found': 'لم يتم العثور على سجل الموظف',
+ 'Student not found': 'لم يتم العثور على الطالب',
+ 'Student not found in this school year': 'لم يتم العثور على الطالب في هذه السنة الدراسية',
+ 'Student not found or not active': 'لم يتم العثور على الطالب أو أنه غير نشط',
+ 'Term not found': 'لم يتم العثور على الفصل الدراسي',
+ 'Thanks — your data is unchanged, so this has been recorded as reviewed and confirmed correct.': 'شكرًا: لم تتغير بياناتك، لذا تم تسجيلها على أنها رُوجعت وتأكدت صحتها.',
+ "That Google account isn't linked to a School Connect account yet. Make sure you picked the Google account matching your school email, or sign in with your username and password instead. If this keeps happening, contact your school's admin office.": 'حساب '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'هذا '
+                                                                                                                                                                                                                                                           'غير '
+                                                                                                                                                                                                                                                           'مرتبط '
+                                                                                                                                                                                                                                                           'بعد '
+                                                                                                                                                                                                                                                           'بحساب '
+                                                                                                                                                                                                                                                           'School '
+                                                                                                                                                                                                                                                           'Connect. '
+                                                                                                                                                                                                                                                           'تأكد '
+                                                                                                                                                                                                                                                           'من '
+                                                                                                                                                                                                                                                           'اختيار '
+                                                                                                                                                                                                                                                           'حساب '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'الخاص '
+                                                                                                                                                                                                                                                           'ببريدك '
+                                                                                                                                                                                                                                                           'الإلكتروني '
+                                                                                                                                                                                                                                                           'المدرسي، '
+                                                                                                                                                                                                                                                           'أو '
+                                                                                                                                                                                                                                                           'سجّل '
+                                                                                                                                                                                                                                                           'الدخول '
+                                                                                                                                                                                                                                                           'باسم '
+                                                                                                                                                                                                                                                           'المستخدم '
+                                                                                                                                                                                                                                                           'وكلمة '
+                                                                                                                                                                                                                                                           'المرور. '
+                                                                                                                                                                                                                                                           'إذا '
+                                                                                                                                                                                                                                                           'تكرر '
+                                                                                                                                                                                                                                                           'ذلك، '
+                                                                                                                                                                                                                                                           'فتواصل '
+                                                                                                                                                                                                                                                           'مع '
+                                                                                                                                                                                                                                                           'إدارة '
+                                                                                                                                                                                                                                                           'المدرسة.',
+ 'That email is already in use': 'هذا البريد الإلكتروني مستخدم بالفعل',
+ 'That roll order is already used in this form group': 'ترتيب القائمة هذا مستخدم بالفعل في هذا الصف الدراسي',
+ 'That user could not be found.': 'لم يتم العثور على هذا المستخدم.',
+ 'That username is already taken': 'اسم المستخدم هذا مستخدم بالفعل',
+ 'The attendance code "{code}" isn\'t available to your role.': 'رمز الحضور "{code}" غير متاح لدورك.',
+ 'The school server gave an unexpected answer. Please try again later.': 'أعطى خادم المدرسة ردًا غير متوقع. يُرجى المحاولة لاحقًا.',
+ 'The selected student could not be found.': 'لم يتم العثور على الطالب المحدد.',
+ 'The virtual classroom closed at {time}.': 'أُغلق الفصل الافتراضي في الساعة {time}.',
+ 'The virtual classroom feature is disabled for this school.': 'الفصل الافتراضي معطّل في هذه المدرسة.',
+ 'The virtual classroom opens 10 minutes before class starts, at {time}.': 'يُفتح الفصل الافتراضي قبل بدء الحصة بـ 10 دقائق، في الساعة {time}.',
+ 'This account uses two-step verification, which the app does not support yet. Please sign in on the school website.': 'يستخدم هذا الحساب التحقق بخطوتين، ولا يدعمه التطبيق بعد. يُرجى تسجيل الدخول من '
+                                                                                                                       'موقع المدرسة.',
+ 'This is not an impersonation session.': 'هذه ليست جلسة دخول باسم مستخدم آخر.',
+ 'This person is already linked to this family': 'هذا الشخص مرتبط بالفعل بهذه العائلة',
+ 'This person is already staff, or those initials are taken': 'هذا الشخص من الموظفين بالفعل، أو أن هذه الحروف البادئة مستخدمة بالفعل',
+ 'This removes every school from the list and signs this device out of them.': 'سيؤدي ذلك إلى إزالة كل المدارس من القائمة وتسجيل خروج هذا الجهاز منها جميعًا.',
+ 'This report is not yet available.': 'هذا التقرير غير متاح بعد.',
+ 'This student is already enrolled in this school year': 'هذا الطالب مسجّل بالفعل في هذه السنة الدراسية',
+ 'Those initials are already taken': 'هذه الحروف البادئة مستخدمة بالفعل',
+ 'Timetable not found': 'لم يتم العثور على الجدول المدرسي',
+ "Too many failed logins: please reset your password on the school website (Forgot Password), or ask your school's Gibbon administrator.": 'محاولات دخول فاشلة كثيرة جدًا: أعد تعيين كلمة المرور من '
+                                                                                                                                           'موقع المدرسة (هل نسيت كلمة المرور؟) أو اطلب المساعدة من '
+                                                                                                                                           'مسؤول Gibbon في مدرستك.',
+ 'Type must be Positive or Negative.': 'يجب أن يكون النوع إيجابيًا أو سلبيًا.',
+ 'User not found': 'لم يتم العثور على المستخدم',
+ 'Virtual classroom is not configured for this school yet': 'لم يتم إعداد الفصل الافتراضي لهذه المدرسة بعد',
+ 'You are already signed in as this user.': 'أنت مسجّل الدخول بالفعل بهذا المستخدم.',
+ 'You are not enrolled as a student in this lesson': 'لست مسجّلًا كطالب في هذا الدرس',
+ 'You are not enrolled in this class': 'لست مسجّلًا في هذه الشعبة',
+ 'You cannot delete your own account': 'لا يمكنك حذف حسابك',
+ 'You do not have access to this report.': 'ليس لديك صلاحية الوصول إلى هذا التقرير.',
+ "You do not have access to this student's profile.": 'ليس لديك صلاحية الوصول إلى ملف هذا الطالب.',
+ "You do not have access to this student's reports.": 'ليس لديك صلاحية الوصول إلى تقارير هذا الطالب.',
+ 'You do not hold that role': 'ليس لديك هذا الدور',
+ "You don't have access to this class.": 'ليس لديك صلاحية الوصول إلى هذه الشعبة.',
+ "You don't have access to this form group.": 'ليس لديك صلاحية الوصول إلى هذا الصف الدراسي.',
+ "You don't have access to this insight.": 'ليس لديك صلاحية الوصول إلى هذه الإحصائية.',
+ "You're signed in, but this device couldn't save your sign-in. Please try again.": 'تم تسجيل دخولك، لكن هذا الجهاز لم يتمكن من حفظ تسجيل الدخول. يُرجى المحاولة مرة أخرى.',
+ "Your request was submitted, but the new condition wasn't saved — both a name and a risk level are required to add one.": 'تم إرسال طلبك، لكن لم يتم حفظ الحالة الصحية الجديدة: لإضافتها يلزم اسم '
+                                                                                                                           'ومستوى خطورة.',
+ 'at least one number': 'رقمًا واحدًا على الأقل',
+ 'at least one punctuation mark or space': 'علامة ترقيم أو مسافة واحدة على الأقل',
+ 'both an uppercase and a lowercase letter': 'حرفًا كبيرًا وحرفًا صغيرًا',
+ 'e.g. {example}': 'مثل {example}',
+ 'or': 'أو',
+ 'or enter a URL': 'أو أدخل عنوانًا',
+ 'The selected column does not exist, or you do not have access to it.': 'العمود المحدد غير موجود، أو ليس لديك صلاحية الوصول إليه.',
+ 'Your request was completed successfully. An administrator will process your request as soon as possible. You will not see the updated data in the system until it has been processed.': 'تم إكمال '
+                                                                                                                                                                                          'طلبك بنجاح. '
+                                                                                                                                                                                          'سيعالج أحد '
+                                                                                                                                                                                          'المسؤولين '
+                                                                                                                                                                                          'طلبك في '
+                                                                                                                                                                                          'أقرب وقت '
+                                                                                                                                                                                          'ممكن. لن '
+                                                                                                                                                                                          'ترى '
+                                                                                                                                                                                          'البيانات '
+                                                                                                                                                                                          'المحدّثة في '
+                                                                                                                                                                                          'النظام حتى '
+                                                                                                                                                                                          'تتم '
+                                                                                                                                                                                          'معالجتها.'}
 
 P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف واحد على الأقل', 'حرفان على الأقل', '{count} أحرف على الأقل', '{count} حرفًا على الأقل', '{count} حرف على الأقل'),
  'Behaviour records saved for {count} student!': ('تم حفظ سجلات السلوك لـ {count} طالب!',
@@ -1120,7 +1306,8 @@ P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف 
                                                                                      'طلاب هذا العام غير المرتبطين بعائلة: {count}، لذا لا يُحتسب والداهم.',
                                                                                      'طلاب هذا العام غير المرتبطين بعائلة: {count}، لذا لا يُحتسب والداهم.',
                                                                                      'طلاب هذا العام غير المرتبطين بعائلة: {count}، لذا لا يُحتسب والداهم.',
-                                                                                     'طلاب هذا العام غير المرتبطين بعائلة: {count}، لذا لا يُحتسب والداهم.')}
+                                                                                     'طلاب هذا العام غير المرتبطين بعائلة: {count}، لذا لا يُحتسب والداهم.'),
+ 'at least {count} character': ('{count} حرف على الأقل', 'حرف واحد على الأقل', 'حرفان على الأقل', '{count} أحرف على الأقل', '{count} حرفًا على الأقل', '{count} حرف على الأقل')}
 
 GAPS = {'Auto-Enrol Courses?': 'التسجيل التلقائي في المناهج؟',
  'Data Updates': 'تحديثات البيانات',

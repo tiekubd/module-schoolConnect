@@ -1068,7 +1068,198 @@ T = {'A punctuation mark or space': 'Un signe de puntuació o un espai',
  'Signed in before this term': "Sessió iniciada abans d'aquest trimestre",
  'Signed in this school year': 'Sessió iniciada aquest curs',
  'Signed in this term': 'Sessió iniciada aquest trimestre',
- 'uses the app': "fa servir l'app"}
+ 'uses the app': "fa servir l'app",
+ 'A class with this name or short name already exists for this course': 'Ja hi ha una classe amb aquest nom o nom curt en aquesta matèria',
+ 'A course with this name already exists this year': 'Ja hi ha una matèria amb aquest nom aquest curs',
+ 'A server error occurred.': "S'ha produït un error al servidor.",
+ 'A server error occurred. Please try again later.': "S'ha produït un error al servidor. Torneu-ho a provar més tard.",
+ 'A special day already exists on this date': 'Ja hi ha un dia especial en aquesta data',
+ 'Account is no longer active': 'Aquest compte ja no és actiu',
+ 'App version {version} ({build})': "Versió de l'app {version} ({build})",
+ 'Attendance saved successfully': 'Assistència desada',
+ 'Class not found': "No s'ha trobat la classe",
+ 'Class not found.': "No s'ha trobat la classe.",
+ 'Clear recent schools?': 'Voleu esborrar les escoles recents?',
+ 'Connect': 'Connecta',
+ 'Could not connect to server': "No s'ha pogut connectar amb el servidor",
+ 'Could not get Google credentials': "No s'han pogut obtenir les credencials de Google",
+ 'Could not get join link': "No s'ha pogut obtenir l'enllaç per entrar",
+ 'Could not load children.': "No s'han pogut carregar els fills.",
+ 'Could not load data updates.': "No s'han pogut carregar les actualitzacions de dades.",
+ 'Could not load family data.': "No s'han pogut carregar les dades de la família.",
+ 'Could not load finance data.': "No s'han pogut carregar les dades financeres.",
+ 'Could not load invoice detail.': "No s'ha pogut carregar el detall de la factura.",
+ 'Could not load invoices.': "No s'han pogut carregar les factures.",
+ 'Could not load medical data.': "No s'han pogut carregar les dades mèdiques.",
+ 'Could not load message count.': "No s'ha pogut carregar el nombre de missatges.",
+ 'Could not load messages.': "No s'han pogut carregar els missatges.",
+ 'Could not load personal data.': "No s'han pogut carregar les dades personals.",
+ 'Could not load report file.': "No s'ha pogut carregar el fitxer del butlletí.",
+ 'Could not load reports.': "No s'han pogut carregar els butlletins.",
+ 'Could not load staff data.': "No s'han pogut carregar les dades del personal.",
+ 'Could not submit family data update.': "No s'ha pogut enviar l'actualització de les dades de la família.",
+ 'Could not submit finance data update.': "No s'ha pogut enviar l'actualització de les dades financeres.",
+ 'Could not submit medical data update.': "No s'ha pogut enviar l'actualització de les dades mèdiques.",
+ 'Could not submit personal data update.': "No s'ha pogut enviar l'actualització de les dades personals.",
+ 'Could not submit staff data update.': "No s'ha pogut enviar l'actualització de les dades del personal.",
+ 'Course not found': "No s'ha trobat la matèria",
+ 'Duplicate homework records found — please contact your school admin': "S'han trobat deures duplicats: poseu-vos en contacte amb l'administració de l'escola",
+ 'Effort is not on the scale': "L'esforç no és a l'escala",
+ 'Enrolment not found': "No s'ha trobat la matrícula",
+ "Enter your school's Gibbon URL to get started": "Escriviu l'adreça del Gibbon de la vostra escola per començar",
+ 'Facility not found': "No s'ha trobat la instal·lació",
+ 'Family not found': "No s'ha trobat la família",
+ 'First name, surname, preferred name, and role are needed to generate a username': "Per generar un nom d'usuari calen el nom, els cognoms, el nom preferit i el rol",
+ 'Google email is not verified': 'El correu de Google no està verificat',
+ 'Google sign-in failed': "No s'ha pogut iniciar la sessió amb Google",
+ 'Google sign-in failed on this device ({error})': "No s'ha pogut iniciar la sessió amb Google en aquest dispositiu ({error})",
+ 'Grade is not on the scale': "La qualificació no és a l'escala",
+ 'Invalid credentials': 'Credencials no vàlides',
+ 'Invalid or expired Google credentials': 'Credencials de Google no vàlides o caducades',
+ 'Lesson not found, or not accessible': "No s'ha trobat la lliçó o no hi teniu accés",
+ 'Login failed': "No s'ha pogut iniciar la sessió",
+ 'Login not permitted for this account': 'Aquest compte no té permís per iniciar la sessió',
+ 'Login not permitted for your role': 'El vostre rol no té permís per iniciar la sessió',
+ 'Mark must be a number': 'La nota ha de ser un nombre',
+ 'More than one account uses this Google email. Please sign in with your username.': "Hi ha més d'un compte amb aquest correu de Google. Inicieu la sessió amb el vostre nom d'usuari.",
+ 'No account found': "No s'ha trobat cap compte",
+ 'No active school year': 'No hi ha cap curs escolar actiu',
+ 'No active school year found': "No s'ha trobat cap curs escolar actiu",
+ 'No homework record found to update': "No s'han trobat deures per actualitzar",
+ 'No matching account found for this Google email': "No s'ha trobat cap compte amb aquest correu de Google",
+ 'Not a student in this class': "No és alumne d'aquesta classe",
+ 'Not permitted': 'No teniu permís',
+ 'Not permitted to change School Connect settings.': 'No teniu permís per canviar la configuració de School Connect.',
+ 'Not permitted to enter grades for this class': 'No teniu permís per posar notes en aquesta classe',
+ 'Not permitted to log behaviour records': 'No teniu permís per registrar comportaments',
+ 'Not permitted to search students': 'No teniu permís per cercar alumnes',
+ 'Not permitted to view markbook': 'No teniu permís per veure el quadern de notes',
+ 'Not permitted to view the master timetable': "No teniu permís per veure l'horari general",
+ 'Not permitted to view this child': 'No teniu permís per veure aquest fill o filla',
+ 'Not permitted to view this markbook': 'No teniu permís per veure aquest quadern de notes',
+ 'Not permitted to view this student': 'No teniu permís per veure aquest alumne',
+ 'Only Parent accounts can update family data.': 'Només els comptes de responsables poden actualitzar les dades de la família.',
+ 'Only Parent accounts can update finance data.': 'Només els comptes de responsables poden actualitzar les dades financeres.',
+ 'Only Parent accounts can update medical data.': 'Només els comptes de responsables poden actualitzar les dades mèdiques.',
+ "Only Parent accounts can view children's reports.": 'Només els comptes de responsables poden veure els butlletins dels fills.',
+ 'Only Parent accounts can view invoices.': 'Només els comptes de responsables poden veure les factures.',
+ 'Only Staff accounts can update staff data.': 'Només els comptes del personal poden actualitzar les dades del personal.',
+ 'Password must contain {requirements}.': 'La contrasenya ha de contenir {requirements}.',
+ 'Person not found': "No s'ha trobat la persona",
+ 'Recent': 'Recents',
+ 'Report file is missing on the server.': 'El fitxer del butlletí no és al servidor.',
+ 'Report not found.': "No s'ha trobat el butlletí.",
+ 'Role not found': "No s'ha trobat el rol",
+ 'School URL': "Adreça de l'escola",
+ 'School year not found': "No s'ha trobat el curs escolar",
+ 'Session expired, please log in again': 'La sessió ha caducat; torneu a iniciar la sessió',
+ 'Sign In': 'Inicia la sessió',
+ 'Sign in with Google': 'Inicia la sessió amb Google',
+ 'Something went wrong while signing in. Please try again.': 'Alguna cosa ha fallat en iniciar la sessió. Torneu-ho a provar.',
+ 'Staff member not found': "No s'ha trobat el membre del personal",
+ 'Staff record not found': "No s'ha trobat el registre del personal",
+ 'Student not found': "No s'ha trobat l'alumne",
+ 'Student not found in this school year': "No s'ha trobat l'alumne en aquest curs escolar",
+ 'Student not found or not active': "No s'ha trobat l'alumne o no és actiu",
+ 'Term not found': "No s'ha trobat el trimestre",
+ 'Thanks — your data is unchanged, so this has been recorded as reviewed and confirmed correct.': "Gràcies: les vostres dades no han canviat, així que s'han registrat com a revisades i confirmades "
+                                                                                                  'com a correctes.',
+ "That Google account isn't linked to a School Connect account yet. Make sure you picked the Google account matching your school email, or sign in with your username and password instead. If this keeps happening, contact your school's admin office.": 'Aquest '
+                                                                                                                                                                                                                                                           'compte '
+                                                                                                                                                                                                                                                           'de '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'encara '
+                                                                                                                                                                                                                                                           'no '
+                                                                                                                                                                                                                                                           'està '
+                                                                                                                                                                                                                                                           'enllaçat '
+                                                                                                                                                                                                                                                           'amb '
+                                                                                                                                                                                                                                                           'cap '
+                                                                                                                                                                                                                                                           'compte '
+                                                                                                                                                                                                                                                           'de '
+                                                                                                                                                                                                                                                           'School '
+                                                                                                                                                                                                                                                           'Connect. '
+                                                                                                                                                                                                                                                           'Assegureu-vos '
+                                                                                                                                                                                                                                                           'que '
+                                                                                                                                                                                                                                                           'heu '
+                                                                                                                                                                                                                                                           'triat '
+                                                                                                                                                                                                                                                           'el '
+                                                                                                                                                                                                                                                           'compte '
+                                                                                                                                                                                                                                                           'de '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'del '
+                                                                                                                                                                                                                                                           'vostre '
+                                                                                                                                                                                                                                                           'correu '
+                                                                                                                                                                                                                                                           'de '
+                                                                                                                                                                                                                                                           "l'escola, "
+                                                                                                                                                                                                                                                           'o '
+                                                                                                                                                                                                                                                           'inicieu '
+                                                                                                                                                                                                                                                           'la '
+                                                                                                                                                                                                                                                           'sessió '
+                                                                                                                                                                                                                                                           'amb '
+                                                                                                                                                                                                                                                           'el '
+                                                                                                                                                                                                                                                           'vostre '
+                                                                                                                                                                                                                                                           'nom '
+                                                                                                                                                                                                                                                           "d'usuari "
+                                                                                                                                                                                                                                                           'i '
+                                                                                                                                                                                                                                                           'contrasenya. '
+                                                                                                                                                                                                                                                           'Si '
+                                                                                                                                                                                                                                                           'continua '
+                                                                                                                                                                                                                                                           'passant, '
+                                                                                                                                                                                                                                                           'poseu-vos '
+                                                                                                                                                                                                                                                           'en '
+                                                                                                                                                                                                                                                           'contacte '
+                                                                                                                                                                                                                                                           'amb '
+                                                                                                                                                                                                                                                           'la '
+                                                                                                                                                                                                                                                           'secretaria '
+                                                                                                                                                                                                                                                           'de '
+                                                                                                                                                                                                                                                           "l'escola.",
+ 'That email is already in use': 'Aquest correu ja està en ús',
+ 'That roll order is already used in this form group': 'Aquest número de llista ja està en ús en aquest grup classe',
+ 'That user could not be found.': "No s'ha trobat aquest usuari.",
+ 'That username is already taken': "Aquest nom d'usuari ja està en ús",
+ 'The attendance code "{code}" isn\'t available to your role.': "El codi d'assistència «{code}» no està disponible per al vostre rol.",
+ 'The school server gave an unexpected answer. Please try again later.': "El servidor de l'escola ha donat una resposta inesperada. Torneu-ho a provar més tard.",
+ 'The selected student could not be found.': "No s'ha trobat l'alumne seleccionat.",
+ 'The virtual classroom closed at {time}.': "L'aula virtual va tancar a les {time}.",
+ 'The virtual classroom feature is disabled for this school.': "L'aula virtual està desactivada en aquesta escola.",
+ 'The virtual classroom opens 10 minutes before class starts, at {time}.': "L'aula virtual s'obre 10 minuts abans que comenci la classe, a les {time}.",
+ 'This account uses two-step verification, which the app does not support yet. Please sign in on the school website.': "Aquest compte fa servir la verificació en dos passos, que l'app encara no "
+                                                                                                                       "admet. Inicieu la sessió al lloc web de l'escola.",
+ 'This is not an impersonation session.': 'Aquesta no és una sessió de suplantació.',
+ 'This person is already linked to this family': 'Aquesta persona ja està enllaçada amb aquesta família',
+ 'This person is already staff, or those initials are taken': 'Aquesta persona ja forma part del personal, o aquestes inicials ja estan en ús',
+ 'This removes every school from the list and signs this device out of them.': "Això treu totes les escoles de la llista i tanca la sessió d'aquest dispositiu en totes.",
+ 'This report is not yet available.': 'Aquest butlletí encara no està disponible.',
+ 'This student is already enrolled in this school year': 'Aquest alumne ja està matriculat en aquest curs escolar',
+ 'Those initials are already taken': 'Aquestes inicials ja estan en ús',
+ 'Timetable not found': "No s'ha trobat l'horari",
+ "Too many failed logins: please reset your password on the school website (Forgot Password), or ask your school's Gibbon administrator.": "Massa intents d'inici de sessió fallits: restabliu la "
+                                                                                                                                           "contrasenya al lloc web de l'escola (Heu oblidat la "
+                                                                                                                                           "contrasenya?) o consulteu l'administrador del Gibbon de "
+                                                                                                                                           "l'escola.",
+ 'Type must be Positive or Negative.': 'El tipus ha de ser Positiu o Negatiu.',
+ 'User not found': "No s'ha trobat l'usuari",
+ 'Virtual classroom is not configured for this school yet': "L'aula virtual encara no està configurada en aquesta escola",
+ 'You are already signed in as this user.': 'Ja heu iniciat la sessió com a aquest usuari.',
+ 'You are not enrolled as a student in this lesson': 'No esteu matriculat com a alumne en aquesta lliçó',
+ 'You are not enrolled in this class': 'No esteu matriculat en aquesta classe',
+ 'You cannot delete your own account': 'No podeu suprimir el vostre propi compte',
+ 'You do not have access to this report.': 'No teniu accés a aquest butlletí.',
+ "You do not have access to this student's profile.": "No teniu accés al perfil d'aquest alumne.",
+ "You do not have access to this student's reports.": "No teniu accés als butlletins d'aquest alumne.",
+ 'You do not hold that role': 'No teniu aquest rol',
+ "You don't have access to this class.": 'No teniu accés a aquesta classe.',
+ "You don't have access to this form group.": 'No teniu accés a aquest grup classe.',
+ "You don't have access to this insight.": 'No teniu accés a aquesta estadística.',
+ "You're signed in, but this device couldn't save your sign-in. Please try again.": "Heu iniciat la sessió, però aquest dispositiu no l'ha pogut desar. Torneu-ho a provar.",
+ "Your request was submitted, but the new condition wasn't saved — both a name and a risk level are required to add one.": "La sol·licitud s'ha enviat, però no s'ha desat la nova afecció: per "
+                                                                                                                           'afegir-la calen un nom i un nivell de risc.',
+ 'at least one number': 'almenys un número',
+ 'at least one punctuation mark or space': 'almenys un signe de puntuació o un espai',
+ 'both an uppercase and a lowercase letter': 'una lletra majúscula i una minúscula',
+ 'e.g. {example}': 'p. ex. {example}',
+ 'or': 'o',
+ 'or enter a URL': 'o escriviu una adreça'}
 
 P = {'All {count} class done for today': ("S'ha acabat la classe d'avui", "S'han acabat les {count} classes d'avui"),
  'At least {count} character': ('Com a mínim {count} caràcter', 'Com a mínim {count} caràcters'),
@@ -1128,7 +1319,8 @@ P = {'All {count} class done for today': ("S'ha acabat la classe d'avui", "S'han
  '{count} family uses the app': ("{count} família fa servir l'app", "{count} famílies fan servir l'app"),
  '{count} parent': ('{count} responsable', '{count} responsables'),
  '{count} student this year is not in a family, so their parents are not counted.': ("{count} alumne d'aquest curs no és en cap família, així que no se'n compten els responsables.",
-                                                                                     "{count} alumnes d'aquest curs no són en cap família, així que no se'n compten els responsables.")}
+                                                                                     "{count} alumnes d'aquest curs no són en cap família, així que no se'n compten els responsables."),
+ 'at least {count} character': ('almenys {count} caràcter', 'almenys {count} caràcters')}
 
 EXTRA = {'Present - Late': 'Present - Retard', 'Present - Offsite': 'Present - Fora del centre',
          'Formative': 'Formativa', 'Summative': 'Sumativa', 'Not Classified': 'Sense classificar'}

@@ -998,7 +998,201 @@ T = {'A punctuation mark or space': 'Interpunkcijski znak ili razmak',
  'Signed in before this term': 'Prijava prije ovog polugodišta',
  'Signed in this school year': 'Prijava ove školske godine',
  'Signed in this term': 'Prijava ovog polugodišta',
- 'uses the app': 'koristi aplikaciju'}
+ 'uses the app': 'koristi aplikaciju',
+ 'A class with this name or short name already exists for this course': 'Za ovaj predmet već postoji grupa s tim nazivom ili kraticom',
+ 'A course with this name already exists this year': 'Ove godine već postoji predmet s tim nazivom',
+ 'A server error occurred.': 'Došlo je do pogreške na poslužitelju.',
+ 'A server error occurred. Please try again later.': 'Došlo je do pogreške na poslužitelju. Pokušajte ponovno kasnije.',
+ 'A special day already exists on this date': 'Na taj datum već postoji poseban dan',
+ 'Account is no longer active': 'Ovaj račun više nije aktivan',
+ 'App version {version} ({build})': 'Verzija aplikacije {version} ({build})',
+ 'Attendance saved successfully': 'Prisutnost je spremljena',
+ 'Class not found': 'Grupa nije pronađena',
+ 'Class not found.': 'Grupa nije pronađena.',
+ 'Clear recent schools?': 'Izbrisati nedavne škole?',
+ 'Connect': 'Poveži se',
+ 'Could not connect to server': 'Povezivanje s poslužiteljem nije uspjelo',
+ 'Could not get Google credentials': 'Nije moguće dohvatiti Googleove podatke za prijavu',
+ 'Could not get join link': 'Nije moguće dohvatiti poveznicu za pridruživanje',
+ 'Could not load children.': 'Nije moguće učitati djecu.',
+ 'Could not load data updates.': 'Nije moguće učitati ažuriranja podataka.',
+ 'Could not load family data.': 'Nije moguće učitati podatke o obitelji.',
+ 'Could not load finance data.': 'Nije moguće učitati financijske podatke.',
+ 'Could not load invoice detail.': 'Nije moguće učitati pojedinosti računa.',
+ 'Could not load invoices.': 'Nije moguće učitati račune.',
+ 'Could not load medical data.': 'Nije moguće učitati medicinske podatke.',
+ 'Could not load message count.': 'Nije moguće učitati broj poruka.',
+ 'Could not load messages.': 'Nije moguće učitati poruke.',
+ 'Could not load personal data.': 'Nije moguće učitati osobne podatke.',
+ 'Could not load report file.': 'Nije moguće učitati datoteku izvještaja.',
+ 'Could not load reports.': 'Nije moguće učitati izvještaje.',
+ 'Could not load staff data.': 'Nije moguće učitati podatke o djelatniku.',
+ 'Could not submit family data update.': 'Nije moguće poslati ažuriranje podataka o obitelji.',
+ 'Could not submit finance data update.': 'Nije moguće poslati ažuriranje financijskih podataka.',
+ 'Could not submit medical data update.': 'Nije moguće poslati ažuriranje medicinskih podataka.',
+ 'Could not submit personal data update.': 'Nije moguće poslati ažuriranje osobnih podataka.',
+ 'Could not submit staff data update.': 'Nije moguće poslati ažuriranje podataka o djelatniku.',
+ 'Course not found': 'Predmet nije pronađen',
+ 'Duplicate homework records found — please contact your school admin': 'Pronađene su dvostruke domaće zadaće: obratite se tajništvu škole',
+ 'Effort is not on the scale': 'Trud nije na ljestvici',
+ 'Enrolment not found': 'Upis nije pronađen',
+ "Enter your school's Gibbon URL to get started": 'Unesite Gibbon adresu svoje škole za početak',
+ 'Facility not found': 'Objekt nije pronađen',
+ 'Family not found': 'Obitelj nije pronađena',
+ 'First name, surname, preferred name, and role are needed to generate a username': 'Za izradu korisničkog imena potrebni su ime, prezime, željeno ime i uloga',
+ 'Google email is not verified': 'Googleova adresa e-pošte nije potvrđena',
+ 'Google sign-in failed': 'Prijava putem Googlea nije uspjela',
+ 'Google sign-in failed on this device ({error})': 'Prijava putem Googlea nije uspjela na ovom uređaju ({error})',
+ 'Grade is not on the scale': 'Ocjena nije na ljestvici',
+ 'Invalid credentials': 'Neispravni podaci za prijavu',
+ 'Invalid or expired Google credentials': 'Neispravni ili istekli Googleovi podaci za prijavu',
+ 'Lesson not found, or not accessible': 'Sat nije pronađen ili nije dostupan',
+ 'Login failed': 'Prijava nije uspjela',
+ 'Login not permitted for this account': 'Prijava nije dopuštena za ovaj račun',
+ 'Login not permitted for your role': 'Prijava nije dopuštena za vašu ulogu',
+ 'Mark must be a number': 'Ocjena mora biti broj',
+ 'More than one account uses this Google email. Please sign in with your username.': 'Više računa koristi ovu Googleovu adresu e-pošte. Prijavite se svojim korisničkim imenom.',
+ 'No account found': 'Račun nije pronađen',
+ 'No active school year': 'Nema aktivne školske godine',
+ 'No active school year found': 'Aktivna školska godina nije pronađena',
+ 'No homework record found to update': 'Nije pronađena domaća zadaća za ažuriranje',
+ 'No matching account found for this Google email': 'Nije pronađen račun s ovom Googleovom adresom e-pošte',
+ 'Not a student in this class': 'Nije učenik ove grupe',
+ 'Not permitted': 'Nije dopušteno',
+ 'Not permitted to change School Connect settings.': 'Nemate dopuštenje za promjenu postavki aplikacije School Connect.',
+ 'Not permitted to enter grades for this class': 'Nemate dopuštenje za unos ocjena za ovu grupu',
+ 'Not permitted to log behaviour records': 'Nemate dopuštenje za bilježenje ponašanja',
+ 'Not permitted to search students': 'Nemate dopuštenje za pretraživanje učenika',
+ 'Not permitted to view markbook': 'Nemate dopuštenje za pregled imenika ocjena',
+ 'Not permitted to view the master timetable': 'Nemate dopuštenje za pregled općeg rasporeda',
+ 'Not permitted to view this child': 'Nemate dopuštenje za pregled ovog djeteta',
+ 'Not permitted to view this markbook': 'Nemate dopuštenje za pregled ovog imenika ocjena',
+ 'Not permitted to view this student': 'Nemate dopuštenje za pregled ovog učenika',
+ 'Only Parent accounts can update family data.': 'Samo roditeljski računi mogu ažurirati podatke o obitelji.',
+ 'Only Parent accounts can update finance data.': 'Samo roditeljski računi mogu ažurirati financijske podatke.',
+ 'Only Parent accounts can update medical data.': 'Samo roditeljski računi mogu ažurirati medicinske podatke.',
+ "Only Parent accounts can view children's reports.": 'Samo roditeljski računi mogu vidjeti izvještaje djece.',
+ 'Only Parent accounts can view invoices.': 'Samo roditeljski računi mogu vidjeti račune.',
+ 'Only Staff accounts can update staff data.': 'Samo računi djelatnika mogu ažurirati podatke o djelatnicima.',
+ 'Password must contain {requirements}.': 'Lozinka mora sadržavati {requirements}.',
+ 'Person not found': 'Osoba nije pronađena',
+ 'Recent': 'Nedavno',
+ 'Report file is missing on the server.': 'Datoteka izvještaja nedostaje na poslužitelju.',
+ 'Report not found.': 'Izvještaj nije pronađen.',
+ 'Role not found': 'Uloga nije pronađena',
+ 'School URL': 'Adresa škole',
+ 'School year not found': 'Školska godina nije pronađena',
+ 'Session expired, please log in again': 'Sesija je istekla, prijavite se ponovno',
+ 'Sign In': 'Prijava',
+ 'Sign in with Google': 'Prijava putem Googlea',
+ 'Something went wrong while signing in. Please try again.': 'Nešto je pošlo po zlu tijekom prijave. Pokušajte ponovno.',
+ 'Staff member not found': 'Djelatnik nije pronađen',
+ 'Staff record not found': 'Zapis o djelatniku nije pronađen',
+ 'Student not found': 'Učenik nije pronađen',
+ 'Student not found in this school year': 'Učenik nije pronađen u ovoj školskoj godini',
+ 'Student not found or not active': 'Učenik nije pronađen ili nije aktivan',
+ 'Term not found': 'Polugodište nije pronađeno',
+ 'Thanks — your data is unchanged, so this has been recorded as reviewed and confirmed correct.': 'Hvala: vaši se podaci nisu promijenili, pa je zabilježeno da su pregledani i potvrđeni kao točni.',
+ "That Google account isn't linked to a School Connect account yet. Make sure you picked the Google account matching your school email, or sign in with your username and password instead. If this keeps happening, contact your school's admin office.": 'Taj '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'račun '
+                                                                                                                                                                                                                                                           'još '
+                                                                                                                                                                                                                                                           'nije '
+                                                                                                                                                                                                                                                           'povezan '
+                                                                                                                                                                                                                                                           's '
+                                                                                                                                                                                                                                                           'računom '
+                                                                                                                                                                                                                                                           'School '
+                                                                                                                                                                                                                                                           'Connect. '
+                                                                                                                                                                                                                                                           'Provjerite '
+                                                                                                                                                                                                                                                           'jeste '
+                                                                                                                                                                                                                                                           'li '
+                                                                                                                                                                                                                                                           'odabrali '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'račun '
+                                                                                                                                                                                                                                                           'svoje '
+                                                                                                                                                                                                                                                           'školske '
+                                                                                                                                                                                                                                                           'adrese '
+                                                                                                                                                                                                                                                           'e-pošte '
+                                                                                                                                                                                                                                                           'ili '
+                                                                                                                                                                                                                                                           'se '
+                                                                                                                                                                                                                                                           'prijavite '
+                                                                                                                                                                                                                                                           'korisničkim '
+                                                                                                                                                                                                                                                           'imenom '
+                                                                                                                                                                                                                                                           'i '
+                                                                                                                                                                                                                                                           'lozinkom. '
+                                                                                                                                                                                                                                                           'Ako '
+                                                                                                                                                                                                                                                           'se '
+                                                                                                                                                                                                                                                           'to '
+                                                                                                                                                                                                                                                           'ponavlja, '
+                                                                                                                                                                                                                                                           'obratite '
+                                                                                                                                                                                                                                                           'se '
+                                                                                                                                                                                                                                                           'tajništvu '
+                                                                                                                                                                                                                                                           'škole.',
+ 'That email is already in use': 'Ta adresa e-pošte već se koristi',
+ 'That roll order is already used in this form group': 'Taj redni broj u imeniku već se koristi u ovom razrednom odjelu',
+ 'That user could not be found.': 'Taj korisnik nije pronađen.',
+ 'That username is already taken': 'To korisničko ime već je zauzeto',
+ 'The attendance code "{code}" isn\'t available to your role.': 'Oznaka prisutnosti „{code}” nije dostupna za vašu ulogu.',
+ 'The school server gave an unexpected answer. Please try again later.': 'Poslužitelj škole dao je neočekivan odgovor. Pokušajte ponovno kasnije.',
+ 'The selected student could not be found.': 'Odabrani učenik nije pronađen.',
+ 'The virtual classroom closed at {time}.': 'Virtualna učionica zatvorila se u {time}.',
+ 'The virtual classroom feature is disabled for this school.': 'Virtualna učionica isključena je za ovu školu.',
+ 'The virtual classroom opens 10 minutes before class starts, at {time}.': 'Virtualna učionica otvara se 10 minuta prije početka sata, u {time}.',
+ 'This account uses two-step verification, which the app does not support yet. Please sign in on the school website.': 'Ovaj račun koristi provjeru u dva koraka, koju aplikacija još ne podržava. '
+                                                                                                                       'Prijavite se na web-stranici škole.',
+ 'This is not an impersonation session.': 'Ovo nije sesija u kojoj ste prijavljeni kao druga osoba.',
+ 'This person is already linked to this family': 'Ova je osoba već povezana s ovom obitelji',
+ 'This person is already staff, or those initials are taken': 'Ova je osoba već djelatnik ili su ti inicijali već zauzeti',
+ 'This removes every school from the list and signs this device out of them.': 'Time se sve škole uklanjaju s popisa i ovaj se uređaj odjavljuje iz svih.',
+ 'This report is not yet available.': 'Ovaj izvještaj još nije dostupan.',
+ 'This student is already enrolled in this school year': 'Ovaj je učenik već upisan u ovu školsku godinu',
+ 'Those initials are already taken': 'Ti su inicijali već zauzeti',
+ 'Timetable not found': 'Raspored nije pronađen',
+ "Too many failed logins: please reset your password on the school website (Forgot Password), or ask your school's Gibbon administrator.": 'Previše neuspjelih prijava: ponovno postavite lozinku na '
+                                                                                                                                           'web-stranici škole (Zaboravljena lozinka?) ili se obratite '
+                                                                                                                                           'Gibbon administratoru svoje škole.',
+ 'Type must be Positive or Negative.': 'Vrsta mora biti Pozitivno ili Negativno.',
+ 'User not found': 'Korisnik nije pronađen',
+ 'Virtual classroom is not configured for this school yet': 'Virtualna učionica još nije postavljena za ovu školu',
+ 'You are already signed in as this user.': 'Već ste prijavljeni kao taj korisnik.',
+ 'You are not enrolled as a student in this lesson': 'Niste upisani kao učenik na ovaj sat',
+ 'You are not enrolled in this class': 'Niste upisani u ovu grupu',
+ 'You cannot delete your own account': 'Ne možete izbrisati vlastiti račun',
+ 'You do not have access to this report.': 'Nemate pristup ovom izvještaju.',
+ "You do not have access to this student's profile.": 'Nemate pristup profilu ovog učenika.',
+ "You do not have access to this student's reports.": 'Nemate pristup izvještajima ovog učenika.',
+ 'You do not hold that role': 'Nemate tu ulogu',
+ "You don't have access to this class.": 'Nemate pristup ovoj grupi.',
+ "You don't have access to this form group.": 'Nemate pristup ovom razrednom odjelu.',
+ "You don't have access to this insight.": 'Nemate pristup ovoj analitici.',
+ "You're signed in, but this device couldn't save your sign-in. Please try again.": 'Prijavljeni ste, ali ovaj uređaj nije mogao spremiti vašu prijavu. Pokušajte ponovno.',
+ "Your request was submitted, but the new condition wasn't saved — both a name and a risk level are required to add one.": 'Vaš je zahtjev poslan, ali novo stanje nije spremljeno: za dodavanje su '
+                                                                                                                           'potrebni naziv i razina rizika.',
+ 'at least one number': 'barem jednu znamenku',
+ 'at least one punctuation mark or space': 'barem jedan interpunkcijski znak ili razmak',
+ 'both an uppercase and a lowercase letter': 'veliko i malo slovo',
+ 'e.g. {example}': 'npr. {example}',
+ 'or': 'ili',
+ 'or enter a URL': 'ili unesite adresu',
+ 'Your request was completed successfully. An administrator will process your request as soon as possible. You will not see the updated data in the system until it has been processed.': 'Vaš je '
+                                                                                                                                                                                          'zahtjev '
+                                                                                                                                                                                          'uspješno '
+                                                                                                                                                                                          'poslan. '
+                                                                                                                                                                                          'Administrator '
+                                                                                                                                                                                          'će ga '
+                                                                                                                                                                                          'obraditi '
+                                                                                                                                                                                          'što je '
+                                                                                                                                                                                          'prije '
+                                                                                                                                                                                          'moguće. '
+                                                                                                                                                                                          'Ažurirane '
+                                                                                                                                                                                          'podatke '
+                                                                                                                                                                                          'nećete '
+                                                                                                                                                                                          'vidjeti u '
+                                                                                                                                                                                          'sustavu dok '
+                                                                                                                                                                                          'se zahtjev '
+                                                                                                                                                                                          'ne obradi.',
+ 'Cannot login during maintenance mode.': 'Prijava nije moguća tijekom održavanja.',
+ 'The specified date is in the future: it must be today or earlier.': 'Navedeni datum je u budućnosti: mora biti današnji ili raniji.'}
 
 P = {'All {count} class done for today': ('Današnja nastava je završena ({count} sat)', 'Današnja nastava je završena ({count} sata)', 'Današnja nastava je završena ({count} sati)'),
  'At least {count} character': ('Barem {count} znak', 'Barem {count} znaka', 'Barem {count} znakova'),
@@ -1068,7 +1262,8 @@ P = {'All {count} class done for today': ('Današnja nastava je završena ({coun
  '{count} parent': ('Roditelji: {count}', 'Roditelji: {count}', 'Roditelji: {count}'),
  '{count} student this year is not in a family, so their parents are not counted.': ('Ovogodišnji učenici bez obitelji: {count}, pa se njihovi roditelji ne broje.',
                                                                                      'Ovogodišnji učenici bez obitelji: {count}, pa se njihovi roditelji ne broje.',
-                                                                                     'Ovogodišnji učenici bez obitelji: {count}, pa se njihovi roditelji ne broje.')}
+                                                                                     'Ovogodišnji učenici bez obitelji: {count}, pa se njihovi roditelji ne broje.'),
+ 'at least {count} character': ('najmanje {count} znak', 'najmanje {count} znaka', 'najmanje {count} znakova')}
 
 EXTRA = {'Present - Late': 'Prisutan - kasni', 'Present - Offsite': 'Prisutan - izvan škole',
          'Formative': 'Formativno', 'Summative': 'Sumativno', 'Not Classified': 'Nerazvrstano'}

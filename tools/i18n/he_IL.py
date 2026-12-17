@@ -919,7 +919,192 @@ T = {'A punctuation mark or space': 'סימן פיסוק או רווח',
  'Signed in before this term': 'התחבר לפני המחצית הזו',
  'Signed in this school year': 'התחבר בשנת הלימודים הזו',
  'Signed in this term': 'התחבר במחצית הזו',
- 'uses the app': 'משתמש באפליקציה'}
+ 'uses the app': 'משתמש באפליקציה',
+ 'A class with this name or short name already exists for this course': 'כבר קיימת קבוצת לימוד בשם או בשם המקוצר הזה במקצוע הזה',
+ 'A course with this name already exists this year': 'כבר קיים מקצוע בשם הזה השנה',
+ 'A server error occurred.': 'אירעה שגיאה בשרת.',
+ 'A server error occurred. Please try again later.': 'אירעה שגיאה בשרת. נסו שוב מאוחר יותר.',
+ 'A special day already exists on this date': 'כבר קיים יום מיוחד בתאריך הזה',
+ 'Account is no longer active': 'החשבון הזה כבר אינו פעיל',
+ 'App version {version} ({build})': 'גרסת האפליקציה {version} ({build})',
+ 'Attendance saved successfully': 'הנוכחות נשמרה',
+ 'Class not found': 'קבוצת הלימוד לא נמצאה',
+ 'Class not found.': 'קבוצת הלימוד לא נמצאה.',
+ 'Clear recent schools?': 'לנקות את בתי הספר האחרונים?',
+ 'Connect': 'התחברות',
+ 'Could not connect to server': 'לא ניתן להתחבר לשרת',
+ 'Could not get Google credentials': 'לא ניתן לקבל את פרטי ההתחברות של Google',
+ 'Could not get join link': 'לא ניתן לקבל את הקישור להצטרפות',
+ 'Could not load children.': 'לא ניתן לטעון את הילדים.',
+ 'Could not load data updates.': 'לא ניתן לטעון את עדכוני הנתונים.',
+ 'Could not load family data.': 'לא ניתן לטעון את נתוני המשפחה.',
+ 'Could not load finance data.': 'לא ניתן לטעון את הנתונים הכספיים.',
+ 'Could not load invoice detail.': 'לא ניתן לטעון את פרטי החשבונית.',
+ 'Could not load invoices.': 'לא ניתן לטעון את החשבוניות.',
+ 'Could not load medical data.': 'לא ניתן לטעון את הנתונים הרפואיים.',
+ 'Could not load message count.': 'לא ניתן לטעון את מספר ההודעות.',
+ 'Could not load messages.': 'לא ניתן לטעון את ההודעות.',
+ 'Could not load personal data.': 'לא ניתן לטעון את הנתונים האישיים.',
+ 'Could not load report file.': 'לא ניתן לטעון את קובץ התעודה.',
+ 'Could not load reports.': 'לא ניתן לטעון את התעודות.',
+ 'Could not load staff data.': 'לא ניתן לטעון את נתוני איש הצוות.',
+ 'Could not submit family data update.': 'לא ניתן לשלוח את עדכון נתוני המשפחה.',
+ 'Could not submit finance data update.': 'לא ניתן לשלוח את עדכון הנתונים הכספיים.',
+ 'Could not submit medical data update.': 'לא ניתן לשלוח את עדכון הנתונים הרפואיים.',
+ 'Could not submit personal data update.': 'לא ניתן לשלוח את עדכון הנתונים האישיים.',
+ 'Could not submit staff data update.': 'לא ניתן לשלוח את עדכון נתוני איש הצוות.',
+ 'Course not found': 'המקצוע לא נמצא',
+ 'Duplicate homework records found — please contact your school admin': 'נמצאו שיעורי בית כפולים: פנו למזכירות בית הספר',
+ 'Effort is not on the scale': 'המאמץ אינו בסולם',
+ 'Enrolment not found': 'הרישום לא נמצא',
+ "Enter your school's Gibbon URL to get started": 'הזינו את כתובת ה-Gibbon של בית הספר כדי להתחיל',
+ 'Facility not found': 'המתקן לא נמצא',
+ 'Family not found': 'המשפחה לא נמצאה',
+ 'First name, surname, preferred name, and role are needed to generate a username': 'כדי ליצור שם משתמש נדרשים שם פרטי, שם משפחה, שם מועדף ותפקיד',
+ 'Google email is not verified': 'כתובת הדוא״ל של Google לא אומתה',
+ 'Google sign-in failed': 'ההתחברות עם Google נכשלה',
+ 'Google sign-in failed on this device ({error})': 'ההתחברות עם Google נכשלה במכשיר הזה ({error})',
+ 'Grade is not on the scale': 'הציון אינו בסולם',
+ 'Invalid credentials': 'פרטי ההתחברות שגויים',
+ 'Invalid or expired Google credentials': 'פרטי ההתחברות של Google שגויים או שפג תוקפם',
+ 'Lesson not found, or not accessible': 'השיעור לא נמצא או שאין גישה אליו',
+ 'Login failed': 'ההתחברות נכשלה',
+ 'Login not permitted for this account': 'החשבון הזה אינו מורשה להתחבר',
+ 'Login not permitted for your role': 'התפקיד שלכם אינו מורשה להתחבר',
+ 'Mark must be a number': 'הציון חייב להיות מספר',
+ 'More than one account uses this Google email. Please sign in with your username.': 'יותר מחשבון אחד משתמש בכתובת ה-Google הזו. התחברו עם שם המשתמש שלכם.',
+ 'No account found': 'לא נמצא חשבון',
+ 'No active school year': 'אין שנת לימודים פעילה',
+ 'No active school year found': 'לא נמצאה שנת לימודים פעילה',
+ 'No homework record found to update': 'לא נמצאו שיעורי בית לעדכון',
+ 'No matching account found for this Google email': 'לא נמצא חשבון עם כתובת ה-Google הזו',
+ 'Not a student in this class': 'אינו תלמיד בקבוצת הלימוד הזו',
+ 'Not permitted': 'אין הרשאה',
+ 'Not permitted to change School Connect settings.': 'אין לכם הרשאה לשנות את ההגדרות של School Connect.',
+ 'Not permitted to enter grades for this class': 'אין לכם הרשאה להזין ציונים לקבוצת הלימוד הזו',
+ 'Not permitted to log behaviour records': 'אין לכם הרשאה לרשום התנהגות',
+ 'Not permitted to search students': 'אין לכם הרשאה לחפש תלמידים',
+ 'Not permitted to view markbook': 'אין לכם הרשאה לצפות ביומן הציונים',
+ 'Not permitted to view the master timetable': 'אין לכם הרשאה לצפות במערכת השעות הכללית',
+ 'Not permitted to view this child': 'אין לכם הרשאה לצפות בילד הזה',
+ 'Not permitted to view this markbook': 'אין לכם הרשאה לצפות ביומן הציונים הזה',
+ 'Not permitted to view this student': 'אין לכם הרשאה לצפות בתלמיד הזה',
+ 'Only Parent accounts can update family data.': 'רק חשבונות הורים יכולים לעדכן את נתוני המשפחה.',
+ 'Only Parent accounts can update finance data.': 'רק חשבונות הורים יכולים לעדכן את הנתונים הכספיים.',
+ 'Only Parent accounts can update medical data.': 'רק חשבונות הורים יכולים לעדכן את הנתונים הרפואיים.',
+ "Only Parent accounts can view children's reports.": 'רק חשבונות הורים יכולים לצפות בתעודות הילדים.',
+ 'Only Parent accounts can view invoices.': 'רק חשבונות הורים יכולים לצפות בחשבוניות.',
+ 'Only Staff accounts can update staff data.': 'רק חשבונות צוות יכולים לעדכן את נתוני הצוות.',
+ 'Password must contain {requirements}.': 'הסיסמה חייבת לכלול {requirements}.',
+ 'Person not found': 'האדם לא נמצא',
+ 'Recent': 'אחרונים',
+ 'Report file is missing on the server.': 'קובץ התעודה חסר בשרת.',
+ 'Report not found.': 'התעודה לא נמצאה.',
+ 'Role not found': 'התפקיד לא נמצא',
+ 'School URL': 'כתובת בית הספר',
+ 'School year not found': 'שנת הלימודים לא נמצאה',
+ 'Session expired, please log in again': 'פג תוקף ההתחברות, התחברו שוב',
+ 'Sign In': 'כניסה',
+ 'Sign in with Google': 'כניסה עם Google',
+ 'Something went wrong while signing in. Please try again.': 'משהו השתבש בזמן ההתחברות. נסו שוב.',
+ 'Staff member not found': 'איש הצוות לא נמצא',
+ 'Staff record not found': 'רשומת איש הצוות לא נמצאה',
+ 'Student not found': 'התלמיד לא נמצא',
+ 'Student not found in this school year': 'התלמיד לא נמצא בשנת הלימודים הזו',
+ 'Student not found or not active': 'התלמיד לא נמצא או שאינו פעיל',
+ 'Term not found': 'המחצית לא נמצאה',
+ 'Thanks — your data is unchanged, so this has been recorded as reviewed and confirmed correct.': 'תודה: הנתונים שלכם לא השתנו, ולכן נרשם שהם נבדקו ואושרו כנכונים.',
+ "That Google account isn't linked to a School Connect account yet. Make sure you picked the Google account matching your school email, or sign in with your username and password instead. If this keeps happening, contact your school's admin office.": 'חשבון '
+                                                                                                                                                                                                                                                           'ה-Google '
+                                                                                                                                                                                                                                                           'הזה '
+                                                                                                                                                                                                                                                           'עדיין '
+                                                                                                                                                                                                                                                           'לא '
+                                                                                                                                                                                                                                                           'מקושר '
+                                                                                                                                                                                                                                                           'לחשבון '
+                                                                                                                                                                                                                                                           'School '
+                                                                                                                                                                                                                                                           'Connect. '
+                                                                                                                                                                                                                                                           'ודאו '
+                                                                                                                                                                                                                                                           'שבחרתם '
+                                                                                                                                                                                                                                                           'את '
+                                                                                                                                                                                                                                                           'חשבון '
+                                                                                                                                                                                                                                                           'ה-Google '
+                                                                                                                                                                                                                                                           'של '
+                                                                                                                                                                                                                                                           'כתובת '
+                                                                                                                                                                                                                                                           'הדוא״ל '
+                                                                                                                                                                                                                                                           'של '
+                                                                                                                                                                                                                                                           'בית '
+                                                                                                                                                                                                                                                           'הספר, '
+                                                                                                                                                                                                                                                           'או '
+                                                                                                                                                                                                                                                           'התחברו '
+                                                                                                                                                                                                                                                           'עם '
+                                                                                                                                                                                                                                                           'שם '
+                                                                                                                                                                                                                                                           'המשתמש '
+                                                                                                                                                                                                                                                           'והסיסמה. '
+                                                                                                                                                                                                                                                           'אם '
+                                                                                                                                                                                                                                                           'זה '
+                                                                                                                                                                                                                                                           'ממשיך '
+                                                                                                                                                                                                                                                           'לקרות, '
+                                                                                                                                                                                                                                                           'פנו '
+                                                                                                                                                                                                                                                           'למזכירות '
+                                                                                                                                                                                                                                                           'בית '
+                                                                                                                                                                                                                                                           'הספר.',
+ 'That email is already in use': 'כתובת הדוא״ל הזו כבר בשימוש',
+ 'That roll order is already used in this form group': 'מספר היומן הזה כבר בשימוש בכיתת האם הזו',
+ 'That user could not be found.': 'המשתמש לא נמצא.',
+ 'That username is already taken': 'שם המשתמש הזה כבר תפוס',
+ 'The attendance code "{code}" isn\'t available to your role.': 'קוד הנוכחות "{code}" אינו זמין לתפקיד שלכם.',
+ 'The school server gave an unexpected answer. Please try again later.': 'שרת בית הספר החזיר תשובה לא צפויה. נסו שוב מאוחר יותר.',
+ 'The selected student could not be found.': 'התלמיד שנבחר לא נמצא.',
+ 'The virtual classroom closed at {time}.': 'הכיתה המקוונת נסגרה בשעה {time}.',
+ 'The virtual classroom feature is disabled for this school.': 'הכיתה המקוונת מושבתת בבית הספר הזה.',
+ 'The virtual classroom opens 10 minutes before class starts, at {time}.': 'הכיתה המקוונת נפתחת 10 דקות לפני תחילת השיעור, בשעה {time}.',
+ 'This account uses two-step verification, which the app does not support yet. Please sign in on the school website.': 'החשבון הזה משתמש באימות דו-שלבי, שהאפליקציה עדיין לא תומכת בו. התחברו באתר בית '
+                                                                                                                       'הספר.',
+ 'This is not an impersonation session.': 'זו לא התחברות בשם משתמש אחר.',
+ 'This person is already linked to this family': 'האדם הזה כבר מקושר למשפחה הזו',
+ 'This person is already staff, or those initials are taken': 'האדם הזה כבר איש צוות, או שראשי התיבות האלה כבר בשימוש',
+ 'This removes every school from the list and signs this device out of them.': 'כל בתי הספר יוסרו מהרשימה, והמכשיר הזה יתנתק מכולם.',
+ 'This report is not yet available.': 'התעודה הזו עדיין אינה זמינה.',
+ 'This student is already enrolled in this school year': 'התלמיד הזה כבר רשום בשנת הלימודים הזו',
+ 'Those initials are already taken': 'ראשי התיבות האלה כבר בשימוש',
+ 'Timetable not found': 'מערכת השעות לא נמצאה',
+ "Too many failed logins: please reset your password on the school website (Forgot Password), or ask your school's Gibbon administrator.": 'יותר מדי ניסיונות התחברות שנכשלו: אפסו את הסיסמה באתר בית '
+                                                                                                                                           'הספר (שכחת סיסמה?) או פנו למנהל ה-Gibbon של בית הספר.',
+ 'Type must be Positive or Negative.': 'הסוג חייב להיות חיובי או שלילי.',
+ 'User not found': 'המשתמש לא נמצא',
+ 'Virtual classroom is not configured for this school yet': 'הכיתה המקוונת עדיין לא הוגדרה בבית הספר הזה',
+ 'You are already signed in as this user.': 'אתם כבר מחוברים בתור המשתמש הזה.',
+ 'You are not enrolled as a student in this lesson': 'אינכם רשומים כתלמידים בשיעור הזה',
+ 'You are not enrolled in this class': 'אינכם רשומים לקבוצת הלימוד הזו',
+ 'You cannot delete your own account': 'אי אפשר למחוק את החשבון שלכם',
+ 'You do not have access to this report.': 'אין לכם גישה לתעודה הזו.',
+ "You do not have access to this student's profile.": 'אין לכם גישה לפרופיל של התלמיד הזה.',
+ "You do not have access to this student's reports.": 'אין לכם גישה לתעודות של התלמיד הזה.',
+ 'You do not hold that role': 'אין לכם את התפקיד הזה',
+ "You don't have access to this class.": 'אין לכם גישה לקבוצת הלימוד הזו.',
+ "You don't have access to this form group.": 'אין לכם גישה לכיתת האם הזו.',
+ "You don't have access to this insight.": 'אין לכם גישה לתובנה הזו.',
+ "You're signed in, but this device couldn't save your sign-in. Please try again.": 'התחברתם, אבל המכשיר הזה לא הצליח לשמור את ההתחברות. נסו שוב.',
+ "Your request was submitted, but the new condition wasn't saved — both a name and a risk level are required to add one.": 'הבקשה נשלחה, אבל המצב הרפואי החדש לא נשמר: כדי להוסיף אותו נדרשים שם ורמת '
+                                                                                                                           'סיכון.',
+ 'at least one number': 'לפחות ספרה אחת',
+ 'at least one punctuation mark or space': 'לפחות סימן פיסוק אחד או רווח',
+ 'both an uppercase and a lowercase letter': 'אות גדולה ואות קטנה',
+ 'e.g. {example}': 'לדוגמה {example}',
+ 'or': 'או',
+ 'or enter a URL': 'או הזינו כתובת',
+ 'Your request was completed successfully. An administrator will process your request as soon as possible. You will not see the updated data in the system until it has been processed.': 'הבקשה שלכם '
+                                                                                                                                                                                          'הושלמה '
+                                                                                                                                                                                          'בהצלחה. '
+                                                                                                                                                                                          'מנהל יטפל '
+                                                                                                                                                                                          'בה בהקדם '
+                                                                                                                                                                                          'האפשרי. '
+                                                                                                                                                                                          'הנתונים '
+                                                                                                                                                                                          'המעודכנים '
+                                                                                                                                                                                          'לא יופיעו '
+                                                                                                                                                                                          'במערכת עד '
+                                                                                                                                                                                          'שהבקשה '
+                                                                                                                                                                                          'תטופל.'}
 
 P = {'All {count} class done for today': ('השיעור של היום הסתיים', 'כל {count} השיעורים של היום הסתיימו'),
  'At least {count} character': ('לפחות תו אחד', 'לפחות {count} תווים'),
@@ -978,7 +1163,8 @@ P = {'All {count} class done for today': ('השיעור של היום הסתיי
  '{count} family uses the app': ('משפחות שמשתמשות באפליקציה: {count}', 'משפחות שמשתמשות באפליקציה: {count}'),
  '{count} parent': ('הורים: {count}', 'הורים: {count}'),
  '{count} student this year is not in a family, so their parents are not counted.': ('תלמידי השנה שאינם במשפחה: {count}, ולכן הוריהם אינם נספרים.',
-                                                                                     'תלמידי השנה שאינם במשפחה: {count}, ולכן הוריהם אינם נספרים.')}
+                                                                                     'תלמידי השנה שאינם במשפחה: {count}, ולכן הוריהם אינם נספרים.'),
+ 'at least {count} character': ('לפחות תו אחד', 'לפחות {count} תווים')}
 
 EXTRA = {'Present - Late': 'נוכחות - איחור', 'Present - Offsite': 'נוכחות - מחוץ לבית הספר',
          'Formative': 'מעצבת', 'Summative': 'מסכמת', 'Not Classified': 'לא מסווג'}

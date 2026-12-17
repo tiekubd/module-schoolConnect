@@ -1133,7 +1133,215 @@ T = {'A punctuation mark or space': 'کوئی رموزِ اوقاف کا نشا�
  'Signed in before this term': 'اس ٹرم سے پہلے لاگ اِن کیا',
  'Signed in this school year': 'اس تعلیمی سال لاگ اِن کیا',
  'Signed in this term': 'اس ٹرم لاگ اِن کیا',
- 'uses the app': 'ایپ استعمال کرتا ہے'}
+ 'uses the app': 'ایپ استعمال کرتا ہے',
+ 'A class with this name or short name already exists for this course': 'اس مضمون میں اس نام یا مختصر نام کی کلاس پہلے سے موجود ہے',
+ 'A course with this name already exists this year': 'اس سال اس نام کا مضمون پہلے سے موجود ہے',
+ 'A server error occurred.': 'سرور میں خرابی پیش آئی۔',
+ 'A server error occurred. Please try again later.': 'سرور میں خرابی پیش آئی۔ براہ کرم بعد میں دوبارہ کوشش کریں۔',
+ 'A special day already exists on this date': 'اس تاریخ پر پہلے سے ایک خاص دن موجود ہے',
+ 'Account is no longer active': 'یہ اکاؤنٹ اب فعال نہیں ہے',
+ 'App version {version} ({build})': 'ایپ ورژن {version} ({build})',
+ 'Attendance saved successfully': 'حاضری محفوظ ہو گئی',
+ 'Class not found': 'کلاس نہیں ملی',
+ 'Class not found.': 'کلاس نہیں ملی۔',
+ 'Clear recent schools?': 'حالیہ اسکول صاف کریں؟',
+ 'Connect': 'منسلک کریں',
+ 'Could not connect to server': 'سرور سے رابطہ نہیں ہو سکا',
+ 'Could not get Google credentials': 'Google کی لاگ اِن تفصیلات نہیں مل سکیں',
+ 'Could not get join link': 'شامل ہونے کا لنک نہیں مل سکا',
+ 'Could not load children.': 'بچوں کی معلومات لوڈ نہیں ہو سکیں۔',
+ 'Could not load data updates.': 'ڈیٹا اپ ڈیٹس لوڈ نہیں ہو سکیں۔',
+ 'Could not load family data.': 'خاندان کا ڈیٹا لوڈ نہیں ہو سکا۔',
+ 'Could not load finance data.': 'مالیاتی ڈیٹا لوڈ نہیں ہو سکا۔',
+ 'Could not load invoice detail.': 'انوائس کی تفصیل لوڈ نہیں ہو سکی۔',
+ 'Could not load invoices.': 'انوائسز لوڈ نہیں ہو سکیں۔',
+ 'Could not load medical data.': 'میڈیکل ڈیٹا لوڈ نہیں ہو سکا۔',
+ 'Could not load message count.': 'پیغامات کی تعداد لوڈ نہیں ہو سکی۔',
+ 'Could not load messages.': 'پیغامات لوڈ نہیں ہو سکے۔',
+ 'Could not load personal data.': 'ذاتی ڈیٹا لوڈ نہیں ہو سکا۔',
+ 'Could not load report file.': 'رپورٹ کارڈ کی فائل لوڈ نہیں ہو سکی۔',
+ 'Could not load reports.': 'رپورٹ کارڈ لوڈ نہیں ہو سکے۔',
+ 'Could not load staff data.': 'عملے کا ڈیٹا لوڈ نہیں ہو سکا۔',
+ 'Could not submit family data update.': 'خاندان کے ڈیٹا کی اپ ڈیٹ جمع نہیں ہو سکی۔',
+ 'Could not submit finance data update.': 'مالیاتی ڈیٹا کی اپ ڈیٹ جمع نہیں ہو سکی۔',
+ 'Could not submit medical data update.': 'میڈیکل ڈیٹا کی اپ ڈیٹ جمع نہیں ہو سکی۔',
+ 'Could not submit personal data update.': 'ذاتی ڈیٹا کی اپ ڈیٹ جمع نہیں ہو سکی۔',
+ 'Could not submit staff data update.': 'عملے کے ڈیٹا کی اپ ڈیٹ جمع نہیں ہو سکی۔',
+ 'Course not found': 'مضمون نہیں ملا',
+ 'Duplicate homework records found — please contact your school admin': 'ہوم ورک کے دوہرے ریکارڈ ملے ہیں: براہ کرم اسکول کے دفتر سے رابطہ کریں',
+ 'Effort is not on the scale': 'کوشش پیمانے پر نہیں ہے',
+ 'Enrolment not found': 'داخلہ نہیں ملا',
+ "Enter your school's Gibbon URL to get started": 'شروع کرنے کے لیے اپنے اسکول کا Gibbon پتہ درج کریں',
+ 'Facility not found': 'جگہ نہیں ملی',
+ 'Family not found': 'خاندان نہیں ملا',
+ 'First name, surname, preferred name, and role are needed to generate a username': 'یوزر نیم بنانے کے لیے پہلا نام، خاندانی نام، پسندیدہ نام اور کردار درکار ہیں',
+ 'Google email is not verified': 'Google ای میل کی تصدیق نہیں ہوئی',
+ 'Google sign-in failed': 'Google کے ذریعے لاگ اِن ناکام رہا',
+ 'Google sign-in failed on this device ({error})': 'اس ڈیوائس پر Google کے ذریعے لاگ اِن ناکام رہا ({error})',
+ 'Grade is not on the scale': 'گریڈ پیمانے پر نہیں ہے',
+ 'Invalid credentials': 'لاگ اِن کی تفصیلات درست نہیں',
+ 'Invalid or expired Google credentials': 'Google کی لاگ اِن تفصیلات درست نہیں یا ان کی میعاد ختم ہو چکی ہے',
+ 'Lesson not found, or not accessible': 'سبق نہیں ملا یا اس تک رسائی نہیں',
+ 'Login failed': 'لاگ اِن ناکام رہا',
+ 'Login not permitted for this account': 'اس اکاؤنٹ کو لاگ اِن کی اجازت نہیں',
+ 'Login not permitted for your role': 'آپ کے کردار کو لاگ اِن کی اجازت نہیں',
+ 'Mark must be a number': 'نمبر ایک عدد ہونا چاہیے',
+ 'More than one account uses this Google email. Please sign in with your username.': 'یہ Google ای میل ایک سے زیادہ اکاؤنٹس استعمال کرتے ہیں۔ براہ کرم اپنے یوزر نیم سے لاگ اِن کریں۔',
+ 'No account found': 'کوئی اکاؤنٹ نہیں ملا',
+ 'No active school year': 'کوئی فعال تعلیمی سال نہیں',
+ 'No active school year found': 'کوئی فعال تعلیمی سال نہیں ملا',
+ 'No homework record found to update': 'اپ ڈیٹ کرنے کے لیے کوئی ہوم ورک نہیں ملا',
+ 'No matching account found for this Google email': 'اس Google ای میل سے ملتا کوئی اکاؤنٹ نہیں ملا',
+ 'Not a student in this class': 'اس کلاس کا طالب علم نہیں',
+ 'Not permitted': 'اجازت نہیں',
+ 'Not permitted to change School Connect settings.': 'آپ کو School Connect کی سیٹنگز بدلنے کی اجازت نہیں۔',
+ 'Not permitted to enter grades for this class': 'آپ کو اس کلاس کے نمبر درج کرنے کی اجازت نہیں',
+ 'Not permitted to log behaviour records': 'آپ کو رویہ درج کرنے کی اجازت نہیں',
+ 'Not permitted to search students': 'آپ کو طلبہ تلاش کرنے کی اجازت نہیں',
+ 'Not permitted to view markbook': 'آپ کو مارک بک دیکھنے کی اجازت نہیں',
+ 'Not permitted to view the master timetable': 'آپ کو ماسٹر ٹائم ٹیبل دیکھنے کی اجازت نہیں',
+ 'Not permitted to view this child': 'آپ کو اس بچے کی معلومات دیکھنے کی اجازت نہیں',
+ 'Not permitted to view this markbook': 'آپ کو یہ مارک بک دیکھنے کی اجازت نہیں',
+ 'Not permitted to view this student': 'آپ کو اس طالب علم کی معلومات دیکھنے کی اجازت نہیں',
+ 'Only Parent accounts can update family data.': 'صرف والدین کے اکاؤنٹس خاندان کا ڈیٹا اپ ڈیٹ کر سکتے ہیں۔',
+ 'Only Parent accounts can update finance data.': 'صرف والدین کے اکاؤنٹس مالیاتی ڈیٹا اپ ڈیٹ کر سکتے ہیں۔',
+ 'Only Parent accounts can update medical data.': 'صرف والدین کے اکاؤنٹس میڈیکل ڈیٹا اپ ڈیٹ کر سکتے ہیں۔',
+ "Only Parent accounts can view children's reports.": 'صرف والدین کے اکاؤنٹس بچوں کے رپورٹ کارڈ دیکھ سکتے ہیں۔',
+ 'Only Parent accounts can view invoices.': 'صرف والدین کے اکاؤنٹس انوائسز دیکھ سکتے ہیں۔',
+ 'Only Staff accounts can update staff data.': 'صرف عملے کے اکاؤنٹس عملے کا ڈیٹا اپ ڈیٹ کر سکتے ہیں۔',
+ 'Password must contain {requirements}.': 'پاس ورڈ میں {requirements} ہونا ضروری ہے۔',
+ 'Person not found': 'فرد نہیں ملا',
+ 'Recent': 'حالیہ',
+ 'Report file is missing on the server.': 'رپورٹ کارڈ کی فائل سرور پر موجود نہیں۔',
+ 'Report not found.': 'رپورٹ کارڈ نہیں ملا۔',
+ 'Role not found': 'کردار نہیں ملا',
+ 'School URL': 'اسکول کا پتہ',
+ 'School year not found': 'تعلیمی سال نہیں ملا',
+ 'Session expired, please log in again': 'سیشن ختم ہو گیا، براہ کرم دوبارہ لاگ اِن کریں',
+ 'Sign In': 'لاگ اِن',
+ 'Sign in with Google': 'Google کے ذریعے لاگ اِن کریں',
+ 'Something went wrong while signing in. Please try again.': 'لاگ اِن کرتے ہوئے کچھ غلط ہو گیا۔ براہ کرم دوبارہ کوشش کریں۔',
+ 'Staff member not found': 'عملے کا رکن نہیں ملا',
+ 'Staff record not found': 'عملے کا ریکارڈ نہیں ملا',
+ 'Student not found': 'طالب علم نہیں ملا',
+ 'Student not found in this school year': 'اس تعلیمی سال میں طالب علم نہیں ملا',
+ 'Student not found or not active': 'طالب علم نہیں ملا یا فعال نہیں',
+ 'Term not found': 'ٹرم نہیں ملی',
+ 'Thanks — your data is unchanged, so this has been recorded as reviewed and confirmed correct.': 'شکریہ: آپ کا ڈیٹا تبدیل نہیں ہوا، اس لیے اسے جائزہ شدہ اور درست تصدیق شدہ کے طور پر درج کیا گیا ہے۔',
+ "That Google account isn't linked to a School Connect account yet. Make sure you picked the Google account matching your school email, or sign in with your username and password instead. If this keeps happening, contact your school's admin office.": 'یہ '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'اکاؤنٹ '
+                                                                                                                                                                                                                                                           'ابھی '
+                                                                                                                                                                                                                                                           'کسی '
+                                                                                                                                                                                                                                                           'School '
+                                                                                                                                                                                                                                                           'Connect '
+                                                                                                                                                                                                                                                           'اکاؤنٹ '
+                                                                                                                                                                                                                                                           'سے '
+                                                                                                                                                                                                                                                           'منسلک '
+                                                                                                                                                                                                                                                           'نہیں۔ '
+                                                                                                                                                                                                                                                           'یقین '
+                                                                                                                                                                                                                                                           'کر '
+                                                                                                                                                                                                                                                           'لیں '
+                                                                                                                                                                                                                                                           'کہ '
+                                                                                                                                                                                                                                                           'آپ '
+                                                                                                                                                                                                                                                           'نے '
+                                                                                                                                                                                                                                                           'اپنے '
+                                                                                                                                                                                                                                                           'اسکول '
+                                                                                                                                                                                                                                                           'ای '
+                                                                                                                                                                                                                                                           'میل '
+                                                                                                                                                                                                                                                           'والا '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'اکاؤنٹ '
+                                                                                                                                                                                                                                                           'چنا '
+                                                                                                                                                                                                                                                           'ہے، '
+                                                                                                                                                                                                                                                           'یا '
+                                                                                                                                                                                                                                                           'اپنے '
+                                                                                                                                                                                                                                                           'یوزر '
+                                                                                                                                                                                                                                                           'نیم '
+                                                                                                                                                                                                                                                           'اور '
+                                                                                                                                                                                                                                                           'پاس '
+                                                                                                                                                                                                                                                           'ورڈ '
+                                                                                                                                                                                                                                                           'سے '
+                                                                                                                                                                                                                                                           'لاگ '
+                                                                                                                                                                                                                                                           'اِن '
+                                                                                                                                                                                                                                                           'کریں۔ '
+                                                                                                                                                                                                                                                           'اگر '
+                                                                                                                                                                                                                                                           'یہ '
+                                                                                                                                                                                                                                                           'مسئلہ '
+                                                                                                                                                                                                                                                           'جاری '
+                                                                                                                                                                                                                                                           'رہے '
+                                                                                                                                                                                                                                                           'تو '
+                                                                                                                                                                                                                                                           'اسکول '
+                                                                                                                                                                                                                                                           'کے '
+                                                                                                                                                                                                                                                           'دفتر '
+                                                                                                                                                                                                                                                           'سے '
+                                                                                                                                                                                                                                                           'رابطہ '
+                                                                                                                                                                                                                                                           'کریں۔',
+ 'That email is already in use': 'یہ ای میل پہلے سے استعمال میں ہے',
+ 'That roll order is already used in this form group': 'یہ رول نمبر اس سیکشن میں پہلے سے استعمال میں ہے',
+ 'That user could not be found.': 'وہ صارف نہیں ملا۔',
+ 'That username is already taken': 'یہ یوزر نیم پہلے سے لیا جا چکا ہے',
+ 'The attendance code "{code}" isn\'t available to your role.': 'حاضری کا کوڈ "{code}" آپ کے کردار کے لیے دستیاب نہیں۔',
+ 'The school server gave an unexpected answer. Please try again later.': 'اسکول کے سرور نے غیر متوقع جواب دیا۔ براہ کرم بعد میں دوبارہ کوشش کریں۔',
+ 'The selected student could not be found.': 'منتخب طالب علم نہیں ملا۔',
+ 'The virtual classroom closed at {time}.': 'ورچوئل کلاس روم {time} پر بند ہو گیا۔',
+ 'The virtual classroom feature is disabled for this school.': 'اس اسکول کے لیے ورچوئل کلاس روم بند ہے۔',
+ 'The virtual classroom opens 10 minutes before class starts, at {time}.': 'ورچوئل کلاس روم کلاس شروع ہونے سے 10 منٹ پہلے، {time} پر کھلتا ہے۔',
+ 'This account uses two-step verification, which the app does not support yet. Please sign in on the school website.': 'یہ اکاؤنٹ دو مرحلوں والی تصدیق استعمال کرتا ہے، جو ایپ ابھی سپورٹ نہیں کرتی۔ '
+                                                                                                                       'براہ کرم اسکول کی ویب سائٹ پر لاگ اِن کریں۔',
+ 'This is not an impersonation session.': 'یہ کسی دوسرے صارف کے طور پر لاگ اِن کا سیشن نہیں۔',
+ 'This person is already linked to this family': 'یہ فرد پہلے سے اس خاندان سے منسلک ہے',
+ 'This person is already staff, or those initials are taken': 'یہ فرد پہلے سے عملے میں ہے، یا یہ ابتدائی حروف پہلے سے استعمال میں ہیں',
+ 'This removes every school from the list and signs this device out of them.': 'اس سے فہرست کے تمام اسکول ہٹ جائیں گے اور یہ ڈیوائس ان سب سے لاگ آؤٹ ہو جائے گی۔',
+ 'This report is not yet available.': 'یہ رپورٹ کارڈ ابھی دستیاب نہیں۔',
+ 'This student is already enrolled in this school year': 'یہ طالب علم اس تعلیمی سال میں پہلے سے داخل ہے',
+ 'Those initials are already taken': 'یہ ابتدائی حروف پہلے سے استعمال میں ہیں',
+ 'Timetable not found': 'ٹائم ٹیبل نہیں ملا',
+ "Too many failed logins: please reset your password on the school website (Forgot Password), or ask your school's Gibbon administrator.": 'بہت زیادہ ناکام لاگ اِن: اسکول کی ویب سائٹ پر اپنا پاس ورڈ '
+                                                                                                                                           'ری سیٹ کریں (کیا آپ پاس ورڈ بھول گئے ہیں؟)، یا اپنے اسکول '
+                                                                                                                                           'کے Gibbon ایڈمنسٹریٹر سے رابطہ کریں۔',
+ 'Type must be Positive or Negative.': 'قسم مثبت یا منفی ہونی چاہیے۔',
+ 'User not found': 'صارف نہیں ملا',
+ 'Virtual classroom is not configured for this school yet': 'اس اسکول کے لیے ورچوئل کلاس روم ابھی سیٹ نہیں کیا گیا',
+ 'You are already signed in as this user.': 'آپ پہلے سے اس صارف کے طور پر لاگ اِن ہیں۔',
+ 'You are not enrolled as a student in this lesson': 'آپ اس سبق میں بطور طالب علم داخل نہیں',
+ 'You are not enrolled in this class': 'آپ اس کلاس میں داخل نہیں',
+ 'You cannot delete your own account': 'آپ اپنا اکاؤنٹ حذف نہیں کر سکتے',
+ 'You do not have access to this report.': 'آپ کو اس رپورٹ کارڈ تک رسائی نہیں۔',
+ "You do not have access to this student's profile.": 'آپ کو اس طالب علم کی پروفائل تک رسائی نہیں۔',
+ "You do not have access to this student's reports.": 'آپ کو اس طالب علم کے رپورٹ کارڈز تک رسائی نہیں۔',
+ 'You do not hold that role': 'آپ کے پاس یہ کردار نہیں',
+ "You don't have access to this class.": 'آپ کو اس کلاس تک رسائی نہیں۔',
+ "You don't have access to this form group.": 'آپ کو اس سیکشن تک رسائی نہیں۔',
+ "You don't have access to this insight.": 'آپ کو ان اعداد و شمار تک رسائی نہیں۔',
+ "You're signed in, but this device couldn't save your sign-in. Please try again.": 'آپ لاگ اِن ہو گئے ہیں، لیکن یہ ڈیوائس آپ کا لاگ اِن محفوظ نہیں کر سکی۔ براہ کرم دوبارہ کوشش کریں۔',
+ "Your request was submitted, but the new condition wasn't saved — both a name and a risk level are required to add one.": 'آپ کی درخواست جمع ہو گئی، لیکن نئی بیماری محفوظ نہیں ہوئی: اسے شامل کرنے '
+                                                                                                                           'کے لیے نام اور خطرے کی سطح دونوں ضروری ہیں۔',
+ 'at least one number': 'کم از کم ایک ہندسہ',
+ 'at least one punctuation mark or space': 'کم از کم ایک رموزِ اوقاف یا خالی جگہ',
+ 'both an uppercase and a lowercase letter': 'ایک بڑا اور ایک چھوٹا حرف',
+ 'e.g. {example}': 'مثلاً {example}',
+ 'or': 'یا',
+ 'or enter a URL': 'یا پتہ درج کریں',
+ 'Your request was completed successfully. An administrator will process your request as soon as possible. You will not see the updated data in the system until it has been processed.': 'آپ کی '
+                                                                                                                                                                                          'درخواست '
+                                                                                                                                                                                          'کامیابی سے '
+                                                                                                                                                                                          'جمع ہو گئی۔ '
+                                                                                                                                                                                          'ایک '
+                                                                                                                                                                                          'ایڈمنسٹریٹر '
+                                                                                                                                                                                          'جلد از جلد '
+                                                                                                                                                                                          'اس پر '
+                                                                                                                                                                                          'کارروائی '
+                                                                                                                                                                                          'کرے گا۔ '
+                                                                                                                                                                                          'کارروائی '
+                                                                                                                                                                                          'مکمل ہونے '
+                                                                                                                                                                                          'تک آپ کو '
+                                                                                                                                                                                          'سسٹم میں اپ '
+                                                                                                                                                                                          'ڈیٹ شدہ '
+                                                                                                                                                                                          'ڈیٹا نظر '
+                                                                                                                                                                                          'نہیں آئے '
+                                                                                                                                                                                          'گا۔',
+ 'Cannot login during maintenance mode.': 'مینٹیننس کے دوران لاگ اِن نہیں ہو سکتا۔'}
 
 P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل ہو گیا', 'آج کے تمام {count} پیریڈ مکمل ہو گئے'),
  'At least {count} character': ('کم از کم {count} حرف', 'کم از کم {count} حروف'),
@@ -1193,7 +1401,8 @@ P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل
  '{count} family uses the app': ('{count} خاندان ایپ استعمال کرتا ہے', '{count} خاندان ایپ استعمال کرتے ہیں'),
  '{count} parent': ('{count} والد/والدہ', '{count} والدین'),
  '{count} student this year is not in a family, so their parents are not counted.': ('اس سال کا {count} طالب علم کسی خاندان میں نہیں، اس لیے اس کے والدین شمار نہیں کیے گئے۔',
-                                                                                     'اس سال کے {count} طلبہ کسی خاندان میں نہیں، اس لیے ان کے والدین شمار نہیں کیے گئے۔')}
+                                                                                     'اس سال کے {count} طلبہ کسی خاندان میں نہیں، اس لیے ان کے والدین شمار نہیں کیے گئے۔'),
+ 'at least {count} character': ('کم از کم {count} حرف', 'کم از کم {count} حروف')}
 
 EXTRA = {'Present - Late': 'حاضر - دیر سے', 'Present - Offsite': 'حاضر - اسکول سے باہر',
          'Formative': 'تشکیلی', 'Summative': 'مجموعی', 'Not Classified': 'غیر درجہ بند'}

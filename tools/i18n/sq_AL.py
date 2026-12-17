@@ -1067,7 +1067,204 @@ T = {'A punctuation mark or space': 'Një shenjë pikësimi ose hapësirë',
  'Signed in before this term': 'Ka hyrë para kësaj periudhe',
  'Signed in this school year': 'Ka hyrë këtë vit shkollor',
  'Signed in this term': 'Ka hyrë këtë periudhë',
- 'uses the app': 'përdor aplikacionin'}
+ 'uses the app': 'përdor aplikacionin',
+ 'A class with this name or short name already exists for this course': 'Ekziston tashmë një grup me këtë emër ose emër të shkurtër për këtë lëndë',
+ 'A course with this name already exists this year': 'Ekziston tashmë një lëndë me këtë emër këtë vit',
+ 'A server error occurred.': 'Ndodhi një gabim në server.',
+ 'A server error occurred. Please try again later.': 'Ndodhi një gabim në server. Provoni përsëri më vonë.',
+ 'A special day already exists on this date': 'Ekziston tashmë një ditë e veçantë në këtë datë',
+ 'Account is no longer active': 'Kjo llogari nuk është më aktive',
+ 'App version {version} ({build})': 'Versioni i aplikacionit {version} ({build})',
+ 'Attendance saved successfully': 'Prezenca u ruajt',
+ 'Class not found': 'Grupi nuk u gjet',
+ 'Class not found.': 'Grupi nuk u gjet.',
+ 'Clear recent schools?': 'Të fshihen shkollat e fundit?',
+ 'Connect': 'Lidhu',
+ 'Could not connect to server': 'Nuk u arrit lidhja me serverin',
+ 'Could not get Google credentials': 'Nuk u morën kredencialet e Google',
+ 'Could not get join link': "Nuk u mor lidhja për t'u bashkuar",
+ 'Could not load children.': 'Fëmijët nuk u ngarkuan.',
+ 'Could not load data updates.': 'Përditësimet e të dhënave nuk u ngarkuan.',
+ 'Could not load family data.': 'Të dhënat e familjes nuk u ngarkuan.',
+ 'Could not load finance data.': 'Të dhënat financiare nuk u ngarkuan.',
+ 'Could not load invoice detail.': 'Hollësitë e faturës nuk u ngarkuan.',
+ 'Could not load invoices.': 'Faturat nuk u ngarkuan.',
+ 'Could not load medical data.': 'Të dhënat mjekësore nuk u ngarkuan.',
+ 'Could not load message count.': 'Numri i mesazheve nuk u ngarkua.',
+ 'Could not load messages.': 'Mesazhet nuk u ngarkuan.',
+ 'Could not load personal data.': 'Të dhënat personale nuk u ngarkuan.',
+ 'Could not load report file.': 'Skedari i dëftesës nuk u ngarkua.',
+ 'Could not load reports.': 'Dëftesat nuk u ngarkuan.',
+ 'Could not load staff data.': 'Të dhënat e stafit nuk u ngarkuan.',
+ 'Could not submit family data update.': 'Përditësimi i të dhënave të familjes nuk u dërgua.',
+ 'Could not submit finance data update.': 'Përditësimi i të dhënave financiare nuk u dërgua.',
+ 'Could not submit medical data update.': 'Përditësimi i të dhënave mjekësore nuk u dërgua.',
+ 'Could not submit personal data update.': 'Përditësimi i të dhënave personale nuk u dërgua.',
+ 'Could not submit staff data update.': 'Përditësimi i të dhënave të stafit nuk u dërgua.',
+ 'Course not found': 'Lënda nuk u gjet',
+ 'Duplicate homework records found — please contact your school admin': 'U gjetën detyra shtëpie të dyfishta: kontaktoni administratën e shkollës',
+ 'Effort is not on the scale': 'Përpjekja nuk është në shkallë',
+ 'Enrolment not found': 'Regjistrimi nuk u gjet',
+ "Enter your school's Gibbon URL to get started": 'Shkruani adresën Gibbon të shkollës suaj për të filluar',
+ 'Facility not found': 'Objekti nuk u gjet',
+ 'Family not found': 'Familja nuk u gjet',
+ 'First name, surname, preferred name, and role are needed to generate a username': 'Për të krijuar një emër përdoruesi nevojiten emri, mbiemri, emri i preferuar dhe roli',
+ 'Google email is not verified': 'Email-i i Google nuk është verifikuar',
+ 'Google sign-in failed': 'Hyrja me Google dështoi',
+ 'Google sign-in failed on this device ({error})': 'Hyrja me Google dështoi në këtë pajisje ({error})',
+ 'Grade is not on the scale': 'Nota nuk është në shkallë',
+ 'Invalid credentials': 'Kredenciale të pasakta',
+ 'Invalid or expired Google credentials': 'Kredenciale të Google të pasakta ose të skaduara',
+ 'Lesson not found, or not accessible': 'Mësimi nuk u gjet ose nuk është i aksesueshëm',
+ 'Login failed': 'Hyrja dështoi',
+ 'Login not permitted for this account': 'Hyrja nuk lejohet për këtë llogari',
+ 'Login not permitted for your role': 'Hyrja nuk lejohet për rolin tuaj',
+ 'Mark must be a number': 'Nota duhet të jetë numër',
+ 'More than one account uses this Google email. Please sign in with your username.': 'Më shumë se një llogari përdor këtë email Google. Hyni me emrin e përdoruesit.',
+ 'No account found': 'Nuk u gjet asnjë llogari',
+ 'No active school year': 'Nuk ka vit shkollor aktiv',
+ 'No active school year found': 'Nuk u gjet asnjë vit shkollor aktiv',
+ 'No homework record found to update': "Nuk u gjet asnjë detyrë shtëpie për t'u përditësuar",
+ 'No matching account found for this Google email': 'Nuk u gjet asnjë llogari me këtë email Google',
+ 'Not a student in this class': 'Nuk është nxënës i këtij grupi',
+ 'Not permitted': 'Nuk lejohet',
+ 'Not permitted to change School Connect settings.': 'Nuk keni leje të ndryshoni cilësimet e School Connect.',
+ 'Not permitted to enter grades for this class': 'Nuk keni leje të vendosni nota për këtë grup',
+ 'Not permitted to log behaviour records': 'Nuk keni leje të regjistroni sjelljen',
+ 'Not permitted to search students': 'Nuk keni leje të kërkoni nxënës',
+ 'Not permitted to view markbook': 'Nuk keni leje të shihni regjistrin e notave',
+ 'Not permitted to view the master timetable': 'Nuk keni leje të shihni orarin e përgjithshëm',
+ 'Not permitted to view this child': 'Nuk keni leje të shihni këtë fëmijë',
+ 'Not permitted to view this markbook': 'Nuk keni leje të shihni këtë regjistër notash',
+ 'Not permitted to view this student': 'Nuk keni leje të shihni këtë nxënës',
+ 'Only Parent accounts can update family data.': 'Vetëm llogaritë e prindërve mund të përditësojnë të dhënat e familjes.',
+ 'Only Parent accounts can update finance data.': 'Vetëm llogaritë e prindërve mund të përditësojnë të dhënat financiare.',
+ 'Only Parent accounts can update medical data.': 'Vetëm llogaritë e prindërve mund të përditësojnë të dhënat mjekësore.',
+ "Only Parent accounts can view children's reports.": 'Vetëm llogaritë e prindërve mund të shohin dëftesat e fëmijëve.',
+ 'Only Parent accounts can view invoices.': 'Vetëm llogaritë e prindërve mund të shohin faturat.',
+ 'Only Staff accounts can update staff data.': 'Vetëm llogaritë e stafit mund të përditësojnë të dhënat e stafit.',
+ 'Password must contain {requirements}.': 'Fjalëkalimi duhet të përmbajë {requirements}.',
+ 'Person not found': 'Personi nuk u gjet',
+ 'Recent': 'Të fundit',
+ 'Report file is missing on the server.': 'Skedari i dëftesës mungon në server.',
+ 'Report not found.': 'Dëftesa nuk u gjet.',
+ 'Role not found': 'Roli nuk u gjet',
+ 'School URL': 'Adresa e shkollës',
+ 'School year not found': 'Viti shkollor nuk u gjet',
+ 'Session expired, please log in again': 'Seanca skadoi, hyni përsëri',
+ 'Sign In': 'Hyr',
+ 'Sign in with Google': 'Hyr me Google',
+ 'Something went wrong while signing in. Please try again.': 'Diçka shkoi keq gjatë hyrjes. Provoni përsëri.',
+ 'Staff member not found': 'Anëtari i stafit nuk u gjet',
+ 'Staff record not found': 'Kartela e stafit nuk u gjet',
+ 'Student not found': 'Nxënësi nuk u gjet',
+ 'Student not found in this school year': 'Nxënësi nuk u gjet në këtë vit shkollor',
+ 'Student not found or not active': 'Nxënësi nuk u gjet ose nuk është aktiv',
+ 'Term not found': 'Semestri nuk u gjet',
+ 'Thanks — your data is unchanged, so this has been recorded as reviewed and confirmed correct.': 'Faleminderit: të dhënat tuaja nuk kanë ndryshuar, prandaj u regjistruan si të shqyrtuara dhe të '
+                                                                                                  'konfirmuara si të sakta.',
+ "That Google account isn't linked to a School Connect account yet. Make sure you picked the Google account matching your school email, or sign in with your username and password instead. If this keeps happening, contact your school's admin office.": 'Kjo '
+                                                                                                                                                                                                                                                           'llogari '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'nuk '
+                                                                                                                                                                                                                                                           'është '
+                                                                                                                                                                                                                                                           'lidhur '
+                                                                                                                                                                                                                                                           'ende '
+                                                                                                                                                                                                                                                           'me '
+                                                                                                                                                                                                                                                           'një '
+                                                                                                                                                                                                                                                           'llogari '
+                                                                                                                                                                                                                                                           'School '
+                                                                                                                                                                                                                                                           'Connect. '
+                                                                                                                                                                                                                                                           'Sigurohuni '
+                                                                                                                                                                                                                                                           'që '
+                                                                                                                                                                                                                                                           'keni '
+                                                                                                                                                                                                                                                           'zgjedhur '
+                                                                                                                                                                                                                                                           'llogarinë '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'të '
+                                                                                                                                                                                                                                                           'email-it '
+                                                                                                                                                                                                                                                           'të '
+                                                                                                                                                                                                                                                           'shkollës, '
+                                                                                                                                                                                                                                                           'ose '
+                                                                                                                                                                                                                                                           'hyni '
+                                                                                                                                                                                                                                                           'me '
+                                                                                                                                                                                                                                                           'emrin '
+                                                                                                                                                                                                                                                           'e '
+                                                                                                                                                                                                                                                           'përdoruesit '
+                                                                                                                                                                                                                                                           'dhe '
+                                                                                                                                                                                                                                                           'fjalëkalimin. '
+                                                                                                                                                                                                                                                           'Nëse '
+                                                                                                                                                                                                                                                           'vazhdon '
+                                                                                                                                                                                                                                                           'të '
+                                                                                                                                                                                                                                                           'ndodhë, '
+                                                                                                                                                                                                                                                           'kontaktoni '
+                                                                                                                                                                                                                                                           'sekretarinë '
+                                                                                                                                                                                                                                                           'e '
+                                                                                                                                                                                                                                                           'shkollës.',
+ 'That email is already in use': 'Ky email është tashmë në përdorim',
+ 'That roll order is already used in this form group': 'Ky numër në regjistër përdoret tashmë në këtë klasë',
+ 'That user could not be found.': 'Ky përdorues nuk u gjet.',
+ 'That username is already taken': 'Ky emër përdoruesi është tashmë në përdorim',
+ 'The attendance code "{code}" isn\'t available to your role.': 'Kodi i prezencës "{code}" nuk është i disponueshëm për rolin tuaj.',
+ 'The school server gave an unexpected answer. Please try again later.': 'Serveri i shkollës dha një përgjigje të papritur. Provoni përsëri më vonë.',
+ 'The selected student could not be found.': 'Nxënësi i zgjedhur nuk u gjet.',
+ 'The virtual classroom closed at {time}.': 'Klasa virtuale u mbyll në {time}.',
+ 'The virtual classroom feature is disabled for this school.': 'Klasa virtuale është çaktivizuar për këtë shkollë.',
+ 'The virtual classroom opens 10 minutes before class starts, at {time}.': 'Klasa virtuale hapet 10 minuta para fillimit të mësimit, në {time}.',
+ 'This account uses two-step verification, which the app does not support yet. Please sign in on the school website.': 'Kjo llogari përdor verifikimin me dy hapa, që aplikacioni nuk e mbështet ende. '
+                                                                                                                       'Hyni në faqen e internetit të shkollës.',
+ 'This is not an impersonation session.': 'Kjo nuk është një seancë ku jeni i futur si person tjetër.',
+ 'This person is already linked to this family': 'Ky person është tashmë i lidhur me këtë familje',
+ 'This person is already staff, or those initials are taken': 'Ky person është tashmë pjesë e stafit, ose këto iniciale përdoren tashmë',
+ 'This removes every school from the list and signs this device out of them.': 'Kjo heq të gjitha shkollat nga lista dhe e nxjerr këtë pajisje nga të gjitha.',
+ 'This report is not yet available.': 'Kjo dëftesë nuk është ende e disponueshme.',
+ 'This student is already enrolled in this school year': 'Ky nxënës është tashmë i regjistruar në këtë vit shkollor',
+ 'Those initials are already taken': 'Këto iniciale përdoren tashmë',
+ 'Timetable not found': 'Orari nuk u gjet',
+ "Too many failed logins: please reset your password on the school website (Forgot Password), or ask your school's Gibbon administrator.": 'Shumë hyrje të dështuara: rivendosni fjalëkalimin në faqen '
+                                                                                                                                           'e internetit të shkollës (Kini harruar fjalëkalimin?), ose '
+                                                                                                                                           'pyesni administratorin Gibbon të shkollës.',
+ 'Type must be Positive or Negative.': 'Lloji duhet të jetë Pozitiv ose Negativ.',
+ 'User not found': 'Përdoruesi nuk u gjet',
+ 'Virtual classroom is not configured for this school yet': 'Klasa virtuale nuk është konfiguruar ende për këtë shkollë',
+ 'You are already signed in as this user.': 'Jeni futur tashmë si ky përdorues.',
+ 'You are not enrolled as a student in this lesson': 'Nuk jeni i regjistruar si nxënës në këtë mësim',
+ 'You are not enrolled in this class': 'Nuk jeni i regjistruar në këtë grup',
+ 'You cannot delete your own account': 'Nuk mund të fshini llogarinë tuaj',
+ 'You do not have access to this report.': 'Nuk keni akses në këtë dëftesë.',
+ "You do not have access to this student's profile.": 'Nuk keni akses në profilin e këtij nxënësi.',
+ "You do not have access to this student's reports.": 'Nuk keni akses në dëftesat e këtij nxënësi.',
+ 'You do not hold that role': 'Nuk e keni këtë rol',
+ "You don't have access to this class.": 'Nuk keni akses në këtë grup.',
+ "You don't have access to this form group.": 'Nuk keni akses në këtë klasë.',
+ "You don't have access to this insight.": 'Nuk keni akses në këtë statistikë.',
+ "You're signed in, but this device couldn't save your sign-in. Please try again.": 'Jeni futur, por kjo pajisje nuk arriti ta ruajë hyrjen. Provoni përsëri.',
+ "Your request was submitted, but the new condition wasn't saved — both a name and a risk level are required to add one.": 'Kërkesa u dërgua, por gjendja e re shëndetësore nuk u ruajt: për ta shtuar '
+                                                                                                                           'nevojiten një emër dhe një nivel rreziku.',
+ 'at least one number': 'të paktën një numër',
+ 'at least one punctuation mark or space': 'të paktën një shenjë pikësimi ose një hapësirë',
+ 'both an uppercase and a lowercase letter': 'një shkronjë të madhe dhe një të vogël',
+ 'e.g. {example}': 'p.sh. {example}',
+ 'or': 'ose',
+ 'or enter a URL': 'ose shkruani një adresë',
+ 'The selected column does not exist, or you do not have access to it.': 'Kolona e zgjedhur nuk ekziston, ose nuk keni akses në të.',
+ 'Your request was completed successfully. An administrator will process your request as soon as possible. You will not see the updated data in the system until it has been processed.': 'Kërkesa '
+                                                                                                                                                                                          'juaj u '
+                                                                                                                                                                                          'dërgua me '
+                                                                                                                                                                                          'sukses. Një '
+                                                                                                                                                                                          'administrator '
+                                                                                                                                                                                          'do ta '
+                                                                                                                                                                                          'përpunojë '
+                                                                                                                                                                                          'sa më '
+                                                                                                                                                                                          'shpejt. Të '
+                                                                                                                                                                                          'dhënat e '
+                                                                                                                                                                                          'përditësuara '
+                                                                                                                                                                                          "nuk do t'i "
+                                                                                                                                                                                          'shihni në '
+                                                                                                                                                                                          'sistem '
+                                                                                                                                                                                          'derisa të '
+                                                                                                                                                                                          'përpunohen.',
+ 'Cannot login during maintenance mode.': 'Nuk mund të hyni gjatë mirëmbajtjes.'}
 
 P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count} orët e sotme përfunduan'),
  'At least {count} character': ('Të paktën {count} karakter', 'Të paktën {count} karaktere'),
@@ -1127,7 +1324,8 @@ P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count}
  '{count} family uses the app': ('{count} familje përdor aplikacionin', '{count} familje përdorin aplikacionin'),
  '{count} parent': ('{count} prind', '{count} prindër'),
  '{count} student this year is not in a family, so their parents are not counted.': ('{count} nxënës i këtij viti nuk është në asnjë familje, prandaj prindërit e tij nuk numërohen.',
-                                                                                     '{count} nxënës të këtij viti nuk janë në asnjë familje, prandaj prindërit e tyre nuk numërohen.')}
+                                                                                     '{count} nxënës të këtij viti nuk janë në asnjë familje, prandaj prindërit e tyre nuk numërohen.'),
+ 'at least {count} character': ('të paktën {count} karakter', 'të paktën {count} karaktere')}
 
 EXTRA = {'Present - Late': 'I pranishëm - Vonesë', 'Present - Offsite': 'I pranishëm - Jashtë shkollës',
          'Formative': 'Formuese', 'Summative': 'Përmbledhëse', 'Not Classified': 'E paklasifikuar'}
