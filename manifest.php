@@ -15,7 +15,7 @@ $description = "Mobile app API for School Connect, an app for Gibbon — provide
 $entryURL    = "index.php";
 $type        = "Additional";
 $category    = "Other";
-$version     = "1.16.34"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
+$version     = "1.16.35"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
                           // bump this whenever a change on the PHP side ships, matching
                           // whichever app version it was released alongside. Not every
                           // Flutter build number needs a bump here, just PHP module
@@ -371,6 +371,15 @@ $version     = "1.16.34"; // Tracks the Flutter app's marketing version (pubspec
                           // role switch returns the role's category. Attendance
                           // and homework calendars open on the term that just
                           // ended between terms (#3). No schema change.
+                          //
+                          // 1.16.35: Messages the app shows from the server
+                          // (errors, confirmations, sign-in problems) are
+                          // translated in every language. Messages with values
+                          // (virtual classroom times, attendance code, password
+                          // rules) also send a key and values the app can
+                          // translate; the English message stays for older apps.
+                          // Four Gibbon-worded messages translated where Gibbon's
+                          // own language files don't. No schema change.
 $author      = "Tieku Bortei-Doku / High Point Education";
 $url         = "https://highpointedu.com";
 
