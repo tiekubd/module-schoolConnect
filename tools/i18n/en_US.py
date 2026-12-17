@@ -17,6 +17,7 @@ T = {'Behaviour record saved!': 'Behavior record saved!',
  'Could not load markbook': 'Could not load gradebook',
  'Create linked student enrolment': 'Create linked student enrollment',
  'Enrolable Year Groups': 'Enrollable Year Groups',
+ 'Enrolment not found': 'Enrollment not found',
  'Form Group *': 'Homeroom *',
  'From the form group register': 'From the homeroom register',
  'Licence check': 'License check',
@@ -26,6 +27,9 @@ T = {'Behaviour record saved!': 'Behavior record saved!',
  'No behaviour records in this period.': 'No behavior records in this period.',
  'No form group': 'No homeroom',
  'No markbook entries yet': 'No gradebook entries yet',
+ 'Not permitted to log behaviour records': 'Not permitted to log behavior records',
+ 'Not permitted to view markbook': 'Not permitted to view gradebook',
+ 'Not permitted to view this markbook': 'Not permitted to view this gradebook',
  'Not wired up here yet — enrolling here does not auto-add courses. Finish course enrolment on the website if this student needs it.': 'Not wired up here yet — enrolling here does not auto-add '
                                                                                                                                        'courses. Finish course enrollment on the website if this '
                                                                                                                                        'student needs it.',
@@ -34,6 +38,7 @@ T = {'Behaviour record saved!': 'Behavior record saved!',
  'Please select a Year Group and Form Group': 'Please select a Year Group and Homeroom',
  'Remove Enrolment': 'Remove Enrollment',
  'Remove enrolment in {class}?': 'Remove enrollment in {class}?',
+ 'That roll order is already used in this form group': 'That roll order is already used in this homeroom',
  'This also removes all enrolment and timetable data for those classes. This cannot be undone.': 'This also removes all enrollment and timetable data for those classes. This cannot be undone.',
  'This removes all enrolment and timetable data for this class. This cannot be undone.': 'This removes all enrollment and timetable data for this class. This cannot be undone.',
  "This term's columns. A missing mark is a student in the class with no mark in a column marked complete. Averages are worked out as in Gibbon's Markbook: the default assessment scale, numeric marks, and each column's weighting.": 'This '
@@ -76,7 +81,8 @@ T = {'Behaviour record saved!': 'Behavior record saved!',
                                                                                                                                                                                                                                        'weighting.',
  'View and manage Form Groups': 'View and manage Homerooms',
  "Year Group / Form Group targeting isn't set here — this will apply broadly until finished on the website.": "Year Group / Homeroom targeting isn't set here — this will apply broadly until finished "
-                                                                                                              'on the website.'}
+                                                                                                              'on the website.',
+ "You don't have access to this form group.": "You don't have access to this homeroom."}
 
 P = {'Behaviour records saved for {count} student!': ('Behavior records saved for {count} student!', 'Behavior records saved for {count} students!')}
 

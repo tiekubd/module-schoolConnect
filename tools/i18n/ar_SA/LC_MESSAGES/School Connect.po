@@ -14,11 +14,19 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 
-#: lib/screens/insights_screen.dart:1334 lib/screens/insights_screen.dart:1551
+#: lib/screens/insights_screen.dart:1335 lib/screens/insights_screen.dart:1552
 msgid "4 Weeks"
 msgstr "4 أسابيع"
 
-#: lib/screens/insights_screen.dart:1406
+#: lib/server_messages.dart:14
+msgid "A class with this name or short name already exists for this course"
+msgstr "توجد بالفعل شعبة بهذا الاسم أو الاسم المختصر في هذا المنهج"
+
+#: lib/server_messages.dart:14
+msgid "A course with this name already exists this year"
+msgstr "يوجد بالفعل منهج بهذا الاسم هذا العام"
+
+#: lib/screens/insights_screen.dart:1407
 msgid ""
 "A day counts as absent when the last mark that day is absent; Left counts as"
 " present. A late day is counted once, however many late marks it has. Days "
@@ -28,7 +36,7 @@ msgstr ""
 "ويُحتسب يوم التأخر مرة واحدة مهما تعددت تسجيلات التأخر فيه. لا تُحتسب الأيام"
 " التي تكون فيها المدرسة مغلقة."
 
-#: lib/screens/insights_screen.dart:3343
+#: lib/screens/insights_screen.dart:3344
 msgid ""
 "A lesson on the timetable is planned when its class has a lesson plan in the"
 " Planner that day at an overlapping time, so one plan can cover a double "
@@ -40,10 +48,18 @@ msgstr ""
 "أيام إغلاق المدرسة والشعب الخارجة عن الجدول. الحصة التي يدرّسها معلمان "
 "تُحتسب لكل منهما."
 
-#: lib/screens/user_edit_screen.dart:149
-#: lib/screens/user_password_screen.dart:110
+#: lib/screens/user_edit_screen.dart:150
+#: lib/screens/user_password_screen.dart:111
 msgid "A punctuation mark or space"
 msgstr "علامة ترقيم أو مسافة"
+
+#: lib/server_messages.dart:14
+msgid "A server error occurred."
+msgstr "حدث خطأ في الخادم."
+
+#: lib/server_messages.dart:14
+msgid "A server error occurred. Please try again later."
+msgstr "حدث خطأ في الخادم. يُرجى المحاولة لاحقًا."
 
 #: lib/screens/about_screen.dart:261
 msgid ""
@@ -53,13 +69,17 @@ msgstr ""
 "رمز تسجيل دخول، محفوظ في التخزين الآمن للجهاز (سلسلة مفاتيح iOS أو Keystore "
 "في Android)"
 
-#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:963
-#: lib/screens/parent_dashboard_screen.dart:247
+#: lib/server_messages.dart:14
+msgid "A special day already exists on this date"
+msgstr "يوجد بالفعل يوم خاص في هذا التاريخ"
+
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:964
+#: lib/screens/parent_dashboard_screen.dart:250
 msgid "About & Privacy"
 msgstr "حول التطبيق والخصوصية"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1441
+#: lib/screens/insights_screen.dart:1442
 msgid "Absent {absent} of {count} day ({rate})"
 msgid_plural "Absent {absent} of {count} days ({rate})"
 msgstr[0] "أيام الغياب: {absent} من {count} ({rate})"
@@ -69,20 +89,24 @@ msgstr[3] "أيام الغياب: {absent} من {count} ({rate})"
 msgstr[4] "أيام الغياب: {absent} من {count} ({rate})"
 msgstr[5] "أيام الغياب: {absent} من {count} ({rate})"
 
+#: lib/server_messages.dart:14
+msgid "Account is no longer active"
+msgstr "هذا الحساب لم يعد نشطًا"
+
 #: lib/screens/log_behaviour_screen.dart:291
 msgid "Add More"
 msgstr "إضافة المزيد"
 
-#: lib/screens/course_class_roster_screen.dart:247
+#: lib/screens/course_class_roster_screen.dart:248
 msgid "Add Participant"
 msgstr "إضافة مشارك"
 
-#: lib/screens/markbook_entry_screen.dart:733
-#: lib/screens/student_marks_screen.dart:547
+#: lib/screens/markbook_entry_screen.dart:734
+#: lib/screens/student_marks_screen.dart:548
 msgid "Add a comment"
 msgstr "أضف تعليقًا"
 
-#: lib/screens/student_homework_section.dart:280
+#: lib/screens/student_homework_section.dart:281
 msgid "Add homework?"
 msgstr "إضافة واجب منزلي؟"
 
@@ -94,35 +118,35 @@ msgstr "إضافة أيام الإغلاق وتعديلها وحذفها"
 msgid "Add, edit, and remove user accounts"
 msgstr "إضافة حسابات المستخدمين وتعديلها وحذفها"
 
-#: lib/screens/course_manage_list_screen.dart:305
+#: lib/screens/course_manage_list_screen.dart:306
 msgid "Adjusts arrangement of courses in reports."
 msgstr "يضبط ترتيب المناهج في التقارير المدرسية."
 
-#: lib/screens/family_detail_screen.dart:178
+#: lib/screens/family_detail_screen.dart:179
 msgid "Adult settings updated"
 msgstr "تم تحديث إعدادات البالغ"
 
-#: lib/screens/enter_marks_screen.dart:219
+#: lib/screens/enter_marks_screen.dart:220
 msgid "All I can mark"
 msgstr "كل من يمكنني رصد درجاتهم"
 
-#: lib/screens/facility_list_screen.dart:163
-#: lib/screens/facility_list_screen.dart:177
-#: lib/screens/staff_directory_screen.dart:142
+#: lib/screens/facility_list_screen.dart:164
+#: lib/screens/facility_list_screen.dart:178
+#: lib/screens/staff_directory_screen.dart:144
 msgid "All Types"
 msgstr "جميع الأنواع"
 
-#: lib/screens/course_manage_list_screen.dart:120
-#: lib/screens/courses_screen.dart:146 lib/screens/courses_screen.dart:156
+#: lib/screens/course_manage_list_screen.dart:121
+#: lib/screens/courses_screen.dart:147 lib/screens/courses_screen.dart:157
 msgid "All Year Groups"
 msgstr "جميع المراحل الدراسية"
 
-#: lib/screens/insights_screen.dart:3875
+#: lib/screens/insights_screen.dart:3876
 msgid "All marks are entered in the marked columns."
 msgstr "كل الدرجات مُدخلة في الأعمدة المكتملة."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1122
+#: lib/screens/dashboard_screen.dart:1123
 msgid "All {count} class done for today"
 msgid_plural "All {count} classes done for today"
 msgstr[0] "لا حصص اليوم"
@@ -132,12 +156,12 @@ msgstr[3] "انتهت الحصص الـ {count} اليوم"
 msgstr[4] "انتهت الحصص الـ {count} اليوم"
 msgstr[5] "انتهت الحصص الـ {count} اليوم"
 
-#: lib/screens/user_edit_screen.dart:140
-#: lib/screens/user_password_screen.dart:101
+#: lib/screens/user_edit_screen.dart:141
+#: lib/screens/user_password_screen.dart:102
 msgid "An uppercase and a lowercase letter"
 msgstr "حرف كبير وحرف صغير"
 
-#: lib/screens/insights_screen.dart:3015
+#: lib/screens/insights_screen.dart:3016
 msgid "App"
 msgstr "التطبيق"
 
@@ -145,11 +169,16 @@ msgstr "التطبيق"
 msgid "App version"
 msgstr "إصدار التطبيق"
 
-#: lib/screens/dashboard_screen.dart:965
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/school_url_screen.dart:328
+msgid "App version {version} ({build})"
+msgstr "إصدار التطبيق {version} ({build})"
+
+#: lib/screens/dashboard_screen.dart:966
 msgid "App version, connected school and your data"
 msgstr "إصدار التطبيق والمدرسة المتصلة وبياناتك"
 
-#: lib/screens/student_marks_screen.dart:352
+#: lib/screens/student_marks_screen.dart:353
 msgid ""
 "Assessment Complete and the Go Live Date apply to the whole class, so they "
 "are set from the class page."
@@ -157,19 +186,19 @@ msgstr ""
 "ينطبق «اكتمل التقييم؟» وتاريخ النشر على الشعبة كلها، لذا يُضبطان من صفحة "
 "الشعبة."
 
-#: lib/screens/homework_calendar_screen.dart:205
-#: lib/screens/homework_calendar_screen.dart:255
+#: lib/screens/homework_calendar_screen.dart:206
+#: lib/screens/homework_calendar_screen.dart:256
 msgid "Assessments"
 msgstr "التقييمات"
 
-#: lib/screens/user_edit_screen.dart:144
-#: lib/screens/user_password_screen.dart:105
+#: lib/screens/user_edit_screen.dart:145
+#: lib/screens/user_password_screen.dart:106
 msgid "At least one number"
 msgstr "رقم واحد على الأقل"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/user_edit_screen.dart:135
-#: lib/screens/user_password_screen.dart:96
+#: lib/screens/user_edit_screen.dart:136
+#: lib/screens/user_password_screen.dart:97
 msgid "At least {count} character"
 msgid_plural "At least {count} characters"
 msgstr[0] "{count} حرف على الأقل"
@@ -179,32 +208,36 @@ msgstr[3] "{count} أحرف على الأقل"
 msgstr[4] "{count} حرفًا على الأقل"
 msgstr[5] "{count} حرف على الأقل"
 
-#: lib/screens/student_profile_screen.dart:192
+#: lib/screens/student_profile_screen.dart:194
 msgid "Attendance This Year"
 msgstr "الحضور هذا العام"
 
-#: lib/screens/insights_screen.dart:391
+#: lib/screens/insights_screen.dart:392
 msgid "Attendance not taken"
 msgstr "لم يُسجَّل الحضور"
 
-#: lib/screens/dashboard_screen.dart:1183
+#: lib/screens/dashboard_screen.dart:1184
 msgid "Attendance not taken yet today"
 msgstr "لم يُسجَّل الحضور اليوم بعد"
 
-#: lib/screens/insights_screen.dart:675
+#: lib/screens/insights_screen.dart:676
 msgid "Attendance rate"
 msgstr "نسبة الحضور"
 
-#: lib/screens/attendance_screen.dart:136
-#: lib/screens/form_group_attendance_screen.dart:131
+#: lib/server_messages.dart:14
+msgid "Attendance saved successfully"
+msgstr "تم حفظ الحضور"
+
+#: lib/screens/attendance_screen.dart:137
+#: lib/screens/form_group_attendance_screen.dart:132
 msgid "Attendance saved!"
 msgstr "تم حفظ الحضور!"
 
-#: lib/screens/insights_screen.dart:391
+#: lib/screens/insights_screen.dart:392
 msgid "Attendance taken"
 msgstr "تم تسجيل الحضور"
 
-#: lib/screens/insights_screen.dart:1228
+#: lib/screens/insights_screen.dart:1229
 msgid "Average"
 msgstr "المتوسط"
 
@@ -212,7 +245,7 @@ msgstr "المتوسط"
 msgid "Behaviour record saved!"
 msgstr "تم حفظ سجل السلوك!"
 
-#: lib/screens/insights_screen.dart:1677
+#: lib/screens/insights_screen.dart:1678
 msgid ""
 "Behaviour records of current students, as in Gibbon's Find Behaviour "
 "Patterns."
@@ -230,23 +263,23 @@ msgstr[3] "تم حفظ سجلات السلوك لـ {count} طلاب!"
 msgstr[4] "تم حفظ سجلات السلوك لـ {count} طالبًا!"
 msgstr[5] "تم حفظ سجلات السلوك لـ {count} طالب!"
 
-#: lib/screens/insights_screen.dart:1676
+#: lib/screens/insights_screen.dart:1677
 msgid ""
 "Behaviour records you created for current students, as in Gibbon's Behaviour"
 " module."
 msgstr ""
 "سجلات السلوك التي أنشأتها للطلاب الحاليين، كما في وحدة السلوك في Gibbon."
 
-#: lib/screens/dashboard_screen.dart:909
+#: lib/screens/dashboard_screen.dart:910
 msgid "Browse staff profiles"
 msgstr "تصفح ملفات الموظفين"
 
 #: lib/screens/attendance_menu_screen.dart:114
-#: lib/screens/planner_list_screen.dart:130
+#: lib/screens/planner_list_screen.dart:131
 msgid "By Class"
 msgstr "حسب الشعبة"
 
-#: lib/screens/admin_settings_screen.dart:218
+#: lib/screens/admin_settings_screen.dart:219
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -254,15 +287,15 @@ msgstr ""
 "يتبع «حسب الشعبة» و«حسب الصف الدراسي» في «عرض الحضور اليومي» أذونات الحضور "
 "لكل دور، كما على الموقع."
 
-#: lib/screens/planner_list_screen.dart:122
+#: lib/screens/planner_list_screen.dart:123
 msgid "By Date"
 msgstr "حسب التاريخ"
 
-#: lib/screens/dashboard_screen.dart:1325
+#: lib/screens/dashboard_screen.dart:1326
 msgid "By class"
 msgstr "حسب الشعبة"
 
-#: lib/screens/dashboard_screen.dart:1334
+#: lib/screens/dashboard_screen.dart:1335
 msgid "By student"
 msgstr "حسب الطالب"
 
@@ -274,27 +307,27 @@ msgstr ""
 "الكاميرا والصور: فقط عندما تختار إرفاق صورة بطلب تحديث البيانات. يطلب "
 "التطبيق الإذن أولًا، ويمكنك الرفض."
 
-#: lib/screens/insights_screen.dart:3148
+#: lib/screens/insights_screen.dart:3149
 msgid "Can't sign in"
 msgstr "لا يمكنه تسجيل الدخول"
 
-#: lib/screens/special_days_screen.dart:552
+#: lib/screens/special_days_screen.dart:553
 msgid "Cancel Bookings?"
 msgstr "إلغاء الحجوزات؟"
 
-#: lib/screens/special_days_screen.dart:549
+#: lib/screens/special_days_screen.dart:550
 msgid "Cancel Classes?"
 msgstr "إلغاء الحصص؟"
 
-#: lib/screens/special_days_screen.dart:551
+#: lib/screens/special_days_screen.dart:552
 msgid "Cancel Staff Duty?"
 msgstr "إلغاء مناوبات الموظفين؟"
 
-#: lib/screens/data_medical_edit_screen.dart:250
+#: lib/screens/data_medical_edit_screen.dart:251
 msgid "Cancel new condition"
 msgstr "إلغاء الحالة الجديدة"
 
-#: lib/screens/facility_list_screen.dart:278
+#: lib/screens/facility_list_screen.dart:279
 msgid "Cap"
 msgstr "السعة"
 
@@ -302,11 +335,11 @@ msgstr "السعة"
 msgid "Check for an app update"
 msgstr "تحقق من وجود تحديث للتطبيق"
 
-#: lib/screens/data_personal_edit_screen.dart:434
+#: lib/screens/data_personal_edit_screen.dart:435
 msgid "Chinese or other character-based name"
 msgstr "الاسم بالصينية أو بكتابة رمزية أخرى"
 
-#: lib/screens/planner_list_screen.dart:189
+#: lib/screens/planner_list_screen.dart:190
 msgid "Choose a class above"
 msgstr "اختر شعبة من الأعلى"
 
@@ -326,30 +359,42 @@ msgstr "اختر طالبًا واحدًا على الأقل أولًا"
 msgid "Choose one of your Form Groups"
 msgstr "اختيار أحد صفوفك الدراسية"
 
-#: lib/screens/student_attendance_screen.dart:208
+#: lib/screens/student_attendance_screen.dart:209
 msgid "Class Absences"
 msgstr "الغياب في الشعبة"
 
-#: lib/screens/person_enrolment_screen.dart:97
+#: lib/screens/person_enrolment_screen.dart:98
 msgid "Class Enrolments"
 msgstr "التسجيل في الشعب"
 
-#: lib/screens/course_class_roster_screen.dart:97
+#: lib/screens/course_class_roster_screen.dart:98
 msgid "Class Roster"
 msgstr "قائمة الشعبة"
 
-#: lib/screens/insights_screen.dart:3817
+#: lib/screens/insights_screen.dart:3818
 msgid "Class average"
 msgstr "متوسط الصف"
+
+#: lib/server_messages.dart:14
+msgid "Class not found"
+msgstr "لم يتم العثور على الشعبة"
+
+#: lib/server_messages.dart:14
+msgid "Class not found."
+msgstr "لم يتم العثور على الشعبة."
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:151
 msgid "Class now: {class}"
 msgstr "الحصة الحالية: {class}"
 
-#: lib/screens/enter_marks_screen.dart:156
+#: lib/screens/enter_marks_screen.dart:157
 msgid "Classes I teach"
 msgstr "الشعب التي أدرّسها"
+
+#: lib/screens/school_url_screen.dart:158
+msgid "Clear recent schools?"
+msgstr "مسح المدارس الأخيرة؟"
 
 #: lib/screens/about_screen.dart:117
 msgid "Click Update next to School Connect in System Admin > Manage Modules."
@@ -359,7 +404,7 @@ msgstr "اضغط على تحديث بجانب School Connect في إدارة ا�
 msgid "Closed at"
 msgstr "يُغلق في"
 
-#: lib/screens/markbook_columns_screen.dart:124
+#: lib/screens/markbook_columns_screen.dart:125
 msgid ""
 "Columns are created and edited on the Gibbon website. Choose a column to "
 "enter grades."
@@ -368,7 +413,7 @@ msgstr ""
 "الدرجات."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/course_detail_screen.dart:360
+#: lib/screens/course_detail_screen.dart:361
 msgid ""
 "Combined short name \"{name}\" is longer than 16 characters — this may cause"
 " display issues on the timetable and in dropdowns."
@@ -376,17 +421,21 @@ msgstr ""
 "الاسم المختصر المدمج \"{name}\" أطول من 16 حرفًا — قد يسبب ذلك مشاكل في "
 "العرض في الجدول المدرسي والقوائم المنسدلة."
 
-#: lib/screens/course_detail_screen.dart:212
+#: lib/screens/course_detail_screen.dart:213
 msgid "Combined short name exceeds 16 characters"
 msgstr "الاسم المختصر المدمج يتجاوز 16 حرفًا"
 
-#: lib/screens/data_finance_edit_screen.dart:272
+#: lib/screens/data_finance_edit_screen.dart:273
 msgid "Comma-separated list of email addresses"
 msgstr "قائمة عناوين بريد إلكتروني مفصولة بفواصل"
 
-#: lib/screens/user_edit_screen.dart:735
+#: lib/screens/user_edit_screen.dart:736
 msgid "Confirm Password *"
 msgstr "تأكيد كلمة المرور *"
+
+#: lib/screens/school_url_screen.dart:323
+msgid "Connect"
+msgstr "اتصال"
 
 #: lib/screens/about_screen.dart:192
 msgid "Connected school"
@@ -396,12 +445,12 @@ msgstr "المدرسة المتصلة"
 msgid "Connecting..."
 msgstr "جارٍ الاتصال…"
 
-#: lib/screens/family_detail_screen.dart:505
+#: lib/screens/family_detail_screen.dart:506
 msgid "Contact Info"
 msgstr "معلومات الاتصال"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_emergency_screen.dart:209
+#: lib/screens/student_emergency_screen.dart:210
 msgid "Contact {number} — not on record"
 msgstr "جهة الاتصال {number} — غير مسجلة"
 
@@ -417,268 +466,332 @@ msgstr ""
 msgid "Control what shows up in the app for everyone"
 msgstr "التحكم فيما يظهر في التطبيق للجميع"
 
-#: lib/screens/course_class_roster_screen.dart:224
-#: lib/screens/course_class_roster_screen.dart:227
-#: lib/screens/person_enrolment_screen.dart:215
+#: lib/screens/course_class_roster_screen.dart:225
+#: lib/screens/course_class_roster_screen.dart:228
+#: lib/screens/person_enrolment_screen.dart:216
 msgid "Could not add"
 msgstr "تعذّرت الإضافة"
 
-#: lib/screens/family_detail_screen.dart:100
+#: lib/screens/family_detail_screen.dart:101
 msgid "Could not add adult"
 msgstr "تعذّرت إضافة البالغ"
 
-#: lib/screens/family_detail_screen.dart:118
+#: lib/screens/family_detail_screen.dart:119
 msgid "Could not add child"
 msgstr "تعذّرت إضافة الابن/الابنة"
 
-#: lib/screens/user_list_screen.dart:224 lib/screens/user_list_screen.dart:233
+#: lib/screens/login_screen.dart:150
+msgid "Could not connect to server"
+msgstr "تعذّر الاتصال بالخادم"
+
+#: lib/screens/user_list_screen.dart:225 lib/screens/user_list_screen.dart:234
 msgid "Could not delete user"
 msgstr "تعذّر حذف المستخدم"
 
-#: lib/screens/report_pdf_viewer_screen.dart:117
-#: lib/screens/report_pdf_viewer_screen.dart:146
+#: lib/screens/report_pdf_viewer_screen.dart:118
+#: lib/screens/report_pdf_viewer_screen.dart:147
 msgid "Could not download report"
 msgstr "تعذّر تنزيل التقرير المدرسي"
 
-#: lib/screens/user_edit_screen.dart:179 lib/screens/user_edit_screen.dart:188
+#: lib/screens/user_edit_screen.dart:180 lib/screens/user_edit_screen.dart:189
 msgid "Could not generate username"
 msgstr "تعذّر إنشاء اسم المستخدم"
 
-#: lib/screens/form_groups_screen.dart:46
+#: lib/screens/login_screen.dart:170
+msgid "Could not get Google credentials"
+msgstr "تعذّر الحصول على بيانات اعتماد Google"
+
+#: lib/screens/virtual_classroom_api.dart:59
+msgid "Could not get join link"
+msgstr "تعذّر الحصول على رابط الانضمام"
+
+#: lib/screens/form_groups_screen.dart:47
 msgid "Could not load Form Groups"
 msgstr "تعذّر تحميل الصفوف الدراسية"
 
-#: lib/screens/insights_screen.dart:1298 lib/screens/insights_screen.dart:1521
-#: lib/screens/insights_screen.dart:179
+#: lib/screens/insights_screen.dart:1299 lib/screens/insights_screen.dart:1522
+#: lib/screens/insights_screen.dart:180
 msgid "Could not load Insights"
 msgstr "تعذّر تحميل الرؤى"
 
-#: lib/screens/parent_dashboard_screen.dart:386
+#: lib/screens/parent_dashboard_screen.dart:389
 msgid "Could not load activities"
 msgstr "تعذّر تحميل الأنشطة"
 
-#: lib/screens/student_attendance_screen.dart:68
+#: lib/screens/student_attendance_screen.dart:69
 msgid "Could not load attendance"
 msgstr "تعذّر تحميل الحضور"
 
-#: lib/screens/view_reports_screen.dart:47
+#: lib/screens/view_reports_screen.dart:48
 msgid "Could not load children"
 msgstr "تعذّر تحميل الأبناء"
 
-#: lib/screens/course_enrolment_by_class_screen.dart:50
+#: lib/server_messages.dart:14
+msgid "Could not load children."
+msgstr "تعذّر تحميل الأبناء."
+
+#: lib/screens/course_enrolment_by_class_screen.dart:51
 msgid "Could not load classes"
 msgstr "تعذّر تحميل الشعب"
 
-#: lib/screens/course_detail_screen.dart:57
+#: lib/screens/course_detail_screen.dart:58
 msgid "Could not load course"
 msgstr "تعذّر تحميل المنهج"
 
-#: lib/screens/course_manage_list_screen.dart:64
-#: lib/screens/courses_screen.dart:63
+#: lib/screens/course_manage_list_screen.dart:65
+#: lib/screens/courses_screen.dart:64
 msgid "Could not load courses"
 msgstr "تعذّر تحميل المناهج"
 
-#: lib/screens/attendance_screen.dart:120
-#: lib/screens/form_group_attendance_screen.dart:115
+#: lib/screens/attendance_screen.dart:121
+#: lib/screens/form_group_attendance_screen.dart:116
 msgid "Could not load data"
 msgstr "تعذّر تحميل البيانات"
 
-#: lib/screens/data_updates_screen.dart:65
+#: lib/screens/data_updates_screen.dart:66
 msgid "Could not load data updates"
 msgstr "تعذّر تحميل تحديثات البيانات"
 
-#: lib/screens/days_of_week_screen.dart:39
+#: lib/server_messages.dart:14
+msgid "Could not load data updates."
+msgstr "تعذّر تحميل تحديثات البيانات."
+
+#: lib/screens/days_of_week_screen.dart:40
 msgid "Could not load days of the week"
 msgstr "تعذّر تحميل أيام الأسبوع"
 
-#: lib/screens/student_emergency_screen.dart:59
+#: lib/screens/student_emergency_screen.dart:60
 msgid "Could not load emergency contacts"
 msgstr "تعذّر تحميل جهات اتصال الطوارئ"
 
-#: lib/screens/person_enrolment_screen.dart:43
+#: lib/screens/person_enrolment_screen.dart:44
 msgid "Could not load enrolment"
 msgstr "تعذّر تحميل التسجيل"
 
-#: lib/screens/student_enrolment_list_screen.dart:55
+#: lib/screens/student_enrolment_list_screen.dart:56
 msgid "Could not load enrolments"
 msgstr "تعذّر تحميل التسجيلات"
 
-#: lib/screens/facility_list_screen.dart:83
+#: lib/screens/facility_list_screen.dart:84
 msgid "Could not load facilities"
 msgstr "تعذّر تحميل المرافق"
 
-#: lib/screens/family_list_screen.dart:54
+#: lib/screens/family_list_screen.dart:55
 msgid "Could not load families"
 msgstr "تعذّر تحميل العائلات"
 
-#: lib/screens/family_detail_screen.dart:51
-#: lib/screens/student_family_screen.dart:83
+#: lib/screens/family_detail_screen.dart:52
+#: lib/screens/student_family_screen.dart:84
 msgid "Could not load family"
 msgstr "تعذّر تحميل العائلة"
 
-#: lib/screens/data_family_edit_screen.dart:97
+#: lib/screens/data_family_edit_screen.dart:98
 msgid "Could not load family data"
 msgstr "تعذّر تحميل بيانات العائلة"
 
-#: lib/screens/data_finance_edit_screen.dart:92
+#: lib/server_messages.dart:14
+msgid "Could not load family data."
+msgstr "تعذّر تحميل بيانات العائلة."
+
+#: lib/screens/data_finance_edit_screen.dart:93
 msgid "Could not load finance data"
 msgstr "تعذّر تحميل البيانات المالية"
 
-#: lib/screens/staff_edit_screen.dart:137
-#: lib/screens/student_enrolment_edit_screen.dart:106
-#: lib/screens/user_edit_screen.dart:343
+#: lib/server_messages.dart:14
+msgid "Could not load finance data."
+msgstr "تعذّر تحميل البيانات المالية."
+
+#: lib/screens/staff_edit_screen.dart:138
+#: lib/screens/student_enrolment_edit_screen.dart:107
+#: lib/screens/user_edit_screen.dart:344
 msgid "Could not load form"
 msgstr "تعذّر تحميل النموذج"
 
-#: lib/screens/student_enrolment_edit_screen.dart:61
-#: lib/screens/user_edit_screen.dart:259
+#: lib/screens/student_enrolment_edit_screen.dart:62
+#: lib/screens/user_edit_screen.dart:260
 msgid "Could not load form data"
 msgstr "تعذّر تحميل بيانات النموذج"
 
-#: lib/screens/student_grades_screen.dart:87
+#: lib/screens/student_grades_screen.dart:88
 msgid "Could not load grades"
 msgstr "تعذّر تحميل الدرجات"
 
-#: lib/screens/student_homework_section.dart:117
-#: lib/screens/student_homework_section.dart:87
+#: lib/screens/student_homework_section.dart:118
+#: lib/screens/student_homework_section.dart:88
 msgid "Could not load homework"
 msgstr "تعذّر تحميل الواجبات المنزلية"
 
-#: lib/screens/homework_calendar_screen.dart:138
+#: lib/screens/homework_calendar_screen.dart:139
 msgid "Could not load homework calendar"
 msgstr "تعذّر تحميل تقويم الواجبات"
 
-#: lib/screens/finance_invoice_detail_screen.dart:59
+#: lib/screens/finance_invoice_detail_screen.dart:60
 msgid "Could not load invoice"
 msgstr "تعذّر تحميل الفاتورة"
 
-#: lib/screens/finance_invoices_screen.dart:69
+#: lib/server_messages.dart:14
+msgid "Could not load invoice detail."
+msgstr "تعذّر تحميل تفاصيل الفاتورة."
+
+#: lib/screens/finance_invoices_screen.dart:70
 msgid "Could not load invoices"
 msgstr "تعذّر تحميل الفواتير"
 
-#: lib/screens/planner_view_screen.dart:90
+#: lib/server_messages.dart:14
+msgid "Could not load invoices."
+msgstr "تعذّر تحميل الفواتير."
+
+#: lib/screens/planner_view_screen.dart:91
 msgid "Could not load lesson"
 msgstr "تعذّر تحميل الدرس"
 
-#: lib/screens/planner_list_screen.dart:73
+#: lib/screens/planner_list_screen.dart:74
 msgid "Could not load lessons"
 msgstr "تعذّر تحميل الدروس"
 
-#: lib/screens/class_markbook_screen.dart:91
-#: lib/screens/enter_marks_screen.dart:64
-#: lib/screens/enter_marks_screen.dart:70
+#: lib/screens/class_markbook_screen.dart:92
+#: lib/screens/enter_marks_screen.dart:65
+#: lib/screens/enter_marks_screen.dart:71
 msgid "Could not load markbook"
 msgstr "تعذّر تحميل سجل الدرجات"
 
-#: lib/screens/master_timetable_screen.dart:103
+#: lib/screens/master_timetable_screen.dart:104
 msgid "Could not load master timetable"
 msgstr "تعذّر تحميل الجدول المدرسي العام"
 
-#: lib/screens/data_medical_edit_screen.dart:177
+#: lib/screens/data_medical_edit_screen.dart:178
 msgid "Could not load medical data"
 msgstr "تعذّر تحميل البيانات الطبية"
 
-#: lib/screens/message_wall_screen.dart:67
+#: lib/server_messages.dart:14
+msgid "Could not load medical data."
+msgstr "تعذّر تحميل البيانات الطبية."
+
+#: lib/server_messages.dart:14
+msgid "Could not load message count."
+msgstr "تعذّر تحميل عدد الرسائل."
+
+#: lib/screens/message_wall_screen.dart:68
 msgid "Could not load messages"
 msgstr "تعذّر تحميل الرسائل"
 
-#: lib/screens/notifications_screen.dart:56
+#: lib/server_messages.dart:14
+msgid "Could not load messages."
+msgstr "تعذّر تحميل الرسائل."
+
+#: lib/screens/notifications_screen.dart:57
 msgid "Could not load notifications"
 msgstr "تعذّر تحميل الإشعارات"
 
-#: lib/screens/user_password_screen.dart:79
-#: lib/screens/user_password_screen.dart:84
+#: lib/screens/user_password_screen.dart:80
+#: lib/screens/user_password_screen.dart:85
 msgid "Could not load password policy"
 msgstr "تعذّر تحميل قواعد كلمة المرور"
 
-#: lib/screens/course_enrolment_by_person_screen.dart:50
+#: lib/screens/course_enrolment_by_person_screen.dart:51
 msgid "Could not load people"
 msgstr "تعذّر تحميل الأشخاص"
 
-#: lib/screens/data_personal_edit_screen.dart:138
+#: lib/screens/data_personal_edit_screen.dart:139
 msgid "Could not load personal data"
 msgstr "تعذّر تحميل البيانات الشخصية"
 
-#: lib/screens/student_personal_screen.dart:54
+#: lib/server_messages.dart:14
+msgid "Could not load personal data."
+msgstr "تعذّر تحميل البيانات الشخصية."
+
+#: lib/screens/student_personal_screen.dart:55
 msgid "Could not load personal information"
 msgstr "تعذّر تحميل المعلومات الشخصية"
 
-#: lib/screens/staff_directory_screen.dart:342
-#: lib/screens/student_profile_screen.dart:62
+#: lib/screens/staff_directory_screen.dart:344
+#: lib/screens/student_profile_screen.dart:64
 msgid "Could not load profile"
 msgstr "تعذّر تحميل الملف الشخصي"
 
-#: lib/screens/report_pdf_viewer_screen.dart:100
-#: lib/screens/report_pdf_viewer_screen.dart:86
+#: lib/screens/report_pdf_viewer_screen.dart:101
+#: lib/screens/report_pdf_viewer_screen.dart:87
 msgid "Could not load report"
 msgstr "تعذّر تحميل التقرير المدرسي"
 
-#: lib/screens/student_reports_screen.dart:55
+#: lib/server_messages.dart:14
+msgid "Could not load report file."
+msgstr "تعذّر تحميل ملف التقرير."
+
+#: lib/screens/student_reports_screen.dart:56
 msgid "Could not load reports"
 msgstr "تعذّر تحميل التقارير المدرسية"
 
-#: lib/screens/role_picker_screen.dart:50
+#: lib/server_messages.dart:14
+msgid "Could not load reports."
+msgstr "تعذّر تحميل التقارير."
+
+#: lib/screens/role_picker_screen.dart:51
 msgid "Could not load roles"
 msgstr "تعذّر تحميل الأدوار"
 
-#: lib/screens/course_class_roster_screen.dart:43
+#: lib/screens/course_class_roster_screen.dart:44
 msgid "Could not load roster"
 msgstr "تعذّر تحميل القائمة"
 
-#: lib/screens/school_year_picker_screen.dart:42
-#: lib/screens/school_years_screen.dart:39
+#: lib/screens/school_year_picker_screen.dart:43
+#: lib/screens/school_years_screen.dart:40
 msgid "Could not load school years"
 msgstr "تعذّر تحميل السنوات الدراسية"
 
-#: lib/screens/admin_settings_screen.dart:60
+#: lib/screens/admin_settings_screen.dart:61
 msgid "Could not load settings"
 msgstr "تعذّر تحميل الإعدادات"
 
-#: lib/screens/special_days_screen.dart:407
+#: lib/screens/special_days_screen.dart:408
 msgid "Could not load special day"
 msgstr "تعذّر تحميل اليوم الخاص"
 
-#: lib/screens/staff_directory_screen.dart:61
-#: lib/screens/staff_manage_list_screen.dart:57
+#: lib/screens/staff_directory_screen.dart:63
+#: lib/screens/staff_manage_list_screen.dart:58
 msgid "Could not load staff"
 msgstr "تعذّر تحميل الموظفين"
 
-#: lib/screens/data_staff_edit_screen.dart:92
+#: lib/screens/data_staff_edit_screen.dart:93
 msgid "Could not load staff data"
 msgstr "تعذّر تحميل بيانات الموظف"
 
-#: lib/screens/enter_marks_screen.dart:90
-#: lib/screens/enter_marks_screen.dart:97
-#: lib/screens/form_group_detail_screen.dart:90
+#: lib/server_messages.dart:14
+msgid "Could not load staff data."
+msgstr "تعذّر تحميل بيانات الموظف."
+
+#: lib/screens/enter_marks_screen.dart:91
+#: lib/screens/enter_marks_screen.dart:98
+#: lib/screens/form_group_detail_screen.dart:91
 msgid "Could not load students"
 msgstr "تعذّر تحميل الطلبة"
 
-#: lib/screens/special_days_screen.dart:76 lib/screens/terms_screen.dart:39
+#: lib/screens/special_days_screen.dart:77 lib/screens/terms_screen.dart:40
 msgid "Could not load terms"
 msgstr "تعذّر تحميل الفصول الدراسية"
 
-#: lib/screens/facility_timetable_screen.dart:81
-#: lib/screens/my_timetable_screen.dart:153
+#: lib/screens/facility_timetable_screen.dart:82
+#: lib/screens/my_timetable_screen.dart:154
 msgid "Could not load timetable"
 msgstr "تعذّر تحميل الجدول المدرسي"
 
-#: lib/screens/master_timetable_screen.dart:73
+#: lib/screens/master_timetable_screen.dart:74
 msgid "Could not load timetables"
 msgstr "تعذّر تحميل الجداول المدرسية"
 
-#: lib/screens/user_edit_screen.dart:280
+#: lib/screens/user_edit_screen.dart:281
 msgid "Could not load user"
 msgstr "تعذّر تحميل المستخدم"
 
-#: lib/screens/user_list_screen.dart:80
+#: lib/screens/user_list_screen.dart:81
 msgid "Could not load users"
 msgstr "تعذّر تحميل المستخدمين"
 
-#: lib/screens/parent_dashboard_screen.dart:99
+#: lib/screens/parent_dashboard_screen.dart:101
 msgid "Could not load your children"
 msgstr "تعذّر تحميل أبنائك"
 
-#: lib/screens/finance_invoices_screen.dart:108
+#: lib/screens/finance_invoices_screen.dart:109
 msgid "Could not open payment page"
 msgstr "تعذّر فتح صفحة الدفع"
 
@@ -686,23 +799,23 @@ msgstr "تعذّر فتح صفحة الدفع"
 msgid "Could not open the video call"
 msgstr "تعذّر فتح مكالمة الفيديو"
 
-#: lib/screens/family_detail_screen.dart:148
+#: lib/screens/family_detail_screen.dart:149
 msgid "Could not remove"
 msgstr "تعذّرت الإزالة"
 
-#: lib/screens/user_password_screen.dart:163
-#: lib/screens/user_password_screen.dart:170
+#: lib/screens/user_password_screen.dart:164
+#: lib/screens/user_password_screen.dart:171
 msgid "Could not reset password"
 msgstr "تعذّرت إعادة تعيين كلمة المرور"
 
-#: lib/screens/attendance_screen.dart:136
-#: lib/screens/course_class_roster_screen.dart:368
-#: lib/screens/course_class_roster_screen.dart:371
+#: lib/screens/attendance_screen.dart:137
+#: lib/screens/course_class_roster_screen.dart:369
+#: lib/screens/course_class_roster_screen.dart:372
 msgid "Could not save"
 msgstr "تعذّر الحفظ"
 
-#: lib/screens/attendance_screen.dart:149
-#: lib/screens/form_group_attendance_screen.dart:144
+#: lib/screens/attendance_screen.dart:150
+#: lib/screens/form_group_attendance_screen.dart:145
 msgid "Could not save attendance"
 msgstr "تعذّر حفظ الحضور"
 
@@ -711,41 +824,63 @@ msgstr "تعذّر حفظ الحضور"
 msgid "Could not save for: {names}"
 msgstr "تعذّر الحفظ لـ: {names}"
 
-#: lib/screens/admin_settings_screen.dart:119
-#: lib/screens/admin_settings_screen.dart:129
-#: lib/screens/admin_settings_screen.dart:151
+#: lib/screens/admin_settings_screen.dart:120
+#: lib/screens/admin_settings_screen.dart:130
+#: lib/screens/admin_settings_screen.dart:152
 msgid "Could not save setting"
 msgstr "تعذّر حفظ الإعداد"
 
-#: lib/screens/user_edit_screen.dart:442 lib/screens/user_edit_screen.dart:450
+#: lib/screens/user_edit_screen.dart:443 lib/screens/user_edit_screen.dart:451
 msgid "Could not save user"
 msgstr "تعذّر حفظ المستخدم"
 
-#: lib/screens/impersonate_user_screen.dart:134
-#: lib/screens/impersonate_user_screen.dart:171
+#: lib/screens/impersonate_user_screen.dart:136
+#: lib/screens/impersonate_user_screen.dart:173
 msgid "Could not start impersonating this user"
 msgstr "تعذّر الدخول باسم هذا المستخدم"
 
-#: lib/screens/data_family_edit_screen.dart:130
-#: lib/screens/data_family_edit_screen.dart:138
-#: lib/screens/data_finance_edit_screen.dart:126
+#: lib/server_messages.dart:14
+msgid "Could not submit family data update."
+msgstr "تعذّر إرسال تحديث بيانات العائلة."
+
+#: lib/server_messages.dart:14
+msgid "Could not submit finance data update."
+msgstr "تعذّر إرسال تحديث البيانات المالية."
+
+#: lib/server_messages.dart:14
+msgid "Could not submit medical data update."
+msgstr "تعذّر إرسال تحديث البيانات الطبية."
+
+#: lib/server_messages.dart:14
+msgid "Could not submit personal data update."
+msgstr "تعذّر إرسال تحديث البيانات الشخصية."
+
+#: lib/server_messages.dart:14
+msgid "Could not submit staff data update."
+msgstr "تعذّر إرسال تحديث بيانات الموظف."
+
+#: lib/screens/data_family_edit_screen.dart:131
+#: lib/screens/data_family_edit_screen.dart:139
+#: lib/screens/data_finance_edit_screen.dart:127
 msgid "Could not submit update"
 msgstr "تعذّر إرسال التحديث"
 
-#: lib/screens/role_picker_screen.dart:89
+#: lib/screens/role_picker_screen.dart:87
+#: lib/screens/role_picker_screen.dart:96
 msgid "Could not switch role"
 msgstr "تعذّر تبديل الدور"
 
-#: lib/screens/school_year_picker_screen.dart:67
-#: lib/screens/school_year_picker_screen.dart:76
+#: lib/screens/school_year_picker_screen.dart:68
+#: lib/screens/school_year_picker_screen.dart:77
 msgid "Could not switch school year"
 msgstr "تعذّر تبديل السنة الدراسية"
 
-#: lib/screens/student_homework_section.dart:185
+#: lib/screens/student_homework_section.dart:178
+#: lib/screens/student_homework_section.dart:186
 msgid "Could not update"
 msgstr "تعذّر التحديث"
 
-#: lib/screens/insights_screen.dart:2587
+#: lib/screens/insights_screen.dart:2588
 msgid ""
 "Counted as in Gibbon's Manage Applications: applications for this school "
 "year, by the year they apply for, or the year they were received in when "
@@ -755,7 +890,7 @@ msgstr ""
 "العام الذي يُتقدَّم إليه، أو العام الذي استُلمت فيه إن لم يُحدَّد عام. "
 "الطلبات التي بدأت ولم تُرسَل تُعَدّ فقط."
 
-#: lib/screens/insights_screen.dart:2236
+#: lib/screens/insights_screen.dart:2237
 msgid ""
 "Counted as in Gibbon's reports: students today are enrolled this year with "
 "status Full; new students were not enrolled last year; students who left are"
@@ -765,32 +900,36 @@ msgstr ""
 "الجدد لم يكونوا مسجلين العام الماضي؛ الطلاب الذين غادروا مسجلون هذا العام "
 "لكنهم مُعلَّمون بأنهم غادروا."
 
-#: lib/screens/staff_edit_screen.dart:288
+#: lib/screens/staff_edit_screen.dart:289
 msgid "Country of Origin"
 msgstr "بلد المنشأ"
 
-#: lib/screens/staff_edit_screen.dart:312
+#: lib/server_messages.dart:14
+msgid "Course not found"
+msgstr "لم يتم العثور على المنهج"
+
+#: lib/screens/staff_edit_screen.dart:313
 msgid "Coverage Priority"
 msgstr "أولوية التغطية"
 
-#: lib/screens/user_edit_screen.dart:660
+#: lib/screens/user_edit_screen.dart:661
 msgid "Create linked staff record"
 msgstr "إنشاء سجل الموظف المرتبط"
 
-#: lib/screens/user_edit_screen.dart:686
+#: lib/screens/user_edit_screen.dart:687
 msgid "Create linked student enrolment"
 msgstr "إنشاء تسجيل الطالب المرتبط"
 
-#: lib/screens/school_year_picker_screen.dart:114
+#: lib/screens/school_year_picker_screen.dart:115
 msgid "Current year"
 msgstr "السنة الحالية"
 
-#: lib/screens/dashboard_screen.dart:462
-#: lib/widgets/dashboard_home_action.dart:18
+#: lib/screens/dashboard_screen.dart:463
+#: lib/widgets/dashboard_home_action.dart:19
 msgid "Dashboard"
 msgstr "الرئيسية"
 
-#: lib/screens/student_profile_screen.dart:200
+#: lib/screens/student_profile_screen.dart:202
 msgid "Day Absent"
 msgid_plural "Days Absent"
 msgstr[0] "أيام الغياب"
@@ -800,7 +939,7 @@ msgstr[3] "أيام غياب"
 msgstr[4] "يوم غياب"
 msgstr[5] "يوم غياب"
 
-#: lib/screens/student_profile_screen.dart:198
+#: lib/screens/student_profile_screen.dart:200
 msgid "Day Present"
 msgid_plural "Days Present"
 msgstr[0] "أيام الحضور"
@@ -810,19 +949,19 @@ msgstr[3] "أيام حضور"
 msgstr[4] "يوم حضور"
 msgstr[5] "يوم حضور"
 
-#: lib/screens/course_detail_screen.dart:124
+#: lib/screens/course_detail_screen.dart:125
 msgid "Delete Class"
 msgstr "حذف الشعبة"
 
-#: lib/screens/course_detail_screen.dart:74
+#: lib/screens/course_detail_screen.dart:75
 msgid "Delete Course"
 msgstr "حذف المنهج"
 
-#: lib/screens/special_days_screen.dart:449
+#: lib/screens/special_days_screen.dart:450
 msgid "Delete Special Day"
 msgstr "حذف اليوم الخاص"
 
-#: lib/screens/user_list_screen.dart:201
+#: lib/screens/user_list_screen.dart:202
 msgid "Delete User"
 msgstr "حذف المستخدم"
 
@@ -831,47 +970,55 @@ msgid "Developed by High Point Education"
 msgstr "من تطوير High Point Education"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2189
+#: lib/screens/insights_screen.dart:2190
 msgid "Did not return from {year}"
 msgstr "لم يعودوا من {year}"
 
-#: lib/screens/markbook_entry_screen.dart:311
-#: lib/screens/student_marks_screen.dart:162
+#: lib/screens/markbook_entry_screen.dart:312
+#: lib/screens/student_marks_screen.dart:163
 msgid "Discard"
 msgstr "تجاهل"
 
-#: lib/screens/markbook_entry_screen.dart:307
-#: lib/screens/student_marks_screen.dart:158
+#: lib/screens/markbook_entry_screen.dart:308
+#: lib/screens/student_marks_screen.dart:159
 msgid "Discard changes?"
 msgstr "تجاهل التغييرات؟"
 
-#: lib/screens/my_timetable_screen.dart:238
-#: lib/screens/student_search_screen.dart:245
+#: lib/screens/my_timetable_screen.dart:239
+#: lib/screens/student_search_screen.dart:246
 msgid "Done"
 msgstr "تم"
 
-#: lib/screens/homework_calendar_screen.dart:245
-#: lib/screens/student_homework_section.dart:251
+#: lib/screens/homework_calendar_screen.dart:246
+#: lib/screens/student_homework_section.dart:252
 msgid "Due"
 msgstr "موعد التسليم"
 
-#: lib/screens/student_homework_section.dart:124
+#: lib/screens/student_homework_section.dart:125
 msgid "Due date and details are required."
 msgstr "موعد التسليم والتفاصيل مطلوبة."
 
-#: lib/screens/family_detail_screen.dart:544
+#: lib/server_messages.dart:14
+msgid "Duplicate homework records found — please contact your school admin"
+msgstr "تم العثور على واجبات منزلية مكررة: يُرجى التواصل مع إدارة المدرسة"
+
+#: lib/screens/family_detail_screen.dart:545
 msgid "Editable"
 msgstr "قابل للتعديل"
 
-#: lib/screens/user_password_screen.dart:349
+#: lib/server_messages.dart:14
+msgid "Effort is not on the scale"
+msgstr "الجهد ليس ضمن المقياس"
+
+#: lib/screens/user_password_screen.dart:350
 msgid "Email: Must be unique"
 msgstr "البريد الإلكتروني: يجب أن يكون فريدًا"
 
-#: lib/screens/insights_screen.dart:3051
+#: lib/screens/insights_screen.dart:3052
 msgid "End of term"
 msgstr "نهاية الفصل الدراسي"
 
-#: lib/screens/course_manage_list_screen.dart:324
+#: lib/screens/course_manage_list_screen.dart:325
 msgid "Enrolable Year Groups"
 msgstr "المراحل الدراسية المتاحة للتسجيل"
 
@@ -879,7 +1026,15 @@ msgstr "المراحل الدراسية المتاحة للتسجيل"
 msgid "Enroll existing students into the active school year"
 msgstr "تسجيل الطلبة الحاليين في السنة الدراسية النشطة"
 
-#: lib/screens/admin_settings_screen.dart:234
+#: lib/server_messages.dart:14
+msgid "Enrolment not found"
+msgstr "لم يتم العثور على التسجيل"
+
+#: lib/screens/school_url_screen.dart:235
+msgid "Enter your school's Gibbon URL to get started"
+msgstr "أدخل عنوان Gibbon الخاص بمدرستك للبدء"
+
+#: lib/screens/admin_settings_screen.dart:235
 msgid ""
 "Everyone who can manage modules in Gibbon gets a notification when a new "
 "School Connect module is released."
@@ -887,7 +1042,11 @@ msgstr ""
 "يتلقى كل من يمكنه إدارة الوحدات في Gibbon إشعارًا عند إصدار وحدة School "
 "Connect جديدة."
 
-#: lib/screens/insights_screen.dart:2962
+#: lib/server_messages.dart:14
+msgid "Facility not found"
+msgstr "لم يتم العثور على المرفق"
+
+#: lib/screens/insights_screen.dart:2963
 msgid ""
 "Families of this year's students. A family has signed in when a parent "
 "signed in to Gibbon or School Connect, or used the app. Parents who are also"
@@ -899,36 +1058,46 @@ msgstr ""
 "الوالدان الذين هم من الموظفين أيضًا، لأنهم يسجّلون الدخول للعمل. تسجيلات "
 "الدخول الأسبوعية مأخوذة من سجل Gibbon."
 
-#: lib/screens/insights_screen.dart:2900
+#: lib/screens/insights_screen.dart:2901
 msgid "Families using the app"
 msgstr "عائلات تستخدم التطبيق"
 
-#: lib/screens/data_personal_edit_screen.dart:430
+#: lib/screens/data_personal_edit_screen.dart:431
 msgid "Family name as shown in ID documents"
 msgstr "اسم العائلة كما يظهر في وثائق الهوية"
 
-#: lib/screens/user_edit_screen.dart:161
+#: lib/server_messages.dart:14
+msgid "Family not found"
+msgstr "لم يتم العثور على العائلة"
+
+#: lib/screens/user_edit_screen.dart:162
 msgid "Fill in First Name, Surname, Preferred Name, and Primary Role first"
 msgstr "املأ الاسم الأول واسم العائلة والاسم المفضل والدور الأساسي أولًا"
 
-#: lib/screens/course_manage_list_screen.dart:115
+#: lib/screens/course_manage_list_screen.dart:116
 msgid "Filter by Year Group"
 msgstr "تصفية حسب المرحلة الدراسية"
 
-#: lib/screens/user_edit_screen.dart:497
+#: lib/screens/user_edit_screen.dart:498
 msgid "First Name *"
 msgstr "الاسم الأول *"
 
-#: lib/screens/data_personal_edit_screen.dart:431
+#: lib/screens/data_personal_edit_screen.dart:432
 msgid "First name as shown in ID documents"
 msgstr "الاسم الأول كما يظهر في وثائق الهوية"
 
-#: lib/screens/student_enrolment_edit_screen.dart:225
-#: lib/screens/user_edit_screen.dart:695
+#: lib/server_messages.dart:14
+msgid ""
+"First name, surname, preferred name, and role are needed to generate a "
+"username"
+msgstr "لإنشاء اسم مستخدم يلزم الاسم الأول واسم العائلة والاسم المفضل والدور"
+
+#: lib/screens/student_enrolment_edit_screen.dart:226
+#: lib/screens/user_edit_screen.dart:696
 msgid "Form Group *"
 msgstr "الصف الدراسي *"
 
-#: lib/screens/data_family_edit_screen.dart:190
+#: lib/screens/data_family_edit_screen.dart:191
 msgid "Formal name to address parents with"
 msgstr "الاسم الرسمي لمخاطبة أولياء الأمور"
 
@@ -936,7 +1105,7 @@ msgstr "الاسم الرسمي لمخاطبة أولياء الأمور"
 msgid "From a class register"
 msgstr "من سجل حضور شعبة"
 
-#: lib/screens/insights_screen.dart:1215
+#: lib/screens/insights_screen.dart:1216
 msgid "From class registers: each lesson counts once."
 msgstr "من سجلات حضور الشعب: تُحتسب كل حصة مرة واحدة."
 
@@ -944,15 +1113,15 @@ msgstr "من سجلات حضور الشعب: تُحتسب كل حصة مرة و�
 msgid "From the form group register"
 msgstr "من سجل حضور الصف الدراسي"
 
-#: lib/screens/data_personal_edit_screen.dart:433
+#: lib/screens/data_personal_edit_screen.dart:434
 msgid "Full name as shown in ID documents"
 msgstr "الاسم الكامل كما يظهر في وثائق الهوية"
 
-#: lib/screens/finance_invoice_detail_screen.dart:320
+#: lib/screens/finance_invoice_detail_screen.dart:321
 msgid "Gateway"
 msgstr "بوابة الدفع"
 
-#: lib/screens/user_edit_screen.dart:505
+#: lib/screens/user_edit_screen.dart:506
 msgid "Gender *"
 msgstr "الجنس *"
 
@@ -967,13 +1136,30 @@ msgstr ""
 msgid "Google Sign-In, only if your school uses it and you choose it"
 msgstr "تسجيل الدخول بحساب Google، فقط إذا كانت مدرستك تستخدمه واخترته"
 
-#: lib/screens/dashboard_screen.dart:929
-#: lib/screens/student_grades_screen.dart:104
-#: lib/screens/student_profile_screen.dart:289
+#: lib/server_messages.dart:14
+msgid "Google email is not verified"
+msgstr "البريد الإلكتروني في Google غير موثّق"
+
+#: lib/screens/login_screen.dart:197
+msgid "Google sign-in failed"
+msgstr "فشل تسجيل الدخول باستخدام Google"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/login_screen.dart:204
+msgid "Google sign-in failed on this device ({error})"
+msgstr "فشل تسجيل الدخول باستخدام Google على هذا الجهاز ({error})"
+
+#: lib/server_messages.dart:14
+msgid "Grade is not on the scale"
+msgstr "الدرجة ليست ضمن المقياس"
+
+#: lib/screens/dashboard_screen.dart:930
+#: lib/screens/student_grades_screen.dart:105
+#: lib/screens/student_profile_screen.dart:291
 msgid "Grades"
 msgstr "الدرجات"
 
-#: lib/screens/dashboard_screen.dart:1317
+#: lib/screens/dashboard_screen.dart:1318
 msgid "Grades, effort and comments for your classes"
 msgstr "الدرجات والجهد والتعليقات لشعبك"
 
@@ -981,44 +1167,44 @@ msgstr "الدرجات والجهد والتعليقات لشعبك"
 msgid "Hidden from students and parents"
 msgstr "مخفية عن الطلبة وأولياء الأمور"
 
-#: lib/screens/markbook_entry_screen.dart:539
+#: lib/screens/markbook_entry_screen.dart:540
 msgid "Hidden from students and parents. This is set on the Gibbon website."
 msgstr "مخفية عن الطلبة وأولياء الأمور. يُضبط ذلك في موقع Gibbon الإلكتروني."
 
-#: lib/screens/staff_edit_screen.dart:292
+#: lib/screens/staff_edit_screen.dart:293
 msgid "Higher numbers move staff up the order within their grouping."
 msgstr "الأرقام الأعلى ترفع الموظف في الترتيب ضمن مجموعته."
 
-#: lib/screens/student_enrolment_list_screen.dart:159
+#: lib/screens/student_enrolment_list_screen.dart:160
 msgid ""
 "Highlighted in red: marked 'Full' but outside their start/end date range."
 msgstr "مظلل بالأحمر: محدد كـ 'Full' لكنه خارج نطاق تاريخ البدء والانتهاء."
 
-#: lib/screens/homework_calendar_screen.dart:389
-#: lib/screens/homework_calendar_screen.dart:477
-#: lib/screens/student_attendance_screen.dart:457
+#: lib/screens/homework_calendar_screen.dart:390
+#: lib/screens/homework_calendar_screen.dart:478
+#: lib/screens/student_attendance_screen.dart:458
 msgid "Holiday"
 msgstr "عطلة"
 
-#: lib/screens/homework_calendar_screen.dart:28
+#: lib/screens/homework_calendar_screen.dart:29
 msgid "Homework Calendar"
 msgstr "تقويم الواجبات"
 
-#: lib/screens/homework_calendar_screen.dart:202
 #: lib/screens/homework_calendar_screen.dart:203
-#: lib/screens/homework_calendar_screen.dart:382
+#: lib/screens/homework_calendar_screen.dart:204
+#: lib/screens/homework_calendar_screen.dart:383
 msgid "Homework due"
 msgstr "واجبات مستحقة"
 
-#: lib/screens/student_homework_section.dart:151
+#: lib/screens/student_homework_section.dart:152
 msgid "Homework removed."
 msgstr "تم حذف الواجب المنزلي."
 
-#: lib/screens/student_homework_section.dart:151
+#: lib/screens/student_homework_section.dart:152
 msgid "Homework saved."
 msgstr "تم حفظ الواجب المنزلي."
 
-#: lib/screens/data_finance_edit_screen.dart:212
+#: lib/screens/data_finance_edit_screen.dart:213
 msgid ""
 "If you choose Family, future invoices will be sent according to your "
 "family's contact preferences. If you choose Company, you can choose for all "
@@ -1028,11 +1214,11 @@ msgstr ""
 "وإذا اخترت الشركة، يمكنك اختيار أن تغطي الشركة المحددة جميع الرسوم أو بعضها "
 "فقط."
 
-#: lib/screens/impersonate_user_screen.dart:116
+#: lib/screens/impersonate_user_screen.dart:118
 msgid "Impersonate"
 msgstr "الدخول باسمه"
 
-#: lib/screens/impersonate_user_screen.dart:69
+#: lib/screens/impersonate_user_screen.dart:71
 msgid ""
 "Impersonate User needs School Connect module 1.16.09 or later on the school "
 "server."
@@ -1040,7 +1226,7 @@ msgstr ""
 "تتطلب ميزة الدخول باسم مستخدم آخر وحدة School Connect بالإصدار 1.16.09 أو "
 "أحدث على خادم المدرسة."
 
-#: lib/screens/dashboard_screen.dart:815 lib/screens/insights_screen.dart:137
+#: lib/screens/dashboard_screen.dart:816 lib/screens/insights_screen.dart:138
 msgid "Insights"
 msgstr "رؤى"
 
@@ -1049,13 +1235,21 @@ msgstr "رؤى"
 msgid "Installed version is {version}."
 msgstr "الإصدار المثبت هو {version}."
 
-#: lib/screens/impersonate_user_screen.dart:112
+#: lib/server_messages.dart:14
+msgid "Invalid credentials"
+msgstr "بيانات الدخول غير صحيحة"
+
+#: lib/server_messages.dart:14
+msgid "Invalid or expired Google credentials"
+msgstr "بيانات اعتماد Google غير صحيحة أو منتهية الصلاحية"
+
+#: lib/screens/impersonate_user_screen.dart:114
 msgid ""
 "It ends after 2 hours. Use Return to my account at the top of the screen to "
 "come back sooner."
 msgstr "تنتهي بعد ساعتين. استخدم \"العودة إلى حسابي\" أعلى الشاشة للعودة قبل ذلك."
 
-#: lib/screens/admin_settings_screen.dart:198
+#: lib/screens/admin_settings_screen.dart:199
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -1063,11 +1257,11 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "الانضمام إلى الفصل الافتراضي"
 
-#: lib/screens/admin_settings_screen.dart:202
+#: lib/screens/admin_settings_screen.dart:203
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr "زر الانضمام إلى الفصل الافتراضي مخفي في كل مكان"
 
-#: lib/screens/admin_settings_screen.dart:201
+#: lib/screens/admin_settings_screen.dart:202
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr "زر الانضمام إلى الفصل الافتراضي يظهر في الجدول المدرسي والمُخطِط"
 
@@ -1083,33 +1277,33 @@ msgstr "آخر 10 أيام دراسية"
 msgid "Last 10 school days — per period"
 msgstr "آخر 10 أيام دراسية — حسب الحصة"
 
-#: lib/screens/form_group_detail_screen.dart:133
+#: lib/screens/form_group_detail_screen.dart:134
 msgid "Last 20 school days"
 msgstr "آخر 20 يومًا دراسيًا"
 
-#: lib/screens/insights_screen.dart:1446
+#: lib/screens/insights_screen.dart:1447
 msgid "Last absent"
 msgstr "آخر غياب"
 
-#: lib/screens/dashboard_screen.dart:1116
+#: lib/screens/dashboard_screen.dart:1117
 msgid "Last class of the day"
 msgstr "آخر حصة في اليوم"
 
-#: lib/screens/insights_screen.dart:3753
+#: lib/screens/insights_screen.dart:3754
 msgid "Last marked"
 msgstr "آخر رصد"
 
-#: lib/screens/insights_screen.dart:3220
+#: lib/screens/insights_screen.dart:3221
 msgid "Last school week"
 msgstr "آخر أسبوع دراسي"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3147
+#: lib/screens/insights_screen.dart:3148
 msgid "Last signed in {date}"
 msgstr "آخر تسجيل دخول: {date}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1439
+#: lib/screens/insights_screen.dart:1440
 msgid "Late {late} of {count} day"
 msgid_plural "Late {late} of {count} days"
 msgstr[0] "أيام التأخر: {late} من {count}"
@@ -1119,11 +1313,11 @@ msgstr[3] "أيام التأخر: {late} من {count}"
 msgstr[4] "أيام التأخر: {late} من {count}"
 msgstr[5] "أيام التأخر: {late} من {count}"
 
-#: lib/screens/insights_screen.dart:1372
+#: lib/screens/insights_screen.dart:1373
 msgid "Lates"
 msgstr "التأخرات"
 
-#: lib/screens/insights_screen.dart:1229
+#: lib/screens/insights_screen.dart:1230
 msgid "Latest week"
 msgstr "آخر أسبوع"
 
@@ -1131,15 +1325,19 @@ msgstr "آخر أسبوع"
 msgid "Left (user status)"
 msgstr "غادر"
 
-#: lib/screens/insights_screen.dart:2183 lib/screens/insights_screen.dart:2184
+#: lib/screens/insights_screen.dart:2184 lib/screens/insights_screen.dart:2185
 msgid "Left this year"
 msgstr "غادروا هذا العام"
 
-#: lib/screens/my_timetable_screen.dart:601
+#: lib/server_messages.dart:14
+msgid "Lesson not found, or not accessible"
+msgstr "لم يتم العثور على الدرس أو لا يمكن الوصول إليه"
+
+#: lib/screens/my_timetable_screen.dart:602
 msgid "Lesson planning is coming soon"
 msgstr "تخطيط الدروس قادم قريبًا"
 
-#: lib/screens/insights_screen.dart:3471
+#: lib/screens/insights_screen.dart:3472
 msgid "Lessons planned each week"
 msgstr "الحصص المُخطَّطة كل أسبوع"
 
@@ -1161,7 +1359,7 @@ msgstr "ظاهرة من {date}"
 msgid "Live since {date}"
 msgstr "ظاهرة منذ {date}"
 
-#: lib/screens/dashboard_screen.dart:801
+#: lib/screens/dashboard_screen.dart:802
 #: lib/screens/log_behaviour_screen.dart:239
 msgid "Log Behaviour"
 msgstr "تسجيل سلوك"
@@ -1170,15 +1368,27 @@ msgstr "تسجيل سلوك"
 msgid "Logged in as"
 msgstr "مسجل الدخول باسم"
 
-#: lib/screens/dashboard_screen.dart:888
+#: lib/screens/login_screen.dart:116
+msgid "Login failed"
+msgstr "فشل تسجيل الدخول"
+
+#: lib/server_messages.dart:14
+msgid "Login not permitted for this account"
+msgstr "لا يُسمح بتسجيل الدخول لهذا الحساب"
+
+#: lib/server_messages.dart:14
+msgid "Login not permitted for your role"
+msgstr "لا يُسمح بتسجيل الدخول لدورك"
+
+#: lib/screens/dashboard_screen.dart:889
 msgid "Manage users and school settings"
 msgstr "إدارة المستخدمين وإعدادات المدرسة"
 
-#: lib/screens/notifications_screen.dart:118
+#: lib/screens/notifications_screen.dart:119
 msgid "Mark all read"
 msgstr "تحديد الكل كمقروء"
 
-#: lib/screens/student_homework_section.dart:317
+#: lib/screens/student_homework_section.dart:318
 msgid "Mark as complete"
 msgstr "تحديد كمكتمل"
 
@@ -1186,21 +1396,25 @@ msgstr "تحديد كمكتمل"
 msgid "Mark attendance for today"
 msgstr "تسجيل حضور اليوم"
 
-#: lib/screens/notifications_screen.dart:266
+#: lib/server_messages.dart:14
+msgid "Mark must be a number"
+msgstr "يجب أن تكون العلامة رقمًا"
+
+#: lib/screens/notifications_screen.dart:267
 msgid "Mark read"
 msgstr "تحديد كمقروء"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3856
+#: lib/screens/insights_screen.dart:3857
 msgid "Marked {date}"
 msgstr "رُصد في {date}"
 
-#: lib/screens/dashboard_screen.dart:825
-#: lib/screens/master_timetable_screen.dart:116
+#: lib/screens/dashboard_screen.dart:826
+#: lib/screens/master_timetable_screen.dart:117
 msgid "Master Timetable"
 msgstr "الجدول المدرسي العام"
 
-#: lib/screens/insights_screen.dart:3650
+#: lib/screens/insights_screen.dart:3651
 msgid "Missing marks"
 msgstr "درجات ناقصة"
 
@@ -1212,60 +1426,80 @@ msgstr "يلزم تحديث الوحدة"
 msgid "Module update not finished"
 msgstr "لم يكتمل تحديث الوحدة"
 
-#: lib/screens/data_staff_edit_screen.dart:198
+#: lib/server_messages.dart:14
+msgid ""
+"More than one account uses this Google email. Please sign in with your "
+"username."
+msgstr ""
+"يستخدم أكثر من حساب هذا البريد الإلكتروني في Google. يُرجى تسجيل الدخول باسم"
+" المستخدم."
+
+#: lib/screens/data_staff_edit_screen.dart:199
 msgid "Must be unique if set"
 msgstr "يجب أن يكون فريدًا إن وُجد"
 
-#: lib/screens/dashboard_screen.dart:1158
-#: lib/screens/dashboard_screen.dart:918
-#: lib/screens/form_groups_screen.dart:54
+#: lib/screens/dashboard_screen.dart:1159
+#: lib/screens/dashboard_screen.dart:919
+#: lib/screens/form_groups_screen.dart:55
 msgid "My Form Groups"
 msgstr "صفوفي الدراسية"
 
-#: lib/screens/enter_marks_screen.dart:210
+#: lib/screens/enter_marks_screen.dart:211
 msgid "My classes"
 msgstr "شعبي"
 
-#: lib/screens/course_detail_screen.dart:298
-#: lib/screens/course_manage_list_screen.dart:232
+#: lib/screens/course_detail_screen.dart:299
+#: lib/screens/course_manage_list_screen.dart:233
 msgid "Name and Short Name are required"
 msgstr "الاسم والاسم المختصر مطلوبان"
 
-#: lib/screens/insights_screen.dart:2776 lib/screens/insights_screen.dart:3148
+#: lib/screens/insights_screen.dart:2777 lib/screens/insights_screen.dart:3149
 msgid "Never signed in"
 msgstr "لم يسجّل الدخول قط"
 
-#: lib/screens/insights_screen.dart:2179 lib/screens/insights_screen.dart:2180
+#: lib/screens/insights_screen.dart:2180 lib/screens/insights_screen.dart:2181
 msgid "New this year"
 msgstr "جدد هذا العام"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:152
-#: lib/screens/dashboard_screen.dart:785
+#: lib/screens/dashboard_screen.dart:786
 msgid "Next class: {class}"
 msgstr "الحصة التالية: {class}"
 
-#: lib/screens/insights_screen.dart:3498
+#: lib/screens/insights_screen.dart:3499
 msgid "Next lesson without a plan"
 msgstr "الحصة التالية بلا خطة"
 
-#: lib/screens/insights_screen.dart:3219
+#: lib/screens/insights_screen.dart:3220
 msgid "Next week"
 msgstr "الأسبوع القادم"
 
-#: lib/screens/form_groups_screen.dart:63
+#: lib/screens/form_groups_screen.dart:64
 msgid "No Form Groups found"
 msgstr "لم يُعثر على صفوف دراسية"
 
-#: lib/screens/course_manage_list_screen.dart:143
+#: lib/screens/course_manage_list_screen.dart:144
 msgid "No Learning Area"
 msgstr "بدون مجال تعلم"
 
-#: lib/screens/parent_dashboard_screen.dart:495
+#: lib/screens/login_screen.dart:332
+msgid "No account found"
+msgstr "لم يتم العثور على حساب"
+
+#: lib/server_messages.dart:14
+msgid "No active school year"
+msgstr "لا توجد سنة دراسية نشطة"
+
+#: lib/server_messages.dart:14
+msgid "No active school year found"
+msgstr "لم يتم العثور على سنة دراسية نشطة"
+
+#: lib/screens/parent_dashboard_screen.dart:498
 msgid "No activities on record"
 msgstr "لا توجد أنشطة مسجلة"
 
-#: lib/screens/family_detail_screen.dart:281
+#: lib/screens/family_detail_screen.dart:282
 msgid "No adults linked"
 msgstr "لا يوجد بالغون مرتبطون"
 
@@ -1277,27 +1511,27 @@ msgstr ""
 "لا إعلانات، ولا تحليلات، ولا تتبع، ولا تقارير أعطال، ولا خدمات إشعارات "
 "فورية. التطبيق لا يبيع بياناتك ولا يشاركها أبدًا."
 
-#: lib/screens/insights_screen.dart:2518
+#: lib/screens/insights_screen.dart:2519
 msgid "No applications for this school year yet."
 msgstr "لا توجد طلبات لهذا العام الدراسي بعد."
 
-#: lib/screens/insights_screen.dart:939
+#: lib/screens/insights_screen.dart:940
 msgid "No attendance has been recorded in this period yet."
 msgstr "لم يُسجَّل أي حضور في هذه الفترة بعد."
 
-#: lib/screens/insights_screen.dart:1609
+#: lib/screens/insights_screen.dart:1610
 msgid "No behaviour records in this period."
 msgstr "لا توجد سجلات سلوك في هذه الفترة."
 
-#: lib/screens/view_reports_screen.dart:64
+#: lib/screens/view_reports_screen.dart:65
 msgid "No children found"
 msgstr "لم يُعثر على أبناء"
 
-#: lib/screens/family_detail_screen.dart:345
+#: lib/screens/family_detail_screen.dart:346
 msgid "No children linked"
 msgstr "لا يوجد أبناء مرتبطون"
 
-#: lib/screens/parent_dashboard_screen.dart:269
+#: lib/screens/parent_dashboard_screen.dart:272
 msgid "No children linked to this account"
 msgstr "لا يوجد أبناء مرتبطون بهذا الحساب"
 
@@ -1305,218 +1539,226 @@ msgstr "لا يوجد أبناء مرتبطون بهذا الحساب"
 msgid "No class"
 msgstr "لا حصة"
 
-#: lib/screens/insights_screen.dart:439
+#: lib/screens/insights_screen.dart:440
 msgid "No classes are timetabled on this day."
 msgstr "لا توجد شعب مجدولة في هذا اليوم."
 
-#: lib/screens/course_enrolment_by_class_screen.dart:92
-#: lib/screens/courses_screen.dart:191
-#: lib/screens/student_profile_screen.dart:337
+#: lib/screens/course_enrolment_by_class_screen.dart:93
+#: lib/screens/courses_screen.dart:192
+#: lib/screens/student_profile_screen.dart:339
 msgid "No classes found"
 msgstr "لم يُعثر على شعب"
 
-#: lib/screens/facility_timetable_screen.dart:204
+#: lib/screens/facility_timetable_screen.dart:205
 msgid "No classes in this room today"
 msgstr "لا توجد حصص في هذه القاعة اليوم"
 
-#: lib/screens/insights_screen.dart:3667
+#: lib/screens/insights_screen.dart:3668
 msgid "No classes match this filter."
 msgstr "لا توجد صفوف تطابق هذا التصفية."
 
-#: lib/screens/master_timetable_screen.dart:290
+#: lib/screens/master_timetable_screen.dart:291
 msgid "No classes scheduled"
 msgstr "لا توجد حصص مجدولة"
 
-#: lib/screens/dashboard_screen.dart:1086
+#: lib/screens/dashboard_screen.dart:1087
 msgid "No classes scheduled today"
 msgstr "لا توجد حصص مجدولة اليوم"
 
-#: lib/screens/insights_screen.dart:3311 lib/screens/insights_screen.dart:3667
+#: lib/screens/insights_screen.dart:3312 lib/screens/insights_screen.dart:3668
 msgid "No classes to show."
 msgstr "لا توجد صفوف لعرضها."
 
-#: lib/screens/course_detail_screen.dart:185
+#: lib/screens/course_detail_screen.dart:186
 msgid "No classes yet"
 msgstr "لا توجد شعب بعد"
 
-#: lib/screens/student_marks_screen.dart:388
+#: lib/screens/student_marks_screen.dart:389
 msgid "No columns in this term."
 msgstr "لا توجد أعمدة في هذا الفصل الدراسي."
 
-#: lib/screens/insights_screen.dart:3543 lib/screens/insights_screen.dart:3837
+#: lib/screens/insights_screen.dart:3544 lib/screens/insights_screen.dart:3838
 msgid "No columns this term"
 msgstr "لا أعمدة في هذا الفصل الدراسي"
 
-#: lib/screens/course_manage_list_screen.dart:133
+#: lib/screens/course_manage_list_screen.dart:134
 msgid "No courses found"
 msgstr "لم يُعثر على مناهج"
 
-#: lib/screens/homework_calendar_screen.dart:340
-#: lib/screens/student_attendance_screen.dart:402
+#: lib/screens/homework_calendar_screen.dart:341
+#: lib/screens/student_attendance_screen.dart:403
 msgid "No data for this term"
 msgstr "لا توجد بيانات لهذا الفصل الدراسي"
 
-#: lib/screens/data_updates_screen.dart:188
+#: lib/screens/data_updates_screen.dart:189
 msgid "No data updates found"
 msgstr "لم يُعثر على تحديثات بيانات"
 
-#: lib/screens/courses_screen.dart:218
+#: lib/screens/courses_screen.dart:219
 msgid "No department"
 msgstr "بدون قسم"
 
-#: lib/screens/facility_list_screen.dart:220
+#: lib/screens/facility_list_screen.dart:221
 msgid "No facilities found"
 msgstr "لم يُعثر على مرافق"
 
-#: lib/screens/family_list_screen.dart:124
+#: lib/screens/family_list_screen.dart:125
 msgid "No families found"
 msgstr "لم يُعثر على عائلات"
 
-#: lib/screens/student_emergency_screen.dart:121
+#: lib/screens/student_emergency_screen.dart:122
 msgid "No family members on record"
 msgstr "لا يوجد أفراد عائلة مسجلون"
 
-#: lib/screens/student_family_screen.dart:135
+#: lib/screens/student_family_screen.dart:136
 msgid "No family record found"
 msgstr "لم يُعثر على سجل عائلة"
 
-#: lib/screens/insights_screen.dart:2944 lib/screens/insights_screen.dart:2949
+#: lib/screens/insights_screen.dart:2945 lib/screens/insights_screen.dart:2950
 msgid "No form group"
 msgstr "بدون صف دراسي"
 
-#: lib/screens/student_grades_screen.dart:123
+#: lib/screens/student_grades_screen.dart:124
 msgid "No grades available"
 msgstr "لا توجد درجات متاحة"
 
 #: lib/screens/class_detail_screen.dart:138
-#: lib/screens/form_group_detail_screen.dart:139
+#: lib/screens/form_group_detail_screen.dart:140
 msgid "No history available"
 msgstr "لا يوجد سجل متاح"
 
-#: lib/screens/student_homework_section.dart:246
+#: lib/server_messages.dart:14
+msgid "No homework record found to update"
+msgstr "لم يتم العثور على واجب منزلي لتحديثه"
+
+#: lib/screens/student_homework_section.dart:247
 msgid "No homework recorded."
 msgstr "لا توجد واجبات منزلية مسجلة."
 
-#: lib/screens/finance_invoices_screen.dart:126
+#: lib/screens/finance_invoices_screen.dart:127
 msgid "No invoices to display"
 msgstr "لا توجد فواتير لعرضها"
 
-#: lib/screens/class_markbook_screen.dart:135
+#: lib/screens/class_markbook_screen.dart:136
 msgid "No markbook entries yet"
 msgstr "لا توجد إدخالات في سجل الدرجات بعد"
 
 #: lib/screens/family_person_picker.dart:93
-#: lib/screens/impersonate_user_screen.dart:242
+#: lib/screens/impersonate_user_screen.dart:244
 msgid "No matches found"
 msgstr "لا توجد نتائج"
 
-#: lib/screens/insights_screen.dart:1879
+#: lib/server_messages.dart:14
+msgid "No matching account found for this Google email"
+msgstr "لم يتم العثور على حساب بهذا البريد الإلكتروني في Google"
+
+#: lib/screens/insights_screen.dart:1880
 msgid "No negative records in this period."
 msgstr "لا توجد سجلات سلبية في هذه الفترة."
 
-#: lib/screens/notifications_screen.dart:136
+#: lib/screens/notifications_screen.dart:137
 msgid "No notifications"
 msgstr "لا توجد إشعارات"
 
-#: lib/screens/admin_settings_screen.dart:235
+#: lib/screens/admin_settings_screen.dart:236
 msgid "No notifications about new School Connect module versions."
 msgstr "لا إشعارات بشأن الإصدارات الجديدة من وحدة School Connect."
 
-#: lib/screens/insights_screen.dart:2777
+#: lib/screens/insights_screen.dart:2778
 msgid "No parent can sign in"
 msgstr "لا يمكن لأي من الوالدين تسجيل الدخول"
 
-#: lib/screens/course_class_roster_screen.dart:112
+#: lib/screens/course_class_roster_screen.dart:113
 msgid "No participants yet"
 msgstr "لا يوجد مشاركون بعد"
 
-#: lib/screens/course_enrolment_by_person_screen.dart:85
+#: lib/screens/course_enrolment_by_person_screen.dart:86
 msgid "No people found"
 msgstr "لم يُعثر على أشخاص"
 
-#: lib/screens/student_emergency_screen.dart:172
+#: lib/screens/student_emergency_screen.dart:173
 msgid "No phone on record"
 msgstr "لا يوجد هاتف مسجل"
 
-#: lib/screens/insights_screen.dart:1879
+#: lib/screens/insights_screen.dart:1880
 msgid "No positive records in this period."
 msgstr "لا توجد سجلات إيجابية في هذه الفترة."
 
-#: lib/screens/insights_screen.dart:681 lib/screens/insights_screen.dart:762
-#: lib/screens/student_attendance_screen.dart:521
+#: lib/screens/insights_screen.dart:682 lib/screens/insights_screen.dart:763
+#: lib/screens/student_attendance_screen.dart:522
 msgid "No record"
 msgstr "لا يوجد سجل"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1825
+#: lib/screens/insights_screen.dart:1826
 msgid "No records: {list}"
 msgstr "بلا سجلات: {list}"
 
-#: lib/screens/student_reports_screen.dart:82
+#: lib/screens/student_reports_screen.dart:83
 msgid "No reports available yet"
 msgstr "لا توجد تقارير مدرسية متاحة بعد"
 
-#: lib/screens/my_timetable_screen.dart:314
+#: lib/screens/my_timetable_screen.dart:315
 msgid "No school days this week"
 msgstr "لا توجد أيام دراسية هذا الأسبوع"
 
-#: lib/screens/staff_directory_screen.dart:215
-#: lib/screens/staff_manage_list_screen.dart:194
+#: lib/screens/staff_directory_screen.dart:217
+#: lib/screens/staff_manage_list_screen.dart:195
 msgid "No staff found"
 msgstr "لم يُعثر على موظفين"
 
-#: lib/screens/student_enrolment_list_screen.dart:170
+#: lib/screens/student_enrolment_list_screen.dart:171
 msgid "No students enrolled this year"
 msgstr "لا يوجد طلبة مسجلون هذا العام"
 
-#: lib/screens/form_group_detail_screen.dart:232
-#: lib/screens/student_search_screen.dart:338
-#: lib/screens/students_screen.dart:116
+#: lib/screens/form_group_detail_screen.dart:233
+#: lib/screens/student_search_screen.dart:339
+#: lib/screens/students_screen.dart:118
 msgid "No students found"
 msgstr "لم يُعثر على طلبة"
 
-#: lib/screens/insights_screen.dart:1382
+#: lib/screens/insights_screen.dart:1383
 msgid "No students were absent in this period."
 msgstr "لم يتغيب أي طالب في هذه الفترة."
 
-#: lib/screens/insights_screen.dart:1382
+#: lib/screens/insights_screen.dart:1383
 msgid "No students were late in this period."
 msgstr "لم يتأخر أي طالب في هذه الفترة."
 
-#: lib/screens/special_days_screen.dart:178
+#: lib/screens/special_days_screen.dart:179
 msgid "No terms found for this school year"
 msgstr "لم يُعثر على فصول دراسية لهذه السنة الدراسية"
 
-#: lib/screens/master_timetable_screen.dart:192
+#: lib/screens/master_timetable_screen.dart:193
 msgid "No timetable data found"
 msgstr "لم يُعثر على بيانات للجدول المدرسي"
 
-#: lib/screens/facility_timetable_screen.dart:203
+#: lib/screens/facility_timetable_screen.dart:204
 msgid "No timetable for this day"
 msgstr "لا يوجد جدول مدرسي لهذا اليوم"
 
-#: lib/screens/dashboard_screen.dart:1080
+#: lib/screens/dashboard_screen.dart:1081
 msgid "No timetable for today"
 msgstr "لا يوجد جدول مدرسي اليوم"
 
-#: lib/screens/insights_screen.dart:3289
+#: lib/screens/insights_screen.dart:3290
 msgid "No timetabled lessons this term."
 msgstr "لا توجد حصص في الجدول في هذا الفصل الدراسي."
 
-#: lib/screens/user_list_screen.dart:342
+#: lib/screens/user_list_screen.dart:343
 msgid "No users found"
 msgstr "لم يُعثر على مستخدمين"
 
-#: lib/screens/insights_screen.dart:2535 lib/screens/insights_screen.dart:2539
+#: lib/screens/insights_screen.dart:2536 lib/screens/insights_screen.dart:2540
 msgid "No year group"
 msgstr "دون صف دراسي"
 
-#: lib/screens/course_class_roster_screen.dart:403
-#: lib/screens/person_enrolment_screen.dart:391
+#: lib/screens/course_class_roster_screen.dart:404
+#: lib/screens/person_enrolment_screen.dart:392
 msgid "Non-reportable participants won't display in reports."
 msgstr "المشاركون غير المدرجين في التقارير المدرسية لن يظهروا فيها."
 
-#: lib/screens/special_days_screen.dart:209
+#: lib/screens/special_days_screen.dart:210
 msgid "Non-school day"
 msgstr "يوم غير دراسي"
 
@@ -1526,29 +1768,73 @@ msgid ""
 "this register."
 msgstr "لا يتوفر أي رمز من رموز الحضور لدورك، لذا لا يمكنك أخذ هذا الحضور."
 
-#: lib/screens/days_of_week_screen.dart:82
+#: lib/screens/days_of_week_screen.dart:83
 msgid "Not a School Day"
 msgstr "ليس يومًا دراسيًا"
 
-#: lib/screens/student_search_screen.dart:375
+#: lib/server_messages.dart:14
+msgid "Not a student in this class"
+msgstr "ليس طالبًا في هذه الشعبة"
+
+#: lib/screens/student_search_screen.dart:376
 msgid "Not currently enrolled"
 msgstr "غير مسجل حاليًا"
 
-#: lib/screens/person_enrolment_screen.dart:112
+#: lib/screens/person_enrolment_screen.dart:113
 msgid "Not enrolled in any classes yet"
 msgstr "غير مسجل في أي شعبة بعد"
 
-#: lib/screens/insights_screen.dart:3856 lib/screens/insights_screen.dart:398
-#: lib/screens/insights_screen.dart:496
+#: lib/screens/insights_screen.dart:3857 lib/screens/insights_screen.dart:399
+#: lib/screens/insights_screen.dart:497
 msgid "Not marked"
 msgstr "لم يُسجَّل بعد"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted"
+msgstr "غير مسموح"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to change School Connect settings."
+msgstr "غير مسموح لك بتغيير إعدادات School Connect."
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to enter grades for this class"
+msgstr "غير مسموح لك بإدخال الدرجات لهذه الشعبة"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to log behaviour records"
+msgstr "غير مسموح لك بتسجيل السلوك"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to search students"
+msgstr "غير مسموح لك بالبحث عن الطلاب"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to view markbook"
+msgstr "غير مسموح لك بعرض سجل الدرجات"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to view the master timetable"
+msgstr "غير مسموح لك بعرض الجدول المدرسي العام"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to view this child"
+msgstr "غير مسموح لك بعرض هذا الابن"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to view this markbook"
+msgstr "غير مسموح لك بعرض سجل الدرجات هذا"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to view this student"
+msgstr "غير مسموح لك بعرض هذا الطالب"
 
 #: lib/screens/about_screen.dart:90
 msgid "Not reported: update the School Connect module"
 msgstr "غير متوفر: حدّث وحدة School Connect"
 
-#: lib/screens/markbook_entry_screen.dart:640
-#: lib/screens/student_marks_screen.dart:437
+#: lib/screens/markbook_entry_screen.dart:641
+#: lib/screens/student_marks_screen.dart:438
 msgid "Not saved yet"
 msgstr "لم يُحفظ بعد"
 
@@ -1563,7 +1849,7 @@ msgstr ""
 msgid "Not taken yet today"
 msgstr "لم يُسجَّل اليوم بعد"
 
-#: lib/screens/student_enrolment_edit_screen.dart:263
+#: lib/screens/student_enrolment_edit_screen.dart:264
 msgid ""
 "Not wired up here yet — enrolling here does not auto-add courses. Finish "
 "course enrolment on the website if this student needs it."
@@ -1571,29 +1857,29 @@ msgstr ""
 "غير متاح هنا بعد — التسجيل هنا لا يضيف المناهج تلقائيًا. أكمل التسجيل في "
 "المناهج عبر الموقع إذا احتاج هذا الطالب ذلك."
 
-#: lib/screens/insights_screen.dart:3649
+#: lib/screens/insights_screen.dart:3650
 msgid "Nothing marked"
 msgstr "لم يُرصد شيء"
 
-#: lib/screens/insights_screen.dart:3544
+#: lib/screens/insights_screen.dart:3545
 msgid "Nothing marked yet"
 msgstr "لم يُرصد شيء بعد"
 
-#: lib/screens/my_timetable_screen.dart:440
+#: lib/screens/my_timetable_screen.dart:441
 msgid "Nothing scheduled"
 msgstr "لا شيء مجدول"
 
-#: lib/screens/admin_settings_screen.dart:231
+#: lib/screens/admin_settings_screen.dart:232
 msgid "Notify administrators about module updates"
 msgstr "إشعار المسؤولين بتحديثات الوحدة"
 
 #: lib/screens/attendance_menu_screen.dart:164
-#: lib/screens/dashboard_screen.dart:1242
-#: lib/screens/facility_timetable_screen.dart:393
+#: lib/screens/dashboard_screen.dart:1243
+#: lib/screens/facility_timetable_screen.dart:394
 msgid "Now"
 msgstr "الآن"
 
-#: lib/screens/user_edit_screen.dart:501
+#: lib/screens/user_edit_screen.dart:502
 msgid "Official Name *"
 msgstr "الاسم الرسمي *"
 
@@ -1605,7 +1891,7 @@ msgstr ""
 "مرة واحدة يوميًا، يُبلغ خادم مدرستك High Point بعنوانه على الويب فقط، لتأكيد"
 " اشتراك المدرسة. لا تُرسل أي معلومات شخصية."
 
-#: lib/screens/admin_settings_screen.dart:217
+#: lib/screens/admin_settings_screen.dart:218
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1613,11 +1899,35 @@ msgstr ""
 "يرى مسؤولو النظام فقط «حسب الشعبة» و«حسب الصف الدراسي» في «عرض الحضور "
 "اليومي». لا تتغير الأذونات على الموقع."
 
-#: lib/screens/staff_edit_screen.dart:251
+#: lib/server_messages.dart:14
+msgid "Only Parent accounts can update family data."
+msgstr "يمكن لحسابات أولياء الأمور فقط تحديث بيانات العائلة."
+
+#: lib/server_messages.dart:14
+msgid "Only Parent accounts can update finance data."
+msgstr "يمكن لحسابات أولياء الأمور فقط تحديث البيانات المالية."
+
+#: lib/server_messages.dart:14
+msgid "Only Parent accounts can update medical data."
+msgstr "يمكن لحسابات أولياء الأمور فقط تحديث البيانات الطبية."
+
+#: lib/server_messages.dart:14
+msgid "Only Parent accounts can view children's reports."
+msgstr "يمكن لحسابات أولياء الأمور فقط عرض تقارير الأبناء."
+
+#: lib/server_messages.dart:14
+msgid "Only Parent accounts can view invoices."
+msgstr "يمكن لحسابات أولياء الأمور فقط عرض الفواتير."
+
+#: lib/server_messages.dart:14
+msgid "Only Staff accounts can update staff data."
+msgstr "يمكن لحسابات الموظفين فقط تحديث بيانات الموظفين."
+
+#: lib/screens/staff_edit_screen.dart:252
 msgid "Only includes people with a Staff role not already staff."
 msgstr "يشمل فقط الأشخاص ذوي دور الموظف غير المسجلين كموظفين بعد."
 
-#: lib/screens/student_enrolment_edit_screen.dart:207
+#: lib/screens/student_enrolment_edit_screen.dart:208
 msgid "Only includes students not enrolled in this school year."
 msgstr "يشمل فقط الطلبة غير المسجلين في هذه السنة الدراسية."
 
@@ -1629,11 +1939,11 @@ msgstr "يُفتح في"
 msgid "Other Registers"
 msgstr "سجلات أخرى"
 
-#: lib/screens/admin_settings_screen.dart:214
+#: lib/screens/admin_settings_screen.dart:215
 msgid "Other Registers for Administrators only"
 msgstr "السجلات الأخرى للمسؤولين فقط"
 
-#: lib/screens/enter_marks_screen.dart:158
+#: lib/screens/enter_marks_screen.dart:159
 msgid "Other classes"
 msgstr "شعب أخرى"
 
@@ -1641,52 +1951,57 @@ msgstr "شعب أخرى"
 msgid "Other services you may see"
 msgstr "خدمات أخرى قد تراها"
 
-#: lib/screens/insights_screen.dart:2778
+#: lib/screens/insights_screen.dart:2779
 msgid "Parents are staff"
 msgstr "الوالدان من الموظفين"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:562
+#: lib/screens/markbook_entry_screen.dart:563
 msgid ""
 "Parents can see these grades (live since {date}). Hidden from students."
 msgstr "يرى أولياء الأمور هذه الدرجات (ظاهرة منذ {date}). مخفية عن الطلبة."
 
-#: lib/screens/insights_screen.dart:3001
+#: lib/screens/insights_screen.dart:3002
 msgid "Parents signing in each week"
 msgstr "تسجيل دخول الوالدين كل أسبوع"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:561
+#: lib/screens/markbook_entry_screen.dart:562
 msgid "Parents will see these grades from {date}. Hidden from students."
 msgstr "سيرى أولياء الأمور هذه الدرجات من {date}. مخفية عن الطلبة."
 
-#: lib/screens/user_edit_screen.dart:598
+#: lib/screens/user_edit_screen.dart:599
 msgid "Password *"
 msgstr "كلمة المرور *"
 
-#: lib/screens/user_password_screen.dart:148
+#: lib/screens/user_password_screen.dart:149
 msgid "Password must be filled in and match"
 msgstr "يجب إدخال كلمة المرور وتطابقها"
 
-#: lib/screens/user_list_screen.dart:409
+#. Keep {placeholders} exactly as they are.
+#: lib/server_messages.dart:14
+msgid "Password must contain {requirements}."
+msgstr "يجب أن تحتوي كلمة المرور على {requirements}."
+
+#: lib/screens/user_list_screen.dart:410
 msgid "Password reset successfully"
 msgstr "تمت إعادة تعيين كلمة المرور"
 
-#: lib/screens/user_edit_screen.dart:774
-#: lib/screens/user_password_screen.dart:300
+#: lib/screens/user_edit_screen.dart:775
+#: lib/screens/user_password_screen.dart:301
 msgid "Passwords do not match"
 msgstr "كلمتا المرور غير متطابقتين"
 
-#: lib/screens/user_edit_screen.dart:384
+#: lib/screens/user_edit_screen.dart:385
 msgid "Passwords must be filled in and match"
 msgstr "يجب إدخال كلمتي المرور وتطابقهما"
 
-#: lib/screens/user_list_screen.dart:202
+#: lib/screens/user_list_screen.dart:203
 msgid "Permanently delete"
 msgstr "حذف نهائي"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/course_detail_screen.dart:75
+#: lib/screens/course_detail_screen.dart:76
 msgid "Permanently delete \"{name}\" and all of its classes?"
 msgstr "حذف \"{name}\" وجميع شعبه نهائيًا؟"
 
@@ -1694,15 +2009,19 @@ msgstr "حذف \"{name}\" وجميع شعبه نهائيًا؟"
 msgid "Permissions"
 msgstr "الأذونات"
 
-#: lib/screens/staff_edit_screen.dart:251
+#: lib/screens/staff_edit_screen.dart:252
 msgid "Person *"
 msgstr "الشخص *"
 
-#: lib/screens/user_edit_screen.dart:389
+#: lib/server_messages.dart:14
+msgid "Person not found"
+msgstr "لم يتم العثور على الشخص"
+
+#: lib/screens/user_edit_screen.dart:390
 msgid "Please enter a Staff Type"
 msgstr "يرجى إدخال نوع الموظف"
 
-#: lib/screens/user_edit_screen.dart:379
+#: lib/screens/user_edit_screen.dart:380
 msgid ""
 "Please fill in all required fields (name, official name, gender, role, "
 "username)"
@@ -1710,32 +2029,32 @@ msgstr ""
 "يرجى ملء جميع الحقول المطلوبة (الاسم، الاسم الرسمي، الجنس، الدور، اسم "
 "المستخدم)"
 
-#: lib/screens/staff_edit_screen.dart:172
+#: lib/screens/staff_edit_screen.dart:173
 msgid "Please select a Type"
 msgstr "يرجى اختيار النوع"
 
-#: lib/screens/student_enrolment_edit_screen.dart:134
-#: lib/screens/user_edit_screen.dart:393
+#: lib/screens/student_enrolment_edit_screen.dart:135
+#: lib/screens/user_edit_screen.dart:394
 msgid "Please select a Year Group and Form Group"
 msgstr "يرجى اختيار المرحلة الدراسية والصف الدراسي"
 
-#: lib/screens/person_enrolment_screen.dart:200
+#: lib/screens/person_enrolment_screen.dart:201
 msgid "Please select a class and a role"
 msgstr "يرجى اختيار شعبة ودور"
 
-#: lib/screens/staff_edit_screen.dart:168
+#: lib/screens/staff_edit_screen.dart:169
 msgid "Please select a person"
 msgstr "يرجى اختيار شخص"
 
-#: lib/screens/course_class_roster_screen.dart:209
+#: lib/screens/course_class_roster_screen.dart:210
 msgid "Please select a person and a role"
 msgstr "يرجى اختيار شخص ودور"
 
-#: lib/screens/student_enrolment_edit_screen.dart:130
+#: lib/screens/student_enrolment_edit_screen.dart:131
 msgid "Please select a student"
 msgstr "يرجى اختيار طالب"
 
-#: lib/screens/data_updates_screen.dart:174
+#: lib/screens/data_updates_screen.dart:175
 msgid ""
 "Please take a moment to review the required updates below. Even if nothing "
 "has changed, submitting confirms your data is correct."
@@ -1747,23 +2066,23 @@ msgstr ""
 msgid "Powered by Gibbon"
 msgstr "يعمل بنظام Gibbon"
 
-#: lib/screens/user_edit_screen.dart:499
+#: lib/screens/user_edit_screen.dart:500
 msgid "Preferred Name *"
 msgstr "الاسم المفضل *"
 
-#: lib/screens/user_edit_screen.dart:559
+#: lib/screens/user_edit_screen.dart:560
 msgid "Primary Role *"
 msgstr "الدور الأساسي *"
 
-#: lib/screens/family_detail_screen.dart:597
+#: lib/screens/family_detail_screen.dart:598
 msgid "Priority 1 contacts always receive all contact types."
 msgstr "جهات الاتصال ذات الأولوية 1 تتلقى دائمًا جميع أنواع التواصل."
 
-#: lib/screens/staff_directory_screen.dart:462
+#: lib/screens/staff_directory_screen.dart:464
 msgid "Qualified"
 msgstr "مؤهل"
 
-#: lib/screens/dashboard_screen.dart:845
+#: lib/screens/dashboard_screen.dart:846
 msgid "Quick Access"
 msgstr "وصول سريع"
 
@@ -1771,21 +2090,25 @@ msgstr "وصول سريع"
 msgid "Read the full privacy policy"
 msgstr "قراءة سياسة الخصوصية كاملة"
 
-#: lib/screens/finance_invoice_detail_screen.dart:324
+#: lib/screens/finance_invoice_detail_screen.dart:325
 msgid "Receipt ID"
 msgstr "رقم الإيصال"
 
-#: lib/screens/insights_screen.dart:2671
+#: lib/screens/insights_screen.dart:2672
 msgid "Received each month"
 msgstr "المستلمة كل شهر"
 
+#: lib/screens/school_url_screen.dart:244
+msgid "Recent"
+msgstr "الأخيرة"
+
 #: lib/screens/class_detail_screen.dart:129
-#: lib/screens/form_group_detail_screen.dart:130
+#: lib/screens/form_group_detail_screen.dart:131
 msgid "Recent Attendance"
 msgstr "الحضور الأخير"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1946
+#: lib/screens/insights_screen.dart:1947
 msgid "Recorded by {name}"
 msgstr "سجّله: {name}"
 
@@ -1793,66 +2116,74 @@ msgstr "سجّله: {name}"
 msgid "Recorded earlier today"
 msgstr "سُجِّل في وقت سابق اليوم"
 
-#: lib/screens/insights_screen.dart:1707
+#: lib/screens/insights_screen.dart:1708
 msgid "Records each week"
 msgstr "السجلات كل أسبوع"
 
-#: lib/screens/insights_screen.dart:116
+#: lib/screens/insights_screen.dart:117
 msgid "Registers"
 msgstr "السجلات"
 
-#: lib/screens/insights_screen.dart:488
+#: lib/screens/insights_screen.dart:489
 msgid "Registers taken"
 msgstr "سجلات الحضور المُسجَّلة"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/special_days_screen.dart:450
+#: lib/screens/special_days_screen.dart:451
 msgid "Remove \"{name}\" from the calendar?"
 msgstr "إزالة \"{name}\" من التقويم؟"
 
-#: lib/screens/family_detail_screen.dart:127
+#: lib/screens/family_detail_screen.dart:128
 msgid "Remove Adult"
 msgstr "إزالة البالغ"
 
-#: lib/screens/family_detail_screen.dart:127
+#: lib/screens/family_detail_screen.dart:128
 msgid "Remove Child"
 msgstr "إزالة الابن/الابنة"
 
-#: lib/screens/person_enrolment_screen.dart:74
+#: lib/screens/person_enrolment_screen.dart:75
 msgid "Remove Class"
 msgstr "إزالة الشعبة"
 
-#: lib/screens/student_enrolment_list_screen.dart:85
+#: lib/screens/student_enrolment_list_screen.dart:86
 msgid "Remove Enrolment"
 msgstr "إزالة التسجيل"
 
-#: lib/screens/staff_manage_list_screen.dart:88
+#: lib/screens/staff_manage_list_screen.dart:89
 msgid "Remove Staff Record"
 msgstr "إزالة سجل الموظف"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/person_enrolment_screen.dart:75
+#: lib/screens/person_enrolment_screen.dart:76
 msgid "Remove enrolment in {class}?"
 msgstr "إزالة التسجيل في {class}؟"
 
-#: lib/screens/course_class_roster_screen.dart:74
+#: lib/screens/course_class_roster_screen.dart:75
 msgid "Remove from Class"
 msgstr "إزالة من الشعبة"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/staff_manage_list_screen.dart:89
+#: lib/screens/staff_manage_list_screen.dart:90
 msgid "Remove {name} from staff?"
 msgstr "إزالة {name} من الموظفين؟"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/course_class_roster_screen.dart:75
+#: lib/screens/course_class_roster_screen.dart:76
 msgid "Remove {name} from this class?"
 msgstr "إزالة {name} من هذه الشعبة؟"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/family_detail_screen.dart:128
+#: lib/screens/family_detail_screen.dart:129
 msgid "Remove {name} from this family?"
 msgstr "إزالة {name} من هذه العائلة؟"
+
+#: lib/server_messages.dart:14
+msgid "Report file is missing on the server."
+msgstr "ملف التقرير غير موجود على الخادم."
+
+#: lib/server_messages.dart:14
+msgid "Report not found."
+msgstr "لم يتم العثور على التقرير."
 
 #: lib/screens/about_screen.dart:263
 msgid "Report-card PDFs, only while you view or share them"
@@ -1862,15 +2193,20 @@ msgstr "ملفات PDF للتقارير المدرسية، فقط أثناء ع�
 msgid "Return to my account"
 msgstr "العودة إلى حسابي"
 
-#: lib/screens/user_password_screen.dart:346
+#: lib/server_messages.dart:14
+msgid "Role not found"
+msgstr "لم يتم العثور على الدور"
+
+#: lib/screens/user_password_screen.dart:347
 msgid "Role: Can Login"
 msgstr "الدور: يمكنه تسجيل الدخول"
 
-#: lib/screens/student_enrolment_list_screen.dart:208
+#: lib/screens/student_enrolment_list_screen.dart:209
 msgid "Roll"
 msgstr "الرقم في القائمة"
 
-#: lib/screens/student_homework_section.dart:158
+#: lib/screens/student_homework_section.dart:146
+#: lib/screens/student_homework_section.dart:159
 msgid "Save failed"
 msgstr "فشل الحفظ"
 
@@ -1914,7 +2250,7 @@ msgstr ""
 "مشفر (HTTPS). لا تتلقى High Point Education هذه المعلومات ولا تخزنها ولا "
 "تطّلع عليها."
 
-#: lib/screens/special_days_screen.dart:540
+#: lib/screens/special_days_screen.dart:541
 msgid ""
 "School Opens/Starts/Ends/Closes times aren't set here — finish those details"
 " on the website."
@@ -1922,60 +2258,72 @@ msgstr ""
 "أوقات فتح المدرسة وبدء الدوام وانتهائه والإغلاق لا تُضبط هنا — أكمل هذه "
 "التفاصيل عبر الموقع."
 
-#: lib/screens/dashboard_screen.dart:898
+#: lib/screens/school_url_screen.dart:301
+msgid "School URL"
+msgstr "عنوان المدرسة"
+
+#: lib/server_messages.dart:14
+msgid "School year not found"
+msgstr "لم يتم العثور على السنة الدراسية"
+
+#: lib/screens/dashboard_screen.dart:899
 msgid "Search and view student profiles"
 msgstr "البحث في ملفات الطلبة وعرضها"
 
-#: lib/screens/course_manage_list_screen.dart:97
+#: lib/screens/course_manage_list_screen.dart:98
 msgid "Search by course name..."
 msgstr "البحث باسم المنهج…"
 
-#: lib/screens/course_enrolment_by_class_screen.dart:76
-#: lib/screens/person_enrolment_screen.dart:257
+#: lib/screens/course_enrolment_by_class_screen.dart:77
+#: lib/screens/person_enrolment_screen.dart:258
 msgid "Search by course or class name..."
 msgstr "البحث باسم المنهج أو الشعبة…"
 
-#: lib/screens/family_list_screen.dart:99
+#: lib/screens/family_list_screen.dart:100
 msgid "Search by family name..."
 msgstr "البحث باسم العائلة…"
 
-#: lib/screens/staff_directory_screen.dart:120
+#: lib/screens/staff_directory_screen.dart:122
 msgid "Search by name or initials..."
 msgstr "البحث بالاسم أو الأحرف الأولى…"
 
-#: lib/screens/student_search_screen.dart:265
+#: lib/screens/student_search_screen.dart:266
 msgid "Search by name or student ID..."
 msgstr "البحث بالاسم أو رقم الطالب…"
 
-#: lib/screens/course_class_roster_screen.dart:269
-#: lib/screens/course_enrolment_by_person_screen.dart:69
+#: lib/screens/course_class_roster_screen.dart:270
+#: lib/screens/course_enrolment_by_person_screen.dart:70
 #: lib/screens/family_person_picker.dart:76
 msgid "Search by name or username..."
 msgstr "البحث بالاسم أو اسم المستخدم…"
 
-#: lib/screens/user_list_screen.dart:274
+#: lib/screens/user_list_screen.dart:275
 msgid "Search by name, username, email, student ID..."
 msgstr "البحث بالاسم أو اسم المستخدم أو البريد الإلكتروني أو رقم الطالب…"
 
-#: lib/screens/courses_screen.dart:128
+#: lib/screens/courses_screen.dart:129
 msgid "Search classes..."
 msgstr "البحث في الشعب…"
 
-#: lib/screens/facility_list_screen.dart:139
+#: lib/screens/facility_list_screen.dart:140
 msgid "Search rooms..."
 msgstr "البحث في القاعات…"
 
-#: lib/screens/enter_marks_screen.dart:197
-#: lib/screens/form_group_detail_screen.dart:211
-#: lib/screens/students_screen.dart:95
+#: lib/screens/enter_marks_screen.dart:198
+#: lib/screens/form_group_detail_screen.dart:212
+#: lib/screens/students_screen.dart:97
 msgid "Search students..."
 msgstr "البحث في الطلبة…"
 
-#: lib/screens/student_search_screen.dart:234
+#: lib/screens/student_search_screen.dart:235
 msgid "Select Student"
 msgstr "اختيار طالب"
 
-#: lib/screens/student_attendance_screen.dart:212
+#: lib/server_messages.dart:14
+msgid "Session expired, please log in again"
+msgstr "انتهت الجلسة، يُرجى تسجيل الدخول مرة أخرى"
+
+#: lib/screens/student_attendance_screen.dart:213
 msgid "Sessions marked Out this year"
 msgstr "الحصص المسجلة كـ \"خارج\" هذا العام"
 
@@ -1983,23 +2331,31 @@ msgstr "الحصص المسجلة كـ \"خارج\" هذا العام"
 msgid "Set in advance"
 msgstr "مسجَّل مسبقًا"
 
-#: lib/screens/finance_invoice_detail_screen.dart:165
+#: lib/screens/finance_invoice_detail_screen.dart:166
 msgid "Share"
 msgstr "مشاركة"
 
-#: lib/screens/insights_screen.dart:2775
+#: lib/screens/login_screen.dart:233
+msgid "Sign In"
+msgstr "تسجيل الدخول"
+
+#: lib/screens/login_screen.dart:308
+msgid "Sign in with Google"
+msgstr "تسجيل الدخول باستخدام Google"
+
+#: lib/screens/insights_screen.dart:2776
 msgid "Signed in before this school year"
 msgstr "سجّل الدخول قبل هذا العام الدراسي"
 
-#: lib/screens/insights_screen.dart:2775
+#: lib/screens/insights_screen.dart:2776
 msgid "Signed in before this term"
 msgstr "سجّل الدخول قبل هذا الفصل الدراسي"
 
-#: lib/screens/insights_screen.dart:2774
+#: lib/screens/insights_screen.dart:2775
 msgid "Signed in this school year"
 msgstr "سجّل الدخول هذا العام الدراسي"
 
-#: lib/screens/insights_screen.dart:2774
+#: lib/screens/insights_screen.dart:2775
 msgid "Signed in this term"
 msgstr "سجّل الدخول هذا الفصل الدراسي"
 
@@ -2011,19 +2367,31 @@ msgstr ""
 "تسجيل الخروج يحذف رمز تسجيل الدخول واسم المستخدم وأي تقارير مدرسية تم "
 "تنزيلها. وإزالة التطبيق تحذف كل ما تبقى."
 
-#: lib/screens/staff_directory_screen.dart:350
+#: lib/screens/login_screen.dart:152
+msgid "Something went wrong while signing in. Please try again."
+msgstr "حدث خطأ أثناء تسجيل الدخول. يُرجى المحاولة مرة أخرى."
+
+#: lib/screens/staff_directory_screen.dart:352
 msgid "Staff Profile"
 msgstr "ملف الموظف"
 
-#: lib/screens/user_edit_screen.dart:665
+#: lib/screens/user_edit_screen.dart:666
 msgid "Staff Type *"
 msgstr "نوع الموظف *"
 
-#: lib/screens/staff_manage_list_screen.dart:126
+#: lib/server_messages.dart:14
+msgid "Staff member not found"
+msgstr "لم يتم العثور على الموظف"
+
+#: lib/screens/staff_manage_list_screen.dart:127
 msgid "Staff record created"
 msgstr "تم إنشاء سجل الموظف"
 
-#: lib/screens/student_enrolment_edit_screen.dart:207
+#: lib/server_messages.dart:14
+msgid "Staff record not found"
+msgstr "لم يتم العثور على سجل الموظف"
+
+#: lib/screens/student_enrolment_edit_screen.dart:208
 msgid "Student *"
 msgstr "الطالب *"
 
@@ -2031,53 +2399,65 @@ msgstr "الطالب *"
 msgid "Student List"
 msgstr "قائمة الطلبة"
 
-#: lib/screens/student_enrolment_list_screen.dart:123
+#: lib/screens/student_enrolment_list_screen.dart:124
 msgid "Student enrolled successfully"
 msgstr "تم تسجيل الطالب"
 
+#: lib/server_messages.dart:14
+msgid "Student not found"
+msgstr "لم يتم العثور على الطالب"
+
+#: lib/server_messages.dart:14
+msgid "Student not found in this school year"
+msgstr "لم يتم العثور على الطالب في هذه السنة الدراسية"
+
+#: lib/server_messages.dart:14
+msgid "Student not found or not active"
+msgstr "لم يتم العثور على الطالب أو أنه غير نشط"
+
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:553
+#: lib/screens/markbook_entry_screen.dart:554
 msgid "Students and parents can see these grades (live since {date})."
 msgstr "يرى الطلبة وأولياء الأمور هذه الدرجات (ظاهرة منذ {date})."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:552
+#: lib/screens/markbook_entry_screen.dart:553
 msgid "Students and parents will see these grades from {date}."
 msgstr "سيرى الطلبة وأولياء الأمور هذه الدرجات من {date}."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:558
+#: lib/screens/markbook_entry_screen.dart:559
 msgid ""
 "Students can see these grades (live since {date}). Hidden from parents."
 msgstr "يرى الطلبة هذه الدرجات (ظاهرة منذ {date}). مخفية عن أولياء الأمور."
 
-#: lib/screens/insights_screen.dart:3872
+#: lib/screens/insights_screen.dart:3873
 msgid "Students missing marks"
 msgstr "طلاب لديهم درجات ناقصة"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:557
+#: lib/screens/markbook_entry_screen.dart:558
 msgid "Students will see these grades from {date}. Hidden from parents."
 msgstr "سيرى الطلبة هذه الدرجات من {date}. مخفية عن أولياء الأمور."
 
-#: lib/screens/data_family_edit_screen.dart:126
-#: lib/screens/data_finance_edit_screen.dart:122
-#: lib/screens/data_medical_edit_screen.dart:205
+#: lib/screens/data_family_edit_screen.dart:127
+#: lib/screens/data_finance_edit_screen.dart:123
+#: lib/screens/data_medical_edit_screen.dart:206
 msgid "Submitted"
 msgstr "تم الإرسال"
 
-#: lib/screens/user_edit_screen.dart:495
+#: lib/screens/user_edit_screen.dart:496
 msgid "Surname *"
 msgstr "اسم العائلة *"
 
-#: lib/screens/dashboard_screen.dart:506
-#: lib/screens/parent_dashboard_screen.dart:234
+#: lib/screens/dashboard_screen.dart:507
+#: lib/screens/parent_dashboard_screen.dart:237
 msgid "Switch Role"
 msgstr "تبديل الدور"
 
-#: lib/screens/dashboard_screen.dart:512
-#: lib/screens/parent_dashboard_screen.dart:239
-#: lib/screens/school_year_picker_screen.dart:87
+#: lib/screens/dashboard_screen.dart:513
+#: lib/screens/parent_dashboard_screen.dart:242
+#: lib/screens/school_year_picker_screen.dart:88
 msgid "Switch School Year"
 msgstr "تبديل السنة الدراسية"
 
@@ -2086,13 +2466,13 @@ msgid "Take attendance for this class"
 msgstr "أخذ الحضور لهذه الشعبة"
 
 #: lib/screens/class_detail_screen.dart:201
-#: lib/screens/form_group_detail_screen.dart:169
+#: lib/screens/form_group_detail_screen.dart:170
 #: lib/screens/register_calendar.dart:230
 msgid "Taken"
 msgstr "مُسجَّل"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1179
+#: lib/screens/dashboard_screen.dart:1180
 msgid "Taken at {time}"
 msgstr "سُجّل في {time}"
 
@@ -2106,12 +2486,54 @@ msgstr "أُخذ الحضور الساعة {time} بواسطة {name}"
 msgid "Taken today at {time}. Tap to review or change"
 msgstr "سُجّل اليوم في {time}. اضغط للمراجعة أو التعديل"
 
-#: lib/screens/data_updates_screen.dart:105
+#: lib/screens/data_updates_screen.dart:106
 msgid "Tap to edit"
 msgstr "اضغط للتعديل"
 
-#: lib/screens/markbook_entry_screen.dart:308
-#: lib/screens/student_marks_screen.dart:159
+#: lib/server_messages.dart:14
+msgid "Term not found"
+msgstr "لم يتم العثور على الفصل الدراسي"
+
+#: lib/server_messages.dart:14
+msgid ""
+"Thanks — your data is unchanged, so this has been recorded as reviewed and "
+"confirmed correct."
+msgstr "شكرًا: لم تتغير بياناتك، لذا تم تسجيلها على أنها رُوجعت وتأكدت صحتها."
+
+#: lib/screens/login_screen.dart:338
+msgid ""
+"That Google account isn't linked to a School Connect account yet. Make sure "
+"you picked the Google account matching your school email, or sign in with "
+"your username and password instead. If this keeps happening, contact your "
+"school's admin office."
+msgstr ""
+"حساب Google هذا غير مرتبط بعد بحساب School Connect. تأكد من اختيار حساب "
+"Google الخاص ببريدك الإلكتروني المدرسي، أو سجّل الدخول باسم المستخدم وكلمة "
+"المرور. إذا تكرر ذلك، فتواصل مع إدارة المدرسة."
+
+#: lib/server_messages.dart:14
+msgid "That email is already in use"
+msgstr "هذا البريد الإلكتروني مستخدم بالفعل"
+
+#: lib/server_messages.dart:14
+msgid "That roll order is already used in this form group"
+msgstr "ترتيب القائمة هذا مستخدم بالفعل في هذا الصف الدراسي"
+
+#: lib/server_messages.dart:14
+msgid "That user could not be found."
+msgstr "لم يتم العثور على هذا المستخدم."
+
+#: lib/server_messages.dart:14
+msgid "That username is already taken"
+msgstr "اسم المستخدم هذا مستخدم بالفعل"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/server_messages.dart:14
+msgid "The attendance code \"{code}\" isn't available to your role."
+msgstr "رمز الحضور \"{code}\" غير متاح لدورك."
+
+#: lib/screens/markbook_entry_screen.dart:309
+#: lib/screens/student_marks_screen.dart:160
 msgid "The grades you entered have not been saved."
 msgstr "لم تُحفظ الدرجات التي أدخلتها."
 
@@ -2121,29 +2543,63 @@ msgid ""
 msgstr "انتهى الدخول باسم المستخدم الآخر بعد ساعتين. لقد عدت إلى حسابك."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:711
-#: lib/screens/student_marks_screen.dart:525
+#: lib/screens/markbook_entry_screen.dart:712
+#: lib/screens/student_marks_screen.dart:526
 msgid "The mark works out to {grade}"
 msgstr "ما يعادل {grade}"
 
-#: lib/screens/family_detail_screen.dart:579
+#: lib/screens/family_detail_screen.dart:580
 msgid "The order in which the school should contact family members."
 msgstr "الترتيب الذي يجب أن تتواصل به المدرسة مع أفراد العائلة."
 
-#: lib/screens/staff_manage_list_screen.dart:89
-#: lib/screens/student_enrolment_list_screen.dart:86
+#: lib/screens/login_screen.dart:147
+msgid "The school server gave an unexpected answer. Please try again later."
+msgstr "أعطى خادم المدرسة ردًا غير متوقع. يُرجى المحاولة لاحقًا."
+
+#: lib/server_messages.dart:14
+msgid "The selected column does not exist, or you do not have access to it."
+msgstr "العمود المحدد غير موجود، أو ليس لديك صلاحية الوصول إليه."
+
+#: lib/server_messages.dart:14
+msgid "The selected student could not be found."
+msgstr "لم يتم العثور على الطالب المحدد."
+
+#. Keep {placeholders} exactly as they are.
+#: lib/server_messages.dart:14
+msgid "The virtual classroom closed at {time}."
+msgstr "أُغلق الفصل الافتراضي في الساعة {time}."
+
+#: lib/server_messages.dart:14
+msgid "The virtual classroom feature is disabled for this school."
+msgstr "الفصل الافتراضي معطّل في هذه المدرسة."
+
+#. Keep {placeholders} exactly as they are.
+#: lib/server_messages.dart:14
+msgid "The virtual classroom opens 10 minutes before class starts, at {time}."
+msgstr "يُفتح الفصل الافتراضي قبل بدء الحصة بـ 10 دقائق، في الساعة {time}."
+
+#: lib/screens/staff_manage_list_screen.dart:90
+#: lib/screens/student_enrolment_list_screen.dart:87
 msgid "Their user account is not affected."
 msgstr "لا يتأثر حساب المستخدم الخاص به."
 
-#: lib/screens/message_wall_screen.dart:165
+#: lib/screens/message_wall_screen.dart:166
 msgid "There are no messages to display."
 msgstr "لا توجد رسائل لعرضها."
 
-#: lib/screens/special_days_screen.dart:548
+#: lib/server_messages.dart:14
+msgid ""
+"This account uses two-step verification, which the app does not support yet."
+" Please sign in on the school website."
+msgstr ""
+"يستخدم هذا الحساب التحقق بخطوتين، ولا يدعمه التطبيق بعد. يُرجى تسجيل الدخول "
+"من موقع المدرسة."
+
+#: lib/screens/special_days_screen.dart:549
 msgid "This affects the timetable:"
 msgstr "يؤثر هذا على الجدول المدرسي:"
 
-#: lib/screens/course_detail_screen.dart:76
+#: lib/screens/course_detail_screen.dart:77
 msgid ""
 "This also removes all enrolment and timetable data for those classes. This "
 "cannot be undone."
@@ -2155,12 +2611,12 @@ msgstr ""
 msgid "This app is built for module"
 msgstr "هذا التطبيق مصمَّم لوحدة"
 
-#: lib/screens/user_list_screen.dart:202
+#: lib/screens/user_list_screen.dart:203
 msgid "This cannot be undone."
 msgstr "لا يمكن التراجع عن ذلك."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/attendance_screen.dart:239
+#: lib/screens/attendance_screen.dart:240
 msgid ""
 "This class is not scheduled on {date}. You can still save attendance if "
 "needed."
@@ -2176,18 +2632,22 @@ msgstr ""
 "هذا الفصل غير مُدرج في الجدول في التاريخ المحدد. لا يزال بالإمكان تسجيل "
 "الحضور لهذه المجموعة، لكنه يقع حاليًا خارج الجدول المعتاد لهذا الفصل."
 
-#: lib/screens/markbook_entry_screen.dart:385
-#: lib/screens/student_marks_screen.dart:471
+#: lib/screens/markbook_entry_screen.dart:386
+#: lib/screens/student_marks_screen.dart:472
 msgid "This column uses a rubric. Mark the rubric on the Gibbon website."
 msgstr ""
 "يستخدم هذا العمود سلم تقييم. املأ سلم التقييم في موقع Gibbon الإلكتروني."
 
-#: lib/screens/family_detail_screen.dart:128
+#: lib/screens/family_detail_screen.dart:129
 msgid "This does not delete their user account."
 msgstr "لا يحذف هذا حساب المستخدم الخاص به."
 
-#: lib/screens/impersonate_user_screen.dart:111
-#: lib/screens/impersonate_user_screen.dart:216
+#: lib/server_messages.dart:14
+msgid "This is not an impersonation session."
+msgstr "هذه ليست جلسة دخول باسم مستخدم آخر."
+
+#: lib/screens/impersonate_user_screen.dart:113
+#: lib/screens/impersonate_user_screen.dart:218
 msgid ""
 "This option enables Administrators to impersonate another account in the "
 "system for troubleshooting and testing purposes. The selected user will "
@@ -2197,7 +2657,15 @@ msgstr ""
 "والاختبار. سيظل المستخدم المحدد قادرًا على تسجيل الدخول إلى حسابه والخروج "
 "منه."
 
-#: lib/screens/course_detail_screen.dart:125
+#: lib/server_messages.dart:14
+msgid "This person is already linked to this family"
+msgstr "هذا الشخص مرتبط بالفعل بهذه العائلة"
+
+#: lib/server_messages.dart:14
+msgid "This person is already staff, or those initials are taken"
+msgstr "هذا الشخص من الموظفين بالفعل، أو أن هذه الحروف البادئة مستخدمة بالفعل"
+
+#: lib/screens/course_detail_screen.dart:126
 msgid ""
 "This removes all enrolment and timetable data for this class. This cannot be"
 " undone."
@@ -2205,15 +2673,30 @@ msgstr ""
 "سيؤدي هذا إلى حذف جميع بيانات التسجيل والجدول المدرسي لهذه الشعبة. لا يمكن "
 "التراجع عن ذلك."
 
-#: lib/screens/insights_screen.dart:3495
+#: lib/screens/school_url_screen.dart:160
+msgid ""
+"This removes every school from the list and signs this device out of them."
+msgstr ""
+"سيؤدي ذلك إلى إزالة كل المدارس من القائمة وتسجيل خروج هذا الجهاز منها "
+"جميعًا."
+
+#: lib/server_messages.dart:14
+msgid "This report is not yet available."
+msgstr "هذا التقرير غير متاح بعد."
+
+#: lib/server_messages.dart:14
+msgid "This student is already enrolled in this school year"
+msgstr "هذا الطالب مسجّل بالفعل في هذه السنة الدراسية"
+
+#: lib/screens/insights_screen.dart:3496
 msgid "This term"
 msgstr "هذا الفصل الدراسي"
 
-#: lib/screens/insights_screen.dart:3422
+#: lib/screens/insights_screen.dart:3423
 msgid "This term so far"
 msgstr "هذا الفصل الدراسي حتى الآن"
 
-#: lib/screens/insights_screen.dart:3690
+#: lib/screens/insights_screen.dart:3691
 msgid ""
 "This term's columns. A missing mark is a student in the class with no mark "
 "in a column marked complete. Averages are worked out as in Gibbon's "
@@ -2224,12 +2707,16 @@ msgstr ""
 "مُعلَّم كمكتمل. تُحسب المتوسطات كما في سجل الدرجات في Gibbon: مقياس التقييم "
 "الافتراضي، والدرجات الرقمية، ووزن كل عمود."
 
-#: lib/screens/insights_screen.dart:3221
+#: lib/screens/insights_screen.dart:3222
 msgid "This week"
 msgstr "هذا الأسبوع"
 
+#: lib/server_messages.dart:14
+msgid "Those initials are already taken"
+msgstr "هذه الحروف البادئة مستخدمة بالفعل"
+
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2557
+#: lib/screens/insights_screen.dart:2558
 msgid "Ticked on {count} open application (Pending or Waiting List)"
 msgid_plural "Ticked on {count} open applications (Pending or Waiting List)"
 msgstr[0] "محدد في الطلبات المفتوحة (معلق أو قائمة الانتظار): {count}"
@@ -2239,25 +2726,37 @@ msgstr[3] "محدد في الطلبات المفتوحة (معلق أو قائم
 msgstr[4] "محدد في الطلبات المفتوحة (معلق أو قائمة الانتظار): {count}"
 msgstr[5] "محدد في الطلبات المفتوحة (معلق أو قائمة الانتظار): {count}"
 
-#: lib/screens/dashboard_screen.dart:834
-#: lib/screens/facility_list_screen.dart:118
+#: lib/screens/dashboard_screen.dart:835
+#: lib/screens/facility_list_screen.dart:119
 msgid "Timetable by Facility"
 msgstr "الجدول المدرسي حسب المرفق"
 
-#: lib/screens/dashboard_screen.dart:1039
+#: lib/server_messages.dart:14
+msgid "Timetable not found"
+msgstr "لم يتم العثور على الجدول المدرسي"
+
+#: lib/screens/dashboard_screen.dart:1040
 msgid "Today's Timetable"
 msgstr "جدول اليوم"
 
-#: lib/screens/insights_screen.dart:120
+#: lib/server_messages.dart:14
+msgid ""
+"Too many failed logins: please reset your password on the school website "
+"(Forgot Password), or ask your school's Gibbon administrator."
+msgstr ""
+"محاولات دخول فاشلة كثيرة جدًا: أعد تعيين كلمة المرور من موقع المدرسة (هل "
+"نسيت كلمة المرور؟) أو اطلب المساعدة من مسؤول Gibbon في مدرستك."
+
+#: lib/screens/insights_screen.dart:121
 msgid "Trends"
 msgstr "الاتجاهات"
 
-#: lib/screens/dashboard_screen.dart:614
+#: lib/screens/dashboard_screen.dart:615
 msgid "Trial access"
 msgstr "وصول تجريبي"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:613
+#: lib/screens/dashboard_screen.dart:614
 msgid "Trial — {count} day left"
 msgid_plural "Trial — {count} days left"
 msgstr[0] "الفترة التجريبية — انتهت"
@@ -2271,20 +2770,20 @@ msgstr[5] "الفترة التجريبية — {count} يوم متبقٍ"
 msgid "Troubleshoot by seeing the app as another user"
 msgstr "حل المشكلات برؤية التطبيق كمستخدم آخر"
 
-#: lib/screens/insights_screen.dart:200
+#: lib/screens/insights_screen.dart:201
 msgid "Try Again"
 msgstr "حاول مرة أخرى"
 
-#: lib/screens/student_personal_screen.dart:119
-#: lib/screens/student_profile_screen.dart:179
+#: lib/screens/student_personal_screen.dart:120
+#: lib/screens/student_profile_screen.dart:181
 msgid "Tutor 2"
 msgstr "رائد الفصل 2"
 
-#: lib/screens/staff_edit_screen.dart:260
+#: lib/screens/staff_edit_screen.dart:261
 msgid "Type *"
 msgstr "النوع *"
 
-#: lib/screens/special_days_screen.dart:413
+#: lib/screens/special_days_screen.dart:414
 msgid "Type and Name are required"
 msgstr "النوع والاسم مطلوبان"
 
@@ -2292,32 +2791,36 @@ msgstr "النوع والاسم مطلوبان"
 msgid "Type at least 2 characters"
 msgstr "اكتب حرفين على الأقل"
 
-#: lib/screens/data_personal_edit_screen.dart:310
+#: lib/server_messages.dart:14
+msgid "Type must be Positive or Negative."
+msgstr "يجب أن يكون النوع إيجابيًا أو سلبيًا."
+
+#: lib/screens/data_personal_edit_screen.dart:311
 msgid "Type, country code, number"
 msgstr "النوع، رمز الدولة، الرقم"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_enrolment_list_screen.dart:86
+#: lib/screens/student_enrolment_list_screen.dart:87
 msgid "Unenroll {name} from this school year?"
 msgstr "إلغاء تسجيل {name} من هذه السنة الدراسية؟"
 
-#: lib/screens/terms_screen.dart:49
+#: lib/screens/terms_screen.dart:50
 msgid "Unknown Year"
 msgstr "سنة غير معروفة"
 
-#: lib/screens/markbook_entry_screen.dart:544
+#: lib/screens/markbook_entry_screen.dart:545
 msgid "Unmarked: parents do not see these grades yet. Hidden from students."
 msgstr "لم تُرصد: لا يرى أولياء الأمور هذه الدرجات بعد. مخفية عن الطلبة."
 
-#: lib/screens/markbook_entry_screen.dart:542
+#: lib/screens/markbook_entry_screen.dart:543
 msgid "Unmarked: students and parents do not see these grades yet."
 msgstr "لم تُرصد: لا يرى الطلبة وأولياء الأمور هذه الدرجات بعد."
 
-#: lib/screens/markbook_entry_screen.dart:543
+#: lib/screens/markbook_entry_screen.dart:544
 msgid "Unmarked: students do not see these grades yet. Hidden from parents."
 msgstr "لم تُرصد: لا يرى الطلبة هذه الدرجات بعد. مخفية عن أولياء الأمور."
 
-#: lib/screens/facility_list_screen.dart:272
+#: lib/screens/facility_list_screen.dart:273
 msgid "Unused"
 msgstr "غير مستخدم"
 
@@ -2330,43 +2833,47 @@ msgstr "حدّث School Connect من App Store أو Google Play."
 msgid "Update the School Connect module to {version} for all features."
 msgstr "حدّث وحدة School Connect إلى الإصدار {version} للحصول على كل الميزات."
 
-#: lib/screens/admin_settings_screen.dart:227
+#: lib/screens/admin_settings_screen.dart:228
 msgid "Updates"
 msgstr "التحديثات"
 
-#: lib/screens/staff_edit_screen.dart:291
+#: lib/screens/staff_edit_screen.dart:292
 msgid "Used to group staff in a staff directory."
 msgstr "يُستخدم لتجميع الموظفين في دليل الموظفين."
 
-#: lib/screens/user_list_screen.dart:255
+#: lib/screens/user_list_screen.dart:256
 msgid "User created successfully"
 msgstr "تم إنشاء المستخدم"
 
-#: lib/screens/user_list_screen.dart:427
+#: lib/server_messages.dart:14
+msgid "User not found"
+msgstr "لم يتم العثور على المستخدم"
+
+#: lib/screens/user_list_screen.dart:428
 msgid "User updated successfully"
 msgstr "تم تحديث المستخدم"
 
-#: lib/screens/user_password_screen.dart:345
+#: lib/screens/user_password_screen.dart:346
 msgid "User: Can Login"
 msgstr "المستخدم: يمكنه تسجيل الدخول"
 
-#: lib/screens/user_password_screen.dart:344
+#: lib/screens/user_password_screen.dart:345
 msgid "User: Failed Logins"
 msgstr "المستخدم: محاولات الدخول الفاشلة"
 
-#: lib/screens/user_password_screen.dart:343
+#: lib/screens/user_password_screen.dart:344
 msgid "User: Status"
 msgstr "المستخدم: الحالة"
 
-#: lib/screens/user_edit_screen.dart:567
+#: lib/screens/user_edit_screen.dart:568
 msgid "Username *"
 msgstr "اسم المستخدم *"
 
-#: lib/screens/user_edit_screen.dart:589
+#: lib/screens/user_edit_screen.dart:590
 msgid "Username already taken"
 msgstr "اسم المستخدم مستخدم بالفعل"
 
-#: lib/screens/user_edit_screen.dart:589
+#: lib/screens/user_edit_screen.dart:590
 msgid "Username available"
 msgstr "اسم المستخدم متاح"
 
@@ -2378,16 +2885,16 @@ msgstr ""
 "دروس الفيديو: تستخدم الفصول الافتراضية خدمة الفيديو التي اختارتها مدرستك "
 "(افتراضيًا خدمة Jitsi Meet العامة)"
 
-#: lib/screens/parent_dashboard_screen.dart:620
+#: lib/screens/parent_dashboard_screen.dart:623
 msgid "View Attendance"
 msgstr "عرض الحضور"
 
-#: lib/screens/dashboard_screen.dart:1058
-#: lib/screens/parent_dashboard_screen.dart:591
+#: lib/screens/dashboard_screen.dart:1059
+#: lib/screens/parent_dashboard_screen.dart:594
 msgid "View Full Timetable"
 msgstr "عرض الجدول المدرسي كاملًا"
 
-#: lib/screens/parent_dashboard_screen.dart:641
+#: lib/screens/parent_dashboard_screen.dart:644
 msgid "View Grades"
 msgstr "عرض الدرجات"
 
@@ -2395,11 +2902,11 @@ msgstr "عرض الدرجات"
 msgid "View Homework Calendar"
 msgstr "عرض تقويم الواجبات"
 
-#: lib/screens/staff_directory_screen.dart:488
+#: lib/screens/staff_directory_screen.dart:489
 msgid "View Timetable"
 msgstr "عرض الجدول المدرسي"
 
-#: lib/screens/dashboard_screen.dart:920
+#: lib/screens/dashboard_screen.dart:921
 msgid "View and manage Form Groups"
 msgstr "عرض الصفوف الدراسية وإدارتها"
 
@@ -2419,7 +2926,7 @@ msgstr "عرض خطط الدروس لهذه الشعبة"
 msgid "View photo"
 msgstr "عرض الصورة"
 
-#: lib/screens/insights_screen.dart:1651
+#: lib/screens/insights_screen.dart:1652
 msgid "View records"
 msgstr "عرض السجلات"
 
@@ -2427,11 +2934,11 @@ msgstr "عرض السجلات"
 msgid "View students in this class"
 msgstr "عرض طلبة هذه الشعبة"
 
-#: lib/screens/dashboard_screen.dart:931
+#: lib/screens/dashboard_screen.dart:932
 msgid "View your grades"
 msgstr "عرض درجاتك"
 
-#: lib/screens/dashboard_screen.dart:949
+#: lib/screens/dashboard_screen.dart:950
 msgid "View your report cards"
 msgstr "عرض تقاريرك المدرسية"
 
@@ -2440,11 +2947,15 @@ msgstr "عرض تقاريرك المدرسية"
 msgid "Viewing as {name}"
 msgstr "تعرض باسم {name}"
 
-#: lib/screens/admin_settings_screen.dart:192
+#: lib/screens/admin_settings_screen.dart:193
 msgid "Virtual Classroom"
 msgstr "الفصل الافتراضي"
 
-#: lib/screens/insights_screen.dart:955
+#: lib/server_messages.dart:14
+msgid "Virtual classroom is not configured for this school yet"
+msgstr "لم يتم إعداد الفصل الافتراضي لهذه المدرسة بعد"
+
+#: lib/screens/insights_screen.dart:956
 msgid ""
 "Weekly attendance rate: present out of students marked present or absent. "
 "Days the school is closed are left out."
@@ -2453,7 +2964,7 @@ msgstr ""
 "تُستثنى الأيام التي تكون فيها المدرسة مغلقة."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:561
+#: lib/screens/dashboard_screen.dart:562
 msgid "Welcome, {name}!"
 msgstr "مرحبًا، {name}!"
 
@@ -2465,16 +2976,16 @@ msgstr "ما لا يفعله التطبيق"
 msgid "What the app keeps on this device"
 msgstr "ما يحتفظ به التطبيق على هذا الجهاز"
 
-#: lib/screens/insights_screen.dart:934 lib/screens/insights_screen.dart:945
+#: lib/screens/insights_screen.dart:935 lib/screens/insights_screen.dart:946
 msgid "Whole School"
 msgstr "المدرسة كلها"
 
-#: lib/screens/student_enrolment_edit_screen.dart:221
-#: lib/screens/user_edit_screen.dart:691
+#: lib/screens/student_enrolment_edit_screen.dart:222
+#: lib/screens/user_edit_screen.dart:692
 msgid "Year Group *"
 msgstr "المرحلة الدراسية *"
 
-#: lib/screens/special_days_screen.dart:539
+#: lib/screens/special_days_screen.dart:540
 msgid ""
 "Year Group / Form Group targeting isn't set here — this will apply broadly "
 "until finished on the website."
@@ -2482,9 +2993,21 @@ msgstr ""
 "لا يُضبط الاستهداف حسب المرحلة الدراسية أو الصف الدراسي هنا — سيُطبق على "
 "الجميع إلى أن يُستكمل عبر الموقع."
 
+#: lib/server_messages.dart:14
+msgid "You are already signed in as this user."
+msgstr "أنت مسجّل الدخول بالفعل بهذا المستخدم."
+
 #: lib/screens/impersonation_banner.dart:75
 msgid "You are back in your own account."
 msgstr "لقد عدت إلى حسابك."
+
+#: lib/server_messages.dart:14
+msgid "You are not enrolled as a student in this lesson"
+msgstr "لست مسجّلًا كطالب في هذا الدرس"
+
+#: lib/server_messages.dart:14
+msgid "You are not enrolled in this class"
+msgstr "لست مسجّلًا في هذه الشعبة"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/school_year_banner.dart:31
@@ -2497,15 +3020,47 @@ msgstr ""
 "البيانات صحيحة تمامًا (على سبيل المثال، لن يظهر الطلبة الذين غادروا المدرسة "
 "في السنوات السابقة)."
 
-#: lib/screens/student_homework_section.dart:226
+#: lib/screens/student_homework_section.dart:227
 msgid "You can use this section to record your own homework."
 msgstr "يمكنك استخدام هذا القسم لتسجيل واجباتك المنزلية الخاصة."
 
-#: lib/screens/insights_screen.dart:141
+#: lib/server_messages.dart:14
+msgid "You cannot delete your own account"
+msgstr "لا يمكنك حذف حسابك"
+
+#: lib/server_messages.dart:14
+msgid "You do not have access to this report."
+msgstr "ليس لديك صلاحية الوصول إلى هذا التقرير."
+
+#: lib/server_messages.dart:14
+msgid "You do not have access to this student's profile."
+msgstr "ليس لديك صلاحية الوصول إلى ملف هذا الطالب."
+
+#: lib/server_messages.dart:14
+msgid "You do not have access to this student's reports."
+msgstr "ليس لديك صلاحية الوصول إلى تقارير هذا الطالب."
+
+#: lib/server_messages.dart:14
+msgid "You do not hold that role"
+msgstr "ليس لديك هذا الدور"
+
+#: lib/screens/insights_screen.dart:142 lib/server_messages.dart:14
 msgid "You don't have access to Insights."
 msgstr "ليس لديك إذن الوصول إلى الرؤى."
 
-#: lib/screens/data_family_edit_screen.dart:183
+#: lib/server_messages.dart:14
+msgid "You don't have access to this class."
+msgstr "ليس لديك صلاحية الوصول إلى هذه الشعبة."
+
+#: lib/server_messages.dart:14
+msgid "You don't have access to this form group."
+msgstr "ليس لديك صلاحية الوصول إلى هذا الصف الدراسي."
+
+#: lib/server_messages.dart:14
+msgid "You don't have access to this insight."
+msgstr "ليس لديك صلاحية الوصول إلى هذه الإحصائية."
+
+#: lib/screens/data_family_edit_screen.dart:184
 msgid ""
 "You have already submitted a request, which is awaiting review by an "
 "administrator. You can still make changes below, but your data won't appear "
@@ -2514,9 +3069,9 @@ msgstr ""
 "لقد أرسلت طلبًا بالفعل، وهو بانتظار مراجعة أحد المسؤولين. لا يزال بإمكانك "
 "إجراء تغييرات أدناه، لكن بياناتك لن تظهر في النظام حتى تتم معالجته."
 
-#: lib/screens/data_finance_edit_screen.dart:197
-#: lib/screens/data_medical_edit_screen.dart:354
-#: lib/screens/data_personal_edit_screen.dart:420
+#: lib/screens/data_finance_edit_screen.dart:198
+#: lib/screens/data_medical_edit_screen.dart:355
+#: lib/screens/data_personal_edit_screen.dart:421
 msgid ""
 "You have already submitted a request, which is awaiting review by an "
 "administrator. You can still make changes below."
@@ -2524,7 +3079,15 @@ msgstr ""
 "لقد أرسلت طلبًا بالفعل، وهو بانتظار مراجعة أحد المسؤولين. لا يزال بإمكانك "
 "إجراء تغييرات أدناه."
 
-#: lib/screens/data_updates_screen.dart:175
+#: lib/screens/login_screen.dart:143
+msgid ""
+"You're signed in, but this device couldn't save your sign-in. Please try "
+"again."
+msgstr ""
+"تم تسجيل دخولك، لكن هذا الجهاز لم يتمكن من حفظ تسجيل الدخول. يُرجى المحاولة "
+"مرة أخرى."
+
+#: lib/screens/data_updates_screen.dart:176
 msgid "Your data is up to date."
 msgstr "بياناتك محدّثة."
 
@@ -2539,6 +3102,23 @@ msgid ""
 msgstr ""
 "آخر اسم مستخدم لك وآخر ثلاثة عناوين مدارس استخدمتها، حتى لا تضطر إلى إعادة "
 "كتابتها"
+
+#: lib/server_messages.dart:14
+msgid ""
+"Your request was completed successfully. An administrator will process your "
+"request as soon as possible. You will not see the updated data in the system"
+" until it has been processed."
+msgstr ""
+"تم إكمال طلبك بنجاح. سيعالج أحد المسؤولين طلبك في أقرب وقت ممكن. لن ترى "
+"البيانات المحدّثة في النظام حتى تتم معالجتها."
+
+#: lib/server_messages.dart:14
+msgid ""
+"Your request was submitted, but the new condition wasn't saved — both a name"
+" and a risk level are required to add one."
+msgstr ""
+"تم إرسال طلبك، لكن لم يتم حفظ الحالة الصحية الجديدة: لإضافتها يلزم اسم "
+"ومستوى خطورة."
 
 #: lib/screens/about_screen.dart:310
 msgid "Your rights and questions"
@@ -2556,7 +3136,7 @@ msgstr ""
 "نفسه، راسل {email}."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/impersonate_user_screen.dart:110
+#: lib/screens/impersonate_user_screen.dart:112
 msgid "Your session will be switched to {name} ({role})."
 msgstr "سيتم تبديل جلستك إلى {name} ({role})."
 
@@ -2564,9 +3144,37 @@ msgstr "سيتم تبديل جلستك إلى {name} ({role})."
 msgid "a previous year"
 msgstr "سنة سابقة"
 
-#: lib/screens/about_screen.dart:176
+#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:231
 msgid "an app for Gibbon™"
 msgstr "تطبيق لنظام Gibbon™"
+
+#: lib/server_messages.dart:14
+msgid "at least one number"
+msgstr "رقمًا واحدًا على الأقل"
+
+#: lib/server_messages.dart:14
+msgid "at least one punctuation mark or space"
+msgstr "علامة ترقيم أو مسافة واحدة على الأقل"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/server_messages.dart:155
+msgid "at least {count} character"
+msgid_plural "at least {count} characters"
+msgstr[0] "{count} حرف على الأقل"
+msgstr[1] "حرف واحد على الأقل"
+msgstr[2] "حرفان على الأقل"
+msgstr[3] "{count} أحرف على الأقل"
+msgstr[4] "{count} حرفًا على الأقل"
+msgstr[5] "{count} حرف على الأقل"
+
+#: lib/server_messages.dart:14
+msgid "both an uppercase and a lowercase letter"
+msgstr "حرفًا كبيرًا وحرفًا صغيرًا"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/school_url_screen.dart:302
+msgid "e.g. {example}"
+msgstr "مثل {example}"
 
 #: lib/screens/log_behaviour_screen.dart:342
 #: lib/screens/log_behaviour_screen.dart:359
@@ -2574,12 +3182,20 @@ msgstr "تطبيق لنظام Gibbon™"
 msgid "optional"
 msgstr "اختياري"
 
-#: lib/screens/user_edit_screen.dart:861
+#: lib/screens/login_screen.dart:295
+msgid "or"
+msgstr "أو"
+
+#: lib/screens/school_url_screen.dart:287
+msgid "or enter a URL"
+msgstr "أو أدخل عنوانًا"
+
+#: lib/screens/user_edit_screen.dart:862
 msgid "primary"
 msgstr "أساسي"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1634
+#: lib/screens/insights_screen.dart:1635
 msgid "recorded by {count} staff member"
 msgid_plural "recorded by {count} staff members"
 msgstr[0] "عدد الموظفين المسجِّلين: {count}"
@@ -2590,7 +3206,7 @@ msgstr[4] "عدد الموظفين المسجِّلين: {count}"
 msgstr[5] "عدد الموظفين المسجِّلين: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1444
+#: lib/screens/insights_screen.dart:1445
 msgid "since {date}"
 msgstr "منذ {date}"
 
@@ -2599,17 +3215,17 @@ msgstr "منذ {date}"
 msgid "until {time}"
 msgstr "حتى {time}"
 
-#: lib/screens/insights_screen.dart:3151
+#: lib/screens/insights_screen.dart:3152
 msgid "uses the app"
 msgstr "يستخدم التطبيق"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:247
+#: lib/screens/student_attendance_screen.dart:248
 msgid "{absent} absent of {total} sessions recorded"
 msgstr "{absent} غياب من أصل {total} حصة مسجلة"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1448
+#: lib/screens/insights_screen.dart:1449
 msgid "{count} absence"
 msgid_plural "{count} absences"
 msgstr[0] "الغيابات: {count}"
@@ -2620,7 +3236,7 @@ msgstr[4] "الغيابات: {count}"
 msgstr[5] "الغيابات: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1180 lib/screens/insights_screen.dart:723
+#: lib/screens/dashboard_screen.dart:1181 lib/screens/insights_screen.dart:724
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} غائب"
@@ -2631,7 +3247,7 @@ msgstr[4] "{count} غائبًا"
 msgstr[5] "{count} غائب"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2490 lib/screens/insights_screen.dart:2682
+#: lib/screens/insights_screen.dart:2491 lib/screens/insights_screen.dart:2683
 msgid "{count} application"
 msgid_plural "{count} applications"
 msgstr[0] "الطلبات: {count}"
@@ -2642,7 +3258,7 @@ msgstr[4] "الطلبات: {count}"
 msgstr[5] "الطلبات: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:463
+#: lib/screens/homework_calendar_screen.dart:464
 msgid "{count} assess."
 msgid_plural "{count} assess."
 msgstr[0] "{count} تقييم"
@@ -2653,8 +3269,8 @@ msgstr[4] "{count} تقييمًا"
 msgstr[5] "{count} تقييم"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/class_markbook_screen.dart:142
-#: lib/screens/student_grades_screen.dart:156
+#: lib/screens/class_markbook_screen.dart:143
+#: lib/screens/student_grades_screen.dart:157
 msgid "{count} assessment"
 msgid_plural "{count} assessments"
 msgstr[0] "{count} تقييم"
@@ -2665,8 +3281,8 @@ msgstr[4] "{count} تقييمًا"
 msgstr[5] "{count} تقييم"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/course_manage_list_screen.dart:143
-#: lib/screens/courses_screen.dart:185 lib/screens/enter_marks_screen.dart:256
+#: lib/screens/course_manage_list_screen.dart:144
+#: lib/screens/courses_screen.dart:186 lib/screens/enter_marks_screen.dart:257
 msgid "{count} class"
 msgid_plural "{count} classes"
 msgstr[0] "{count} شعبة"
@@ -2677,7 +3293,7 @@ msgstr[4] "{count} شعبة"
 msgstr[5] "{count} شعبة"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1118
+#: lib/screens/dashboard_screen.dart:1119
 msgid "{count} class remaining · {done} done"
 msgid_plural "{count} classes remaining · {done} done"
 msgstr[0] "{count} حصة متبقية · {done} منتهية"
@@ -2688,7 +3304,7 @@ msgstr[4] "{count} حصة متبقية · {done} منتهية"
 msgstr[5] "{count} حصة متبقية · {done} منتهية"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1120
+#: lib/screens/dashboard_screen.dart:1121
 msgid "{count} class today"
 msgid_plural "{count} classes today"
 msgstr[0] "{count} حصة اليوم"
@@ -2699,7 +3315,7 @@ msgstr[4] "{count} حصة اليوم"
 msgstr[5] "{count} حصة اليوم"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3636
+#: lib/screens/insights_screen.dart:3637
 msgid "{count} class with nothing marked"
 msgid_plural "{count} classes with nothing marked"
 msgstr[0] "صفوف لم يُرصد فيها شيء: {count}"
@@ -2710,9 +3326,9 @@ msgstr[4] "صفوف لم يُرصد فيها شيء: {count}"
 msgstr[5] "صفوف لم يُرصد فيها شيء: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:363
-#: lib/screens/student_attendance_screen.dart:366
-#: lib/screens/student_attendance_screen.dart:370
+#: lib/screens/student_attendance_screen.dart:364
+#: lib/screens/student_attendance_screen.dart:367
+#: lib/screens/student_attendance_screen.dart:371
 msgid "{count} day"
 msgid_plural "{count} days"
 msgstr[0] "{count} يوم"
@@ -2723,7 +3339,7 @@ msgstr[4] "{count} يومًا"
 msgstr[5] "{count} يوم"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1444
+#: lib/screens/insights_screen.dart:1445
 msgid "{count} day in a row"
 msgid_plural "{count} days in a row"
 msgstr[0] "أيام غياب متتالية: {count}"
@@ -2734,7 +3350,7 @@ msgstr[4] "أيام غياب متتالية: {count}"
 msgstr[5] "أيام غياب متتالية: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:461
+#: lib/screens/homework_calendar_screen.dart:462
 msgid "{count} due"
 msgid_plural "{count} due"
 msgstr[0] "{count} مستحق"
@@ -2745,7 +3361,7 @@ msgstr[4] "{count} واجبًا مستحقًا"
 msgstr[5] "{count} واجب مستحق"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_columns_screen.dart:151
+#: lib/screens/markbook_columns_screen.dart:152
 msgid "{count} entered"
 msgid_plural "{count} entered"
 msgstr[0] "أُدخلت: {count}"
@@ -2756,7 +3372,7 @@ msgstr[4] "أُدخلت: {count}"
 msgstr[5] "أُدخلت: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/facility_list_screen.dart:211
+#: lib/screens/facility_list_screen.dart:212
 msgid "{count} facility"
 msgid_plural "{count} facilities"
 msgstr[0] "{count} مرفق"
@@ -2767,8 +3383,8 @@ msgstr[4] "{count} مرفقًا"
 msgstr[5] "{count} مرفق"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/family_list_screen.dart:114
-#: lib/screens/insights_screen.dart:2876
+#: lib/screens/family_list_screen.dart:115
+#: lib/screens/insights_screen.dart:2877
 msgid "{count} family"
 msgid_plural "{count} families"
 msgstr[0] "{count} عائلة"
@@ -2779,7 +3395,7 @@ msgstr[4] "{count} عائلة"
 msgstr[5] "{count} عائلة"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2910
+#: lib/screens/insights_screen.dart:2911
 msgid "{count} family uses the app"
 msgid_plural "{count} families use the app"
 msgstr[0] "عائلات تستخدم التطبيق: {count}"
@@ -2790,7 +3406,7 @@ msgstr[4] "عائلات تستخدم التطبيق: {count}"
 msgstr[5] "عائلات تستخدم التطبيق: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1954
+#: lib/screens/insights_screen.dart:1955
 msgid "{count} follow-up"
 msgid_plural "{count} follow-ups"
 msgstr[0] "المتابعات: {count}"
@@ -2801,7 +3417,7 @@ msgstr[4] "المتابعات: {count}"
 msgstr[5] "المتابعات: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:465
+#: lib/screens/homework_calendar_screen.dart:466
 msgid "{count} item"
 msgid_plural "{count} items"
 msgstr[0] "{count} عنصر"
@@ -2812,7 +3428,7 @@ msgstr[4] "{count} عنصرًا"
 msgstr[5] "{count} عنصر"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1181
+#: lib/screens/dashboard_screen.dart:1182
 msgid "{count} late"
 msgid_plural "{count} late"
 msgstr[0] "{count} متأخر"
@@ -2823,7 +3439,7 @@ msgstr[4] "{count} متأخرًا"
 msgstr[5] "{count} متأخر"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2336
+#: lib/screens/insights_screen.dart:2337
 msgid "{count} left"
 msgid_plural "{count} left"
 msgstr[0] "غادروا: {count}"
@@ -2834,8 +3450,8 @@ msgstr[4] "غادروا: {count}"
 msgstr[5] "غادروا: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3547 lib/screens/insights_screen.dart:3637
-#: lib/screens/insights_screen.dart:3857
+#: lib/screens/insights_screen.dart:3548 lib/screens/insights_screen.dart:3638
+#: lib/screens/insights_screen.dart:3858
 msgid "{count} missing mark"
 msgid_plural "{count} missing marks"
 msgstr[0] "درجات ناقصة: {count}"
@@ -2846,7 +3462,7 @@ msgstr[4] "درجات ناقصة: {count}"
 msgstr[5] "درجات ناقصة: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1114
+#: lib/screens/dashboard_screen.dart:1115
 msgid "{count} more class after this · {total} today"
 msgid_plural "{count} more classes after this · {total} today"
 msgstr[0] "{count} حصة أخرى بعد هذه · {total} اليوم"
@@ -2857,7 +3473,7 @@ msgstr[4] "{count} حصة أخرى بعد هذه · {total} اليوم"
 msgstr[5] "{count} حصة أخرى بعد هذه · {total} اليوم"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2510
+#: lib/screens/insights_screen.dart:2511
 msgid "{count} more started but not submitted"
 msgid_plural "{count} more started but not submitted"
 msgstr[0] "بدأت ولم تُرسَل: {count}"
@@ -2868,7 +3484,7 @@ msgstr[4] "بدأت ولم تُرسَل: {count}"
 msgstr[5] "بدأت ولم تُرسَل: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2060
+#: lib/screens/insights_screen.dart:2061
 msgid "{count} negative record"
 msgid_plural "{count} negative records"
 msgstr[0] "سجلات سلبية: {count}"
@@ -2879,7 +3495,7 @@ msgstr[4] "سجلات سلبية: {count}"
 msgstr[5] "سجلات سلبية: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2335
+#: lib/screens/insights_screen.dart:2336
 msgid "{count} new"
 msgid_plural "{count} new"
 msgstr[0] "جدد: {count}"
@@ -2890,9 +3506,9 @@ msgstr[4] "جدد: {count}"
 msgstr[5] "جدد: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:376
-#: lib/screens/student_marks_screen.dart:345
-#: lib/screens/student_marks_screen.dart:379
+#: lib/screens/markbook_entry_screen.dart:377
+#: lib/screens/student_marks_screen.dart:346
+#: lib/screens/student_marks_screen.dart:380
 msgid "{count} not saved yet"
 msgid_plural "{count} not saved yet"
 msgstr[0] "لم يُحفظ: {count}"
@@ -2903,7 +3519,7 @@ msgstr[4] "لم يُحفظ: {count}"
 msgstr[5] "لم يُحفظ: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:448
+#: lib/screens/insights_screen.dart:449
 msgid "{count} not taken"
 msgid_plural "{count} not taken"
 msgstr[0] "غير مُسجَّل: {count}"
@@ -2914,18 +3530,18 @@ msgstr[4] "غير مُسجَّل: {count}"
 msgstr[5] "غير مُسجَّل: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_marks_screen.dart:340
-#: lib/screens/student_marks_screen.dart:378
+#: lib/screens/student_marks_screen.dart:341
+#: lib/screens/student_marks_screen.dart:379
 msgid "{count} of {total} saved"
 msgstr "تم حفظ {count} من {total}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:366
+#: lib/screens/markbook_entry_screen.dart:367
 msgid "{count} of {total} students saved"
 msgstr "تم حفظ {count} من {total} طالب"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3013
+#: lib/screens/insights_screen.dart:3014
 msgid "{count} parent"
 msgid_plural "{count} parents"
 msgstr[0] "الوالدان: {count}"
@@ -2936,7 +3552,7 @@ msgstr[4] "الوالدان: {count}"
 msgstr[5] "الوالدان: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2061
+#: lib/screens/insights_screen.dart:2062
 msgid "{count} positive record"
 msgid_plural "{count} positive records"
 msgstr[0] "سجلات إيجابية: {count}"
@@ -2947,7 +3563,7 @@ msgstr[4] "سجلات إيجابية: {count}"
 msgstr[5] "سجلات إيجابية: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1609 lib/screens/insights_screen.dart:2017
+#: lib/screens/insights_screen.dart:1610 lib/screens/insights_screen.dart:2018
 msgid "{count} record"
 msgid_plural "{count} records"
 msgstr[0] "السجلات: {count}"
@@ -2958,7 +3574,7 @@ msgstr[4] "السجلات: {count}"
 msgstr[5] "السجلات: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:380
+#: lib/screens/student_attendance_screen.dart:381
 msgid "{count} school day in term"
 msgid_plural "{count} school days in term"
 msgstr[0] "{count} يوم دراسي في الفصل الدراسي"
@@ -2969,7 +3585,7 @@ msgstr[4] "{count} يومًا دراسيًا في الفصل الدراسي"
 msgstr[5] "{count} يوم دراسي في الفصل الدراسي"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:379
+#: lib/screens/student_attendance_screen.dart:380
 msgid "{count} school day in the school year"
 msgid_plural "{count} school days in the school year"
 msgstr[0] "{count} يوم دراسي في السنة الدراسية"
@@ -2980,7 +3596,7 @@ msgstr[4] "{count} يومًا دراسيًا في السنة الدراسية"
 msgstr[5] "{count} يوم دراسي في السنة الدراسية"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/facility_list_screen.dart:264
+#: lib/screens/facility_list_screen.dart:265
 msgid "{count} session"
 msgid_plural "{count} sessions"
 msgstr[0] "{count} حصة"
@@ -2991,8 +3607,8 @@ msgstr[4] "{count} حصة"
 msgstr[5] "{count} حصة"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/staff_directory_screen.dart:204
-#: lib/screens/staff_manage_list_screen.dart:184
+#: lib/screens/staff_directory_screen.dart:206
+#: lib/screens/staff_manage_list_screen.dart:185
 msgid "{count} staff member"
 msgid_plural "{count} staff members"
 msgstr[0] "{count} موظف"
@@ -3003,9 +3619,9 @@ msgstr[4] "{count} موظفًا"
 msgstr[5] "{count} موظف"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/attendance_screen.dart:219
-#: lib/screens/class_markbook_screen.dart:142
-#: lib/screens/courses_screen.dart:223
+#: lib/screens/attendance_screen.dart:220
+#: lib/screens/class_markbook_screen.dart:143
+#: lib/screens/courses_screen.dart:224
 msgid "{count} student"
 msgid_plural "{count} students"
 msgstr[0] "{count} طالب"
@@ -3016,7 +3632,7 @@ msgstr[4] "{count} طالبًا"
 msgstr[5] "{count} طالب"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_enrolment_list_screen.dart:152
+#: lib/screens/student_enrolment_list_screen.dart:153
 msgid "{count} student enrolled"
 msgid_plural "{count} students enrolled"
 msgstr[0] "{count} طالب مسجل"
@@ -3027,7 +3643,7 @@ msgstr[4] "{count} طالبًا مسجلًا"
 msgstr[5] "{count} طالب مسجل"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2195
+#: lib/screens/insights_screen.dart:2196
 msgid "{count} student enrolled in {year}"
 msgid_plural "{count} students enrolled in {year}"
 msgstr[0] "المسجلون في {year}: {count}"
@@ -3038,7 +3654,7 @@ msgstr[4] "المسجلون في {year}: {count}"
 msgstr[5] "المسجلون في {year}: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:500
+#: lib/screens/insights_screen.dart:501
 msgid "{count} student in registers not taken"
 msgid_plural "{count} students in registers not taken"
 msgstr[0] "الطلاب في سجلات غير مُسجَّلة: {count}"
@@ -3049,7 +3665,7 @@ msgstr[4] "الطلاب في سجلات غير مُسجَّلة: {count}"
 msgstr[5] "الطلاب في سجلات غير مُسجَّلة: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2920
+#: lib/screens/insights_screen.dart:2921
 msgid ""
 "{count} student this year is not in a family, so their parents are not "
 "counted."
@@ -3070,7 +3686,7 @@ msgstr[5] ""
 "طلاب هذا العام غير المرتبطين بعائلة: {count}، لذا لا يُحتسب والداهم."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:253
+#: lib/screens/notifications_screen.dart:254
 msgid "{count} time"
 msgid_plural "{count} times"
 msgstr[0] "{count} مرة"
@@ -3081,7 +3697,7 @@ msgstr[4] "{count} مرة"
 msgstr[5] "{count} مرة"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/user_list_screen.dart:332
+#: lib/screens/user_list_screen.dart:333
 msgid "{count} user"
 msgid_plural "{count} users"
 msgstr[0] "{count} مستخدم"
@@ -3092,7 +3708,7 @@ msgstr[4] "{count} مستخدمًا"
 msgstr[5] "{count} مستخدم"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3391 lib/screens/insights_screen.dart:3430
+#: lib/screens/insights_screen.dart:3392 lib/screens/insights_screen.dart:3431
 msgid "{count} with homework"
 msgid_plural "{count} with homework"
 msgstr[0] "مع واجب منزلي: {count}"
@@ -3103,22 +3719,22 @@ msgstr[4] "مع واجب منزلي: {count}"
 msgstr[5] "مع واجب منزلي: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:100
+#: lib/screens/notifications_screen.dart:101
 msgid "{count}d ago"
 msgstr "منذ {count} ي"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:99
+#: lib/screens/notifications_screen.dart:100
 msgid "{count}h ago"
 msgstr "منذ {count} س"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:98
+#: lib/screens/notifications_screen.dart:99
 msgid "{count}m ago"
 msgstr "منذ {count} د"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3617
+#: lib/screens/insights_screen.dart:3618
 msgid "{done} of {count} class fully marked"
 msgid_plural "{done} of {count} classes fully marked"
 msgstr[0] "صفوف مكتملة الرصد: {done} من {count}"
@@ -3129,7 +3745,7 @@ msgstr[4] "صفوف مكتملة الرصد: {done} من {count}"
 msgstr[5] "صفوف مكتملة الرصد: {done} من {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1811
+#: lib/screens/insights_screen.dart:1812
 msgid "{done} of {count} student with a negative record"
 msgid_plural "{done} of {count} students with a negative record"
 msgstr[0] "طلاب لديهم سجل سلبي: {done} من {count}"
@@ -3140,12 +3756,12 @@ msgstr[4] "طلاب لديهم سجل سلبي: {done} من {count}"
 msgstr[5] "طلاب لديهم سجل سلبي: {done} من {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3497 lib/screens/string_store.dart
+#: lib/screens/insights_screen.dart:3498 lib/screens/string_store.dart
 msgid "{label}: "
 msgstr "{label}: "
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3546
+#: lib/screens/insights_screen.dart:3547
 msgid "{marked} of {count} column marked"
 msgid_plural "{marked} of {count} columns marked"
 msgstr[0] "أعمدة مرصودة: {marked} من {count}"
@@ -3156,7 +3772,7 @@ msgstr[4] "أعمدة مرصودة: {marked} من {count}"
 msgstr[5] "أعمدة مرصودة: {marked} من {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3201
+#: lib/screens/insights_screen.dart:3202
 msgid "{planned} of {count} lesson planned"
 msgid_plural "{planned} of {count} lessons planned"
 msgstr[0] "حصص مُخطَّطة: {planned} من {count}"
@@ -3167,11 +3783,11 @@ msgstr[4] "حصص مُخطَّطة: {planned} من {count}"
 msgstr[5] "حصص مُخطَّطة: {planned} من {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:490
+#: lib/screens/insights_screen.dart:491
 msgid "{taken} of {total}"
 msgstr "{taken} من {total}"
 
-#: lib/screens/course_manage_list_screen.dart:283
+#: lib/screens/course_manage_list_screen.dart:284
 msgid "— None —"
 msgstr "— لا شيء —"
 

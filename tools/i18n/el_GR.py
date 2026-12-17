@@ -1059,7 +1059,189 @@ T = {'A punctuation mark or space': 'Ένα σημείο στίξης ή κεν�
  'Signed in before this term': 'Σύνδεση πριν από αυτό το τρίμηνο',
  'Signed in this school year': 'Σύνδεση αυτή τη σχολική χρονιά',
  'Signed in this term': 'Σύνδεση αυτό το τρίμηνο',
- 'uses the app': 'χρησιμοποιεί την εφαρμογή'}
+ 'uses the app': 'χρησιμοποιεί την εφαρμογή',
+ 'A class with this name or short name already exists for this course': 'Υπάρχει ήδη ομάδα μαθήματος με αυτό το όνομα ή σύντομο όνομα σε αυτό το μάθημα',
+ 'A course with this name already exists this year': 'Υπάρχει ήδη μάθημα με αυτό το όνομα φέτος',
+ 'A server error occurred.': 'Παρουσιάστηκε σφάλμα στον διακομιστή.',
+ 'A server error occurred. Please try again later.': 'Παρουσιάστηκε σφάλμα στον διακομιστή. Δοκιμάστε ξανά αργότερα.',
+ 'A special day already exists on this date': 'Υπάρχει ήδη ειδική ημέρα σε αυτή την ημερομηνία',
+ 'Account is no longer active': 'Ο λογαριασμός δεν είναι πια ενεργός',
+ 'App version {version} ({build})': 'Έκδοση εφαρμογής {version} ({build})',
+ 'Attendance saved successfully': 'Οι παρουσίες αποθηκεύτηκαν',
+ 'Class not found': 'Η ομάδα μαθήματος δεν βρέθηκε',
+ 'Class not found.': 'Η ομάδα μαθήματος δεν βρέθηκε.',
+ 'Clear recent schools?': 'Διαγραφή πρόσφατων σχολείων;',
+ 'Connect': 'Σύνδεση',
+ 'Could not connect to server': 'Δεν ήταν δυνατή η σύνδεση με τον διακομιστή',
+ 'Could not get Google credentials': 'Δεν ήταν δυνατή η λήψη των διαπιστευτηρίων Google',
+ 'Could not get join link': 'Δεν ήταν δυνατή η λήψη του συνδέσμου συμμετοχής',
+ 'Could not load children.': 'Δεν ήταν δυνατή η φόρτωση των παιδιών.',
+ 'Could not load data updates.': 'Δεν ήταν δυνατή η φόρτωση των ενημερώσεων στοιχείων.',
+ 'Could not load family data.': 'Δεν ήταν δυνατή η φόρτωση των στοιχείων οικογένειας.',
+ 'Could not load finance data.': 'Δεν ήταν δυνατή η φόρτωση των οικονομικών στοιχείων.',
+ 'Could not load invoice detail.': 'Δεν ήταν δυνατή η φόρτωση των λεπτομερειών του τιμολογίου.',
+ 'Could not load invoices.': 'Δεν ήταν δυνατή η φόρτωση των τιμολογίων.',
+ 'Could not load medical data.': 'Δεν ήταν δυνατή η φόρτωση των ιατρικών στοιχείων.',
+ 'Could not load message count.': 'Δεν ήταν δυνατή η φόρτωση του αριθμού μηνυμάτων.',
+ 'Could not load messages.': 'Δεν ήταν δυνατή η φόρτωση των μηνυμάτων.',
+ 'Could not load personal data.': 'Δεν ήταν δυνατή η φόρτωση των προσωπικών στοιχείων.',
+ 'Could not load report file.': 'Δεν ήταν δυνατή η φόρτωση του αρχείου του ελέγχου προόδου.',
+ 'Could not load reports.': 'Δεν ήταν δυνατή η φόρτωση των ελέγχων προόδου.',
+ 'Could not load staff data.': 'Δεν ήταν δυνατή η φόρτωση των στοιχείων προσωπικού.',
+ 'Could not submit family data update.': 'Δεν ήταν δυνατή η υποβολή της ενημέρωσης των στοιχείων οικογένειας.',
+ 'Could not submit finance data update.': 'Δεν ήταν δυνατή η υποβολή της ενημέρωσης των οικονομικών στοιχείων.',
+ 'Could not submit medical data update.': 'Δεν ήταν δυνατή η υποβολή της ενημέρωσης των ιατρικών στοιχείων.',
+ 'Could not submit personal data update.': 'Δεν ήταν δυνατή η υποβολή της ενημέρωσης των προσωπικών στοιχείων.',
+ 'Could not submit staff data update.': 'Δεν ήταν δυνατή η υποβολή της ενημέρωσης των στοιχείων προσωπικού.',
+ 'Course not found': 'Το μάθημα δεν βρέθηκε',
+ 'Duplicate homework records found — please contact your school admin': 'Βρέθηκαν διπλές εργασίες για το σπίτι: επικοινωνήστε με τη γραμματεία του σχολείου',
+ 'Effort is not on the scale': 'Η προσπάθεια δεν είναι στην κλίμακα',
+ 'Enrolment not found': 'Η εγγραφή δεν βρέθηκε',
+ "Enter your school's Gibbon URL to get started": 'Πληκτρολογήστε τη διεύθυνση Gibbon του σχολείου σας για να ξεκινήσετε',
+ 'Facility not found': 'Ο χώρος δεν βρέθηκε',
+ 'Family not found': 'Η οικογένεια δεν βρέθηκε',
+ 'First name, surname, preferred name, and role are needed to generate a username': 'Για να δημιουργηθεί όνομα χρήστη χρειάζονται όνομα, επώνυμο, προτιμώμενο όνομα και ρόλος',
+ 'Google email is not verified': 'Το email Google δεν έχει επαληθευτεί',
+ 'Google sign-in failed': 'Η σύνδεση με Google απέτυχε',
+ 'Google sign-in failed on this device ({error})': 'Η σύνδεση με Google απέτυχε σε αυτή τη συσκευή ({error})',
+ 'Grade is not on the scale': 'Ο βαθμός δεν είναι στην κλίμακα',
+ 'Invalid credentials': 'Λανθασμένα στοιχεία σύνδεσης',
+ 'Invalid or expired Google credentials': 'Μη έγκυρα ή ληγμένα διαπιστευτήρια Google',
+ 'Lesson not found, or not accessible': 'Το μάθημα δεν βρέθηκε ή δεν είναι προσβάσιμο',
+ 'Login failed': 'Η σύνδεση απέτυχε',
+ 'Login not permitted for this account': 'Η σύνδεση δεν επιτρέπεται για αυτόν τον λογαριασμό',
+ 'Login not permitted for your role': 'Η σύνδεση δεν επιτρέπεται για τον ρόλο σας',
+ 'Mark must be a number': 'Ο βαθμός πρέπει να είναι αριθμός',
+ 'More than one account uses this Google email. Please sign in with your username.': 'Περισσότεροι από ένας λογαριασμοί χρησιμοποιούν αυτό το email Google. Συνδεθείτε με το όνομα χρήστη σας.',
+ 'No account found': 'Δεν βρέθηκε λογαριασμός',
+ 'No active school year': 'Δεν υπάρχει ενεργό σχολικό έτος',
+ 'No active school year found': 'Δεν βρέθηκε ενεργό σχολικό έτος',
+ 'No homework record found to update': 'Δεν βρέθηκε εργασία για ενημέρωση',
+ 'No matching account found for this Google email': 'Δεν βρέθηκε λογαριασμός με αυτό το email Google',
+ 'Not a student in this class': 'Δεν είναι μαθητής αυτής της ομάδας μαθήματος',
+ 'Not permitted': 'Δεν επιτρέπεται',
+ 'Not permitted to change School Connect settings.': 'Δεν επιτρέπεται να αλλάξετε τις ρυθμίσεις του School Connect.',
+ 'Not permitted to enter grades for this class': 'Δεν επιτρέπεται να καταχωρίσετε βαθμούς για αυτή την ομάδα μαθήματος',
+ 'Not permitted to log behaviour records': 'Δεν επιτρέπεται να καταγράψετε συμπεριφορά',
+ 'Not permitted to search students': 'Δεν επιτρέπεται να αναζητήσετε μαθητές',
+ 'Not permitted to view markbook': 'Δεν επιτρέπεται να δείτε το βαθμολόγιο',
+ 'Not permitted to view the master timetable': 'Δεν επιτρέπεται να δείτε το γενικό πρόγραμμα',
+ 'Not permitted to view this child': 'Δεν επιτρέπεται να δείτε αυτό το παιδί',
+ 'Not permitted to view this markbook': 'Δεν επιτρέπεται να δείτε αυτό το βαθμολόγιο',
+ 'Not permitted to view this student': 'Δεν επιτρέπεται να δείτε αυτόν τον μαθητή',
+ 'Only Parent accounts can update family data.': 'Μόνο οι λογαριασμοί γονέων μπορούν να ενημερώσουν τα στοιχεία οικογένειας.',
+ 'Only Parent accounts can update finance data.': 'Μόνο οι λογαριασμοί γονέων μπορούν να ενημερώσουν τα οικονομικά στοιχεία.',
+ 'Only Parent accounts can update medical data.': 'Μόνο οι λογαριασμοί γονέων μπορούν να ενημερώσουν τα ιατρικά στοιχεία.',
+ "Only Parent accounts can view children's reports.": 'Μόνο οι λογαριασμοί γονέων μπορούν να δουν τους ελέγχους προόδου των παιδιών.',
+ 'Only Parent accounts can view invoices.': 'Μόνο οι λογαριασμοί γονέων μπορούν να δουν τα τιμολόγια.',
+ 'Only Staff accounts can update staff data.': 'Μόνο οι λογαριασμοί προσωπικού μπορούν να ενημερώσουν τα στοιχεία προσωπικού.',
+ 'Password must contain {requirements}.': 'Ο κωδικός πρέπει να περιέχει {requirements}.',
+ 'Person not found': 'Το άτομο δεν βρέθηκε',
+ 'Recent': 'Πρόσφατα',
+ 'Report file is missing on the server.': 'Το αρχείο του ελέγχου προόδου λείπει από τον διακομιστή.',
+ 'Report not found.': 'Ο έλεγχος προόδου δεν βρέθηκε.',
+ 'Role not found': 'Ο ρόλος δεν βρέθηκε',
+ 'School URL': 'Διεύθυνση σχολείου',
+ 'School year not found': 'Το σχολικό έτος δεν βρέθηκε',
+ 'Session expired, please log in again': 'Η συνεδρία έληξε, συνδεθείτε ξανά',
+ 'Sign In': 'Σύνδεση',
+ 'Sign in with Google': 'Σύνδεση με Google',
+ 'Something went wrong while signing in. Please try again.': 'Κάτι πήγε στραβά κατά τη σύνδεση. Δοκιμάστε ξανά.',
+ 'Staff member not found': 'Το μέλος του προσωπικού δεν βρέθηκε',
+ 'Staff record not found': 'Η εγγραφή προσωπικού δεν βρέθηκε',
+ 'Student not found': 'Ο μαθητής δεν βρέθηκε',
+ 'Student not found in this school year': 'Ο μαθητής δεν βρέθηκε σε αυτό το σχολικό έτος',
+ 'Student not found or not active': 'Ο μαθητής δεν βρέθηκε ή δεν είναι ενεργός',
+ 'Term not found': 'Η περίοδος δεν βρέθηκε',
+ 'Thanks — your data is unchanged, so this has been recorded as reviewed and confirmed correct.': 'Ευχαριστούμε: τα στοιχεία σας δεν άλλαξαν, οπότε καταγράφηκαν ως ελεγμένα και σωστά.',
+ "That Google account isn't linked to a School Connect account yet. Make sure you picked the Google account matching your school email, or sign in with your username and password instead. If this keeps happening, contact your school's admin office.": 'Αυτός '
+                                                                                                                                                                                                                                                           'ο '
+                                                                                                                                                                                                                                                           'λογαριασμός '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'δεν '
+                                                                                                                                                                                                                                                           'έχει '
+                                                                                                                                                                                                                                                           'ακόμη '
+                                                                                                                                                                                                                                                           'συνδεθεί '
+                                                                                                                                                                                                                                                           'με '
+                                                                                                                                                                                                                                                           'λογαριασμό '
+                                                                                                                                                                                                                                                           'School '
+                                                                                                                                                                                                                                                           'Connect. '
+                                                                                                                                                                                                                                                           'Βεβαιωθείτε '
+                                                                                                                                                                                                                                                           'ότι '
+                                                                                                                                                                                                                                                           'επιλέξατε '
+                                                                                                                                                                                                                                                           'τον '
+                                                                                                                                                                                                                                                           'λογαριασμό '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'του '
+                                                                                                                                                                                                                                                           'σχολικού '
+                                                                                                                                                                                                                                                           'σας '
+                                                                                                                                                                                                                                                           'email '
+                                                                                                                                                                                                                                                           'ή '
+                                                                                                                                                                                                                                                           'συνδεθείτε '
+                                                                                                                                                                                                                                                           'με '
+                                                                                                                                                                                                                                                           'το '
+                                                                                                                                                                                                                                                           'όνομα '
+                                                                                                                                                                                                                                                           'χρήστη '
+                                                                                                                                                                                                                                                           'και '
+                                                                                                                                                                                                                                                           'τον '
+                                                                                                                                                                                                                                                           'κωδικό '
+                                                                                                                                                                                                                                                           'σας. '
+                                                                                                                                                                                                                                                           'Αν '
+                                                                                                                                                                                                                                                           'συνεχίσει '
+                                                                                                                                                                                                                                                           'να '
+                                                                                                                                                                                                                                                           'συμβαίνει, '
+                                                                                                                                                                                                                                                           'επικοινωνήστε '
+                                                                                                                                                                                                                                                           'με '
+                                                                                                                                                                                                                                                           'τη '
+                                                                                                                                                                                                                                                           'γραμματεία '
+                                                                                                                                                                                                                                                           'του '
+                                                                                                                                                                                                                                                           'σχολείου.',
+ 'That email is already in use': 'Αυτό το email χρησιμοποιείται ήδη',
+ 'That roll order is already used in this form group': 'Αυτός ο αριθμός μητρώου τμήματος χρησιμοποιείται ήδη σε αυτό το τμήμα',
+ 'That user could not be found.': 'Ο χρήστης δεν βρέθηκε.',
+ 'That username is already taken': 'Αυτό το όνομα χρήστη χρησιμοποιείται ήδη',
+ 'The attendance code "{code}" isn\'t available to your role.': 'Ο κωδικός παρουσίας «{code}» δεν είναι διαθέσιμος για τον ρόλο σας.',
+ 'The school server gave an unexpected answer. Please try again later.': 'Ο διακομιστής του σχολείου έδωσε μια απρόσμενη απάντηση. Δοκιμάστε ξανά αργότερα.',
+ 'The selected student could not be found.': 'Ο επιλεγμένος μαθητής δεν βρέθηκε.',
+ 'The virtual classroom closed at {time}.': 'Η εικονική τάξη έκλεισε στις {time}.',
+ 'The virtual classroom feature is disabled for this school.': 'Η εικονική τάξη είναι απενεργοποιημένη για αυτό το σχολείο.',
+ 'The virtual classroom opens 10 minutes before class starts, at {time}.': 'Η εικονική τάξη ανοίγει 10 λεπτά πριν ξεκινήσει το μάθημα, στις {time}.',
+ 'This account uses two-step verification, which the app does not support yet. Please sign in on the school website.': 'Αυτός ο λογαριασμός χρησιμοποιεί επαλήθευση δύο βημάτων, την οποία η εφαρμογή '
+                                                                                                                       'δεν υποστηρίζει ακόμη. Συνδεθείτε στον ιστότοπο του σχολείου.',
+ 'This is not an impersonation session.': 'Αυτή δεν είναι συνεδρία σύνδεσης ως άλλος χρήστης.',
+ 'This person is already linked to this family': 'Αυτό το άτομο έχει ήδη συνδεθεί με αυτή την οικογένεια',
+ 'This person is already staff, or those initials are taken': 'Αυτό το άτομο είναι ήδη μέλος του προσωπικού ή αυτά τα αρχικά χρησιμοποιούνται ήδη',
+ 'This removes every school from the list and signs this device out of them.': 'Αφαιρεί όλα τα σχολεία από τη λίστα και αποσυνδέει αυτή τη συσκευή από όλα.',
+ 'This report is not yet available.': 'Αυτός ο έλεγχος προόδου δεν είναι ακόμη διαθέσιμος.',
+ 'This student is already enrolled in this school year': 'Αυτός ο μαθητής είναι ήδη εγγεγραμμένος σε αυτό το σχολικό έτος',
+ 'Those initials are already taken': 'Αυτά τα αρχικά χρησιμοποιούνται ήδη',
+ 'Timetable not found': 'Το πρόγραμμα δεν βρέθηκε',
+ "Too many failed logins: please reset your password on the school website (Forgot Password), or ask your school's Gibbon administrator.": 'Πάρα πολλές αποτυχημένες συνδέσεις: επαναφέρετε τον κωδικό '
+                                                                                                                                           'σας στον ιστότοπο του σχολείου (Ξεχάσατε τον κωδικό;) ή '
+                                                                                                                                           'ρωτήστε τον διαχειριστή Gibbon του σχολείου σας.',
+ 'Type must be Positive or Negative.': 'Ο τύπος πρέπει να είναι Θετική ή Αρνητική.',
+ 'User not found': 'Ο χρήστης δεν βρέθηκε',
+ 'Virtual classroom is not configured for this school yet': 'Η εικονική τάξη δεν έχει ακόμη ρυθμιστεί για αυτό το σχολείο',
+ 'You are already signed in as this user.': 'Είστε ήδη συνδεδεμένοι ως αυτός ο χρήστης.',
+ 'You are not enrolled as a student in this lesson': 'Δεν είστε εγγεγραμμένος ως μαθητής σε αυτό το μάθημα',
+ 'You are not enrolled in this class': 'Δεν είστε εγγεγραμμένος σε αυτή την ομάδα μαθήματος',
+ 'You cannot delete your own account': 'Δεν μπορείτε να διαγράψετε τον δικό σας λογαριασμό',
+ 'You do not have access to this report.': 'Δεν έχετε πρόσβαση σε αυτόν τον έλεγχο προόδου.',
+ "You do not have access to this student's profile.": 'Δεν έχετε πρόσβαση στο προφίλ αυτού του μαθητή.',
+ "You do not have access to this student's reports.": 'Δεν έχετε πρόσβαση στους ελέγχους προόδου αυτού του μαθητή.',
+ 'You do not hold that role': 'Δεν έχετε αυτόν τον ρόλο',
+ "You don't have access to this class.": 'Δεν έχετε πρόσβαση σε αυτή την ομάδα μαθήματος.',
+ "You don't have access to this form group.": 'Δεν έχετε πρόσβαση σε αυτό το τμήμα.',
+ "You don't have access to this insight.": 'Δεν έχετε πρόσβαση σε αυτά τα στατιστικά.',
+ "You're signed in, but this device couldn't save your sign-in. Please try again.": 'Συνδεθήκατε, αλλά αυτή η συσκευή δεν μπόρεσε να αποθηκεύσει τη σύνδεσή σας. Δοκιμάστε ξανά.',
+ "Your request was submitted, but the new condition wasn't saved — both a name and a risk level are required to add one.": 'Το αίτημά σας υποβλήθηκε, αλλά η νέα πάθηση δεν αποθηκεύτηκε: για να '
+                                                                                                                           'προστεθεί χρειάζονται όνομα και επίπεδο κινδύνου.',
+ 'at least one number': 'τουλάχιστον έναν αριθμό',
+ 'at least one punctuation mark or space': 'τουλάχιστον ένα σημείο στίξης ή ένα κενό',
+ 'both an uppercase and a lowercase letter': 'ένα κεφαλαίο και ένα πεζό γράμμα',
+ 'e.g. {example}': 'π.χ. {example}',
+ 'or': 'ή',
+ 'or enter a URL': 'ή πληκτρολογήστε μια διεύθυνση'}
 
 P = {'All {count} class done for today': ('Το σημερινό μάθημα ολοκληρώθηκε', 'Και τα {count} σημερινά μαθήματα ολοκληρώθηκαν'),
  'At least {count} character': ('Τουλάχιστον {count} χαρακτήρας', 'Τουλάχιστον {count} χαρακτήρες'),
@@ -1119,7 +1301,8 @@ P = {'All {count} class done for today': ('Το σημερινό μάθημα ο
  '{count} family uses the app': ('{count} οικογένεια χρησιμοποιεί την εφαρμογή', '{count} οικογένειες χρησιμοποιούν την εφαρμογή'),
  '{count} parent': ('{count} γονέας', '{count} γονείς'),
  '{count} student this year is not in a family, so their parents are not counted.': ('{count} μαθητής αυτής της χρονιάς δεν ανήκει σε οικογένεια, οπότε οι γονείς του δεν μετρούν.',
-                                                                                     '{count} μαθητές αυτής της χρονιάς δεν ανήκουν σε οικογένεια, οπότε οι γονείς τους δεν μετρούν.')}
+                                                                                     '{count} μαθητές αυτής της χρονιάς δεν ανήκουν σε οικογένεια, οπότε οι γονείς τους δεν μετρούν.'),
+ 'at least {count} character': ('τουλάχιστον {count} χαρακτήρα', 'τουλάχιστον {count} χαρακτήρες')}
 
 EXTRA = {'Present - Late': 'Παρών/ούσα - Καθυστέρηση', 'Present - Offsite': 'Παρών/ούσα - Εκτός σχολείου',
          'Formative': 'Διαμορφωτική', 'Summative': 'Τελική', 'Not Classified': 'Χωρίς κατάταξη'}

@@ -14,11 +14,19 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: lib/screens/insights_screen.dart:1334 lib/screens/insights_screen.dart:1551
+#: lib/screens/insights_screen.dart:1335 lib/screens/insights_screen.dart:1552
 msgid "4 Weeks"
 msgstr "4 שבועות"
 
-#: lib/screens/insights_screen.dart:1406
+#: lib/server_messages.dart:14
+msgid "A class with this name or short name already exists for this course"
+msgstr "כבר קיימת קבוצת לימוד בשם או בשם המקוצר הזה במקצוע הזה"
+
+#: lib/server_messages.dart:14
+msgid "A course with this name already exists this year"
+msgstr "כבר קיים מקצוע בשם הזה השנה"
+
+#: lib/screens/insights_screen.dart:1407
 msgid ""
 "A day counts as absent when the last mark that day is absent; Left counts as"
 " present. A late day is counted once, however many late marks it has. Days "
@@ -28,7 +36,7 @@ msgstr ""
 "יום עם איחור נספר פעם אחת, גם אם יש בו כמה סימוני איחור. ימים שבית הספר סגור"
 " בהם אינם נכללים."
 
-#: lib/screens/insights_screen.dart:3343
+#: lib/screens/insights_screen.dart:3344
 msgid ""
 "A lesson on the timetable is planned when its class has a lesson plan in the"
 " Planner that day at an overlapping time, so one plan can cover a double "
@@ -40,10 +48,18 @@ msgstr ""
 " בית הספר סגור וקבוצות מחוץ למערכת אינם נכללים. שיעור עם שני מורים נספר לכל "
 "אחד מהם."
 
-#: lib/screens/user_edit_screen.dart:149
-#: lib/screens/user_password_screen.dart:110
+#: lib/screens/user_edit_screen.dart:150
+#: lib/screens/user_password_screen.dart:111
 msgid "A punctuation mark or space"
 msgstr "סימן פיסוק או רווח"
+
+#: lib/server_messages.dart:14
+msgid "A server error occurred."
+msgstr "אירעה שגיאה בשרת."
+
+#: lib/server_messages.dart:14
+msgid "A server error occurred. Please try again later."
+msgstr "אירעה שגיאה בשרת. נסו שוב מאוחר יותר."
 
 #: lib/screens/about_screen.dart:261
 msgid ""
@@ -53,32 +69,40 @@ msgstr ""
 "אסימון התחברות, השמור באחסון המאובטח של המכשיר (iOS Keychain או Android "
 "Keystore)"
 
-#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:963
-#: lib/screens/parent_dashboard_screen.dart:247
+#: lib/server_messages.dart:14
+msgid "A special day already exists on this date"
+msgstr "כבר קיים יום מיוחד בתאריך הזה"
+
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:964
+#: lib/screens/parent_dashboard_screen.dart:250
 msgid "About & Privacy"
 msgstr "אודות ופרטיות"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1441
+#: lib/screens/insights_screen.dart:1442
 msgid "Absent {absent} of {count} day ({rate})"
 msgid_plural "Absent {absent} of {count} days ({rate})"
 msgstr[0] "ימי היעדרות: {absent} מתוך {count} ({rate})"
 msgstr[1] "ימי היעדרות: {absent} מתוך {count} ({rate})"
 
+#: lib/server_messages.dart:14
+msgid "Account is no longer active"
+msgstr "החשבון הזה כבר אינו פעיל"
+
 #: lib/screens/log_behaviour_screen.dart:291
 msgid "Add More"
 msgstr "הוספת עוד"
 
-#: lib/screens/course_class_roster_screen.dart:247
+#: lib/screens/course_class_roster_screen.dart:248
 msgid "Add Participant"
 msgstr "הוספת משתתף"
 
-#: lib/screens/markbook_entry_screen.dart:733
-#: lib/screens/student_marks_screen.dart:547
+#: lib/screens/markbook_entry_screen.dart:734
+#: lib/screens/student_marks_screen.dart:548
 msgid "Add a comment"
 msgstr "הוספת הערה"
 
-#: lib/screens/student_homework_section.dart:280
+#: lib/screens/student_homework_section.dart:281
 msgid "Add homework?"
 msgstr "להוסיף שיעורי בית?"
 
@@ -90,46 +114,46 @@ msgstr "הוספה, עריכה והסרה של ימי סגירה"
 msgid "Add, edit, and remove user accounts"
 msgstr "הוספה, עריכה והסרה של חשבונות משתמש"
 
-#: lib/screens/course_manage_list_screen.dart:305
+#: lib/screens/course_manage_list_screen.dart:306
 msgid "Adjusts arrangement of courses in reports."
 msgstr "קובע את סדר המקצועות בתעודות."
 
-#: lib/screens/family_detail_screen.dart:178
+#: lib/screens/family_detail_screen.dart:179
 msgid "Adult settings updated"
 msgstr "הגדרות המבוגר עודכנו"
 
-#: lib/screens/enter_marks_screen.dart:219
+#: lib/screens/enter_marks_screen.dart:220
 msgid "All I can mark"
 msgstr "כל מי שאני יכול/ה לתת לו ציון"
 
-#: lib/screens/facility_list_screen.dart:163
-#: lib/screens/facility_list_screen.dart:177
-#: lib/screens/staff_directory_screen.dart:142
+#: lib/screens/facility_list_screen.dart:164
+#: lib/screens/facility_list_screen.dart:178
+#: lib/screens/staff_directory_screen.dart:144
 msgid "All Types"
 msgstr "כל הסוגים"
 
-#: lib/screens/course_manage_list_screen.dart:120
-#: lib/screens/courses_screen.dart:146 lib/screens/courses_screen.dart:156
+#: lib/screens/course_manage_list_screen.dart:121
+#: lib/screens/courses_screen.dart:147 lib/screens/courses_screen.dart:157
 msgid "All Year Groups"
 msgstr "כל השכבות"
 
-#: lib/screens/insights_screen.dart:3875
+#: lib/screens/insights_screen.dart:3876
 msgid "All marks are entered in the marked columns."
 msgstr "כל הציונים הוזנו בעמודות שהושלמו."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1122
+#: lib/screens/dashboard_screen.dart:1123
 msgid "All {count} class done for today"
 msgid_plural "All {count} classes done for today"
 msgstr[0] "השיעור של היום הסתיים"
 msgstr[1] "כל {count} השיעורים של היום הסתיימו"
 
-#: lib/screens/user_edit_screen.dart:140
-#: lib/screens/user_password_screen.dart:101
+#: lib/screens/user_edit_screen.dart:141
+#: lib/screens/user_password_screen.dart:102
 msgid "An uppercase and a lowercase letter"
 msgstr "אות גדולה ואות קטנה"
 
-#: lib/screens/insights_screen.dart:3015
+#: lib/screens/insights_screen.dart:3016
 msgid "App"
 msgstr "אפליקציה"
 
@@ -137,11 +161,16 @@ msgstr "אפליקציה"
 msgid "App version"
 msgstr "גרסת האפליקציה"
 
-#: lib/screens/dashboard_screen.dart:965
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/school_url_screen.dart:328
+msgid "App version {version} ({build})"
+msgstr "גרסת האפליקציה {version} ({build})"
+
+#: lib/screens/dashboard_screen.dart:966
 msgid "App version, connected school and your data"
 msgstr "גרסת האפליקציה, בית הספר המחובר והנתונים שלך"
 
-#: lib/screens/student_marks_screen.dart:352
+#: lib/screens/student_marks_screen.dart:353
 msgid ""
 "Assessment Complete and the Go Live Date apply to the whole class, so they "
 "are set from the class page."
@@ -149,50 +178,54 @@ msgstr ""
 "\"הערכה הושלמה?\" ותאריך הפרסום חלים על כל קבוצת הלימוד, ולכן הם נקבעים בדף "
 "של קבוצת הלימוד."
 
-#: lib/screens/homework_calendar_screen.dart:205
-#: lib/screens/homework_calendar_screen.dart:255
+#: lib/screens/homework_calendar_screen.dart:206
+#: lib/screens/homework_calendar_screen.dart:256
 msgid "Assessments"
 msgstr "הערכות"
 
-#: lib/screens/user_edit_screen.dart:144
-#: lib/screens/user_password_screen.dart:105
+#: lib/screens/user_edit_screen.dart:145
+#: lib/screens/user_password_screen.dart:106
 msgid "At least one number"
 msgstr "לפחות ספרה אחת"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/user_edit_screen.dart:135
-#: lib/screens/user_password_screen.dart:96
+#: lib/screens/user_edit_screen.dart:136
+#: lib/screens/user_password_screen.dart:97
 msgid "At least {count} character"
 msgid_plural "At least {count} characters"
 msgstr[0] "לפחות תו אחד"
 msgstr[1] "לפחות {count} תווים"
 
-#: lib/screens/student_profile_screen.dart:192
+#: lib/screens/student_profile_screen.dart:194
 msgid "Attendance This Year"
 msgstr "נוכחות השנה"
 
-#: lib/screens/insights_screen.dart:391
+#: lib/screens/insights_screen.dart:392
 msgid "Attendance not taken"
 msgstr "הנוכחות לא נבדקה"
 
-#: lib/screens/dashboard_screen.dart:1183
+#: lib/screens/dashboard_screen.dart:1184
 msgid "Attendance not taken yet today"
 msgstr "הנוכחות עדיין לא נבדקה היום"
 
-#: lib/screens/insights_screen.dart:675
+#: lib/screens/insights_screen.dart:676
 msgid "Attendance rate"
 msgstr "שיעור נוכחות"
 
-#: lib/screens/attendance_screen.dart:136
-#: lib/screens/form_group_attendance_screen.dart:131
+#: lib/server_messages.dart:14
+msgid "Attendance saved successfully"
+msgstr "הנוכחות נשמרה"
+
+#: lib/screens/attendance_screen.dart:137
+#: lib/screens/form_group_attendance_screen.dart:132
 msgid "Attendance saved!"
 msgstr "הנוכחות נשמרה!"
 
-#: lib/screens/insights_screen.dart:391
+#: lib/screens/insights_screen.dart:392
 msgid "Attendance taken"
 msgstr "הנוכחות נבדקה"
 
-#: lib/screens/insights_screen.dart:1228
+#: lib/screens/insights_screen.dart:1229
 msgid "Average"
 msgstr "ממוצע"
 
@@ -200,7 +233,7 @@ msgstr "ממוצע"
 msgid "Behaviour record saved!"
 msgstr "רישום ההתנהגות נשמר!"
 
-#: lib/screens/insights_screen.dart:1677
+#: lib/screens/insights_screen.dart:1678
 msgid ""
 "Behaviour records of current students, as in Gibbon's Find Behaviour "
 "Patterns."
@@ -214,23 +247,23 @@ msgid_plural "Behaviour records saved for {count} students!"
 msgstr[0] "רישום ההתנהגות נשמר לתלמיד אחד!"
 msgstr[1] "רישומי ההתנהגות נשמרו ל-{count} תלמידים!"
 
-#: lib/screens/insights_screen.dart:1676
+#: lib/screens/insights_screen.dart:1677
 msgid ""
 "Behaviour records you created for current students, as in Gibbon's Behaviour"
 " module."
 msgstr ""
 "רשומות התנהגות שיצרת עבור תלמידים נוכחיים, כמו במודול ההתנהגות ב-Gibbon."
 
-#: lib/screens/dashboard_screen.dart:909
+#: lib/screens/dashboard_screen.dart:910
 msgid "Browse staff profiles"
 msgstr "עיון בפרופילים של אנשי הצוות"
 
 #: lib/screens/attendance_menu_screen.dart:114
-#: lib/screens/planner_list_screen.dart:130
+#: lib/screens/planner_list_screen.dart:131
 msgid "By Class"
 msgstr "לפי קבוצת לימוד"
 
-#: lib/screens/admin_settings_screen.dart:218
+#: lib/screens/admin_settings_screen.dart:219
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -238,15 +271,15 @@ msgstr ""
 "\"לפי קבוצת לימוד\" ו\"לפי כיתת אם\" ב\"הצג נוכחות יומית\" פועלים לפי הרשאות"
 " הנוכחות של כל תפקיד, כמו באתר."
 
-#: lib/screens/planner_list_screen.dart:122
+#: lib/screens/planner_list_screen.dart:123
 msgid "By Date"
 msgstr "לפי תאריך"
 
-#: lib/screens/dashboard_screen.dart:1325
+#: lib/screens/dashboard_screen.dart:1326
 msgid "By class"
 msgstr "לפי קבוצת לימוד"
 
-#: lib/screens/dashboard_screen.dart:1334
+#: lib/screens/dashboard_screen.dart:1335
 msgid "By student"
 msgstr "לפי תלמיד"
 
@@ -258,27 +291,27 @@ msgstr ""
 "מצלמה ותמונות: רק כשבוחרים לצרף תמונה לבקשת עדכון נתונים. האפליקציה מבקשת "
 "רשות קודם, ואפשר לסרב."
 
-#: lib/screens/insights_screen.dart:3148
+#: lib/screens/insights_screen.dart:3149
 msgid "Can't sign in"
 msgstr "לא יכול להתחבר"
 
-#: lib/screens/special_days_screen.dart:552
+#: lib/screens/special_days_screen.dart:553
 msgid "Cancel Bookings?"
 msgstr "לבטל הזמנות?"
 
-#: lib/screens/special_days_screen.dart:549
+#: lib/screens/special_days_screen.dart:550
 msgid "Cancel Classes?"
 msgstr "לבטל שיעורים?"
 
-#: lib/screens/special_days_screen.dart:551
+#: lib/screens/special_days_screen.dart:552
 msgid "Cancel Staff Duty?"
 msgstr "לבטל תורנויות צוות?"
 
-#: lib/screens/data_medical_edit_screen.dart:250
+#: lib/screens/data_medical_edit_screen.dart:251
 msgid "Cancel new condition"
 msgstr "ביטול מצב רפואי חדש"
 
-#: lib/screens/facility_list_screen.dart:278
+#: lib/screens/facility_list_screen.dart:279
 msgid "Cap"
 msgstr "קיבולת"
 
@@ -286,11 +319,11 @@ msgstr "קיבולת"
 msgid "Check for an app update"
 msgstr "יש לבדוק אם קיים עדכון לאפליקציה"
 
-#: lib/screens/data_personal_edit_screen.dart:434
+#: lib/screens/data_personal_edit_screen.dart:435
 msgid "Chinese or other character-based name"
 msgstr "שם בסינית או בכתב סימנים אחר"
 
-#: lib/screens/planner_list_screen.dart:189
+#: lib/screens/planner_list_screen.dart:190
 msgid "Choose a class above"
 msgstr "יש לבחור קבוצת לימוד למעלה"
 
@@ -310,30 +343,42 @@ msgstr "יש לבחור קודם לפחות תלמיד אחד"
 msgid "Choose one of your Form Groups"
 msgstr "בחירת אחת מכיתות האם שלך"
 
-#: lib/screens/student_attendance_screen.dart:208
+#: lib/screens/student_attendance_screen.dart:209
 msgid "Class Absences"
 msgstr "היעדרויות משיעורים"
 
-#: lib/screens/person_enrolment_screen.dart:97
+#: lib/screens/person_enrolment_screen.dart:98
 msgid "Class Enrolments"
 msgstr "רישום לקבוצות לימוד"
 
-#: lib/screens/course_class_roster_screen.dart:97
+#: lib/screens/course_class_roster_screen.dart:98
 msgid "Class Roster"
 msgstr "רשימת תלמידים"
 
-#: lib/screens/insights_screen.dart:3817
+#: lib/screens/insights_screen.dart:3818
 msgid "Class average"
 msgstr "ממוצע כיתה"
+
+#: lib/server_messages.dart:14
+msgid "Class not found"
+msgstr "קבוצת הלימוד לא נמצאה"
+
+#: lib/server_messages.dart:14
+msgid "Class not found."
+msgstr "קבוצת הלימוד לא נמצאה."
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:151
 msgid "Class now: {class}"
 msgstr "עכשיו: {class}"
 
-#: lib/screens/enter_marks_screen.dart:156
+#: lib/screens/enter_marks_screen.dart:157
 msgid "Classes I teach"
 msgstr "קבוצות לימוד שאני מלמד/ת"
+
+#: lib/screens/school_url_screen.dart:158
+msgid "Clear recent schools?"
+msgstr "לנקות את בתי הספר האחרונים?"
 
 #: lib/screens/about_screen.dart:117
 msgid "Click Update next to School Connect in System Admin > Manage Modules."
@@ -343,14 +388,14 @@ msgstr "יש ללחוץ על \"עדכון\" ליד School Connect בניהול �
 msgid "Closed at"
 msgstr "נסגר ב-"
 
-#: lib/screens/markbook_columns_screen.dart:124
+#: lib/screens/markbook_columns_screen.dart:125
 msgid ""
 "Columns are created and edited on the Gibbon website. Choose a column to "
 "enter grades."
 msgstr "עמודות נוצרות ונערכות באתר Gibbon. יש לבחור עמודה כדי להזין ציונים."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/course_detail_screen.dart:360
+#: lib/screens/course_detail_screen.dart:361
 msgid ""
 "Combined short name \"{name}\" is longer than 16 characters — this may cause"
 " display issues on the timetable and in dropdowns."
@@ -358,17 +403,21 @@ msgstr ""
 "השם המקוצר המשולב \"{name}\" ארוך מ-16 תווים — הדבר עלול לגרום לבעיות תצוגה "
 "במערכת השעות וברשימות הנפתחות."
 
-#: lib/screens/course_detail_screen.dart:212
+#: lib/screens/course_detail_screen.dart:213
 msgid "Combined short name exceeds 16 characters"
 msgstr "השם המקוצר המשולב ארוך מ-16 תווים"
 
-#: lib/screens/data_finance_edit_screen.dart:272
+#: lib/screens/data_finance_edit_screen.dart:273
 msgid "Comma-separated list of email addresses"
 msgstr "כתובות דוא\"ל מופרדות בפסיקים"
 
-#: lib/screens/user_edit_screen.dart:735
+#: lib/screens/user_edit_screen.dart:736
 msgid "Confirm Password *"
 msgstr "אימות סיסמה *"
+
+#: lib/screens/school_url_screen.dart:323
+msgid "Connect"
+msgstr "התחברות"
 
 #: lib/screens/about_screen.dart:192
 msgid "Connected school"
@@ -378,12 +427,12 @@ msgstr "בית ספר מחובר"
 msgid "Connecting..."
 msgstr "מתחבר..."
 
-#: lib/screens/family_detail_screen.dart:505
+#: lib/screens/family_detail_screen.dart:506
 msgid "Contact Info"
 msgstr "פרטי קשר"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_emergency_screen.dart:209
+#: lib/screens/student_emergency_screen.dart:210
 msgid "Contact {number} — not on record"
 msgstr "איש קשר {number} — אין פרטים"
 
@@ -399,268 +448,332 @@ msgstr ""
 msgid "Control what shows up in the app for everyone"
 msgstr "קביעה מה כולם רואים באפליקציה"
 
-#: lib/screens/course_class_roster_screen.dart:224
-#: lib/screens/course_class_roster_screen.dart:227
-#: lib/screens/person_enrolment_screen.dart:215
+#: lib/screens/course_class_roster_screen.dart:225
+#: lib/screens/course_class_roster_screen.dart:228
+#: lib/screens/person_enrolment_screen.dart:216
 msgid "Could not add"
 msgstr "לא ניתן להוסיף"
 
-#: lib/screens/family_detail_screen.dart:100
+#: lib/screens/family_detail_screen.dart:101
 msgid "Could not add adult"
 msgstr "לא ניתן להוסיף מבוגר"
 
-#: lib/screens/family_detail_screen.dart:118
+#: lib/screens/family_detail_screen.dart:119
 msgid "Could not add child"
 msgstr "לא ניתן להוסיף ילד"
 
-#: lib/screens/user_list_screen.dart:224 lib/screens/user_list_screen.dart:233
+#: lib/screens/login_screen.dart:150
+msgid "Could not connect to server"
+msgstr "לא ניתן להתחבר לשרת"
+
+#: lib/screens/user_list_screen.dart:225 lib/screens/user_list_screen.dart:234
 msgid "Could not delete user"
 msgstr "לא ניתן למחוק את המשתמש"
 
-#: lib/screens/report_pdf_viewer_screen.dart:117
-#: lib/screens/report_pdf_viewer_screen.dart:146
+#: lib/screens/report_pdf_viewer_screen.dart:118
+#: lib/screens/report_pdf_viewer_screen.dart:147
 msgid "Could not download report"
 msgstr "לא ניתן להוריד את התעודה"
 
-#: lib/screens/user_edit_screen.dart:179 lib/screens/user_edit_screen.dart:188
+#: lib/screens/user_edit_screen.dart:180 lib/screens/user_edit_screen.dart:189
 msgid "Could not generate username"
 msgstr "לא ניתן ליצור שם משתמש"
 
-#: lib/screens/form_groups_screen.dart:46
+#: lib/screens/login_screen.dart:170
+msgid "Could not get Google credentials"
+msgstr "לא ניתן לקבל את פרטי ההתחברות של Google"
+
+#: lib/screens/virtual_classroom_api.dart:59
+msgid "Could not get join link"
+msgstr "לא ניתן לקבל את הקישור להצטרפות"
+
+#: lib/screens/form_groups_screen.dart:47
 msgid "Could not load Form Groups"
 msgstr "לא ניתן לטעון את כיתות האם"
 
-#: lib/screens/insights_screen.dart:1298 lib/screens/insights_screen.dart:1521
-#: lib/screens/insights_screen.dart:179
+#: lib/screens/insights_screen.dart:1299 lib/screens/insights_screen.dart:1522
+#: lib/screens/insights_screen.dart:180
 msgid "Could not load Insights"
 msgstr "לא ניתן לטעון את התובנות"
 
-#: lib/screens/parent_dashboard_screen.dart:386
+#: lib/screens/parent_dashboard_screen.dart:389
 msgid "Could not load activities"
 msgstr "לא ניתן לטעון את הפעילויות"
 
-#: lib/screens/student_attendance_screen.dart:68
+#: lib/screens/student_attendance_screen.dart:69
 msgid "Could not load attendance"
 msgstr "לא ניתן לטעון את הנוכחות"
 
-#: lib/screens/view_reports_screen.dart:47
+#: lib/screens/view_reports_screen.dart:48
 msgid "Could not load children"
 msgstr "לא ניתן לטעון את הילדים"
 
-#: lib/screens/course_enrolment_by_class_screen.dart:50
+#: lib/server_messages.dart:14
+msgid "Could not load children."
+msgstr "לא ניתן לטעון את הילדים."
+
+#: lib/screens/course_enrolment_by_class_screen.dart:51
 msgid "Could not load classes"
 msgstr "לא ניתן לטעון את קבוצות הלימוד"
 
-#: lib/screens/course_detail_screen.dart:57
+#: lib/screens/course_detail_screen.dart:58
 msgid "Could not load course"
 msgstr "לא ניתן לטעון את המקצוע"
 
-#: lib/screens/course_manage_list_screen.dart:64
-#: lib/screens/courses_screen.dart:63
+#: lib/screens/course_manage_list_screen.dart:65
+#: lib/screens/courses_screen.dart:64
 msgid "Could not load courses"
 msgstr "לא ניתן לטעון את המקצועות"
 
-#: lib/screens/attendance_screen.dart:120
-#: lib/screens/form_group_attendance_screen.dart:115
+#: lib/screens/attendance_screen.dart:121
+#: lib/screens/form_group_attendance_screen.dart:116
 msgid "Could not load data"
 msgstr "לא ניתן לטעון את הנתונים"
 
-#: lib/screens/data_updates_screen.dart:65
+#: lib/screens/data_updates_screen.dart:66
 msgid "Could not load data updates"
 msgstr "לא ניתן לטעון את עדכוני הנתונים"
 
-#: lib/screens/days_of_week_screen.dart:39
+#: lib/server_messages.dart:14
+msgid "Could not load data updates."
+msgstr "לא ניתן לטעון את עדכוני הנתונים."
+
+#: lib/screens/days_of_week_screen.dart:40
 msgid "Could not load days of the week"
 msgstr "לא ניתן לטעון את ימי השבוע"
 
-#: lib/screens/student_emergency_screen.dart:59
+#: lib/screens/student_emergency_screen.dart:60
 msgid "Could not load emergency contacts"
 msgstr "לא ניתן לטעון את אנשי הקשר לחירום"
 
-#: lib/screens/person_enrolment_screen.dart:43
+#: lib/screens/person_enrolment_screen.dart:44
 msgid "Could not load enrolment"
 msgstr "לא ניתן לטעון את הרישום"
 
-#: lib/screens/student_enrolment_list_screen.dart:55
+#: lib/screens/student_enrolment_list_screen.dart:56
 msgid "Could not load enrolments"
 msgstr "לא ניתן לטעון את הרישומים"
 
-#: lib/screens/facility_list_screen.dart:83
+#: lib/screens/facility_list_screen.dart:84
 msgid "Could not load facilities"
 msgstr "לא ניתן לטעון את החדרים"
 
-#: lib/screens/family_list_screen.dart:54
+#: lib/screens/family_list_screen.dart:55
 msgid "Could not load families"
 msgstr "לא ניתן לטעון את המשפחות"
 
-#: lib/screens/family_detail_screen.dart:51
-#: lib/screens/student_family_screen.dart:83
+#: lib/screens/family_detail_screen.dart:52
+#: lib/screens/student_family_screen.dart:84
 msgid "Could not load family"
 msgstr "לא ניתן לטעון את המשפחה"
 
-#: lib/screens/data_family_edit_screen.dart:97
+#: lib/screens/data_family_edit_screen.dart:98
 msgid "Could not load family data"
 msgstr "לא ניתן לטעון את נתוני המשפחה"
 
-#: lib/screens/data_finance_edit_screen.dart:92
+#: lib/server_messages.dart:14
+msgid "Could not load family data."
+msgstr "לא ניתן לטעון את נתוני המשפחה."
+
+#: lib/screens/data_finance_edit_screen.dart:93
 msgid "Could not load finance data"
 msgstr "לא ניתן לטעון את הנתונים הכספיים"
 
-#: lib/screens/staff_edit_screen.dart:137
-#: lib/screens/student_enrolment_edit_screen.dart:106
-#: lib/screens/user_edit_screen.dart:343
+#: lib/server_messages.dart:14
+msgid "Could not load finance data."
+msgstr "לא ניתן לטעון את הנתונים הכספיים."
+
+#: lib/screens/staff_edit_screen.dart:138
+#: lib/screens/student_enrolment_edit_screen.dart:107
+#: lib/screens/user_edit_screen.dart:344
 msgid "Could not load form"
 msgstr "לא ניתן לטעון את הטופס"
 
-#: lib/screens/student_enrolment_edit_screen.dart:61
-#: lib/screens/user_edit_screen.dart:259
+#: lib/screens/student_enrolment_edit_screen.dart:62
+#: lib/screens/user_edit_screen.dart:260
 msgid "Could not load form data"
 msgstr "לא ניתן לטעון את נתוני הטופס"
 
-#: lib/screens/student_grades_screen.dart:87
+#: lib/screens/student_grades_screen.dart:88
 msgid "Could not load grades"
 msgstr "לא ניתן לטעון את הציונים"
 
-#: lib/screens/student_homework_section.dart:117
-#: lib/screens/student_homework_section.dart:87
+#: lib/screens/student_homework_section.dart:118
+#: lib/screens/student_homework_section.dart:88
 msgid "Could not load homework"
 msgstr "לא ניתן לטעון את שיעורי הבית"
 
-#: lib/screens/homework_calendar_screen.dart:138
+#: lib/screens/homework_calendar_screen.dart:139
 msgid "Could not load homework calendar"
 msgstr "לא ניתן לטעון את לוח שיעורי הבית"
 
-#: lib/screens/finance_invoice_detail_screen.dart:59
+#: lib/screens/finance_invoice_detail_screen.dart:60
 msgid "Could not load invoice"
 msgstr "לא ניתן לטעון את החשבונית"
 
-#: lib/screens/finance_invoices_screen.dart:69
+#: lib/server_messages.dart:14
+msgid "Could not load invoice detail."
+msgstr "לא ניתן לטעון את פרטי החשבונית."
+
+#: lib/screens/finance_invoices_screen.dart:70
 msgid "Could not load invoices"
 msgstr "לא ניתן לטעון את החשבוניות"
 
-#: lib/screens/planner_view_screen.dart:90
+#: lib/server_messages.dart:14
+msgid "Could not load invoices."
+msgstr "לא ניתן לטעון את החשבוניות."
+
+#: lib/screens/planner_view_screen.dart:91
 msgid "Could not load lesson"
 msgstr "לא ניתן לטעון את השיעור"
 
-#: lib/screens/planner_list_screen.dart:73
+#: lib/screens/planner_list_screen.dart:74
 msgid "Could not load lessons"
 msgstr "לא ניתן לטעון את השיעורים"
 
-#: lib/screens/class_markbook_screen.dart:91
-#: lib/screens/enter_marks_screen.dart:64
-#: lib/screens/enter_marks_screen.dart:70
+#: lib/screens/class_markbook_screen.dart:92
+#: lib/screens/enter_marks_screen.dart:65
+#: lib/screens/enter_marks_screen.dart:71
 msgid "Could not load markbook"
 msgstr "לא ניתן לטעון את יומן הציונים"
 
-#: lib/screens/master_timetable_screen.dart:103
+#: lib/screens/master_timetable_screen.dart:104
 msgid "Could not load master timetable"
 msgstr "לא ניתן לטעון את מערכת השעות הכללית"
 
-#: lib/screens/data_medical_edit_screen.dart:177
+#: lib/screens/data_medical_edit_screen.dart:178
 msgid "Could not load medical data"
 msgstr "לא ניתן לטעון את הנתונים הרפואיים"
 
-#: lib/screens/message_wall_screen.dart:67
+#: lib/server_messages.dart:14
+msgid "Could not load medical data."
+msgstr "לא ניתן לטעון את הנתונים הרפואיים."
+
+#: lib/server_messages.dart:14
+msgid "Could not load message count."
+msgstr "לא ניתן לטעון את מספר ההודעות."
+
+#: lib/screens/message_wall_screen.dart:68
 msgid "Could not load messages"
 msgstr "לא ניתן לטעון את ההודעות"
 
-#: lib/screens/notifications_screen.dart:56
+#: lib/server_messages.dart:14
+msgid "Could not load messages."
+msgstr "לא ניתן לטעון את ההודעות."
+
+#: lib/screens/notifications_screen.dart:57
 msgid "Could not load notifications"
 msgstr "לא ניתן לטעון את ההתראות"
 
-#: lib/screens/user_password_screen.dart:79
-#: lib/screens/user_password_screen.dart:84
+#: lib/screens/user_password_screen.dart:80
+#: lib/screens/user_password_screen.dart:85
 msgid "Could not load password policy"
 msgstr "לא ניתן לטעון את מדיניות הסיסמאות"
 
-#: lib/screens/course_enrolment_by_person_screen.dart:50
+#: lib/screens/course_enrolment_by_person_screen.dart:51
 msgid "Could not load people"
 msgstr "לא ניתן לטעון את האנשים"
 
-#: lib/screens/data_personal_edit_screen.dart:138
+#: lib/screens/data_personal_edit_screen.dart:139
 msgid "Could not load personal data"
 msgstr "לא ניתן לטעון את הנתונים האישיים"
 
-#: lib/screens/student_personal_screen.dart:54
+#: lib/server_messages.dart:14
+msgid "Could not load personal data."
+msgstr "לא ניתן לטעון את הנתונים האישיים."
+
+#: lib/screens/student_personal_screen.dart:55
 msgid "Could not load personal information"
 msgstr "לא ניתן לטעון את המידע האישי"
 
-#: lib/screens/staff_directory_screen.dart:342
-#: lib/screens/student_profile_screen.dart:62
+#: lib/screens/staff_directory_screen.dart:344
+#: lib/screens/student_profile_screen.dart:64
 msgid "Could not load profile"
 msgstr "לא ניתן לטעון את הפרופיל"
 
-#: lib/screens/report_pdf_viewer_screen.dart:100
-#: lib/screens/report_pdf_viewer_screen.dart:86
+#: lib/screens/report_pdf_viewer_screen.dart:101
+#: lib/screens/report_pdf_viewer_screen.dart:87
 msgid "Could not load report"
 msgstr "לא ניתן לטעון את התעודה"
 
-#: lib/screens/student_reports_screen.dart:55
+#: lib/server_messages.dart:14
+msgid "Could not load report file."
+msgstr "לא ניתן לטעון את קובץ התעודה."
+
+#: lib/screens/student_reports_screen.dart:56
 msgid "Could not load reports"
 msgstr "לא ניתן לטעון את התעודות"
 
-#: lib/screens/role_picker_screen.dart:50
+#: lib/server_messages.dart:14
+msgid "Could not load reports."
+msgstr "לא ניתן לטעון את התעודות."
+
+#: lib/screens/role_picker_screen.dart:51
 msgid "Could not load roles"
 msgstr "לא ניתן לטעון את התפקידים"
 
-#: lib/screens/course_class_roster_screen.dart:43
+#: lib/screens/course_class_roster_screen.dart:44
 msgid "Could not load roster"
 msgstr "לא ניתן לטעון את רשימת התלמידים"
 
-#: lib/screens/school_year_picker_screen.dart:42
-#: lib/screens/school_years_screen.dart:39
+#: lib/screens/school_year_picker_screen.dart:43
+#: lib/screens/school_years_screen.dart:40
 msgid "Could not load school years"
 msgstr "לא ניתן לטעון את שנות הלימודים"
 
-#: lib/screens/admin_settings_screen.dart:60
+#: lib/screens/admin_settings_screen.dart:61
 msgid "Could not load settings"
 msgstr "לא ניתן לטעון את ההגדרות"
 
-#: lib/screens/special_days_screen.dart:407
+#: lib/screens/special_days_screen.dart:408
 msgid "Could not load special day"
 msgstr "לא ניתן לטעון את היום המיוחד"
 
-#: lib/screens/staff_directory_screen.dart:61
-#: lib/screens/staff_manage_list_screen.dart:57
+#: lib/screens/staff_directory_screen.dart:63
+#: lib/screens/staff_manage_list_screen.dart:58
 msgid "Could not load staff"
 msgstr "לא ניתן לטעון את הצוות"
 
-#: lib/screens/data_staff_edit_screen.dart:92
+#: lib/screens/data_staff_edit_screen.dart:93
 msgid "Could not load staff data"
 msgstr "לא ניתן לטעון את נתוני איש הצוות"
 
-#: lib/screens/enter_marks_screen.dart:90
-#: lib/screens/enter_marks_screen.dart:97
-#: lib/screens/form_group_detail_screen.dart:90
+#: lib/server_messages.dart:14
+msgid "Could not load staff data."
+msgstr "לא ניתן לטעון את נתוני איש הצוות."
+
+#: lib/screens/enter_marks_screen.dart:91
+#: lib/screens/enter_marks_screen.dart:98
+#: lib/screens/form_group_detail_screen.dart:91
 msgid "Could not load students"
 msgstr "לא ניתן לטעון את התלמידים"
 
-#: lib/screens/special_days_screen.dart:76 lib/screens/terms_screen.dart:39
+#: lib/screens/special_days_screen.dart:77 lib/screens/terms_screen.dart:40
 msgid "Could not load terms"
 msgstr "לא ניתן לטעון את המחציות"
 
-#: lib/screens/facility_timetable_screen.dart:81
-#: lib/screens/my_timetable_screen.dart:153
+#: lib/screens/facility_timetable_screen.dart:82
+#: lib/screens/my_timetable_screen.dart:154
 msgid "Could not load timetable"
 msgstr "לא ניתן לטעון את מערכת השעות"
 
-#: lib/screens/master_timetable_screen.dart:73
+#: lib/screens/master_timetable_screen.dart:74
 msgid "Could not load timetables"
 msgstr "לא ניתן לטעון את מערכות השעות"
 
-#: lib/screens/user_edit_screen.dart:280
+#: lib/screens/user_edit_screen.dart:281
 msgid "Could not load user"
 msgstr "לא ניתן לטעון את המשתמש"
 
-#: lib/screens/user_list_screen.dart:80
+#: lib/screens/user_list_screen.dart:81
 msgid "Could not load users"
 msgstr "לא ניתן לטעון את המשתמשים"
 
-#: lib/screens/parent_dashboard_screen.dart:99
+#: lib/screens/parent_dashboard_screen.dart:101
 msgid "Could not load your children"
 msgstr "לא ניתן לטעון את הילדים שלך"
 
-#: lib/screens/finance_invoices_screen.dart:108
+#: lib/screens/finance_invoices_screen.dart:109
 msgid "Could not open payment page"
 msgstr "לא ניתן לפתוח את דף התשלום"
 
@@ -668,23 +781,23 @@ msgstr "לא ניתן לפתוח את דף התשלום"
 msgid "Could not open the video call"
 msgstr "לא ניתן לפתוח את שיחת הווידאו"
 
-#: lib/screens/family_detail_screen.dart:148
+#: lib/screens/family_detail_screen.dart:149
 msgid "Could not remove"
 msgstr "לא ניתן להסיר"
 
-#: lib/screens/user_password_screen.dart:163
-#: lib/screens/user_password_screen.dart:170
+#: lib/screens/user_password_screen.dart:164
+#: lib/screens/user_password_screen.dart:171
 msgid "Could not reset password"
 msgstr "לא ניתן לאפס את הסיסמה"
 
-#: lib/screens/attendance_screen.dart:136
-#: lib/screens/course_class_roster_screen.dart:368
-#: lib/screens/course_class_roster_screen.dart:371
+#: lib/screens/attendance_screen.dart:137
+#: lib/screens/course_class_roster_screen.dart:369
+#: lib/screens/course_class_roster_screen.dart:372
 msgid "Could not save"
 msgstr "לא ניתן לשמור"
 
-#: lib/screens/attendance_screen.dart:149
-#: lib/screens/form_group_attendance_screen.dart:144
+#: lib/screens/attendance_screen.dart:150
+#: lib/screens/form_group_attendance_screen.dart:145
 msgid "Could not save attendance"
 msgstr "לא ניתן לשמור את הנוכחות"
 
@@ -693,41 +806,63 @@ msgstr "לא ניתן לשמור את הנוכחות"
 msgid "Could not save for: {names}"
 msgstr "לא ניתן לשמור עבור: {names}"
 
-#: lib/screens/admin_settings_screen.dart:119
-#: lib/screens/admin_settings_screen.dart:129
-#: lib/screens/admin_settings_screen.dart:151
+#: lib/screens/admin_settings_screen.dart:120
+#: lib/screens/admin_settings_screen.dart:130
+#: lib/screens/admin_settings_screen.dart:152
 msgid "Could not save setting"
 msgstr "לא ניתן לשמור את ההגדרה"
 
-#: lib/screens/user_edit_screen.dart:442 lib/screens/user_edit_screen.dart:450
+#: lib/screens/user_edit_screen.dart:443 lib/screens/user_edit_screen.dart:451
 msgid "Could not save user"
 msgstr "לא ניתן לשמור את המשתמש"
 
-#: lib/screens/impersonate_user_screen.dart:134
-#: lib/screens/impersonate_user_screen.dart:171
+#: lib/screens/impersonate_user_screen.dart:136
+#: lib/screens/impersonate_user_screen.dart:173
 msgid "Could not start impersonating this user"
 msgstr "לא ניתן להתחבר בתור משתמש זה"
 
-#: lib/screens/data_family_edit_screen.dart:130
-#: lib/screens/data_family_edit_screen.dart:138
-#: lib/screens/data_finance_edit_screen.dart:126
+#: lib/server_messages.dart:14
+msgid "Could not submit family data update."
+msgstr "לא ניתן לשלוח את עדכון נתוני המשפחה."
+
+#: lib/server_messages.dart:14
+msgid "Could not submit finance data update."
+msgstr "לא ניתן לשלוח את עדכון הנתונים הכספיים."
+
+#: lib/server_messages.dart:14
+msgid "Could not submit medical data update."
+msgstr "לא ניתן לשלוח את עדכון הנתונים הרפואיים."
+
+#: lib/server_messages.dart:14
+msgid "Could not submit personal data update."
+msgstr "לא ניתן לשלוח את עדכון הנתונים האישיים."
+
+#: lib/server_messages.dart:14
+msgid "Could not submit staff data update."
+msgstr "לא ניתן לשלוח את עדכון נתוני איש הצוות."
+
+#: lib/screens/data_family_edit_screen.dart:131
+#: lib/screens/data_family_edit_screen.dart:139
+#: lib/screens/data_finance_edit_screen.dart:127
 msgid "Could not submit update"
 msgstr "לא ניתן לשלוח את העדכון"
 
-#: lib/screens/role_picker_screen.dart:89
+#: lib/screens/role_picker_screen.dart:87
+#: lib/screens/role_picker_screen.dart:96
 msgid "Could not switch role"
 msgstr "לא ניתן להחליף תפקיד"
 
-#: lib/screens/school_year_picker_screen.dart:67
-#: lib/screens/school_year_picker_screen.dart:76
+#: lib/screens/school_year_picker_screen.dart:68
+#: lib/screens/school_year_picker_screen.dart:77
 msgid "Could not switch school year"
 msgstr "לא ניתן להחליף שנת לימודים"
 
-#: lib/screens/student_homework_section.dart:185
+#: lib/screens/student_homework_section.dart:178
+#: lib/screens/student_homework_section.dart:186
 msgid "Could not update"
 msgstr "לא ניתן לעדכן"
 
-#: lib/screens/insights_screen.dart:2587
+#: lib/screens/insights_screen.dart:2588
 msgid ""
 "Counted as in Gibbon's Manage Applications: applications for this school "
 "year, by the year they apply for, or the year they were received in when "
@@ -737,7 +872,7 @@ msgstr ""
 "שאליה מגישים, או לפי השנה שבה התקבלו אם לא נבחרה שנה. בקשות שהתחילו ולא "
 "נשלחו רק נספרות."
 
-#: lib/screens/insights_screen.dart:2236
+#: lib/screens/insights_screen.dart:2237
 msgid ""
 "Counted as in Gibbon's reports: students today are enrolled this year with "
 "status Full; new students were not enrolled last year; students who left are"
@@ -746,56 +881,60 @@ msgstr ""
 "נספר כמו בדוחות של Gibbon: התלמידים היום רשומים השנה ופעילים; תלמידים חדשים "
 "לא היו רשומים בשנה שעברה; תלמידים שעזבו רשומים השנה אך מסומנים כעוזבים."
 
-#: lib/screens/staff_edit_screen.dart:288
+#: lib/screens/staff_edit_screen.dart:289
 msgid "Country of Origin"
 msgstr "ארץ מוצא"
 
-#: lib/screens/staff_edit_screen.dart:312
+#: lib/server_messages.dart:14
+msgid "Course not found"
+msgstr "המקצוע לא נמצא"
+
+#: lib/screens/staff_edit_screen.dart:313
 msgid "Coverage Priority"
 msgstr "עדיפות בהחלפות"
 
-#: lib/screens/user_edit_screen.dart:660
+#: lib/screens/user_edit_screen.dart:661
 msgid "Create linked staff record"
 msgstr "יצירת רשומת איש צוות מקושרת"
 
-#: lib/screens/user_edit_screen.dart:686
+#: lib/screens/user_edit_screen.dart:687
 msgid "Create linked student enrolment"
 msgstr "יצירת רישום תלמיד מקושר"
 
-#: lib/screens/school_year_picker_screen.dart:114
+#: lib/screens/school_year_picker_screen.dart:115
 msgid "Current year"
 msgstr "השנה הנוכחית"
 
-#: lib/screens/dashboard_screen.dart:462
-#: lib/widgets/dashboard_home_action.dart:18
+#: lib/screens/dashboard_screen.dart:463
+#: lib/widgets/dashboard_home_action.dart:19
 msgid "Dashboard"
 msgstr "לוח בקרה"
 
-#: lib/screens/student_profile_screen.dart:200
+#: lib/screens/student_profile_screen.dart:202
 msgid "Day Absent"
 msgid_plural "Days Absent"
 msgstr[0] "יום היעדרות"
 msgstr[1] "ימי היעדרות"
 
-#: lib/screens/student_profile_screen.dart:198
+#: lib/screens/student_profile_screen.dart:200
 msgid "Day Present"
 msgid_plural "Days Present"
 msgstr[0] "יום נוכחות"
 msgstr[1] "ימי נוכחות"
 
-#: lib/screens/course_detail_screen.dart:124
+#: lib/screens/course_detail_screen.dart:125
 msgid "Delete Class"
 msgstr "מחיקת קבוצת לימוד"
 
-#: lib/screens/course_detail_screen.dart:74
+#: lib/screens/course_detail_screen.dart:75
 msgid "Delete Course"
 msgstr "מחיקת מקצוע"
 
-#: lib/screens/special_days_screen.dart:449
+#: lib/screens/special_days_screen.dart:450
 msgid "Delete Special Day"
 msgstr "מחיקת יום מיוחד"
 
-#: lib/screens/user_list_screen.dart:201
+#: lib/screens/user_list_screen.dart:202
 msgid "Delete User"
 msgstr "מחיקת משתמש"
 
@@ -804,47 +943,55 @@ msgid "Developed by High Point Education"
 msgstr "פותח על ידי High Point Education"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2189
+#: lib/screens/insights_screen.dart:2190
 msgid "Did not return from {year}"
 msgstr "לא חזרו מ־{year}"
 
-#: lib/screens/markbook_entry_screen.dart:311
-#: lib/screens/student_marks_screen.dart:162
+#: lib/screens/markbook_entry_screen.dart:312
+#: lib/screens/student_marks_screen.dart:163
 msgid "Discard"
 msgstr "ביטול השינויים"
 
-#: lib/screens/markbook_entry_screen.dart:307
-#: lib/screens/student_marks_screen.dart:158
+#: lib/screens/markbook_entry_screen.dart:308
+#: lib/screens/student_marks_screen.dart:159
 msgid "Discard changes?"
 msgstr "לבטל את השינויים?"
 
-#: lib/screens/my_timetable_screen.dart:238
-#: lib/screens/student_search_screen.dart:245
+#: lib/screens/my_timetable_screen.dart:239
+#: lib/screens/student_search_screen.dart:246
 msgid "Done"
 msgstr "סיום"
 
-#: lib/screens/homework_calendar_screen.dart:245
-#: lib/screens/student_homework_section.dart:251
+#: lib/screens/homework_calendar_screen.dart:246
+#: lib/screens/student_homework_section.dart:252
 msgid "Due"
 msgstr "מועד הגשה"
 
-#: lib/screens/student_homework_section.dart:124
+#: lib/screens/student_homework_section.dart:125
 msgid "Due date and details are required."
 msgstr "חובה למלא מועד הגשה ופרטים."
 
-#: lib/screens/family_detail_screen.dart:544
+#: lib/server_messages.dart:14
+msgid "Duplicate homework records found — please contact your school admin"
+msgstr "נמצאו שיעורי בית כפולים: פנו למזכירות בית הספר"
+
+#: lib/screens/family_detail_screen.dart:545
 msgid "Editable"
 msgstr "ניתן לעריכה"
 
-#: lib/screens/user_password_screen.dart:349
+#: lib/server_messages.dart:14
+msgid "Effort is not on the scale"
+msgstr "המאמץ אינו בסולם"
+
+#: lib/screens/user_password_screen.dart:350
 msgid "Email: Must be unique"
 msgstr "דוא\"ל: חייב להיות ייחודי"
 
-#: lib/screens/insights_screen.dart:3051
+#: lib/screens/insights_screen.dart:3052
 msgid "End of term"
 msgstr "סוף המחצית"
 
-#: lib/screens/course_manage_list_screen.dart:324
+#: lib/screens/course_manage_list_screen.dart:325
 msgid "Enrolable Year Groups"
 msgstr "שכבות שניתן לרשום אליהן"
 
@@ -852,7 +999,15 @@ msgstr "שכבות שניתן לרשום אליהן"
 msgid "Enroll existing students into the active school year"
 msgstr "רישום תלמידים קיימים לשנת הלימודים הנוכחית"
 
-#: lib/screens/admin_settings_screen.dart:234
+#: lib/server_messages.dart:14
+msgid "Enrolment not found"
+msgstr "הרישום לא נמצא"
+
+#: lib/screens/school_url_screen.dart:235
+msgid "Enter your school's Gibbon URL to get started"
+msgstr "הזינו את כתובת ה-Gibbon של בית הספר כדי להתחיל"
+
+#: lib/screens/admin_settings_screen.dart:235
 msgid ""
 "Everyone who can manage modules in Gibbon gets a notification when a new "
 "School Connect module is released."
@@ -860,7 +1015,11 @@ msgstr ""
 "כל מי שיכול לנהל מודולים ב-Gibbon יקבל התראה כאשר יוצא מודול School Connect "
 "חדש."
 
-#: lib/screens/insights_screen.dart:2962
+#: lib/server_messages.dart:14
+msgid "Facility not found"
+msgstr "המתקן לא נמצא"
+
+#: lib/screens/insights_screen.dart:2963
 msgid ""
 "Families of this year's students. A family has signed in when a parent "
 "signed in to Gibbon or School Connect, or used the app. Parents who are also"
@@ -871,36 +1030,46 @@ msgstr ""
 "ל-School Connect, או השתמש באפליקציה. הורים שהם גם אנשי צוות אינם נספרים, כי"
 " הם מתחברים לצורך עבודה. ההתחברויות בכל שבוע נלקחות מהיומן של Gibbon."
 
-#: lib/screens/insights_screen.dart:2900
+#: lib/screens/insights_screen.dart:2901
 msgid "Families using the app"
 msgstr "משפחות שמשתמשות באפליקציה"
 
-#: lib/screens/data_personal_edit_screen.dart:430
+#: lib/screens/data_personal_edit_screen.dart:431
 msgid "Family name as shown in ID documents"
 msgstr "שם משפחה כפי שמופיע בתעודה מזהה"
 
-#: lib/screens/user_edit_screen.dart:161
+#: lib/server_messages.dart:14
+msgid "Family not found"
+msgstr "המשפחה לא נמצאה"
+
+#: lib/screens/user_edit_screen.dart:162
 msgid "Fill in First Name, Surname, Preferred Name, and Primary Role first"
 msgstr "יש למלא קודם שם פרטי, שם משפחה, שם מועדף ותפקיד ראשי"
 
-#: lib/screens/course_manage_list_screen.dart:115
+#: lib/screens/course_manage_list_screen.dart:116
 msgid "Filter by Year Group"
 msgstr "סינון לפי שכבה"
 
-#: lib/screens/user_edit_screen.dart:497
+#: lib/screens/user_edit_screen.dart:498
 msgid "First Name *"
 msgstr "שם פרטי *"
 
-#: lib/screens/data_personal_edit_screen.dart:431
+#: lib/screens/data_personal_edit_screen.dart:432
 msgid "First name as shown in ID documents"
 msgstr "שם פרטי כפי שמופיע בתעודה מזהה"
 
-#: lib/screens/student_enrolment_edit_screen.dart:225
-#: lib/screens/user_edit_screen.dart:695
+#: lib/server_messages.dart:14
+msgid ""
+"First name, surname, preferred name, and role are needed to generate a "
+"username"
+msgstr "כדי ליצור שם משתמש נדרשים שם פרטי, שם משפחה, שם מועדף ותפקיד"
+
+#: lib/screens/student_enrolment_edit_screen.dart:226
+#: lib/screens/user_edit_screen.dart:696
 msgid "Form Group *"
 msgstr "כיתת אם *"
 
-#: lib/screens/data_family_edit_screen.dart:190
+#: lib/screens/data_family_edit_screen.dart:191
 msgid "Formal name to address parents with"
 msgstr "פנייה רשמית להורים"
 
@@ -908,7 +1077,7 @@ msgstr "פנייה רשמית להורים"
 msgid "From a class register"
 msgstr "מנוכחות של קבוצת לימוד"
 
-#: lib/screens/insights_screen.dart:1215
+#: lib/screens/insights_screen.dart:1216
 msgid "From class registers: each lesson counts once."
 msgstr "מרשימות נוכחות של קבוצות לימוד: כל שיעור נספר פעם אחת."
 
@@ -916,15 +1085,15 @@ msgstr "מרשימות נוכחות של קבוצות לימוד: כל שיעו�
 msgid "From the form group register"
 msgstr "מנוכחות כיתת האם"
 
-#: lib/screens/data_personal_edit_screen.dart:433
+#: lib/screens/data_personal_edit_screen.dart:434
 msgid "Full name as shown in ID documents"
 msgstr "שם מלא כפי שמופיע בתעודה מזהה"
 
-#: lib/screens/finance_invoice_detail_screen.dart:320
+#: lib/screens/finance_invoice_detail_screen.dart:321
 msgid "Gateway"
 msgstr "ספק תשלומים"
 
-#: lib/screens/user_edit_screen.dart:505
+#: lib/screens/user_edit_screen.dart:506
 msgid "Gender *"
 msgstr "מגדר *"
 
@@ -939,13 +1108,30 @@ msgstr ""
 msgid "Google Sign-In, only if your school uses it and you choose it"
 msgstr "התחברות עם Google, רק אם בית הספר שלך משתמש בה ובחרת בה"
 
-#: lib/screens/dashboard_screen.dart:929
-#: lib/screens/student_grades_screen.dart:104
-#: lib/screens/student_profile_screen.dart:289
+#: lib/server_messages.dart:14
+msgid "Google email is not verified"
+msgstr "כתובת הדוא״ל של Google לא אומתה"
+
+#: lib/screens/login_screen.dart:197
+msgid "Google sign-in failed"
+msgstr "ההתחברות עם Google נכשלה"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/login_screen.dart:204
+msgid "Google sign-in failed on this device ({error})"
+msgstr "ההתחברות עם Google נכשלה במכשיר הזה ({error})"
+
+#: lib/server_messages.dart:14
+msgid "Grade is not on the scale"
+msgstr "הציון אינו בסולם"
+
+#: lib/screens/dashboard_screen.dart:930
+#: lib/screens/student_grades_screen.dart:105
+#: lib/screens/student_profile_screen.dart:291
 msgid "Grades"
 msgstr "ציונים"
 
-#: lib/screens/dashboard_screen.dart:1317
+#: lib/screens/dashboard_screen.dart:1318
 msgid "Grades, effort and comments for your classes"
 msgstr "ציונים, מאמץ והערות לקבוצות הלימוד שלך"
 
@@ -953,44 +1139,44 @@ msgstr "ציונים, מאמץ והערות לקבוצות הלימוד שלך"
 msgid "Hidden from students and parents"
 msgstr "מוסתר מתלמידים ומהורים"
 
-#: lib/screens/markbook_entry_screen.dart:539
+#: lib/screens/markbook_entry_screen.dart:540
 msgid "Hidden from students and parents. This is set on the Gibbon website."
 msgstr "מוסתר מתלמידים ומהורים. ההגדרה נקבעת באתר Gibbon."
 
-#: lib/screens/staff_edit_screen.dart:292
+#: lib/screens/staff_edit_screen.dart:293
 msgid "Higher numbers move staff up the order within their grouping."
 msgstr "מספרים גבוהים יותר מקדמים את איש הצוות בסדר בתוך הקבוצה שלו."
 
-#: lib/screens/student_enrolment_list_screen.dart:159
+#: lib/screens/student_enrolment_list_screen.dart:160
 msgid ""
 "Highlighted in red: marked 'Full' but outside their start/end date range."
 msgstr "מסומן באדום: מוגדר \"פעיל\" אך מחוץ לטווח תאריכי ההתחלה והסיום."
 
-#: lib/screens/homework_calendar_screen.dart:389
-#: lib/screens/homework_calendar_screen.dart:477
-#: lib/screens/student_attendance_screen.dart:457
+#: lib/screens/homework_calendar_screen.dart:390
+#: lib/screens/homework_calendar_screen.dart:478
+#: lib/screens/student_attendance_screen.dart:458
 msgid "Holiday"
 msgstr "חופשה"
 
-#: lib/screens/homework_calendar_screen.dart:28
+#: lib/screens/homework_calendar_screen.dart:29
 msgid "Homework Calendar"
 msgstr "לוח שיעורי בית"
 
-#: lib/screens/homework_calendar_screen.dart:202
 #: lib/screens/homework_calendar_screen.dart:203
-#: lib/screens/homework_calendar_screen.dart:382
+#: lib/screens/homework_calendar_screen.dart:204
+#: lib/screens/homework_calendar_screen.dart:383
 msgid "Homework due"
 msgstr "מועד הגשת שיעורי בית"
 
-#: lib/screens/student_homework_section.dart:151
+#: lib/screens/student_homework_section.dart:152
 msgid "Homework removed."
 msgstr "שיעורי הבית הוסרו."
 
-#: lib/screens/student_homework_section.dart:151
+#: lib/screens/student_homework_section.dart:152
 msgid "Homework saved."
 msgstr "שיעורי הבית נשמרו."
 
-#: lib/screens/data_finance_edit_screen.dart:212
+#: lib/screens/data_finance_edit_screen.dart:213
 msgid ""
 "If you choose Family, future invoices will be sent according to your "
 "family's contact preferences. If you choose Company, you can choose for all "
@@ -999,11 +1185,11 @@ msgstr ""
 "בבחירה ב\"משפחה\", חשבוניות עתידיות יישלחו לפי העדפות הקשר של המשפחה. בבחירה"
 " ב\"חברה\", אפשר לקבוע אם החברה שצוינה תכסה את כל התשלומים או רק חלק מהם."
 
-#: lib/screens/impersonate_user_screen.dart:116
+#: lib/screens/impersonate_user_screen.dart:118
 msgid "Impersonate"
 msgstr "התחברות בתור"
 
-#: lib/screens/impersonate_user_screen.dart:69
+#: lib/screens/impersonate_user_screen.dart:71
 msgid ""
 "Impersonate User needs School Connect module 1.16.09 or later on the school "
 "server."
@@ -1011,7 +1197,7 @@ msgstr ""
 "האפשרות \"התחברות בתור משתמש\" דורשת את מודול School Connect בגרסה 1.16.09 "
 "ומעלה בשרת בית הספר."
 
-#: lib/screens/dashboard_screen.dart:815 lib/screens/insights_screen.dart:137
+#: lib/screens/dashboard_screen.dart:816 lib/screens/insights_screen.dart:138
 msgid "Insights"
 msgstr "תובנות"
 
@@ -1020,7 +1206,15 @@ msgstr "תובנות"
 msgid "Installed version is {version}."
 msgstr "הגרסה המותקנת היא {version}."
 
-#: lib/screens/impersonate_user_screen.dart:112
+#: lib/server_messages.dart:14
+msgid "Invalid credentials"
+msgstr "פרטי ההתחברות שגויים"
+
+#: lib/server_messages.dart:14
+msgid "Invalid or expired Google credentials"
+msgstr "פרטי ההתחברות של Google שגויים או שפג תוקפם"
+
+#: lib/screens/impersonate_user_screen.dart:114
 msgid ""
 "It ends after 2 hours. Use Return to my account at the top of the screen to "
 "come back sooner."
@@ -1028,7 +1222,7 @@ msgstr ""
 "זה מסתיים לאחר שעתיים. כדי לחזור מוקדם יותר, יש ללחוץ על \"חזרה לחשבון שלי\""
 " בראש המסך."
 
-#: lib/screens/admin_settings_screen.dart:198
+#: lib/screens/admin_settings_screen.dart:199
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -1036,11 +1230,11 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "הצטרפות לשיעור מקוון"
 
-#: lib/screens/admin_settings_screen.dart:202
+#: lib/screens/admin_settings_screen.dart:203
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr "הכפתור \"הצטרפות לשיעור מקוון\" מוסתר בכל מקום"
 
-#: lib/screens/admin_settings_screen.dart:201
+#: lib/screens/admin_settings_screen.dart:202
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr "הכפתור \"הצטרפות לשיעור מקוון\" מוצג במערכת השעות ובמתכנן השיעורים"
 
@@ -1056,43 +1250,43 @@ msgstr "10 ימי הלימודים האחרונים"
 msgid "Last 10 school days — per period"
 msgstr "10 ימי הלימודים האחרונים — לפי שיעור"
 
-#: lib/screens/form_group_detail_screen.dart:133
+#: lib/screens/form_group_detail_screen.dart:134
 msgid "Last 20 school days"
 msgstr "20 ימי הלימודים האחרונים"
 
-#: lib/screens/insights_screen.dart:1446
+#: lib/screens/insights_screen.dart:1447
 msgid "Last absent"
 msgstr "היעדרות אחרונה"
 
-#: lib/screens/dashboard_screen.dart:1116
+#: lib/screens/dashboard_screen.dart:1117
 msgid "Last class of the day"
 msgstr "השיעור האחרון היום"
 
-#: lib/screens/insights_screen.dart:3753
+#: lib/screens/insights_screen.dart:3754
 msgid "Last marked"
 msgstr "הוזנו לאחרונה"
 
-#: lib/screens/insights_screen.dart:3220
+#: lib/screens/insights_screen.dart:3221
 msgid "Last school week"
 msgstr "שבוע הלימודים האחרון"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3147
+#: lib/screens/insights_screen.dart:3148
 msgid "Last signed in {date}"
 msgstr "התחבר לאחרונה ב-{date}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1439
+#: lib/screens/insights_screen.dart:1440
 msgid "Late {late} of {count} day"
 msgid_plural "Late {late} of {count} days"
 msgstr[0] "ימי איחור: {late} מתוך {count}"
 msgstr[1] "ימי איחור: {late} מתוך {count}"
 
-#: lib/screens/insights_screen.dart:1372
+#: lib/screens/insights_screen.dart:1373
 msgid "Lates"
 msgstr "איחורים"
 
-#: lib/screens/insights_screen.dart:1229
+#: lib/screens/insights_screen.dart:1230
 msgid "Latest week"
 msgstr "השבוע האחרון"
 
@@ -1100,15 +1294,19 @@ msgstr "השבוע האחרון"
 msgid "Left (user status)"
 msgstr "עזב/ה"
 
-#: lib/screens/insights_screen.dart:2183 lib/screens/insights_screen.dart:2184
+#: lib/screens/insights_screen.dart:2184 lib/screens/insights_screen.dart:2185
 msgid "Left this year"
 msgstr "עזבו השנה"
 
-#: lib/screens/my_timetable_screen.dart:601
+#: lib/server_messages.dart:14
+msgid "Lesson not found, or not accessible"
+msgstr "השיעור לא נמצא או שאין גישה אליו"
+
+#: lib/screens/my_timetable_screen.dart:602
 msgid "Lesson planning is coming soon"
 msgstr "תכנון שיעורים יגיע בקרוב"
 
-#: lib/screens/insights_screen.dart:3471
+#: lib/screens/insights_screen.dart:3472
 msgid "Lessons planned each week"
 msgstr "שיעורים מתוכננים בכל שבוע"
 
@@ -1130,7 +1328,7 @@ msgstr "גלוי מ-{date}"
 msgid "Live since {date}"
 msgstr "גלוי מאז {date}"
 
-#: lib/screens/dashboard_screen.dart:801
+#: lib/screens/dashboard_screen.dart:802
 #: lib/screens/log_behaviour_screen.dart:239
 msgid "Log Behaviour"
 msgstr "רישום התנהגות"
@@ -1139,15 +1337,27 @@ msgstr "רישום התנהגות"
 msgid "Logged in as"
 msgstr "מחובר בתור"
 
-#: lib/screens/dashboard_screen.dart:888
+#: lib/screens/login_screen.dart:116
+msgid "Login failed"
+msgstr "ההתחברות נכשלה"
+
+#: lib/server_messages.dart:14
+msgid "Login not permitted for this account"
+msgstr "החשבון הזה אינו מורשה להתחבר"
+
+#: lib/server_messages.dart:14
+msgid "Login not permitted for your role"
+msgstr "התפקיד שלכם אינו מורשה להתחבר"
+
+#: lib/screens/dashboard_screen.dart:889
 msgid "Manage users and school settings"
 msgstr "ניהול משתמשים והגדרות בית הספר"
 
-#: lib/screens/notifications_screen.dart:118
+#: lib/screens/notifications_screen.dart:119
 msgid "Mark all read"
 msgstr "סימון הכול כנקרא"
 
-#: lib/screens/student_homework_section.dart:317
+#: lib/screens/student_homework_section.dart:318
 msgid "Mark as complete"
 msgstr "סימון כהושלם"
 
@@ -1155,21 +1365,25 @@ msgstr "סימון כהושלם"
 msgid "Mark attendance for today"
 msgstr "בדיקת נוכחות להיום"
 
-#: lib/screens/notifications_screen.dart:266
+#: lib/server_messages.dart:14
+msgid "Mark must be a number"
+msgstr "הציון חייב להיות מספר"
+
+#: lib/screens/notifications_screen.dart:267
 msgid "Mark read"
 msgstr "סימון כנקרא"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3856
+#: lib/screens/insights_screen.dart:3857
 msgid "Marked {date}"
 msgstr "הוזנו ב-{date}"
 
-#: lib/screens/dashboard_screen.dart:825
-#: lib/screens/master_timetable_screen.dart:116
+#: lib/screens/dashboard_screen.dart:826
+#: lib/screens/master_timetable_screen.dart:117
 msgid "Master Timetable"
 msgstr "מערכת שעות כללית"
 
-#: lib/screens/insights_screen.dart:3650
+#: lib/screens/insights_screen.dart:3651
 msgid "Missing marks"
 msgstr "ציונים חסרים"
 
@@ -1181,60 +1395,78 @@ msgstr "נדרש עדכון למודול"
 msgid "Module update not finished"
 msgstr "עדכון המודול לא הושלם"
 
-#: lib/screens/data_staff_edit_screen.dart:198
+#: lib/server_messages.dart:14
+msgid ""
+"More than one account uses this Google email. Please sign in with your "
+"username."
+msgstr "יותר מחשבון אחד משתמש בכתובת ה-Google הזו. התחברו עם שם המשתמש שלכם."
+
+#: lib/screens/data_staff_edit_screen.dart:199
 msgid "Must be unique if set"
 msgstr "אם מוגדר, חייב להיות ייחודי"
 
-#: lib/screens/dashboard_screen.dart:1158
-#: lib/screens/dashboard_screen.dart:918
-#: lib/screens/form_groups_screen.dart:54
+#: lib/screens/dashboard_screen.dart:1159
+#: lib/screens/dashboard_screen.dart:919
+#: lib/screens/form_groups_screen.dart:55
 msgid "My Form Groups"
 msgstr "כיתות האם שלי"
 
-#: lib/screens/enter_marks_screen.dart:210
+#: lib/screens/enter_marks_screen.dart:211
 msgid "My classes"
 msgstr "קבוצות הלימוד שלי"
 
-#: lib/screens/course_detail_screen.dart:298
-#: lib/screens/course_manage_list_screen.dart:232
+#: lib/screens/course_detail_screen.dart:299
+#: lib/screens/course_manage_list_screen.dart:233
 msgid "Name and Short Name are required"
 msgstr "חובה למלא שם ושם מקוצר"
 
-#: lib/screens/insights_screen.dart:2776 lib/screens/insights_screen.dart:3148
+#: lib/screens/insights_screen.dart:2777 lib/screens/insights_screen.dart:3149
 msgid "Never signed in"
 msgstr "מעולם לא התחבר"
 
-#: lib/screens/insights_screen.dart:2179 lib/screens/insights_screen.dart:2180
+#: lib/screens/insights_screen.dart:2180 lib/screens/insights_screen.dart:2181
 msgid "New this year"
 msgstr "חדשים השנה"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:152
-#: lib/screens/dashboard_screen.dart:785
+#: lib/screens/dashboard_screen.dart:786
 msgid "Next class: {class}"
 msgstr "השיעור הבא: {class}"
 
-#: lib/screens/insights_screen.dart:3498
+#: lib/screens/insights_screen.dart:3499
 msgid "Next lesson without a plan"
 msgstr "השיעור הבא ללא מערך"
 
-#: lib/screens/insights_screen.dart:3219
+#: lib/screens/insights_screen.dart:3220
 msgid "Next week"
 msgstr "השבוע הבא"
 
-#: lib/screens/form_groups_screen.dart:63
+#: lib/screens/form_groups_screen.dart:64
 msgid "No Form Groups found"
 msgstr "לא נמצאו כיתות אם"
 
-#: lib/screens/course_manage_list_screen.dart:143
+#: lib/screens/course_manage_list_screen.dart:144
 msgid "No Learning Area"
 msgstr "ללא תחום דעת"
 
-#: lib/screens/parent_dashboard_screen.dart:495
+#: lib/screens/login_screen.dart:332
+msgid "No account found"
+msgstr "לא נמצא חשבון"
+
+#: lib/server_messages.dart:14
+msgid "No active school year"
+msgstr "אין שנת לימודים פעילה"
+
+#: lib/server_messages.dart:14
+msgid "No active school year found"
+msgstr "לא נמצאה שנת לימודים פעילה"
+
+#: lib/screens/parent_dashboard_screen.dart:498
 msgid "No activities on record"
 msgstr "אין פעילויות"
 
-#: lib/screens/family_detail_screen.dart:281
+#: lib/screens/family_detail_screen.dart:282
 msgid "No adults linked"
 msgstr "אין מבוגרים מקושרים"
 
@@ -1246,27 +1478,27 @@ msgstr ""
 "ללא פרסומות, ללא ניתוח נתונים, ללא מעקב, ללא דיווחי קריסה וללא שירותי התראות"
 " פוש. האפליקציה לעולם לא מוכרת או משתפת את הנתונים שלך."
 
-#: lib/screens/insights_screen.dart:2518
+#: lib/screens/insights_screen.dart:2519
 msgid "No applications for this school year yet."
 msgstr "אין עדיין בקשות לשנת הלימודים הזו."
 
-#: lib/screens/insights_screen.dart:939
+#: lib/screens/insights_screen.dart:940
 msgid "No attendance has been recorded in this period yet."
 msgstr "עדיין לא נרשמה נוכחות בתקופה זו."
 
-#: lib/screens/insights_screen.dart:1609
+#: lib/screens/insights_screen.dart:1610
 msgid "No behaviour records in this period."
 msgstr "אין רשומות התנהגות בתקופה זו."
 
-#: lib/screens/view_reports_screen.dart:64
+#: lib/screens/view_reports_screen.dart:65
 msgid "No children found"
 msgstr "לא נמצאו ילדים"
 
-#: lib/screens/family_detail_screen.dart:345
+#: lib/screens/family_detail_screen.dart:346
 msgid "No children linked"
 msgstr "אין ילדים מקושרים"
 
-#: lib/screens/parent_dashboard_screen.dart:269
+#: lib/screens/parent_dashboard_screen.dart:272
 msgid "No children linked to this account"
 msgstr "אין ילדים המקושרים לחשבון זה"
 
@@ -1274,218 +1506,226 @@ msgstr "אין ילדים המקושרים לחשבון זה"
 msgid "No class"
 msgstr "אין שיעור"
 
-#: lib/screens/insights_screen.dart:439
+#: lib/screens/insights_screen.dart:440
 msgid "No classes are timetabled on this day."
 msgstr "אין קבוצות לימוד במערכת השעות ביום זה."
 
-#: lib/screens/course_enrolment_by_class_screen.dart:92
-#: lib/screens/courses_screen.dart:191
-#: lib/screens/student_profile_screen.dart:337
+#: lib/screens/course_enrolment_by_class_screen.dart:93
+#: lib/screens/courses_screen.dart:192
+#: lib/screens/student_profile_screen.dart:339
 msgid "No classes found"
 msgstr "לא נמצאו קבוצות לימוד"
 
-#: lib/screens/facility_timetable_screen.dart:204
+#: lib/screens/facility_timetable_screen.dart:205
 msgid "No classes in this room today"
 msgstr "אין שיעורים בחדר זה היום"
 
-#: lib/screens/insights_screen.dart:3667
+#: lib/screens/insights_screen.dart:3668
 msgid "No classes match this filter."
 msgstr "אין כיתות שמתאימות למסנן זה."
 
-#: lib/screens/master_timetable_screen.dart:290
+#: lib/screens/master_timetable_screen.dart:291
 msgid "No classes scheduled"
 msgstr "אין שיעורים מתוכננים"
 
-#: lib/screens/dashboard_screen.dart:1086
+#: lib/screens/dashboard_screen.dart:1087
 msgid "No classes scheduled today"
 msgstr "אין שיעורים מתוכננים להיום"
 
-#: lib/screens/insights_screen.dart:3311 lib/screens/insights_screen.dart:3667
+#: lib/screens/insights_screen.dart:3312 lib/screens/insights_screen.dart:3668
 msgid "No classes to show."
 msgstr "אין כיתות להצגה."
 
-#: lib/screens/course_detail_screen.dart:185
+#: lib/screens/course_detail_screen.dart:186
 msgid "No classes yet"
 msgstr "עדיין אין קבוצות לימוד"
 
-#: lib/screens/student_marks_screen.dart:388
+#: lib/screens/student_marks_screen.dart:389
 msgid "No columns in this term."
 msgstr "אין עמודות במחצית זו."
 
-#: lib/screens/insights_screen.dart:3543 lib/screens/insights_screen.dart:3837
+#: lib/screens/insights_screen.dart:3544 lib/screens/insights_screen.dart:3838
 msgid "No columns this term"
 msgstr "אין עמודות במחצית זו"
 
-#: lib/screens/course_manage_list_screen.dart:133
+#: lib/screens/course_manage_list_screen.dart:134
 msgid "No courses found"
 msgstr "לא נמצאו מקצועות"
 
-#: lib/screens/homework_calendar_screen.dart:340
-#: lib/screens/student_attendance_screen.dart:402
+#: lib/screens/homework_calendar_screen.dart:341
+#: lib/screens/student_attendance_screen.dart:403
 msgid "No data for this term"
 msgstr "אין נתונים למחצית זו"
 
-#: lib/screens/data_updates_screen.dart:188
+#: lib/screens/data_updates_screen.dart:189
 msgid "No data updates found"
 msgstr "לא נמצאו עדכוני נתונים"
 
-#: lib/screens/courses_screen.dart:218
+#: lib/screens/courses_screen.dart:219
 msgid "No department"
 msgstr "ללא צוות מקצועי"
 
-#: lib/screens/facility_list_screen.dart:220
+#: lib/screens/facility_list_screen.dart:221
 msgid "No facilities found"
 msgstr "לא נמצאו חדרים"
 
-#: lib/screens/family_list_screen.dart:124
+#: lib/screens/family_list_screen.dart:125
 msgid "No families found"
 msgstr "לא נמצאו משפחות"
 
-#: lib/screens/student_emergency_screen.dart:121
+#: lib/screens/student_emergency_screen.dart:122
 msgid "No family members on record"
 msgstr "אין בני משפחה רשומים"
 
-#: lib/screens/student_family_screen.dart:135
+#: lib/screens/student_family_screen.dart:136
 msgid "No family record found"
 msgstr "לא נמצאה רשומת משפחה"
 
-#: lib/screens/insights_screen.dart:2944 lib/screens/insights_screen.dart:2949
+#: lib/screens/insights_screen.dart:2945 lib/screens/insights_screen.dart:2950
 msgid "No form group"
 msgstr "ללא כיתת אם"
 
-#: lib/screens/student_grades_screen.dart:123
+#: lib/screens/student_grades_screen.dart:124
 msgid "No grades available"
 msgstr "אין ציונים"
 
 #: lib/screens/class_detail_screen.dart:138
-#: lib/screens/form_group_detail_screen.dart:139
+#: lib/screens/form_group_detail_screen.dart:140
 msgid "No history available"
 msgstr "אין היסטוריה"
 
-#: lib/screens/student_homework_section.dart:246
+#: lib/server_messages.dart:14
+msgid "No homework record found to update"
+msgstr "לא נמצאו שיעורי בית לעדכון"
+
+#: lib/screens/student_homework_section.dart:247
 msgid "No homework recorded."
 msgstr "אין שיעורי בית רשומים."
 
-#: lib/screens/finance_invoices_screen.dart:126
+#: lib/screens/finance_invoices_screen.dart:127
 msgid "No invoices to display"
 msgstr "אין חשבוניות להצגה"
 
-#: lib/screens/class_markbook_screen.dart:135
+#: lib/screens/class_markbook_screen.dart:136
 msgid "No markbook entries yet"
 msgstr "עדיין אין רשומות ביומן הציונים"
 
 #: lib/screens/family_person_picker.dart:93
-#: lib/screens/impersonate_user_screen.dart:242
+#: lib/screens/impersonate_user_screen.dart:244
 msgid "No matches found"
 msgstr "לא נמצאו התאמות"
 
-#: lib/screens/insights_screen.dart:1879
+#: lib/server_messages.dart:14
+msgid "No matching account found for this Google email"
+msgstr "לא נמצא חשבון עם כתובת ה-Google הזו"
+
+#: lib/screens/insights_screen.dart:1880
 msgid "No negative records in this period."
 msgstr "אין רשומות שליליות בתקופה זו."
 
-#: lib/screens/notifications_screen.dart:136
+#: lib/screens/notifications_screen.dart:137
 msgid "No notifications"
 msgstr "אין התראות"
 
-#: lib/screens/admin_settings_screen.dart:235
+#: lib/screens/admin_settings_screen.dart:236
 msgid "No notifications about new School Connect module versions."
 msgstr "ללא התראות על גרסאות חדשות של מודול School Connect."
 
-#: lib/screens/insights_screen.dart:2777
+#: lib/screens/insights_screen.dart:2778
 msgid "No parent can sign in"
 msgstr "אף הורה לא יכול להתחבר"
 
-#: lib/screens/course_class_roster_screen.dart:112
+#: lib/screens/course_class_roster_screen.dart:113
 msgid "No participants yet"
 msgstr "עדיין אין משתתפים"
 
-#: lib/screens/course_enrolment_by_person_screen.dart:85
+#: lib/screens/course_enrolment_by_person_screen.dart:86
 msgid "No people found"
 msgstr "לא נמצאו אנשים"
 
-#: lib/screens/student_emergency_screen.dart:172
+#: lib/screens/student_emergency_screen.dart:173
 msgid "No phone on record"
 msgstr "אין מספר טלפון"
 
-#: lib/screens/insights_screen.dart:1879
+#: lib/screens/insights_screen.dart:1880
 msgid "No positive records in this period."
 msgstr "אין רשומות חיוביות בתקופה זו."
 
-#: lib/screens/insights_screen.dart:681 lib/screens/insights_screen.dart:762
-#: lib/screens/student_attendance_screen.dart:521
+#: lib/screens/insights_screen.dart:682 lib/screens/insights_screen.dart:763
+#: lib/screens/student_attendance_screen.dart:522
 msgid "No record"
 msgstr "אין רשומה"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1825
+#: lib/screens/insights_screen.dart:1826
 msgid "No records: {list}"
 msgstr "ללא רשומות: {list}"
 
-#: lib/screens/student_reports_screen.dart:82
+#: lib/screens/student_reports_screen.dart:83
 msgid "No reports available yet"
 msgstr "עדיין אין תעודות"
 
-#: lib/screens/my_timetable_screen.dart:314
+#: lib/screens/my_timetable_screen.dart:315
 msgid "No school days this week"
 msgstr "אין ימי לימודים השבוע"
 
-#: lib/screens/staff_directory_screen.dart:215
-#: lib/screens/staff_manage_list_screen.dart:194
+#: lib/screens/staff_directory_screen.dart:217
+#: lib/screens/staff_manage_list_screen.dart:195
 msgid "No staff found"
 msgstr "לא נמצאו אנשי צוות"
 
-#: lib/screens/student_enrolment_list_screen.dart:170
+#: lib/screens/student_enrolment_list_screen.dart:171
 msgid "No students enrolled this year"
 msgstr "אין תלמידים רשומים השנה"
 
-#: lib/screens/form_group_detail_screen.dart:232
-#: lib/screens/student_search_screen.dart:338
-#: lib/screens/students_screen.dart:116
+#: lib/screens/form_group_detail_screen.dart:233
+#: lib/screens/student_search_screen.dart:339
+#: lib/screens/students_screen.dart:118
 msgid "No students found"
 msgstr "לא נמצאו תלמידים"
 
-#: lib/screens/insights_screen.dart:1382
+#: lib/screens/insights_screen.dart:1383
 msgid "No students were absent in this period."
 msgstr "אף תלמיד לא נעדר בתקופה זו."
 
-#: lib/screens/insights_screen.dart:1382
+#: lib/screens/insights_screen.dart:1383
 msgid "No students were late in this period."
 msgstr "אף תלמיד לא איחר בתקופה זו."
 
-#: lib/screens/special_days_screen.dart:178
+#: lib/screens/special_days_screen.dart:179
 msgid "No terms found for this school year"
 msgstr "לא נמצאו מחציות לשנת לימודים זו"
 
-#: lib/screens/master_timetable_screen.dart:192
+#: lib/screens/master_timetable_screen.dart:193
 msgid "No timetable data found"
 msgstr "לא נמצאו נתוני מערכת שעות"
 
-#: lib/screens/facility_timetable_screen.dart:203
+#: lib/screens/facility_timetable_screen.dart:204
 msgid "No timetable for this day"
 msgstr "אין מערכת שעות ליום זה"
 
-#: lib/screens/dashboard_screen.dart:1080
+#: lib/screens/dashboard_screen.dart:1081
 msgid "No timetable for today"
 msgstr "אין מערכת שעות להיום"
 
-#: lib/screens/insights_screen.dart:3289
+#: lib/screens/insights_screen.dart:3290
 msgid "No timetabled lessons this term."
 msgstr "אין שיעורים במערכת במחצית זו."
 
-#: lib/screens/user_list_screen.dart:342
+#: lib/screens/user_list_screen.dart:343
 msgid "No users found"
 msgstr "לא נמצאו משתמשים"
 
-#: lib/screens/insights_screen.dart:2535 lib/screens/insights_screen.dart:2539
+#: lib/screens/insights_screen.dart:2536 lib/screens/insights_screen.dart:2540
 msgid "No year group"
 msgstr "ללא שכבה"
 
-#: lib/screens/course_class_roster_screen.dart:403
-#: lib/screens/person_enrolment_screen.dart:391
+#: lib/screens/course_class_roster_screen.dart:404
+#: lib/screens/person_enrolment_screen.dart:392
 msgid "Non-reportable participants won't display in reports."
 msgstr "משתתפים שאינם מדווחים לא יוצגו בתעודות."
 
-#: lib/screens/special_days_screen.dart:209
+#: lib/screens/special_days_screen.dart:210
 msgid "Non-school day"
 msgstr "יום ללא לימודים"
 
@@ -1496,29 +1736,73 @@ msgid ""
 msgstr ""
 "אף אחד מקודי הנוכחות אינו זמין לתפקיד שלך, ולכן אינך יכול לקחת נוכחות זו."
 
-#: lib/screens/days_of_week_screen.dart:82
+#: lib/screens/days_of_week_screen.dart:83
 msgid "Not a School Day"
 msgstr "אין לימודים"
 
-#: lib/screens/student_search_screen.dart:375
+#: lib/server_messages.dart:14
+msgid "Not a student in this class"
+msgstr "אינו תלמיד בקבוצת הלימוד הזו"
+
+#: lib/screens/student_search_screen.dart:376
 msgid "Not currently enrolled"
 msgstr "לא רשום כרגע"
 
-#: lib/screens/person_enrolment_screen.dart:112
+#: lib/screens/person_enrolment_screen.dart:113
 msgid "Not enrolled in any classes yet"
 msgstr "עדיין לא רשום לאף קבוצת לימוד"
 
-#: lib/screens/insights_screen.dart:3856 lib/screens/insights_screen.dart:398
-#: lib/screens/insights_screen.dart:496
+#: lib/screens/insights_screen.dart:3857 lib/screens/insights_screen.dart:399
+#: lib/screens/insights_screen.dart:497
 msgid "Not marked"
 msgstr "לא סומן"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted"
+msgstr "אין הרשאה"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to change School Connect settings."
+msgstr "אין לכם הרשאה לשנות את ההגדרות של School Connect."
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to enter grades for this class"
+msgstr "אין לכם הרשאה להזין ציונים לקבוצת הלימוד הזו"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to log behaviour records"
+msgstr "אין לכם הרשאה לרשום התנהגות"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to search students"
+msgstr "אין לכם הרשאה לחפש תלמידים"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to view markbook"
+msgstr "אין לכם הרשאה לצפות ביומן הציונים"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to view the master timetable"
+msgstr "אין לכם הרשאה לצפות במערכת השעות הכללית"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to view this child"
+msgstr "אין לכם הרשאה לצפות בילד הזה"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to view this markbook"
+msgstr "אין לכם הרשאה לצפות ביומן הציונים הזה"
+
+#: lib/server_messages.dart:14
+msgid "Not permitted to view this student"
+msgstr "אין לכם הרשאה לצפות בתלמיד הזה"
 
 #: lib/screens/about_screen.dart:90
 msgid "Not reported: update the School Connect module"
 msgstr "אין נתונים: יש לעדכן את מודול School Connect"
 
-#: lib/screens/markbook_entry_screen.dart:640
-#: lib/screens/student_marks_screen.dart:437
+#: lib/screens/markbook_entry_screen.dart:641
+#: lib/screens/student_marks_screen.dart:438
 msgid "Not saved yet"
 msgstr "עדיין לא נשמר"
 
@@ -1533,7 +1817,7 @@ msgstr ""
 msgid "Not taken yet today"
 msgstr "עדיין לא נבדק היום"
 
-#: lib/screens/student_enrolment_edit_screen.dart:263
+#: lib/screens/student_enrolment_edit_screen.dart:264
 msgid ""
 "Not wired up here yet — enrolling here does not auto-add courses. Finish "
 "course enrolment on the website if this student needs it."
@@ -1541,29 +1825,29 @@ msgstr ""
 "עדיין לא זמין כאן — רישום כאן לא מוסיף מקצועות אוטומטית. במידת הצורך, יש "
 "להשלים את הרישום למקצועות באתר."
 
-#: lib/screens/insights_screen.dart:3649
+#: lib/screens/insights_screen.dart:3650
 msgid "Nothing marked"
 msgstr "לא נוזנו ציונים"
 
-#: lib/screens/insights_screen.dart:3544
+#: lib/screens/insights_screen.dart:3545
 msgid "Nothing marked yet"
 msgstr "עדיין לא נוזנו ציונים"
 
-#: lib/screens/my_timetable_screen.dart:440
+#: lib/screens/my_timetable_screen.dart:441
 msgid "Nothing scheduled"
 msgstr "אין דבר מתוכנן"
 
-#: lib/screens/admin_settings_screen.dart:231
+#: lib/screens/admin_settings_screen.dart:232
 msgid "Notify administrators about module updates"
 msgstr "הודעה למנהלי מערכת על עדכוני המודול"
 
 #: lib/screens/attendance_menu_screen.dart:164
-#: lib/screens/dashboard_screen.dart:1242
-#: lib/screens/facility_timetable_screen.dart:393
+#: lib/screens/dashboard_screen.dart:1243
+#: lib/screens/facility_timetable_screen.dart:394
 msgid "Now"
 msgstr "עכשיו"
 
-#: lib/screens/user_edit_screen.dart:501
+#: lib/screens/user_edit_screen.dart:502
 msgid "Official Name *"
 msgstr "שם רשמי מלא *"
 
@@ -1575,7 +1859,7 @@ msgstr ""
 "פעם ביום, שרת בית הספר שלך מוסר ל-High Point רק את כתובת האתר שלו, כדי לאמת "
 "את המנוי של בית הספר. לא נשלח שום מידע אישי."
 
-#: lib/screens/admin_settings_screen.dart:217
+#: lib/screens/admin_settings_screen.dart:218
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1583,11 +1867,35 @@ msgstr ""
 "רק מנהלי מערכת רואים את \"לפי קבוצת לימוד\" ו\"לפי כיתת אם\" ב\"הצג נוכחות "
 "יומית\". ההרשאות באתר אינן משתנות."
 
-#: lib/screens/staff_edit_screen.dart:251
+#: lib/server_messages.dart:14
+msgid "Only Parent accounts can update family data."
+msgstr "רק חשבונות הורים יכולים לעדכן את נתוני המשפחה."
+
+#: lib/server_messages.dart:14
+msgid "Only Parent accounts can update finance data."
+msgstr "רק חשבונות הורים יכולים לעדכן את הנתונים הכספיים."
+
+#: lib/server_messages.dart:14
+msgid "Only Parent accounts can update medical data."
+msgstr "רק חשבונות הורים יכולים לעדכן את הנתונים הרפואיים."
+
+#: lib/server_messages.dart:14
+msgid "Only Parent accounts can view children's reports."
+msgstr "רק חשבונות הורים יכולים לצפות בתעודות הילדים."
+
+#: lib/server_messages.dart:14
+msgid "Only Parent accounts can view invoices."
+msgstr "רק חשבונות הורים יכולים לצפות בחשבוניות."
+
+#: lib/server_messages.dart:14
+msgid "Only Staff accounts can update staff data."
+msgstr "רק חשבונות צוות יכולים לעדכן את נתוני הצוות."
+
+#: lib/screens/staff_edit_screen.dart:252
 msgid "Only includes people with a Staff role not already staff."
 msgstr "כולל רק אנשים בתפקיד צוות שעדיין אין להם רשומת איש צוות."
 
-#: lib/screens/student_enrolment_edit_screen.dart:207
+#: lib/screens/student_enrolment_edit_screen.dart:208
 msgid "Only includes students not enrolled in this school year."
 msgstr "כולל רק תלמידים שאינם רשומים לשנת לימודים זו."
 
@@ -1599,11 +1907,11 @@ msgstr "נפתח ב-"
 msgid "Other Registers"
 msgstr "רשימות נוכחות אחרות"
 
-#: lib/screens/admin_settings_screen.dart:214
+#: lib/screens/admin_settings_screen.dart:215
 msgid "Other Registers for Administrators only"
 msgstr "רשימות נוכחות אחרות למנהלי מערכת בלבד"
 
-#: lib/screens/enter_marks_screen.dart:158
+#: lib/screens/enter_marks_screen.dart:159
 msgid "Other classes"
 msgstr "קבוצות לימוד אחרות"
 
@@ -1611,52 +1919,57 @@ msgstr "קבוצות לימוד אחרות"
 msgid "Other services you may see"
 msgstr "שירותים נוספים שעשויים להופיע"
 
-#: lib/screens/insights_screen.dart:2778
+#: lib/screens/insights_screen.dart:2779
 msgid "Parents are staff"
 msgstr "ההורים הם אנשי צוות"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:562
+#: lib/screens/markbook_entry_screen.dart:563
 msgid ""
 "Parents can see these grades (live since {date}). Hidden from students."
 msgstr "ההורים רואים את הציונים האלה (גלויים מאז {date}). מוסתרים מהתלמידים."
 
-#: lib/screens/insights_screen.dart:3001
+#: lib/screens/insights_screen.dart:3002
 msgid "Parents signing in each week"
 msgstr "הורים שהתחברו בכל שבוע"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:561
+#: lib/screens/markbook_entry_screen.dart:562
 msgid "Parents will see these grades from {date}. Hidden from students."
 msgstr "ההורים יראו את הציונים האלה מ-{date}. מוסתרים מהתלמידים."
 
-#: lib/screens/user_edit_screen.dart:598
+#: lib/screens/user_edit_screen.dart:599
 msgid "Password *"
 msgstr "סיסמה *"
 
-#: lib/screens/user_password_screen.dart:148
+#: lib/screens/user_password_screen.dart:149
 msgid "Password must be filled in and match"
 msgstr "יש למלא סיסמה זהה בשני השדות"
 
-#: lib/screens/user_list_screen.dart:409
+#. Keep {placeholders} exactly as they are.
+#: lib/server_messages.dart:14
+msgid "Password must contain {requirements}."
+msgstr "הסיסמה חייבת לכלול {requirements}."
+
+#: lib/screens/user_list_screen.dart:410
 msgid "Password reset successfully"
 msgstr "הסיסמה אופסה בהצלחה"
 
-#: lib/screens/user_edit_screen.dart:774
-#: lib/screens/user_password_screen.dart:300
+#: lib/screens/user_edit_screen.dart:775
+#: lib/screens/user_password_screen.dart:301
 msgid "Passwords do not match"
 msgstr "הסיסמאות אינן תואמות"
 
-#: lib/screens/user_edit_screen.dart:384
+#: lib/screens/user_edit_screen.dart:385
 msgid "Passwords must be filled in and match"
 msgstr "יש למלא סיסמאות זהות"
 
-#: lib/screens/user_list_screen.dart:202
+#: lib/screens/user_list_screen.dart:203
 msgid "Permanently delete"
 msgstr "מחיקה לצמיתות"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/course_detail_screen.dart:75
+#: lib/screens/course_detail_screen.dart:76
 msgid "Permanently delete \"{name}\" and all of its classes?"
 msgstr "למחוק לצמיתות את \"{name}\" ואת כל קבוצות הלימוד שלו?"
 
@@ -1664,46 +1977,50 @@ msgstr "למחוק לצמיתות את \"{name}\" ואת כל קבוצות הל�
 msgid "Permissions"
 msgstr "הרשאות"
 
-#: lib/screens/staff_edit_screen.dart:251
+#: lib/screens/staff_edit_screen.dart:252
 msgid "Person *"
 msgstr "אדם *"
 
-#: lib/screens/user_edit_screen.dart:389
+#: lib/server_messages.dart:14
+msgid "Person not found"
+msgstr "האדם לא נמצא"
+
+#: lib/screens/user_edit_screen.dart:390
 msgid "Please enter a Staff Type"
 msgstr "יש להזין סוג איש צוות"
 
-#: lib/screens/user_edit_screen.dart:379
+#: lib/screens/user_edit_screen.dart:380
 msgid ""
 "Please fill in all required fields (name, official name, gender, role, "
 "username)"
 msgstr "יש למלא את כל שדות החובה (שם, שם רשמי מלא, מגדר, תפקיד, שם משתמש)"
 
-#: lib/screens/staff_edit_screen.dart:172
+#: lib/screens/staff_edit_screen.dart:173
 msgid "Please select a Type"
 msgstr "יש לבחור סוג"
 
-#: lib/screens/student_enrolment_edit_screen.dart:134
-#: lib/screens/user_edit_screen.dart:393
+#: lib/screens/student_enrolment_edit_screen.dart:135
+#: lib/screens/user_edit_screen.dart:394
 msgid "Please select a Year Group and Form Group"
 msgstr "יש לבחור שכבה וכיתת אם"
 
-#: lib/screens/person_enrolment_screen.dart:200
+#: lib/screens/person_enrolment_screen.dart:201
 msgid "Please select a class and a role"
 msgstr "יש לבחור קבוצת לימוד ותפקיד"
 
-#: lib/screens/staff_edit_screen.dart:168
+#: lib/screens/staff_edit_screen.dart:169
 msgid "Please select a person"
 msgstr "יש לבחור אדם"
 
-#: lib/screens/course_class_roster_screen.dart:209
+#: lib/screens/course_class_roster_screen.dart:210
 msgid "Please select a person and a role"
 msgstr "יש לבחור אדם ותפקיד"
 
-#: lib/screens/student_enrolment_edit_screen.dart:130
+#: lib/screens/student_enrolment_edit_screen.dart:131
 msgid "Please select a student"
 msgstr "יש לבחור תלמיד"
 
-#: lib/screens/data_updates_screen.dart:174
+#: lib/screens/data_updates_screen.dart:175
 msgid ""
 "Please take a moment to review the required updates below. Even if nothing "
 "has changed, submitting confirms your data is correct."
@@ -1715,23 +2032,23 @@ msgstr ""
 msgid "Powered by Gibbon"
 msgstr "מבוסס על Gibbon"
 
-#: lib/screens/user_edit_screen.dart:499
+#: lib/screens/user_edit_screen.dart:500
 msgid "Preferred Name *"
 msgstr "שם מועדף *"
 
-#: lib/screens/user_edit_screen.dart:559
+#: lib/screens/user_edit_screen.dart:560
 msgid "Primary Role *"
 msgstr "תפקיד ראשי *"
 
-#: lib/screens/family_detail_screen.dart:597
+#: lib/screens/family_detail_screen.dart:598
 msgid "Priority 1 contacts always receive all contact types."
 msgstr "אנשי קשר בעדיפות 1 מקבלים תמיד את כל סוגי הפניות."
 
-#: lib/screens/staff_directory_screen.dart:462
+#: lib/screens/staff_directory_screen.dart:464
 msgid "Qualified"
 msgstr "מוסמך"
 
-#: lib/screens/dashboard_screen.dart:845
+#: lib/screens/dashboard_screen.dart:846
 msgid "Quick Access"
 msgstr "גישה מהירה"
 
@@ -1739,21 +2056,25 @@ msgstr "גישה מהירה"
 msgid "Read the full privacy policy"
 msgstr "קריאת מדיניות הפרטיות המלאה"
 
-#: lib/screens/finance_invoice_detail_screen.dart:324
+#: lib/screens/finance_invoice_detail_screen.dart:325
 msgid "Receipt ID"
 msgstr "מספר אישור"
 
-#: lib/screens/insights_screen.dart:2671
+#: lib/screens/insights_screen.dart:2672
 msgid "Received each month"
 msgstr "התקבלו בכל חודש"
 
+#: lib/screens/school_url_screen.dart:244
+msgid "Recent"
+msgstr "אחרונים"
+
 #: lib/screens/class_detail_screen.dart:129
-#: lib/screens/form_group_detail_screen.dart:130
+#: lib/screens/form_group_detail_screen.dart:131
 msgid "Recent Attendance"
 msgstr "נוכחות אחרונה"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1946
+#: lib/screens/insights_screen.dart:1947
 msgid "Recorded by {name}"
 msgstr "נרשם על ידי {name}"
 
@@ -1761,66 +2082,74 @@ msgstr "נרשם על ידי {name}"
 msgid "Recorded earlier today"
 msgstr "נרשם מוקדם יותר היום"
 
-#: lib/screens/insights_screen.dart:1707
+#: lib/screens/insights_screen.dart:1708
 msgid "Records each week"
 msgstr "רשומות בכל שבוע"
 
-#: lib/screens/insights_screen.dart:116
+#: lib/screens/insights_screen.dart:117
 msgid "Registers"
 msgstr "רשימות נוכחות"
 
-#: lib/screens/insights_screen.dart:488
+#: lib/screens/insights_screen.dart:489
 msgid "Registers taken"
 msgstr "רשימות נוכחות שנבדקו"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/special_days_screen.dart:450
+#: lib/screens/special_days_screen.dart:451
 msgid "Remove \"{name}\" from the calendar?"
 msgstr "להסיר את \"{name}\" מלוח השנה?"
 
-#: lib/screens/family_detail_screen.dart:127
+#: lib/screens/family_detail_screen.dart:128
 msgid "Remove Adult"
 msgstr "הסרת מבוגר"
 
-#: lib/screens/family_detail_screen.dart:127
+#: lib/screens/family_detail_screen.dart:128
 msgid "Remove Child"
 msgstr "הסרת ילד"
 
-#: lib/screens/person_enrolment_screen.dart:74
+#: lib/screens/person_enrolment_screen.dart:75
 msgid "Remove Class"
 msgstr "הסרת קבוצת לימוד"
 
-#: lib/screens/student_enrolment_list_screen.dart:85
+#: lib/screens/student_enrolment_list_screen.dart:86
 msgid "Remove Enrolment"
 msgstr "הסרת רישום"
 
-#: lib/screens/staff_manage_list_screen.dart:88
+#: lib/screens/staff_manage_list_screen.dart:89
 msgid "Remove Staff Record"
 msgstr "הסרת רשומת איש צוות"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/person_enrolment_screen.dart:75
+#: lib/screens/person_enrolment_screen.dart:76
 msgid "Remove enrolment in {class}?"
 msgstr "להסיר את הרישום ל-{class}?"
 
-#: lib/screens/course_class_roster_screen.dart:74
+#: lib/screens/course_class_roster_screen.dart:75
 msgid "Remove from Class"
 msgstr "הסרה מקבוצת הלימוד"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/staff_manage_list_screen.dart:89
+#: lib/screens/staff_manage_list_screen.dart:90
 msgid "Remove {name} from staff?"
 msgstr "להסיר את {name} מהצוות?"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/course_class_roster_screen.dart:75
+#: lib/screens/course_class_roster_screen.dart:76
 msgid "Remove {name} from this class?"
 msgstr "להסיר את {name} מקבוצת לימוד זו?"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/family_detail_screen.dart:128
+#: lib/screens/family_detail_screen.dart:129
 msgid "Remove {name} from this family?"
 msgstr "להסיר את {name} ממשפחה זו?"
+
+#: lib/server_messages.dart:14
+msgid "Report file is missing on the server."
+msgstr "קובץ התעודה חסר בשרת."
+
+#: lib/server_messages.dart:14
+msgid "Report not found."
+msgstr "התעודה לא נמצאה."
 
 #: lib/screens/about_screen.dart:263
 msgid "Report-card PDFs, only while you view or share them"
@@ -1830,15 +2159,20 @@ msgstr "תעודות בקובצי PDF, רק בזמן הצפייה או השית�
 msgid "Return to my account"
 msgstr "חזרה לחשבון שלי"
 
-#: lib/screens/user_password_screen.dart:346
+#: lib/server_messages.dart:14
+msgid "Role not found"
+msgstr "התפקיד לא נמצא"
+
+#: lib/screens/user_password_screen.dart:347
 msgid "Role: Can Login"
 msgstr "תפקיד: יכול להתחבר"
 
-#: lib/screens/student_enrolment_list_screen.dart:208
+#: lib/screens/student_enrolment_list_screen.dart:209
 msgid "Roll"
 msgstr "מס'"
 
-#: lib/screens/student_homework_section.dart:158
+#: lib/screens/student_homework_section.dart:146
+#: lib/screens/student_homework_section.dart:159
 msgid "Save failed"
 msgstr "השמירה נכשלה"
 
@@ -1877,7 +2211,7 @@ msgstr ""
 "ורק לשרת Gibbon של בית הספר שלך בחיבור מוצפן (HTTPS). High Point Education "
 "אינה מקבלת, שומרת או רואה מידע זה."
 
-#: lib/screens/special_days_screen.dart:540
+#: lib/screens/special_days_screen.dart:541
 msgid ""
 "School Opens/Starts/Ends/Closes times aren't set here — finish those details"
 " on the website."
@@ -1885,60 +2219,72 @@ msgstr ""
 "שעות הפתיחה, תחילת הלימודים, סיומם והסגירה של בית הספר לא נקבעות כאן — יש "
 "להשלים פרטים אלה באתר."
 
-#: lib/screens/dashboard_screen.dart:898
+#: lib/screens/school_url_screen.dart:301
+msgid "School URL"
+msgstr "כתובת בית הספר"
+
+#: lib/server_messages.dart:14
+msgid "School year not found"
+msgstr "שנת הלימודים לא נמצאה"
+
+#: lib/screens/dashboard_screen.dart:899
 msgid "Search and view student profiles"
 msgstr "חיפוש וצפייה בפרופילים של תלמידים"
 
-#: lib/screens/course_manage_list_screen.dart:97
+#: lib/screens/course_manage_list_screen.dart:98
 msgid "Search by course name..."
 msgstr "חיפוש לפי שם מקצוע..."
 
-#: lib/screens/course_enrolment_by_class_screen.dart:76
-#: lib/screens/person_enrolment_screen.dart:257
+#: lib/screens/course_enrolment_by_class_screen.dart:77
+#: lib/screens/person_enrolment_screen.dart:258
 msgid "Search by course or class name..."
 msgstr "חיפוש לפי שם מקצוע או קבוצת לימוד..."
 
-#: lib/screens/family_list_screen.dart:99
+#: lib/screens/family_list_screen.dart:100
 msgid "Search by family name..."
 msgstr "חיפוש לפי שם משפחה..."
 
-#: lib/screens/staff_directory_screen.dart:120
+#: lib/screens/staff_directory_screen.dart:122
 msgid "Search by name or initials..."
 msgstr "חיפוש לפי שם או ראשי תיבות..."
 
-#: lib/screens/student_search_screen.dart:265
+#: lib/screens/student_search_screen.dart:266
 msgid "Search by name or student ID..."
 msgstr "חיפוש לפי שם או מספר תלמיד..."
 
-#: lib/screens/course_class_roster_screen.dart:269
-#: lib/screens/course_enrolment_by_person_screen.dart:69
+#: lib/screens/course_class_roster_screen.dart:270
+#: lib/screens/course_enrolment_by_person_screen.dart:70
 #: lib/screens/family_person_picker.dart:76
 msgid "Search by name or username..."
 msgstr "חיפוש לפי שם או שם משתמש..."
 
-#: lib/screens/user_list_screen.dart:274
+#: lib/screens/user_list_screen.dart:275
 msgid "Search by name, username, email, student ID..."
 msgstr "חיפוש לפי שם, שם משתמש, דוא\"ל, מספר תלמיד..."
 
-#: lib/screens/courses_screen.dart:128
+#: lib/screens/courses_screen.dart:129
 msgid "Search classes..."
 msgstr "חיפוש קבוצות לימוד..."
 
-#: lib/screens/facility_list_screen.dart:139
+#: lib/screens/facility_list_screen.dart:140
 msgid "Search rooms..."
 msgstr "חיפוש חדרים..."
 
-#: lib/screens/enter_marks_screen.dart:197
-#: lib/screens/form_group_detail_screen.dart:211
-#: lib/screens/students_screen.dart:95
+#: lib/screens/enter_marks_screen.dart:198
+#: lib/screens/form_group_detail_screen.dart:212
+#: lib/screens/students_screen.dart:97
 msgid "Search students..."
 msgstr "חיפוש תלמידים..."
 
-#: lib/screens/student_search_screen.dart:234
+#: lib/screens/student_search_screen.dart:235
 msgid "Select Student"
 msgstr "בחירת תלמיד"
 
-#: lib/screens/student_attendance_screen.dart:212
+#: lib/server_messages.dart:14
+msgid "Session expired, please log in again"
+msgstr "פג תוקף ההתחברות, התחברו שוב"
+
+#: lib/screens/student_attendance_screen.dart:213
 msgid "Sessions marked Out this year"
 msgstr "שיעורים שסומנו השנה כהיעדרות"
 
@@ -1946,23 +2292,31 @@ msgstr "שיעורים שסומנו השנה כהיעדרות"
 msgid "Set in advance"
 msgstr "נקבע מראש"
 
-#: lib/screens/finance_invoice_detail_screen.dart:165
+#: lib/screens/finance_invoice_detail_screen.dart:166
 msgid "Share"
 msgstr "שיתוף"
 
-#: lib/screens/insights_screen.dart:2775
+#: lib/screens/login_screen.dart:233
+msgid "Sign In"
+msgstr "כניסה"
+
+#: lib/screens/login_screen.dart:308
+msgid "Sign in with Google"
+msgstr "כניסה עם Google"
+
+#: lib/screens/insights_screen.dart:2776
 msgid "Signed in before this school year"
 msgstr "התחבר לפני שנת הלימודים הזו"
 
-#: lib/screens/insights_screen.dart:2775
+#: lib/screens/insights_screen.dart:2776
 msgid "Signed in before this term"
 msgstr "התחבר לפני המחצית הזו"
 
-#: lib/screens/insights_screen.dart:2774
+#: lib/screens/insights_screen.dart:2775
 msgid "Signed in this school year"
 msgstr "התחבר בשנת הלימודים הזו"
 
-#: lib/screens/insights_screen.dart:2774
+#: lib/screens/insights_screen.dart:2775
 msgid "Signed in this term"
 msgstr "התחבר במחצית הזו"
 
@@ -1974,19 +2328,31 @@ msgstr ""
 "התנתקות מוחקת את אסימון ההתחברות, את שם המשתמש שלך ואת התעודות שהורדו. הסרת "
 "האפליקציה מוחקת את כל השאר."
 
-#: lib/screens/staff_directory_screen.dart:350
+#: lib/screens/login_screen.dart:152
+msgid "Something went wrong while signing in. Please try again."
+msgstr "משהו השתבש בזמן ההתחברות. נסו שוב."
+
+#: lib/screens/staff_directory_screen.dart:352
 msgid "Staff Profile"
 msgstr "פרופיל איש צוות"
 
-#: lib/screens/user_edit_screen.dart:665
+#: lib/screens/user_edit_screen.dart:666
 msgid "Staff Type *"
 msgstr "סוג איש צוות *"
 
-#: lib/screens/staff_manage_list_screen.dart:126
+#: lib/server_messages.dart:14
+msgid "Staff member not found"
+msgstr "איש הצוות לא נמצא"
+
+#: lib/screens/staff_manage_list_screen.dart:127
 msgid "Staff record created"
 msgstr "רשומת איש הצוות נוצרה"
 
-#: lib/screens/student_enrolment_edit_screen.dart:207
+#: lib/server_messages.dart:14
+msgid "Staff record not found"
+msgstr "רשומת איש הצוות לא נמצאה"
+
+#: lib/screens/student_enrolment_edit_screen.dart:208
 msgid "Student *"
 msgstr "תלמיד *"
 
@@ -1994,53 +2360,65 @@ msgstr "תלמיד *"
 msgid "Student List"
 msgstr "רשימת תלמידים"
 
-#: lib/screens/student_enrolment_list_screen.dart:123
+#: lib/screens/student_enrolment_list_screen.dart:124
 msgid "Student enrolled successfully"
 msgstr "התלמיד נרשם בהצלחה"
 
+#: lib/server_messages.dart:14
+msgid "Student not found"
+msgstr "התלמיד לא נמצא"
+
+#: lib/server_messages.dart:14
+msgid "Student not found in this school year"
+msgstr "התלמיד לא נמצא בשנת הלימודים הזו"
+
+#: lib/server_messages.dart:14
+msgid "Student not found or not active"
+msgstr "התלמיד לא נמצא או שאינו פעיל"
+
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:553
+#: lib/screens/markbook_entry_screen.dart:554
 msgid "Students and parents can see these grades (live since {date})."
 msgstr "תלמידים והורים רואים את הציונים האלה (גלויים מאז {date})."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:552
+#: lib/screens/markbook_entry_screen.dart:553
 msgid "Students and parents will see these grades from {date}."
 msgstr "תלמידים והורים יראו את הציונים האלה מ-{date}."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:558
+#: lib/screens/markbook_entry_screen.dart:559
 msgid ""
 "Students can see these grades (live since {date}). Hidden from parents."
 msgstr "התלמידים רואים את הציונים האלה (גלויים מאז {date}). מוסתרים מההורים."
 
-#: lib/screens/insights_screen.dart:3872
+#: lib/screens/insights_screen.dart:3873
 msgid "Students missing marks"
 msgstr "תלמידים עם ציונים חסרים"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:557
+#: lib/screens/markbook_entry_screen.dart:558
 msgid "Students will see these grades from {date}. Hidden from parents."
 msgstr "התלמידים יראו את הציונים האלה מ-{date}. מוסתרים מההורים."
 
-#: lib/screens/data_family_edit_screen.dart:126
-#: lib/screens/data_finance_edit_screen.dart:122
-#: lib/screens/data_medical_edit_screen.dart:205
+#: lib/screens/data_family_edit_screen.dart:127
+#: lib/screens/data_finance_edit_screen.dart:123
+#: lib/screens/data_medical_edit_screen.dart:206
 msgid "Submitted"
 msgstr "נשלח"
 
-#: lib/screens/user_edit_screen.dart:495
+#: lib/screens/user_edit_screen.dart:496
 msgid "Surname *"
 msgstr "שם משפחה *"
 
-#: lib/screens/dashboard_screen.dart:506
-#: lib/screens/parent_dashboard_screen.dart:234
+#: lib/screens/dashboard_screen.dart:507
+#: lib/screens/parent_dashboard_screen.dart:237
 msgid "Switch Role"
 msgstr "החלפת תפקיד"
 
-#: lib/screens/dashboard_screen.dart:512
-#: lib/screens/parent_dashboard_screen.dart:239
-#: lib/screens/school_year_picker_screen.dart:87
+#: lib/screens/dashboard_screen.dart:513
+#: lib/screens/parent_dashboard_screen.dart:242
+#: lib/screens/school_year_picker_screen.dart:88
 msgid "Switch School Year"
 msgstr "החלפת שנת לימודים"
 
@@ -2049,13 +2427,13 @@ msgid "Take attendance for this class"
 msgstr "בדיקת נוכחות בקבוצת לימוד זו"
 
 #: lib/screens/class_detail_screen.dart:201
-#: lib/screens/form_group_detail_screen.dart:169
+#: lib/screens/form_group_detail_screen.dart:170
 #: lib/screens/register_calendar.dart:230
 msgid "Taken"
 msgstr "נבדק"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1179
+#: lib/screens/dashboard_screen.dart:1180
 msgid "Taken at {time}"
 msgstr "נבדק ב-{time}"
 
@@ -2069,12 +2447,54 @@ msgstr "נלקחה ב-{time} על ידי {name}"
 msgid "Taken today at {time}. Tap to review or change"
 msgstr "נבדק היום ב-{time}. הקשה לצפייה או לשינוי"
 
-#: lib/screens/data_updates_screen.dart:105
+#: lib/screens/data_updates_screen.dart:106
 msgid "Tap to edit"
 msgstr "הקשה לעריכה"
 
-#: lib/screens/markbook_entry_screen.dart:308
-#: lib/screens/student_marks_screen.dart:159
+#: lib/server_messages.dart:14
+msgid "Term not found"
+msgstr "המחצית לא נמצאה"
+
+#: lib/server_messages.dart:14
+msgid ""
+"Thanks — your data is unchanged, so this has been recorded as reviewed and "
+"confirmed correct."
+msgstr "תודה: הנתונים שלכם לא השתנו, ולכן נרשם שהם נבדקו ואושרו כנכונים."
+
+#: lib/screens/login_screen.dart:338
+msgid ""
+"That Google account isn't linked to a School Connect account yet. Make sure "
+"you picked the Google account matching your school email, or sign in with "
+"your username and password instead. If this keeps happening, contact your "
+"school's admin office."
+msgstr ""
+"חשבון ה-Google הזה עדיין לא מקושר לחשבון School Connect. ודאו שבחרתם את "
+"חשבון ה-Google של כתובת הדוא״ל של בית הספר, או התחברו עם שם המשתמש והסיסמה. "
+"אם זה ממשיך לקרות, פנו למזכירות בית הספר."
+
+#: lib/server_messages.dart:14
+msgid "That email is already in use"
+msgstr "כתובת הדוא״ל הזו כבר בשימוש"
+
+#: lib/server_messages.dart:14
+msgid "That roll order is already used in this form group"
+msgstr "מספר היומן הזה כבר בשימוש בכיתת האם הזו"
+
+#: lib/server_messages.dart:14
+msgid "That user could not be found."
+msgstr "המשתמש לא נמצא."
+
+#: lib/server_messages.dart:14
+msgid "That username is already taken"
+msgstr "שם המשתמש הזה כבר תפוס"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/server_messages.dart:14
+msgid "The attendance code \"{code}\" isn't available to your role."
+msgstr "קוד הנוכחות \"{code}\" אינו זמין לתפקיד שלכם."
+
+#: lib/screens/markbook_entry_screen.dart:309
+#: lib/screens/student_marks_screen.dart:160
 msgid "The grades you entered have not been saved."
 msgstr "הציונים שהזנת לא נשמרו."
 
@@ -2084,29 +2504,59 @@ msgid ""
 msgstr "ההתחברות בתור משתמש אחר הסתיימה לאחר שעתיים. חזרת לחשבון שלך."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:711
-#: lib/screens/student_marks_screen.dart:525
+#: lib/screens/markbook_entry_screen.dart:712
+#: lib/screens/student_marks_screen.dart:526
 msgid "The mark works out to {grade}"
 msgstr "זה שווה ל-{grade}"
 
-#: lib/screens/family_detail_screen.dart:579
+#: lib/screens/family_detail_screen.dart:580
 msgid "The order in which the school should contact family members."
 msgstr "הסדר שבו בית הספר צריך לפנות לבני המשפחה."
 
-#: lib/screens/staff_manage_list_screen.dart:89
-#: lib/screens/student_enrolment_list_screen.dart:86
+#: lib/screens/login_screen.dart:147
+msgid "The school server gave an unexpected answer. Please try again later."
+msgstr "שרת בית הספר החזיר תשובה לא צפויה. נסו שוב מאוחר יותר."
+
+#: lib/server_messages.dart:14
+msgid "The selected student could not be found."
+msgstr "התלמיד שנבחר לא נמצא."
+
+#. Keep {placeholders} exactly as they are.
+#: lib/server_messages.dart:14
+msgid "The virtual classroom closed at {time}."
+msgstr "הכיתה המקוונת נסגרה בשעה {time}."
+
+#: lib/server_messages.dart:14
+msgid "The virtual classroom feature is disabled for this school."
+msgstr "הכיתה המקוונת מושבתת בבית הספר הזה."
+
+#. Keep {placeholders} exactly as they are.
+#: lib/server_messages.dart:14
+msgid "The virtual classroom opens 10 minutes before class starts, at {time}."
+msgstr "הכיתה המקוונת נפתחת 10 דקות לפני תחילת השיעור, בשעה {time}."
+
+#: lib/screens/staff_manage_list_screen.dart:90
+#: lib/screens/student_enrolment_list_screen.dart:87
 msgid "Their user account is not affected."
 msgstr "חשבון המשתמש שלו לא מושפע."
 
-#: lib/screens/message_wall_screen.dart:165
+#: lib/screens/message_wall_screen.dart:166
 msgid "There are no messages to display."
 msgstr "אין הודעות להצגה."
 
-#: lib/screens/special_days_screen.dart:548
+#: lib/server_messages.dart:14
+msgid ""
+"This account uses two-step verification, which the app does not support yet."
+" Please sign in on the school website."
+msgstr ""
+"החשבון הזה משתמש באימות דו-שלבי, שהאפליקציה עדיין לא תומכת בו. התחברו באתר "
+"בית הספר."
+
+#: lib/screens/special_days_screen.dart:549
 msgid "This affects the timetable:"
 msgstr "הדבר משפיע על מערכת השעות:"
 
-#: lib/screens/course_detail_screen.dart:76
+#: lib/screens/course_detail_screen.dart:77
 msgid ""
 "This also removes all enrolment and timetable data for those classes. This "
 "cannot be undone."
@@ -2118,29 +2568,33 @@ msgstr ""
 msgid "This app is built for module"
 msgstr "האפליקציה מותאמת למודול"
 
-#: lib/screens/user_list_screen.dart:202
+#: lib/screens/user_list_screen.dart:203
 msgid "This cannot be undone."
 msgstr "לא ניתן לבטל פעולה זו."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/attendance_screen.dart:239
+#: lib/screens/attendance_screen.dart:240
 msgid ""
 "This class is not scheduled on {date}. You can still save attendance if "
 "needed."
 msgstr ""
 "קבוצת לימוד זו לא מתוכננת ל-{date}. במידת הצורך עדיין אפשר לשמור נוכחות."
 
-#: lib/screens/markbook_entry_screen.dart:385
-#: lib/screens/student_marks_screen.dart:471
+#: lib/screens/markbook_entry_screen.dart:386
+#: lib/screens/student_marks_screen.dart:472
 msgid "This column uses a rubric. Mark the rubric on the Gibbon website."
 msgstr "עמודה זו משתמשת במחוון. יש למלא את המחוון באתר Gibbon."
 
-#: lib/screens/family_detail_screen.dart:128
+#: lib/screens/family_detail_screen.dart:129
 msgid "This does not delete their user account."
 msgstr "פעולה זו לא מוחקת את חשבון המשתמש שלו."
 
-#: lib/screens/impersonate_user_screen.dart:111
-#: lib/screens/impersonate_user_screen.dart:216
+#: lib/server_messages.dart:14
+msgid "This is not an impersonation session."
+msgstr "זו לא התחברות בשם משתמש אחר."
+
+#: lib/screens/impersonate_user_screen.dart:113
+#: lib/screens/impersonate_user_screen.dart:218
 msgid ""
 "This option enables Administrators to impersonate another account in the "
 "system for troubleshooting and testing purposes. The selected user will "
@@ -2149,7 +2603,15 @@ msgstr ""
 "אפשרות זו מאפשרת למנהלי מערכת להתחבר בתור חשבון אחר במערכת לצורך פתרון בעיות"
 " ובדיקות. המשתמש שנבחר עדיין יוכל להתחבר לחשבונו ולהתנתק ממנו."
 
-#: lib/screens/course_detail_screen.dart:125
+#: lib/server_messages.dart:14
+msgid "This person is already linked to this family"
+msgstr "האדם הזה כבר מקושר למשפחה הזו"
+
+#: lib/server_messages.dart:14
+msgid "This person is already staff, or those initials are taken"
+msgstr "האדם הזה כבר איש צוות, או שראשי התיבות האלה כבר בשימוש"
+
+#: lib/screens/course_detail_screen.dart:126
 msgid ""
 "This removes all enrolment and timetable data for this class. This cannot be"
 " undone."
@@ -2157,15 +2619,28 @@ msgstr ""
 "פעולה זו מסירה את כל נתוני הרישום ומערכת השעות של קבוצת לימוד זו. לא ניתן "
 "לבטל אותה."
 
-#: lib/screens/insights_screen.dart:3495
+#: lib/screens/school_url_screen.dart:160
+msgid ""
+"This removes every school from the list and signs this device out of them."
+msgstr "כל בתי הספר יוסרו מהרשימה, והמכשיר הזה יתנתק מכולם."
+
+#: lib/server_messages.dart:14
+msgid "This report is not yet available."
+msgstr "התעודה הזו עדיין אינה זמינה."
+
+#: lib/server_messages.dart:14
+msgid "This student is already enrolled in this school year"
+msgstr "התלמיד הזה כבר רשום בשנת הלימודים הזו"
+
+#: lib/screens/insights_screen.dart:3496
 msgid "This term"
 msgstr "המחצית הזו"
 
-#: lib/screens/insights_screen.dart:3422
+#: lib/screens/insights_screen.dart:3423
 msgid "This term so far"
 msgstr "המחצית הזו עד כה"
 
-#: lib/screens/insights_screen.dart:3690
+#: lib/screens/insights_screen.dart:3691
 msgid ""
 "This term's columns. A missing mark is a student in the class with no mark "
 "in a column marked complete. Averages are worked out as in Gibbon's "
@@ -2176,36 +2651,52 @@ msgstr ""
 "הממוצעים מחושבים כמו ביומן הציונים של Gibbon: סולם ההערכה ברירת המחדל, "
 "ציונים מספריים והשקילה של כל עמודה."
 
-#: lib/screens/insights_screen.dart:3221
+#: lib/screens/insights_screen.dart:3222
 msgid "This week"
 msgstr "השבוע"
 
+#: lib/server_messages.dart:14
+msgid "Those initials are already taken"
+msgstr "ראשי התיבות האלה כבר בשימוש"
+
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2557
+#: lib/screens/insights_screen.dart:2558
 msgid "Ticked on {count} open application (Pending or Waiting List)"
 msgid_plural "Ticked on {count} open applications (Pending or Waiting List)"
 msgstr[0] "מסומן בבקשות פתוחות (בהמתנה או ברשימת המתנה): {count}"
 msgstr[1] "מסומן בבקשות פתוחות (בהמתנה או ברשימת המתנה): {count}"
 
-#: lib/screens/dashboard_screen.dart:834
-#: lib/screens/facility_list_screen.dart:118
+#: lib/screens/dashboard_screen.dart:835
+#: lib/screens/facility_list_screen.dart:119
 msgid "Timetable by Facility"
 msgstr "מערכת שעות לפי חדר"
 
-#: lib/screens/dashboard_screen.dart:1039
+#: lib/server_messages.dart:14
+msgid "Timetable not found"
+msgstr "מערכת השעות לא נמצאה"
+
+#: lib/screens/dashboard_screen.dart:1040
 msgid "Today's Timetable"
 msgstr "מערכת השעות להיום"
 
-#: lib/screens/insights_screen.dart:120
+#: lib/server_messages.dart:14
+msgid ""
+"Too many failed logins: please reset your password on the school website "
+"(Forgot Password), or ask your school's Gibbon administrator."
+msgstr ""
+"יותר מדי ניסיונות התחברות שנכשלו: אפסו את הסיסמה באתר בית הספר (שכחת סיסמה?)"
+" או פנו למנהל ה-Gibbon של בית הספר."
+
+#: lib/screens/insights_screen.dart:121
 msgid "Trends"
 msgstr "מגמות"
 
-#: lib/screens/dashboard_screen.dart:614
+#: lib/screens/dashboard_screen.dart:615
 msgid "Trial access"
 msgstr "גישת ניסיון"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:613
+#: lib/screens/dashboard_screen.dart:614
 msgid "Trial — {count} day left"
 msgid_plural "Trial — {count} days left"
 msgstr[0] "תקופת ניסיון — נותר יום אחד"
@@ -2215,20 +2706,20 @@ msgstr[1] "תקופת ניסיון — נותרו {count} ימים"
 msgid "Troubleshoot by seeing the app as another user"
 msgstr "פתרון בעיות על ידי צפייה באפליקציה בתור משתמש אחר"
 
-#: lib/screens/insights_screen.dart:200
+#: lib/screens/insights_screen.dart:201
 msgid "Try Again"
 msgstr "ניסיון חוזר"
 
-#: lib/screens/student_personal_screen.dart:119
-#: lib/screens/student_profile_screen.dart:179
+#: lib/screens/student_personal_screen.dart:120
+#: lib/screens/student_profile_screen.dart:181
 msgid "Tutor 2"
 msgstr "מחנך/ת 2"
 
-#: lib/screens/staff_edit_screen.dart:260
+#: lib/screens/staff_edit_screen.dart:261
 msgid "Type *"
 msgstr "סוג *"
 
-#: lib/screens/special_days_screen.dart:413
+#: lib/screens/special_days_screen.dart:414
 msgid "Type and Name are required"
 msgstr "חובה למלא סוג ושם"
 
@@ -2236,34 +2727,38 @@ msgstr "חובה למלא סוג ושם"
 msgid "Type at least 2 characters"
 msgstr "יש להקליד לפחות 2 תווים"
 
-#: lib/screens/data_personal_edit_screen.dart:310
+#: lib/server_messages.dart:14
+msgid "Type must be Positive or Negative."
+msgstr "הסוג חייב להיות חיובי או שלילי."
+
+#: lib/screens/data_personal_edit_screen.dart:311
 msgid "Type, country code, number"
 msgstr "סוג, קידומת מדינה, מספר"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_enrolment_list_screen.dart:86
+#: lib/screens/student_enrolment_list_screen.dart:87
 msgid "Unenroll {name} from this school year?"
 msgstr "לבטל את הרישום של {name} לשנת לימודים זו?"
 
-#: lib/screens/terms_screen.dart:49
+#: lib/screens/terms_screen.dart:50
 msgid "Unknown Year"
 msgstr "שנה לא ידועה"
 
-#: lib/screens/markbook_entry_screen.dart:544
+#: lib/screens/markbook_entry_screen.dart:545
 msgid "Unmarked: parents do not see these grades yet. Hidden from students."
 msgstr ""
 "טרם ניתן ציון: ההורים עדיין לא רואים את הציונים האלה. מוסתרים מהתלמידים."
 
-#: lib/screens/markbook_entry_screen.dart:542
+#: lib/screens/markbook_entry_screen.dart:543
 msgid "Unmarked: students and parents do not see these grades yet."
 msgstr "טרם ניתן ציון: תלמידים והורים עדיין לא רואים את הציונים האלה."
 
-#: lib/screens/markbook_entry_screen.dart:543
+#: lib/screens/markbook_entry_screen.dart:544
 msgid "Unmarked: students do not see these grades yet. Hidden from parents."
 msgstr ""
 "טרם ניתן ציון: התלמידים עדיין לא רואים את הציונים האלה. מוסתרים מההורים."
 
-#: lib/screens/facility_list_screen.dart:272
+#: lib/screens/facility_list_screen.dart:273
 msgid "Unused"
 msgstr "לא בשימוש"
 
@@ -2277,43 +2772,47 @@ msgid "Update the School Connect module to {version} for all features."
 msgstr ""
 "יש לעדכן את מודול School Connect לגרסה {version} כדי ליהנות מכל התכונות."
 
-#: lib/screens/admin_settings_screen.dart:227
+#: lib/screens/admin_settings_screen.dart:228
 msgid "Updates"
 msgstr "עדכונים"
 
-#: lib/screens/staff_edit_screen.dart:291
+#: lib/screens/staff_edit_screen.dart:292
 msgid "Used to group staff in a staff directory."
 msgstr "משמש לקיבוץ אנשי צוות במדריך הצוות."
 
-#: lib/screens/user_list_screen.dart:255
+#: lib/screens/user_list_screen.dart:256
 msgid "User created successfully"
 msgstr "המשתמש נוצר בהצלחה"
 
-#: lib/screens/user_list_screen.dart:427
+#: lib/server_messages.dart:14
+msgid "User not found"
+msgstr "המשתמש לא נמצא"
+
+#: lib/screens/user_list_screen.dart:428
 msgid "User updated successfully"
 msgstr "המשתמש עודכן בהצלחה"
 
-#: lib/screens/user_password_screen.dart:345
+#: lib/screens/user_password_screen.dart:346
 msgid "User: Can Login"
 msgstr "משתמש: יכול להתחבר"
 
-#: lib/screens/user_password_screen.dart:344
+#: lib/screens/user_password_screen.dart:345
 msgid "User: Failed Logins"
 msgstr "משתמש: התחברויות שנכשלו"
 
-#: lib/screens/user_password_screen.dart:343
+#: lib/screens/user_password_screen.dart:344
 msgid "User: Status"
 msgstr "משתמש: סטטוס"
 
-#: lib/screens/user_edit_screen.dart:567
+#: lib/screens/user_edit_screen.dart:568
 msgid "Username *"
 msgstr "שם משתמש *"
 
-#: lib/screens/user_edit_screen.dart:589
+#: lib/screens/user_edit_screen.dart:590
 msgid "Username already taken"
 msgstr "שם המשתמש כבר תפוס"
 
-#: lib/screens/user_edit_screen.dart:589
+#: lib/screens/user_edit_screen.dart:590
 msgid "Username available"
 msgstr "שם המשתמש פנוי"
 
@@ -2325,16 +2824,16 @@ msgstr ""
 "שיעורי וידאו: שיעורים מקוונים משתמשים בשירות הווידאו שבית הספר בחר (כברירת "
 "מחדל, שירות Jitsi Meet הציבורי)"
 
-#: lib/screens/parent_dashboard_screen.dart:620
+#: lib/screens/parent_dashboard_screen.dart:623
 msgid "View Attendance"
 msgstr "צפייה בנוכחות"
 
-#: lib/screens/dashboard_screen.dart:1058
-#: lib/screens/parent_dashboard_screen.dart:591
+#: lib/screens/dashboard_screen.dart:1059
+#: lib/screens/parent_dashboard_screen.dart:594
 msgid "View Full Timetable"
 msgstr "צפייה במערכת השעות המלאה"
 
-#: lib/screens/parent_dashboard_screen.dart:641
+#: lib/screens/parent_dashboard_screen.dart:644
 msgid "View Grades"
 msgstr "צפייה בציונים"
 
@@ -2342,11 +2841,11 @@ msgstr "צפייה בציונים"
 msgid "View Homework Calendar"
 msgstr "צפייה בלוח שיעורי הבית"
 
-#: lib/screens/staff_directory_screen.dart:488
+#: lib/screens/staff_directory_screen.dart:489
 msgid "View Timetable"
 msgstr "צפייה במערכת השעות"
 
-#: lib/screens/dashboard_screen.dart:920
+#: lib/screens/dashboard_screen.dart:921
 msgid "View and manage Form Groups"
 msgstr "צפייה בכיתות האם וניהולן"
 
@@ -2366,7 +2865,7 @@ msgstr "צפייה בתוכניות השיעור של קבוצת לימוד זו
 msgid "View photo"
 msgstr "הצגת התמונה"
 
-#: lib/screens/insights_screen.dart:1651
+#: lib/screens/insights_screen.dart:1652
 msgid "View records"
 msgstr "הצגת הרשומות"
 
@@ -2374,11 +2873,11 @@ msgstr "הצגת הרשומות"
 msgid "View students in this class"
 msgstr "צפייה בתלמידי קבוצת לימוד זו"
 
-#: lib/screens/dashboard_screen.dart:931
+#: lib/screens/dashboard_screen.dart:932
 msgid "View your grades"
 msgstr "צפייה בציונים שלך"
 
-#: lib/screens/dashboard_screen.dart:949
+#: lib/screens/dashboard_screen.dart:950
 msgid "View your report cards"
 msgstr "צפייה בתעודות שלך"
 
@@ -2387,11 +2886,15 @@ msgstr "צפייה בתעודות שלך"
 msgid "Viewing as {name}"
 msgstr "צפייה בתור {name}"
 
-#: lib/screens/admin_settings_screen.dart:192
+#: lib/screens/admin_settings_screen.dart:193
 msgid "Virtual Classroom"
 msgstr "כיתה מקוונת"
 
-#: lib/screens/insights_screen.dart:955
+#: lib/server_messages.dart:14
+msgid "Virtual classroom is not configured for this school yet"
+msgstr "הכיתה המקוונת עדיין לא הוגדרה בבית הספר הזה"
+
+#: lib/screens/insights_screen.dart:956
 msgid ""
 "Weekly attendance rate: present out of students marked present or absent. "
 "Days the school is closed are left out."
@@ -2400,7 +2903,7 @@ msgstr ""
 "שבהם בית הספר סגור אינם נספרים."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:561
+#: lib/screens/dashboard_screen.dart:562
 msgid "Welcome, {name}!"
 msgstr "שלום, {name}!"
 
@@ -2412,25 +2915,37 @@ msgstr "מה האפליקציה לא עושה"
 msgid "What the app keeps on this device"
 msgstr "מה האפליקציה שומרת במכשיר זה"
 
-#: lib/screens/insights_screen.dart:934 lib/screens/insights_screen.dart:945
+#: lib/screens/insights_screen.dart:935 lib/screens/insights_screen.dart:946
 msgid "Whole School"
 msgstr "כל בית הספר"
 
-#: lib/screens/student_enrolment_edit_screen.dart:221
-#: lib/screens/user_edit_screen.dart:691
+#: lib/screens/student_enrolment_edit_screen.dart:222
+#: lib/screens/user_edit_screen.dart:692
 msgid "Year Group *"
 msgstr "שכבה *"
 
-#: lib/screens/special_days_screen.dart:539
+#: lib/screens/special_days_screen.dart:540
 msgid ""
 "Year Group / Form Group targeting isn't set here — this will apply broadly "
 "until finished on the website."
 msgstr ""
 "בחירת השכבות וכיתות האם לא נקבעת כאן — עד שתושלם באתר, השינוי יחול על כולם."
 
+#: lib/server_messages.dart:14
+msgid "You are already signed in as this user."
+msgstr "אתם כבר מחוברים בתור המשתמש הזה."
+
 #: lib/screens/impersonation_banner.dart:75
 msgid "You are back in your own account."
 msgstr "חזרת לחשבון שלך."
+
+#: lib/server_messages.dart:14
+msgid "You are not enrolled as a student in this lesson"
+msgstr "אינכם רשומים כתלמידים בשיעור הזה"
+
+#: lib/server_messages.dart:14
+msgid "You are not enrolled in this class"
+msgstr "אינכם רשומים לקבוצת הלימוד הזו"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/school_year_banner.dart:31
@@ -2442,15 +2957,47 @@ msgstr ""
 "מוצגת שנת הלימודים {year}, שאינה השנה הנוכחית. ייתכן שהנתונים לא ייראו "
 "מדויקים (למשל, תלמידים שעזבו את בית הספר לא יופיעו בשנים קודמות)."
 
-#: lib/screens/student_homework_section.dart:226
+#: lib/screens/student_homework_section.dart:227
 msgid "You can use this section to record your own homework."
 msgstr "בחלק זה אפשר לרשום שיעורי בית בעצמך."
 
-#: lib/screens/insights_screen.dart:141
+#: lib/server_messages.dart:14
+msgid "You cannot delete your own account"
+msgstr "אי אפשר למחוק את החשבון שלכם"
+
+#: lib/server_messages.dart:14
+msgid "You do not have access to this report."
+msgstr "אין לכם גישה לתעודה הזו."
+
+#: lib/server_messages.dart:14
+msgid "You do not have access to this student's profile."
+msgstr "אין לכם גישה לפרופיל של התלמיד הזה."
+
+#: lib/server_messages.dart:14
+msgid "You do not have access to this student's reports."
+msgstr "אין לכם גישה לתעודות של התלמיד הזה."
+
+#: lib/server_messages.dart:14
+msgid "You do not hold that role"
+msgstr "אין לכם את התפקיד הזה"
+
+#: lib/screens/insights_screen.dart:142 lib/server_messages.dart:14
 msgid "You don't have access to Insights."
 msgstr "אין לך הרשאה לתובנות."
 
-#: lib/screens/data_family_edit_screen.dart:183
+#: lib/server_messages.dart:14
+msgid "You don't have access to this class."
+msgstr "אין לכם גישה לקבוצת הלימוד הזו."
+
+#: lib/server_messages.dart:14
+msgid "You don't have access to this form group."
+msgstr "אין לכם גישה לכיתת האם הזו."
+
+#: lib/server_messages.dart:14
+msgid "You don't have access to this insight."
+msgstr "אין לכם גישה לתובנה הזו."
+
+#: lib/screens/data_family_edit_screen.dart:184
 msgid ""
 "You have already submitted a request, which is awaiting review by an "
 "administrator. You can still make changes below, but your data won't appear "
@@ -2459,9 +3006,9 @@ msgstr ""
 "כבר נשלחה בקשה, והיא ממתינה לבדיקה של מנהל מערכת. עדיין אפשר לבצע שינויים "
 "למטה, אך הנתונים יופיעו במערכת רק לאחר הטיפול בבקשה."
 
-#: lib/screens/data_finance_edit_screen.dart:197
-#: lib/screens/data_medical_edit_screen.dart:354
-#: lib/screens/data_personal_edit_screen.dart:420
+#: lib/screens/data_finance_edit_screen.dart:198
+#: lib/screens/data_medical_edit_screen.dart:355
+#: lib/screens/data_personal_edit_screen.dart:421
 msgid ""
 "You have already submitted a request, which is awaiting review by an "
 "administrator. You can still make changes below."
@@ -2469,7 +3016,13 @@ msgstr ""
 "כבר נשלחה בקשה, והיא ממתינה לבדיקה של מנהל מערכת. עדיין אפשר לבצע שינויים "
 "למטה."
 
-#: lib/screens/data_updates_screen.dart:175
+#: lib/screens/login_screen.dart:143
+msgid ""
+"You're signed in, but this device couldn't save your sign-in. Please try "
+"again."
+msgstr "התחברתם, אבל המכשיר הזה לא הצליח לשמור את ההתחברות. נסו שוב."
+
+#: lib/screens/data_updates_screen.dart:176
 msgid "Your data is up to date."
 msgstr "הנתונים שלך מעודכנים."
 
@@ -2484,6 +3037,23 @@ msgid ""
 msgstr ""
 "שם המשתמש האחרון ושלוש כתובות בתי הספר האחרונות שבהן השתמשת, כדי שלא יהיה "
 "צורך להקליד אותן שוב"
+
+#: lib/server_messages.dart:14
+msgid ""
+"Your request was completed successfully. An administrator will process your "
+"request as soon as possible. You will not see the updated data in the system"
+" until it has been processed."
+msgstr ""
+"הבקשה שלכם הושלמה בהצלחה. מנהל יטפל בה בהקדם האפשרי. הנתונים המעודכנים לא "
+"יופיעו במערכת עד שהבקשה תטופל."
+
+#: lib/server_messages.dart:14
+msgid ""
+"Your request was submitted, but the new condition wasn't saved — both a name"
+" and a risk level are required to add one."
+msgstr ""
+"הבקשה נשלחה, אבל המצב הרפואי החדש לא נשמר: כדי להוסיף אותו נדרשים שם ורמת "
+"סיכון."
 
 #: lib/screens/about_screen.dart:310
 msgid "Your rights and questions"
@@ -2500,7 +3070,7 @@ msgstr ""
 "יש לפנות לממונה על הגנת המידע בבית הספר. לשאלות על האפליקציה עצמה: {email}."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/impersonate_user_screen.dart:110
+#: lib/screens/impersonate_user_screen.dart:112
 msgid "Your session will be switched to {name} ({role})."
 msgstr "ההפעלה שלך תועבר אל {name} ({role})."
 
@@ -2508,9 +3078,33 @@ msgstr "ההפעלה שלך תועבר אל {name} ({role})."
 msgid "a previous year"
 msgstr "שנה קודמת"
 
-#: lib/screens/about_screen.dart:176
+#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:231
 msgid "an app for Gibbon™"
 msgstr "אפליקציה ל-Gibbon™"
+
+#: lib/server_messages.dart:14
+msgid "at least one number"
+msgstr "לפחות ספרה אחת"
+
+#: lib/server_messages.dart:14
+msgid "at least one punctuation mark or space"
+msgstr "לפחות סימן פיסוק אחד או רווח"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/server_messages.dart:155
+msgid "at least {count} character"
+msgid_plural "at least {count} characters"
+msgstr[0] "לפחות תו אחד"
+msgstr[1] "לפחות {count} תווים"
+
+#: lib/server_messages.dart:14
+msgid "both an uppercase and a lowercase letter"
+msgstr "אות גדולה ואות קטנה"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/school_url_screen.dart:302
+msgid "e.g. {example}"
+msgstr "לדוגמה {example}"
 
 #: lib/screens/log_behaviour_screen.dart:342
 #: lib/screens/log_behaviour_screen.dart:359
@@ -2518,19 +3112,27 @@ msgstr "אפליקציה ל-Gibbon™"
 msgid "optional"
 msgstr "אופציונלי"
 
-#: lib/screens/user_edit_screen.dart:861
+#: lib/screens/login_screen.dart:295
+msgid "or"
+msgstr "או"
+
+#: lib/screens/school_url_screen.dart:287
+msgid "or enter a URL"
+msgstr "או הזינו כתובת"
+
+#: lib/screens/user_edit_screen.dart:862
 msgid "primary"
 msgstr "ראשי"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1634
+#: lib/screens/insights_screen.dart:1635
 msgid "recorded by {count} staff member"
 msgid_plural "recorded by {count} staff members"
 msgstr[0] "אנשי צוות שרשמו: {count}"
 msgstr[1] "אנשי צוות שרשמו: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1444
+#: lib/screens/insights_screen.dart:1445
 msgid "since {date}"
 msgstr "מאז {date}"
 
@@ -2539,305 +3141,305 @@ msgstr "מאז {date}"
 msgid "until {time}"
 msgstr "עד {time}"
 
-#: lib/screens/insights_screen.dart:3151
+#: lib/screens/insights_screen.dart:3152
 msgid "uses the app"
 msgstr "משתמש באפליקציה"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:247
+#: lib/screens/student_attendance_screen.dart:248
 msgid "{absent} absent of {total} sessions recorded"
 msgstr "{absent} היעדרויות מתוך {total} שיעורים שנרשמו"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1448
+#: lib/screens/insights_screen.dart:1449
 msgid "{count} absence"
 msgid_plural "{count} absences"
 msgstr[0] "היעדרויות: {count}"
 msgstr[1] "היעדרויות: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1180 lib/screens/insights_screen.dart:723
+#: lib/screens/dashboard_screen.dart:1181 lib/screens/insights_screen.dart:724
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} נעדר"
 msgstr[1] "{count} נעדרים"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2490 lib/screens/insights_screen.dart:2682
+#: lib/screens/insights_screen.dart:2491 lib/screens/insights_screen.dart:2683
 msgid "{count} application"
 msgid_plural "{count} applications"
 msgstr[0] "בקשות: {count}"
 msgstr[1] "בקשות: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:463
+#: lib/screens/homework_calendar_screen.dart:464
 msgid "{count} assess."
 msgid_plural "{count} assess."
 msgstr[0] "{count} הערכה"
 msgstr[1] "{count} הערכות"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/class_markbook_screen.dart:142
-#: lib/screens/student_grades_screen.dart:156
+#: lib/screens/class_markbook_screen.dart:143
+#: lib/screens/student_grades_screen.dart:157
 msgid "{count} assessment"
 msgid_plural "{count} assessments"
 msgstr[0] "{count} הערכה"
 msgstr[1] "{count} הערכות"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/course_manage_list_screen.dart:143
-#: lib/screens/courses_screen.dart:185 lib/screens/enter_marks_screen.dart:256
+#: lib/screens/course_manage_list_screen.dart:144
+#: lib/screens/courses_screen.dart:186 lib/screens/enter_marks_screen.dart:257
 msgid "{count} class"
 msgid_plural "{count} classes"
 msgstr[0] "קבוצת לימוד אחת"
 msgstr[1] "{count} קבוצות לימוד"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1118
+#: lib/screens/dashboard_screen.dart:1119
 msgid "{count} class remaining · {done} done"
 msgid_plural "{count} classes remaining · {done} done"
 msgstr[0] "נותר שיעור אחד · הסתיימו: {done}"
 msgstr[1] "נותרו {count} שיעורים · הסתיימו: {done}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1120
+#: lib/screens/dashboard_screen.dart:1121
 msgid "{count} class today"
 msgid_plural "{count} classes today"
 msgstr[0] "שיעור אחד היום"
 msgstr[1] "{count} שיעורים היום"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3636
+#: lib/screens/insights_screen.dart:3637
 msgid "{count} class with nothing marked"
 msgid_plural "{count} classes with nothing marked"
 msgstr[0] "כיתות ללא ציונים: {count}"
 msgstr[1] "כיתות ללא ציונים: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:363
-#: lib/screens/student_attendance_screen.dart:366
-#: lib/screens/student_attendance_screen.dart:370
+#: lib/screens/student_attendance_screen.dart:364
+#: lib/screens/student_attendance_screen.dart:367
+#: lib/screens/student_attendance_screen.dart:371
 msgid "{count} day"
 msgid_plural "{count} days"
 msgstr[0] "יום אחד"
 msgstr[1] "{count} ימים"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1444
+#: lib/screens/insights_screen.dart:1445
 msgid "{count} day in a row"
 msgid_plural "{count} days in a row"
 msgstr[0] "ימים ברצף: {count}"
 msgstr[1] "ימים ברצף: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:461
+#: lib/screens/homework_calendar_screen.dart:462
 msgid "{count} due"
 msgid_plural "{count} due"
 msgstr[0] "{count} להגשה"
 msgstr[1] "{count} להגשה"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_columns_screen.dart:151
+#: lib/screens/markbook_columns_screen.dart:152
 msgid "{count} entered"
 msgid_plural "{count} entered"
 msgstr[0] "הוזן {count}"
 msgstr[1] "הוזנו {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/facility_list_screen.dart:211
+#: lib/screens/facility_list_screen.dart:212
 msgid "{count} facility"
 msgid_plural "{count} facilities"
 msgstr[0] "חדר אחד"
 msgstr[1] "{count} חדרים"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/family_list_screen.dart:114
-#: lib/screens/insights_screen.dart:2876
+#: lib/screens/family_list_screen.dart:115
+#: lib/screens/insights_screen.dart:2877
 msgid "{count} family"
 msgid_plural "{count} families"
 msgstr[0] "משפחה אחת"
 msgstr[1] "{count} משפחות"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2910
+#: lib/screens/insights_screen.dart:2911
 msgid "{count} family uses the app"
 msgid_plural "{count} families use the app"
 msgstr[0] "משפחות שמשתמשות באפליקציה: {count}"
 msgstr[1] "משפחות שמשתמשות באפליקציה: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1954
+#: lib/screens/insights_screen.dart:1955
 msgid "{count} follow-up"
 msgid_plural "{count} follow-ups"
 msgstr[0] "פעולות המשך: {count}"
 msgstr[1] "פעולות המשך: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/homework_calendar_screen.dart:465
+#: lib/screens/homework_calendar_screen.dart:466
 msgid "{count} item"
 msgid_plural "{count} items"
 msgstr[0] "פריט אחד"
 msgstr[1] "{count} פריטים"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1181
+#: lib/screens/dashboard_screen.dart:1182
 msgid "{count} late"
 msgid_plural "{count} late"
 msgstr[0] "{count} מאחר"
 msgstr[1] "{count} מאחרים"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2336
+#: lib/screens/insights_screen.dart:2337
 msgid "{count} left"
 msgid_plural "{count} left"
 msgstr[0] "עזבו: {count}"
 msgstr[1] "עזבו: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3547 lib/screens/insights_screen.dart:3637
-#: lib/screens/insights_screen.dart:3857
+#: lib/screens/insights_screen.dart:3548 lib/screens/insights_screen.dart:3638
+#: lib/screens/insights_screen.dart:3858
 msgid "{count} missing mark"
 msgid_plural "{count} missing marks"
 msgstr[0] "ציונים חסרים: {count}"
 msgstr[1] "ציונים חסרים: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1114
+#: lib/screens/dashboard_screen.dart:1115
 msgid "{count} more class after this · {total} today"
 msgid_plural "{count} more classes after this · {total} today"
 msgstr[0] "עוד שיעור אחד אחרי זה · {total} היום"
 msgstr[1] "עוד {count} שיעורים אחרי זה · {total} היום"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2510
+#: lib/screens/insights_screen.dart:2511
 msgid "{count} more started but not submitted"
 msgid_plural "{count} more started but not submitted"
 msgstr[0] "התחילו ולא נשלחו: {count}"
 msgstr[1] "התחילו ולא נשלחו: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2060
+#: lib/screens/insights_screen.dart:2061
 msgid "{count} negative record"
 msgid_plural "{count} negative records"
 msgstr[0] "רשומות שליליות: {count}"
 msgstr[1] "רשומות שליליות: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2335
+#: lib/screens/insights_screen.dart:2336
 msgid "{count} new"
 msgid_plural "{count} new"
 msgstr[0] "חדשים: {count}"
 msgstr[1] "חדשים: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:376
-#: lib/screens/student_marks_screen.dart:345
-#: lib/screens/student_marks_screen.dart:379
+#: lib/screens/markbook_entry_screen.dart:377
+#: lib/screens/student_marks_screen.dart:346
+#: lib/screens/student_marks_screen.dart:380
 msgid "{count} not saved yet"
 msgid_plural "{count} not saved yet"
 msgstr[0] "{count} לא נשמר"
 msgstr[1] "{count} לא נשמרו"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:448
+#: lib/screens/insights_screen.dart:449
 msgid "{count} not taken"
 msgid_plural "{count} not taken"
 msgstr[0] "לא נבדקו: {count}"
 msgstr[1] "לא נבדקו: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_marks_screen.dart:340
-#: lib/screens/student_marks_screen.dart:378
+#: lib/screens/student_marks_screen.dart:341
+#: lib/screens/student_marks_screen.dart:379
 msgid "{count} of {total} saved"
 msgstr "נשמרו {count} מתוך {total}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/markbook_entry_screen.dart:366
+#: lib/screens/markbook_entry_screen.dart:367
 msgid "{count} of {total} students saved"
 msgstr "נשמרו {count} מתוך {total} תלמידים"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3013
+#: lib/screens/insights_screen.dart:3014
 msgid "{count} parent"
 msgid_plural "{count} parents"
 msgstr[0] "הורים: {count}"
 msgstr[1] "הורים: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2061
+#: lib/screens/insights_screen.dart:2062
 msgid "{count} positive record"
 msgid_plural "{count} positive records"
 msgstr[0] "רשומות חיוביות: {count}"
 msgstr[1] "רשומות חיוביות: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1609 lib/screens/insights_screen.dart:2017
+#: lib/screens/insights_screen.dart:1610 lib/screens/insights_screen.dart:2018
 msgid "{count} record"
 msgid_plural "{count} records"
 msgstr[0] "רשומות: {count}"
 msgstr[1] "רשומות: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:380
+#: lib/screens/student_attendance_screen.dart:381
 msgid "{count} school day in term"
 msgid_plural "{count} school days in term"
 msgstr[0] "יום לימודים אחד במחצית"
 msgstr[1] "{count} ימי לימודים במחצית"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_attendance_screen.dart:379
+#: lib/screens/student_attendance_screen.dart:380
 msgid "{count} school day in the school year"
 msgid_plural "{count} school days in the school year"
 msgstr[0] "יום לימודים אחד בשנת הלימודים"
 msgstr[1] "{count} ימי לימודים בשנת הלימודים"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/facility_list_screen.dart:264
+#: lib/screens/facility_list_screen.dart:265
 msgid "{count} session"
 msgid_plural "{count} sessions"
 msgstr[0] "שיעור אחד"
 msgstr[1] "{count} שיעורים"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/staff_directory_screen.dart:204
-#: lib/screens/staff_manage_list_screen.dart:184
+#: lib/screens/staff_directory_screen.dart:206
+#: lib/screens/staff_manage_list_screen.dart:185
 msgid "{count} staff member"
 msgid_plural "{count} staff members"
 msgstr[0] "איש צוות אחד"
 msgstr[1] "{count} אנשי צוות"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/attendance_screen.dart:219
-#: lib/screens/class_markbook_screen.dart:142
-#: lib/screens/courses_screen.dart:223
+#: lib/screens/attendance_screen.dart:220
+#: lib/screens/class_markbook_screen.dart:143
+#: lib/screens/courses_screen.dart:224
 msgid "{count} student"
 msgid_plural "{count} students"
 msgstr[0] "תלמיד אחד"
 msgstr[1] "{count} תלמידים"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/student_enrolment_list_screen.dart:152
+#: lib/screens/student_enrolment_list_screen.dart:153
 msgid "{count} student enrolled"
 msgid_plural "{count} students enrolled"
 msgstr[0] "תלמיד אחד רשום"
 msgstr[1] "{count} תלמידים רשומים"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2195
+#: lib/screens/insights_screen.dart:2196
 msgid "{count} student enrolled in {year}"
 msgid_plural "{count} students enrolled in {year}"
 msgstr[0] "רשומים ב־{year}: {count}"
 msgstr[1] "רשומים ב־{year}: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:500
+#: lib/screens/insights_screen.dart:501
 msgid "{count} student in registers not taken"
 msgid_plural "{count} students in registers not taken"
 msgstr[0] "תלמידים ברשימות שלא נבדקו: {count}"
 msgstr[1] "תלמידים ברשימות שלא נבדקו: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:2920
+#: lib/screens/insights_screen.dart:2921
 msgid ""
 "{count} student this year is not in a family, so their parents are not "
 "counted."
@@ -2848,80 +3450,80 @@ msgstr[0] "תלמידי השנה שאינם במשפחה: {count}, ולכן הו
 msgstr[1] "תלמידי השנה שאינם במשפחה: {count}, ולכן הוריהם אינם נספרים."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:253
+#: lib/screens/notifications_screen.dart:254
 msgid "{count} time"
 msgid_plural "{count} times"
 msgstr[0] "פעם אחת"
 msgstr[1] "{count} פעמים"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/user_list_screen.dart:332
+#: lib/screens/user_list_screen.dart:333
 msgid "{count} user"
 msgid_plural "{count} users"
 msgstr[0] "משתמש אחד"
 msgstr[1] "{count} משתמשים"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3391 lib/screens/insights_screen.dart:3430
+#: lib/screens/insights_screen.dart:3392 lib/screens/insights_screen.dart:3431
 msgid "{count} with homework"
 msgid_plural "{count} with homework"
 msgstr[0] "עם שיעורי בית: {count}"
 msgstr[1] "עם שיעורי בית: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:100
+#: lib/screens/notifications_screen.dart:101
 msgid "{count}d ago"
 msgstr "לפני {count} ימים"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:99
+#: lib/screens/notifications_screen.dart:100
 msgid "{count}h ago"
 msgstr "לפני {count} שע׳"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:98
+#: lib/screens/notifications_screen.dart:99
 msgid "{count}m ago"
 msgstr "לפני {count} דק׳"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3617
+#: lib/screens/insights_screen.dart:3618
 msgid "{done} of {count} class fully marked"
 msgid_plural "{done} of {count} classes fully marked"
 msgstr[0] "כיתות שהוזנו במלואן: {done} מתוך {count}"
 msgstr[1] "כיתות שהוזנו במלואן: {done} מתוך {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:1811
+#: lib/screens/insights_screen.dart:1812
 msgid "{done} of {count} student with a negative record"
 msgid_plural "{done} of {count} students with a negative record"
 msgstr[0] "תלמידים עם רשומה שלילית: {done} מתוך {count}"
 msgstr[1] "תלמידים עם רשומה שלילית: {done} מתוך {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3497 lib/screens/string_store.dart
+#: lib/screens/insights_screen.dart:3498 lib/screens/string_store.dart
 msgid "{label}: "
 msgstr "{label}: "
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3546
+#: lib/screens/insights_screen.dart:3547
 msgid "{marked} of {count} column marked"
 msgid_plural "{marked} of {count} columns marked"
 msgstr[0] "עמודות שהוזנו: {marked} מתוך {count}"
 msgstr[1] "עמודות שהוזנו: {marked} מתוך {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:3201
+#: lib/screens/insights_screen.dart:3202
 msgid "{planned} of {count} lesson planned"
 msgid_plural "{planned} of {count} lessons planned"
 msgstr[0] "שיעורים מתוכננים: {planned} מתוך {count}"
 msgstr[1] "שיעורים מתוכננים: {planned} מתוך {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/insights_screen.dart:490
+#: lib/screens/insights_screen.dart:491
 msgid "{taken} of {total}"
 msgstr "{taken} מתוך {total}"
 
-#: lib/screens/course_manage_list_screen.dart:283
+#: lib/screens/course_manage_list_screen.dart:284
 msgid "— None —"
 msgstr "— אין —"
 

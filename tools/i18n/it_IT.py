@@ -1049,7 +1049,202 @@ T = {'A punctuation mark or space': 'Un segno di punteggiatura o uno spazio',
  'Signed in before this term': 'Accesso prima di questo periodo',
  'Signed in this school year': "Accesso in quest'anno scolastico",
  'Signed in this term': 'Accesso in questo periodo',
- 'uses the app': "usa l'app"}
+ 'uses the app': "usa l'app",
+ 'A class with this name or short name already exists for this course': 'Esiste già una classe con questo nome o nome breve per questo corso',
+ 'A course with this name already exists this year': "Esiste già un corso con questo nome quest'anno",
+ 'A server error occurred.': 'Si è verificato un errore del server.',
+ 'A server error occurred. Please try again later.': 'Si è verificato un errore del server. Riprova più tardi.',
+ 'A special day already exists on this date': 'Esiste già un giorno speciale in questa data',
+ 'Account is no longer active': 'Questo account non è più attivo',
+ 'App version {version} ({build})': "Versione dell'app {version} ({build})",
+ 'Attendance saved successfully': 'Presenze salvate',
+ 'Class not found': 'Classe non trovata',
+ 'Class not found.': 'Classe non trovata.',
+ 'Clear recent schools?': 'Cancellare le scuole recenti?',
+ 'Connect': 'Connetti',
+ 'Could not connect to server': 'Impossibile connettersi al server',
+ 'Could not get Google credentials': 'Impossibile ottenere le credenziali Google',
+ 'Could not get join link': 'Impossibile ottenere il link per partecipare',
+ 'Could not load children.': 'Impossibile caricare i figli.',
+ 'Could not load data updates.': 'Impossibile caricare gli aggiornamenti dei dati.',
+ 'Could not load family data.': 'Impossibile caricare i dati della famiglia.',
+ 'Could not load finance data.': 'Impossibile caricare i dati finanziari.',
+ 'Could not load invoice detail.': 'Impossibile caricare il dettaglio della fattura.',
+ 'Could not load invoices.': 'Impossibile caricare le fatture.',
+ 'Could not load medical data.': 'Impossibile caricare i dati medici.',
+ 'Could not load message count.': 'Impossibile caricare il numero di messaggi.',
+ 'Could not load messages.': 'Impossibile caricare i messaggi.',
+ 'Could not load personal data.': 'Impossibile caricare i dati personali.',
+ 'Could not load report file.': 'Impossibile caricare il file della pagella.',
+ 'Could not load reports.': 'Impossibile caricare le pagelle.',
+ 'Could not load staff data.': 'Impossibile caricare i dati del personale.',
+ 'Could not submit family data update.': "Impossibile inviare l'aggiornamento dei dati della famiglia.",
+ 'Could not submit finance data update.': "Impossibile inviare l'aggiornamento dei dati finanziari.",
+ 'Could not submit medical data update.': "Impossibile inviare l'aggiornamento dei dati medici.",
+ 'Could not submit personal data update.': "Impossibile inviare l'aggiornamento dei dati personali.",
+ 'Could not submit staff data update.': "Impossibile inviare l'aggiornamento dei dati del personale.",
+ 'Course not found': 'Corso non trovato',
+ 'Duplicate homework records found — please contact your school admin': 'Trovati compiti duplicati: contatta la segreteria della scuola',
+ 'Effort is not on the scale': "L'impegno non è nella scala",
+ 'Enrolment not found': 'Iscrizione non trovata',
+ "Enter your school's Gibbon URL to get started": "Inserisci l'indirizzo Gibbon della tua scuola per iniziare",
+ 'Facility not found': 'Struttura non trovata',
+ 'Family not found': 'Famiglia non trovata',
+ 'First name, surname, preferred name, and role are needed to generate a username': 'Per generare un nome utente servono nome, cognome, nome preferito e ruolo',
+ 'Google email is not verified': "L'email Google non è verificata",
+ 'Google sign-in failed': 'Accesso con Google non riuscito',
+ 'Google sign-in failed on this device ({error})': 'Accesso con Google non riuscito su questo dispositivo ({error})',
+ 'Grade is not on the scale': 'Il voto non è nella scala',
+ 'Invalid credentials': 'Credenziali non valide',
+ 'Invalid or expired Google credentials': 'Credenziali Google non valide o scadute',
+ 'Lesson not found, or not accessible': 'Lezione non trovata o non accessibile',
+ 'Login failed': 'Accesso non riuscito',
+ 'Login not permitted for this account': 'Accesso non consentito per questo account',
+ 'Login not permitted for your role': 'Accesso non consentito per il tuo ruolo',
+ 'Mark must be a number': 'Il voto deve essere un numero',
+ 'More than one account uses this Google email. Please sign in with your username.': 'Più account usano questa email Google. Accedi con il tuo nome utente.',
+ 'No account found': 'Nessun account trovato',
+ 'No active school year': 'Nessun anno scolastico attivo',
+ 'No active school year found': 'Nessun anno scolastico attivo trovato',
+ 'No homework record found to update': 'Nessun compito da aggiornare',
+ 'No matching account found for this Google email': 'Nessun account trovato per questa email Google',
+ 'Not a student in this class': 'Non è uno studente di questa classe',
+ 'Not permitted': 'Non consentito',
+ 'Not permitted to change School Connect settings.': 'Non hai il permesso di modificare le impostazioni di School Connect.',
+ 'Not permitted to enter grades for this class': 'Non hai il permesso di inserire voti per questa classe',
+ 'Not permitted to log behaviour records': 'Non hai il permesso di registrare note di comportamento',
+ 'Not permitted to search students': 'Non hai il permesso di cercare studenti',
+ 'Not permitted to view markbook': 'Non hai il permesso di vedere il registro voti',
+ 'Not permitted to view the master timetable': "Non hai il permesso di vedere l'orario generale",
+ 'Not permitted to view this child': 'Non hai il permesso di vedere questo figlio',
+ 'Not permitted to view this markbook': 'Non hai il permesso di vedere questo registro voti',
+ 'Not permitted to view this student': 'Non hai il permesso di vedere questo studente',
+ 'Only Parent accounts can update family data.': 'Solo gli account dei genitori possono aggiornare i dati della famiglia.',
+ 'Only Parent accounts can update finance data.': 'Solo gli account dei genitori possono aggiornare i dati finanziari.',
+ 'Only Parent accounts can update medical data.': 'Solo gli account dei genitori possono aggiornare i dati medici.',
+ "Only Parent accounts can view children's reports.": 'Solo gli account dei genitori possono vedere le pagelle dei figli.',
+ 'Only Parent accounts can view invoices.': 'Solo gli account dei genitori possono vedere le fatture.',
+ 'Only Staff accounts can update staff data.': 'Solo gli account del personale possono aggiornare i dati del personale.',
+ 'Password must contain {requirements}.': 'La password deve contenere {requirements}.',
+ 'Person not found': 'Persona non trovata',
+ 'Recent': 'Recenti',
+ 'Report file is missing on the server.': 'Il file della pagella non è presente sul server.',
+ 'Report not found.': 'Pagella non trovata.',
+ 'Role not found': 'Ruolo non trovato',
+ 'School URL': 'Indirizzo della scuola',
+ 'School year not found': 'Anno scolastico non trovato',
+ 'Session expired, please log in again': 'Sessione scaduta, accedi di nuovo',
+ 'Sign In': 'Accedi',
+ 'Sign in with Google': 'Accedi con Google',
+ 'Something went wrong while signing in. Please try again.': "Qualcosa è andato storto durante l'accesso. Riprova.",
+ 'Staff member not found': 'Membro del personale non trovato',
+ 'Staff record not found': 'Scheda del personale non trovata',
+ 'Student not found': 'Studente non trovato',
+ 'Student not found in this school year': 'Studente non trovato in questo anno scolastico',
+ 'Student not found or not active': 'Studente non trovato o non attivo',
+ 'Term not found': 'Periodo non trovato',
+ 'Thanks — your data is unchanged, so this has been recorded as reviewed and confirmed correct.': 'Grazie: i tuoi dati non sono cambiati, quindi sono stati registrati come verificati e confermati.',
+ "That Google account isn't linked to a School Connect account yet. Make sure you picked the Google account matching your school email, or sign in with your username and password instead. If this keeps happening, contact your school's admin office.": 'Questo '
+                                                                                                                                                                                                                                                           'account '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'non '
+                                                                                                                                                                                                                                                           'è '
+                                                                                                                                                                                                                                                           'ancora '
+                                                                                                                                                                                                                                                           'collegato '
+                                                                                                                                                                                                                                                           'a '
+                                                                                                                                                                                                                                                           'un '
+                                                                                                                                                                                                                                                           'account '
+                                                                                                                                                                                                                                                           'School '
+                                                                                                                                                                                                                                                           'Connect. '
+                                                                                                                                                                                                                                                           'Assicurati '
+                                                                                                                                                                                                                                                           'di '
+                                                                                                                                                                                                                                                           'aver '
+                                                                                                                                                                                                                                                           'scelto '
+                                                                                                                                                                                                                                                           "l'account "
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'della '
+                                                                                                                                                                                                                                                           'tua '
+                                                                                                                                                                                                                                                           'email '
+                                                                                                                                                                                                                                                           'scolastica, '
+                                                                                                                                                                                                                                                           'oppure '
+                                                                                                                                                                                                                                                           'accedi '
+                                                                                                                                                                                                                                                           'con '
+                                                                                                                                                                                                                                                           'nome '
+                                                                                                                                                                                                                                                           'utente '
+                                                                                                                                                                                                                                                           'e '
+                                                                                                                                                                                                                                                           'password. '
+                                                                                                                                                                                                                                                           'Se '
+                                                                                                                                                                                                                                                           'il '
+                                                                                                                                                                                                                                                           'problema '
+                                                                                                                                                                                                                                                           'continua, '
+                                                                                                                                                                                                                                                           'contatta '
+                                                                                                                                                                                                                                                           'la '
+                                                                                                                                                                                                                                                           'segreteria '
+                                                                                                                                                                                                                                                           'della '
+                                                                                                                                                                                                                                                           'scuola.',
+ 'That email is already in use': 'Questa email è già in uso',
+ 'That roll order is already used in this form group': 'Questo numero di registro è già usato in questo gruppo classe',
+ 'That user could not be found.': 'Utente non trovato.',
+ 'That username is already taken': 'Questo nome utente è già in uso',
+ 'The attendance code "{code}" isn\'t available to your role.': 'Il codice di presenza "{code}" non è disponibile per il tuo ruolo.',
+ 'The school server gave an unexpected answer. Please try again later.': 'Il server della scuola ha dato una risposta inattesa. Riprova più tardi.',
+ 'The selected student could not be found.': 'Lo studente selezionato non è stato trovato.',
+ 'The virtual classroom closed at {time}.': 'La classe virtuale ha chiuso alle {time}.',
+ 'The virtual classroom feature is disabled for this school.': 'La classe virtuale è disattivata per questa scuola.',
+ 'The virtual classroom opens 10 minutes before class starts, at {time}.': "La classe virtuale apre 10 minuti prima dell'inizio della lezione, alle {time}.",
+ 'This account uses two-step verification, which the app does not support yet. Please sign in on the school website.': "Questo account usa la verifica in due passaggi, che l'app non supporta ancora. "
+                                                                                                                       'Accedi dal sito della scuola.',
+ 'This is not an impersonation session.': 'Questa non è una sessione di impersonificazione.',
+ 'This person is already linked to this family': 'Questa persona è già collegata a questa famiglia',
+ 'This person is already staff, or those initials are taken': 'Questa persona fa già parte del personale, oppure queste iniziali sono già in uso',
+ 'This removes every school from the list and signs this device out of them.': "Rimuove tutte le scuole dall'elenco e disconnette questo dispositivo da tutte.",
+ 'This report is not yet available.': 'Questa pagella non è ancora disponibile.',
+ 'This student is already enrolled in this school year': 'Questo studente è già iscritto in questo anno scolastico',
+ 'Those initials are already taken': 'Queste iniziali sono già in uso',
+ 'Timetable not found': 'Orario non trovato',
+ "Too many failed logins: please reset your password on the school website (Forgot Password), or ask your school's Gibbon administrator.": 'Troppi accessi non riusciti: reimposta la password sul '
+                                                                                                                                           'sito della scuola (Hai dimenticato la password?) oppure '
+                                                                                                                                           "rivolgiti all'amministratore Gibbon della scuola.",
+ 'Type must be Positive or Negative.': 'Il tipo deve essere Positivo o Negativo.',
+ 'User not found': 'Utente non trovato',
+ 'Virtual classroom is not configured for this school yet': 'La classe virtuale non è ancora configurata per questa scuola',
+ 'You are already signed in as this user.': "Hai già effettuato l'accesso come questo utente.",
+ 'You are not enrolled as a student in this lesson': 'Non sei iscritto come studente a questa lezione',
+ 'You are not enrolled in this class': 'Non sei iscritto a questa classe',
+ 'You cannot delete your own account': 'Non puoi eliminare il tuo account',
+ 'You do not have access to this report.': 'Non hai accesso a questa pagella.',
+ "You do not have access to this student's profile.": 'Non hai accesso al profilo di questo studente.',
+ "You do not have access to this student's reports.": 'Non hai accesso alle pagelle di questo studente.',
+ 'You do not hold that role': 'Non hai questo ruolo',
+ "You don't have access to this class.": 'Non hai accesso a questa classe.',
+ "You don't have access to this form group.": 'Non hai accesso a questo gruppo classe.',
+ "You don't have access to this insight.": 'Non hai accesso a questa statistica.',
+ "You're signed in, but this device couldn't save your sign-in. Please try again.": "Hai effettuato l'accesso, ma questo dispositivo non è riuscito a salvarlo. Riprova.",
+ "Your request was submitted, but the new condition wasn't saved — both a name and a risk level are required to add one.": 'La richiesta è stata inviata, ma la nuova condizione non è stata salvata: '
+                                                                                                                           'per aggiungerla servono un nome e un livello di rischio.',
+ 'at least one number': 'almeno un numero',
+ 'at least one punctuation mark or space': 'almeno un segno di punteggiatura o uno spazio',
+ 'both an uppercase and a lowercase letter': 'una lettera maiuscola e una minuscola',
+ 'e.g. {example}': 'es. {example}',
+ 'or': 'oppure',
+ 'or enter a URL': 'oppure inserisci un indirizzo',
+ 'Your request was completed successfully. An administrator will process your request as soon as possible. You will not see the updated data in the system until it has been processed.': 'La tua '
+                                                                                                                                                                                          'richiesta è '
+                                                                                                                                                                                          'stata '
+                                                                                                                                                                                          'inviata. Un '
+                                                                                                                                                                                          'amministratore '
+                                                                                                                                                                                          'la '
+                                                                                                                                                                                          'elaborerà '
+                                                                                                                                                                                          'il prima '
+                                                                                                                                                                                          'possibile. '
+                                                                                                                                                                                          'Non vedrai '
+                                                                                                                                                                                          'i dati '
+                                                                                                                                                                                          'aggiornati '
+                                                                                                                                                                                          'nel sistema '
+                                                                                                                                                                                          'finché non '
+                                                                                                                                                                                          'sarà stata '
+                                                                                                                                                                                          'elaborata.',
+ 'Cannot login during maintenance mode.': 'Non è possibile accedere durante la manutenzione.'}
 
 P = {'At least {count} character': ('Almeno {count} carattere', 'Almeno {count} caratteri'),
  'Behaviour records saved for {count} student!': ('Nota di comportamento salvata per {count} studente!', 'Note di comportamento salvate per {count} studenti!'),
@@ -1108,7 +1303,8 @@ P = {'At least {count} character': ('Almeno {count} carattere', 'Almeno {count} 
  '{count} family uses the app': ("{count} famiglia usa l'app", "{count} famiglie usano l'app"),
  '{count} parent': ('{count} genitore', '{count} genitori'),
  '{count} student this year is not in a family, so their parents are not counted.': ("{count} studente di quest'anno non è in nessuna famiglia, quindi i suoi genitori non sono contati.",
-                                                                                     "{count} studenti di quest'anno non sono in nessuna famiglia, quindi i loro genitori non sono contati.")}
+                                                                                     "{count} studenti di quest'anno non sono in nessuna famiglia, quindi i loro genitori non sono contati."),
+ 'at least {count} character': ('almeno {count} carattere', 'almeno {count} caratteri')}
 
 EXTRA = {'Present - Late': 'Presente - In Ritardo', 'Present - Offsite': 'Presente - Fuori Sede',
          'Formative': 'Formativa', 'Summative': 'Sommativa', 'Not Classified': 'Non Classificata'}

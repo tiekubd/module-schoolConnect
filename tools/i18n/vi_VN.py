@@ -1144,7 +1144,215 @@ T = {'A punctuation mark or space': 'Một dấu câu hoặc khoảng trắng',
  'Signed in before this term': 'Đăng nhập trước học kỳ này',
  'Signed in this school year': 'Đăng nhập trong năm học này',
  'Signed in this term': 'Đăng nhập trong học kỳ này',
- 'uses the app': 'dùng ứng dụng'}
+ 'uses the app': 'dùng ứng dụng',
+ 'A class with this name or short name already exists for this course': 'Môn học này đã có lớp học trùng tên hoặc tên viết tắt',
+ 'A course with this name already exists this year': 'Năm nay đã có môn học trùng tên',
+ 'A server error occurred.': 'Đã xảy ra lỗi máy chủ.',
+ 'A server error occurred. Please try again later.': 'Đã xảy ra lỗi máy chủ. Vui lòng thử lại sau.',
+ 'A special day already exists on this date': 'Ngày này đã có ngày đặc biệt',
+ 'Account is no longer active': 'Tài khoản này không còn hoạt động',
+ 'App version {version} ({build})': 'Phiên bản ứng dụng {version} ({build})',
+ 'Attendance saved successfully': 'Đã lưu điểm danh',
+ 'Class not found': 'Không tìm thấy lớp học',
+ 'Class not found.': 'Không tìm thấy lớp học.',
+ 'Clear recent schools?': 'Xóa danh sách trường gần đây?',
+ 'Connect': 'Kết nối',
+ 'Could not connect to server': 'Không thể kết nối với máy chủ',
+ 'Could not get Google credentials': 'Không thể lấy thông tin đăng nhập Google',
+ 'Could not get join link': 'Không thể lấy liên kết tham gia',
+ 'Could not load children.': 'Không thể tải danh sách con.',
+ 'Could not load data updates.': 'Không thể tải các cập nhật dữ liệu.',
+ 'Could not load family data.': 'Không thể tải dữ liệu gia đình.',
+ 'Could not load finance data.': 'Không thể tải dữ liệu tài chính.',
+ 'Could not load invoice detail.': 'Không thể tải chi tiết hóa đơn.',
+ 'Could not load invoices.': 'Không thể tải hóa đơn.',
+ 'Could not load medical data.': 'Không thể tải dữ liệu y tế.',
+ 'Could not load message count.': 'Không thể tải số lượng tin nhắn.',
+ 'Could not load messages.': 'Không thể tải tin nhắn.',
+ 'Could not load personal data.': 'Không thể tải dữ liệu cá nhân.',
+ 'Could not load report file.': 'Không thể tải tệp phiếu báo điểm.',
+ 'Could not load reports.': 'Không thể tải phiếu báo điểm.',
+ 'Could not load staff data.': 'Không thể tải dữ liệu nhân viên.',
+ 'Could not submit family data update.': 'Không thể gửi cập nhật dữ liệu gia đình.',
+ 'Could not submit finance data update.': 'Không thể gửi cập nhật dữ liệu tài chính.',
+ 'Could not submit medical data update.': 'Không thể gửi cập nhật dữ liệu y tế.',
+ 'Could not submit personal data update.': 'Không thể gửi cập nhật dữ liệu cá nhân.',
+ 'Could not submit staff data update.': 'Không thể gửi cập nhật dữ liệu nhân viên.',
+ 'Course not found': 'Không tìm thấy môn học',
+ 'Duplicate homework records found — please contact your school admin': 'Phát hiện bài tập về nhà bị trùng: vui lòng liên hệ văn phòng nhà trường',
+ 'Effort is not on the scale': 'Mức nỗ lực không có trong thang điểm',
+ 'Enrolment not found': 'Không tìm thấy thông tin nhập học',
+ "Enter your school's Gibbon URL to get started": 'Nhập địa chỉ Gibbon của trường để bắt đầu',
+ 'Facility not found': 'Không tìm thấy phòng',
+ 'Family not found': 'Không tìm thấy gia đình',
+ 'First name, surname, preferred name, and role are needed to generate a username': 'Cần tên, họ, tên thường gọi và vai trò để tạo tên đăng nhập',
+ 'Google email is not verified': 'Email Google chưa được xác minh',
+ 'Google sign-in failed': 'Đăng nhập bằng Google không thành công',
+ 'Google sign-in failed on this device ({error})': 'Đăng nhập bằng Google không thành công trên thiết bị này ({error})',
+ 'Grade is not on the scale': 'Điểm không có trong thang điểm',
+ 'Invalid credentials': 'Thông tin đăng nhập không hợp lệ',
+ 'Invalid or expired Google credentials': 'Thông tin đăng nhập Google không hợp lệ hoặc đã hết hạn',
+ 'Lesson not found, or not accessible': 'Không tìm thấy bài học hoặc không thể truy cập',
+ 'Login failed': 'Đăng nhập không thành công',
+ 'Login not permitted for this account': 'Tài khoản này không được phép đăng nhập',
+ 'Login not permitted for your role': 'Vai trò của bạn không được phép đăng nhập',
+ 'Mark must be a number': 'Điểm phải là một số',
+ 'More than one account uses this Google email. Please sign in with your username.': 'Có nhiều tài khoản dùng email Google này. Vui lòng đăng nhập bằng tên đăng nhập.',
+ 'No account found': 'Không tìm thấy tài khoản',
+ 'No active school year': 'Không có năm học hiện tại',
+ 'No active school year found': 'Không tìm thấy năm học hiện tại',
+ 'No homework record found to update': 'Không tìm thấy bài tập về nhà để cập nhật',
+ 'No matching account found for this Google email': 'Không tìm thấy tài khoản nào khớp với email Google này',
+ 'Not a student in this class': 'Không phải học sinh của lớp học này',
+ 'Not permitted': 'Không được phép',
+ 'Not permitted to change School Connect settings.': 'Bạn không được phép thay đổi cài đặt của School Connect.',
+ 'Not permitted to enter grades for this class': 'Bạn không được phép nhập điểm cho lớp học này',
+ 'Not permitted to log behaviour records': 'Bạn không được phép ghi nhận hành vi',
+ 'Not permitted to search students': 'Bạn không được phép tìm kiếm học sinh',
+ 'Not permitted to view markbook': 'Bạn không được phép xem sổ điểm',
+ 'Not permitted to view the master timetable': 'Bạn không được phép xem thời khóa biểu chung',
+ 'Not permitted to view this child': 'Bạn không được phép xem thông tin của con này',
+ 'Not permitted to view this markbook': 'Bạn không được phép xem sổ điểm này',
+ 'Not permitted to view this student': 'Bạn không được phép xem học sinh này',
+ 'Only Parent accounts can update family data.': 'Chỉ tài khoản phụ huynh mới cập nhật được dữ liệu gia đình.',
+ 'Only Parent accounts can update finance data.': 'Chỉ tài khoản phụ huynh mới cập nhật được dữ liệu tài chính.',
+ 'Only Parent accounts can update medical data.': 'Chỉ tài khoản phụ huynh mới cập nhật được dữ liệu y tế.',
+ "Only Parent accounts can view children's reports.": 'Chỉ tài khoản phụ huynh mới xem được phiếu báo điểm của con.',
+ 'Only Parent accounts can view invoices.': 'Chỉ tài khoản phụ huynh mới xem được hóa đơn.',
+ 'Only Staff accounts can update staff data.': 'Chỉ tài khoản nhân viên mới cập nhật được dữ liệu nhân viên.',
+ 'Password must contain {requirements}.': 'Mật khẩu phải có {requirements}.',
+ 'Person not found': 'Không tìm thấy người này',
+ 'Recent': 'Gần đây',
+ 'Report file is missing on the server.': 'Thiếu tệp phiếu báo điểm trên máy chủ.',
+ 'Report not found.': 'Không tìm thấy phiếu báo điểm.',
+ 'Role not found': 'Không tìm thấy vai trò',
+ 'School URL': 'Địa chỉ của trường',
+ 'School year not found': 'Không tìm thấy năm học',
+ 'Session expired, please log in again': 'Phiên đã hết hạn, vui lòng đăng nhập lại',
+ 'Sign In': 'Đăng nhập',
+ 'Sign in with Google': 'Đăng nhập bằng Google',
+ 'Something went wrong while signing in. Please try again.': 'Đã xảy ra sự cố khi đăng nhập. Vui lòng thử lại.',
+ 'Staff member not found': 'Không tìm thấy nhân viên',
+ 'Staff record not found': 'Không tìm thấy hồ sơ nhân viên',
+ 'Student not found': 'Không tìm thấy học sinh',
+ 'Student not found in this school year': 'Không tìm thấy học sinh trong năm học này',
+ 'Student not found or not active': 'Không tìm thấy học sinh hoặc học sinh không còn theo học',
+ 'Term not found': 'Không tìm thấy học kỳ',
+ 'Thanks — your data is unchanged, so this has been recorded as reviewed and confirmed correct.': 'Cảm ơn: dữ liệu của bạn không thay đổi, nên đã được ghi nhận là đã xem lại và xác nhận đúng.',
+ "That Google account isn't linked to a School Connect account yet. Make sure you picked the Google account matching your school email, or sign in with your username and password instead. If this keeps happening, contact your school's admin office.": 'Tài '
+                                                                                                                                                                                                                                                           'khoản '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'này '
+                                                                                                                                                                                                                                                           'chưa '
+                                                                                                                                                                                                                                                           'được '
+                                                                                                                                                                                                                                                           'liên '
+                                                                                                                                                                                                                                                           'kết '
+                                                                                                                                                                                                                                                           'với '
+                                                                                                                                                                                                                                                           'tài '
+                                                                                                                                                                                                                                                           'khoản '
+                                                                                                                                                                                                                                                           'School '
+                                                                                                                                                                                                                                                           'Connect. '
+                                                                                                                                                                                                                                                           'Hãy '
+                                                                                                                                                                                                                                                           'chắc '
+                                                                                                                                                                                                                                                           'rằng '
+                                                                                                                                                                                                                                                           'bạn '
+                                                                                                                                                                                                                                                           'đã '
+                                                                                                                                                                                                                                                           'chọn '
+                                                                                                                                                                                                                                                           'tài '
+                                                                                                                                                                                                                                                           'khoản '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'ứng '
+                                                                                                                                                                                                                                                           'với '
+                                                                                                                                                                                                                                                           'email '
+                                                                                                                                                                                                                                                           'của '
+                                                                                                                                                                                                                                                           'trường, '
+                                                                                                                                                                                                                                                           'hoặc '
+                                                                                                                                                                                                                                                           'đăng '
+                                                                                                                                                                                                                                                           'nhập '
+                                                                                                                                                                                                                                                           'bằng '
+                                                                                                                                                                                                                                                           'tên '
+                                                                                                                                                                                                                                                           'đăng '
+                                                                                                                                                                                                                                                           'nhập '
+                                                                                                                                                                                                                                                           'và '
+                                                                                                                                                                                                                                                           'mật '
+                                                                                                                                                                                                                                                           'khẩu. '
+                                                                                                                                                                                                                                                           'Nếu '
+                                                                                                                                                                                                                                                           'vẫn '
+                                                                                                                                                                                                                                                           'tiếp '
+                                                                                                                                                                                                                                                           'tục '
+                                                                                                                                                                                                                                                           'xảy '
+                                                                                                                                                                                                                                                           'ra, '
+                                                                                                                                                                                                                                                           'hãy '
+                                                                                                                                                                                                                                                           'liên '
+                                                                                                                                                                                                                                                           'hệ '
+                                                                                                                                                                                                                                                           'văn '
+                                                                                                                                                                                                                                                           'phòng '
+                                                                                                                                                                                                                                                           'nhà '
+                                                                                                                                                                                                                                                           'trường.',
+ 'That email is already in use': 'Email này đã được sử dụng',
+ 'That roll order is already used in this form group': 'Số thứ tự này đã được dùng trong lớp chủ nhiệm này',
+ 'That user could not be found.': 'Không tìm thấy người dùng đó.',
+ 'That username is already taken': 'Tên đăng nhập này đã được sử dụng',
+ 'The attendance code "{code}" isn\'t available to your role.': 'Mã điểm danh "{code}" không dành cho vai trò của bạn.',
+ 'The school server gave an unexpected answer. Please try again later.': 'Máy chủ của trường trả lời không như mong đợi. Vui lòng thử lại sau.',
+ 'The selected student could not be found.': 'Không tìm thấy học sinh đã chọn.',
+ 'The virtual classroom closed at {time}.': 'Lớp học trực tuyến đã đóng lúc {time}.',
+ 'The virtual classroom feature is disabled for this school.': 'Lớp học trực tuyến đã bị tắt ở trường này.',
+ 'The virtual classroom opens 10 minutes before class starts, at {time}.': 'Lớp học trực tuyến mở 10 phút trước khi giờ học bắt đầu, lúc {time}.',
+ 'This account uses two-step verification, which the app does not support yet. Please sign in on the school website.': 'Tài khoản này dùng xác minh hai bước, mà ứng dụng chưa hỗ trợ. Vui lòng đăng '
+                                                                                                                       'nhập trên trang web của trường.',
+ 'This is not an impersonation session.': 'Đây không phải phiên đăng nhập dưới danh nghĩa người khác.',
+ 'This person is already linked to this family': 'Người này đã được liên kết với gia đình này',
+ 'This person is already staff, or those initials are taken': 'Người này đã là nhân viên, hoặc chữ cái đầu này đã được dùng',
+ 'This removes every school from the list and signs this device out of them.': 'Thao tác này xóa tất cả các trường khỏi danh sách và đăng xuất thiết bị này khỏi tất cả.',
+ 'This report is not yet available.': 'Phiếu báo điểm này chưa có.',
+ 'This student is already enrolled in this school year': 'Học sinh này đã nhập học trong năm học này',
+ 'Those initials are already taken': 'Chữ cái đầu này đã được dùng',
+ 'Timetable not found': 'Không tìm thấy thời khóa biểu',
+ "Too many failed logins: please reset your password on the school website (Forgot Password), or ask your school's Gibbon administrator.": 'Đăng nhập không thành công quá nhiều lần: hãy đặt lại mật '
+                                                                                                                                           'khẩu trên trang web của trường (Quên mật khẩu?) hoặc hỏi '
+                                                                                                                                           'quản trị viên Gibbon của trường.',
+ 'Type must be Positive or Negative.': 'Loại phải là Tích cực hoặc Tiêu cực.',
+ 'User not found': 'Không tìm thấy người dùng',
+ 'Virtual classroom is not configured for this school yet': 'Lớp học trực tuyến chưa được thiết lập cho trường này',
+ 'You are already signed in as this user.': 'Bạn đã đăng nhập với tư cách người dùng này.',
+ 'You are not enrolled as a student in this lesson': 'Bạn không có tên là học sinh trong bài học này',
+ 'You are not enrolled in this class': 'Bạn không có tên trong lớp học này',
+ 'You cannot delete your own account': 'Bạn không thể xóa tài khoản của chính mình',
+ 'You do not have access to this report.': 'Bạn không có quyền truy cập phiếu báo điểm này.',
+ "You do not have access to this student's profile.": 'Bạn không có quyền truy cập hồ sơ của học sinh này.',
+ "You do not have access to this student's reports.": 'Bạn không có quyền truy cập phiếu báo điểm của học sinh này.',
+ 'You do not hold that role': 'Bạn không có vai trò đó',
+ "You don't have access to this class.": 'Bạn không có quyền truy cập lớp học này.',
+ "You don't have access to this form group.": 'Bạn không có quyền truy cập lớp chủ nhiệm này.',
+ "You don't have access to this insight.": 'Bạn không có quyền truy cập thống kê này.',
+ "You're signed in, but this device couldn't save your sign-in. Please try again.": 'Bạn đã đăng nhập, nhưng thiết bị này không lưu được thông tin đăng nhập. Vui lòng thử lại.',
+ "Your request was submitted, but the new condition wasn't saved — both a name and a risk level are required to add one.": 'Yêu cầu đã được gửi, nhưng bệnh lý mới chưa được lưu: cần cả tên và mức độ '
+                                                                                                                           'rủi ro để thêm.',
+ 'at least one number': 'ít nhất một chữ số',
+ 'at least one punctuation mark or space': 'ít nhất một dấu câu hoặc khoảng trắng',
+ 'both an uppercase and a lowercase letter': 'chữ hoa và chữ thường',
+ 'e.g. {example}': 'vd: {example}',
+ 'or': 'hoặc',
+ 'or enter a URL': 'hoặc nhập địa chỉ',
+ 'The selected column does not exist, or you do not have access to it.': 'Cột đã chọn không tồn tại, hoặc bạn không có quyền truy cập.',
+ 'Your request was completed successfully. An administrator will process your request as soon as possible. You will not see the updated data in the system until it has been processed.': 'Yêu cầu của '
+                                                                                                                                                                                          'bạn đã được '
+                                                                                                                                                                                          'gửi thành '
+                                                                                                                                                                                          'công. Quản '
+                                                                                                                                                                                          'trị viên sẽ '
+                                                                                                                                                                                          'xử lý sớm '
+                                                                                                                                                                                          'nhất có '
+                                                                                                                                                                                          'thể. Bạn sẽ '
+                                                                                                                                                                                          'không thấy '
+                                                                                                                                                                                          'dữ liệu đã '
+                                                                                                                                                                                          'cập nhật '
+                                                                                                                                                                                          'trong hệ '
+                                                                                                                                                                                          'thống cho '
+                                                                                                                                                                                          'đến khi yêu '
+                                                                                                                                                                                          'cầu được xử '
+                                                                                                                                                                                          'lý.',
+ 'Cannot login during maintenance mode.': 'Không thể đăng nhập trong thời gian bảo trì.'}
 
 P = {'All {count} class done for today': ('Đã xong cả {count} tiết học hôm nay',),
  'At least {count} character': ('Ít nhất {count} ký tự',),
@@ -1202,7 +1410,8 @@ P = {'All {count} class done for today': ('Đã xong cả {count} tiết học h
  '{count} follow-up': ('{count} lần theo dõi tiếp',),
  '{count} family uses the app': ('{count} gia đình dùng ứng dụng',),
  '{count} parent': ('{count} phụ huynh',),
- '{count} student this year is not in a family, so their parents are not counted.': ('{count} học sinh năm nay không thuộc gia đình nào, nên phụ huynh của các em không được tính.',)}
+ '{count} student this year is not in a family, so their parents are not counted.': ('{count} học sinh năm nay không thuộc gia đình nào, nên phụ huynh của các em không được tính.',),
+ 'at least {count} character': ('ít nhất {count} ký tự',)}
 
 EXTRA = {'Present - Late': 'Có mặt - Đi muộn', 'Present - Offsite': 'Có mặt - Ngoài trường',
          'Formative': 'Thường xuyên', 'Summative': 'Định kỳ', 'Not Classified': 'Chưa phân loại'}

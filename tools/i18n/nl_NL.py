@@ -1052,7 +1052,188 @@ T = {'A punctuation mark or space': 'Een leesteken of een spatie',
  'Signed in before this term': 'Ingelogd vóór deze periode',
  'Signed in this school year': 'Ingelogd dit schooljaar',
  'Signed in this term': 'Ingelogd deze periode',
- 'uses the app': 'gebruikt de app'}
+ 'uses the app': 'gebruikt de app',
+ 'A class with this name or short name already exists for this course': 'Er bestaat al een lesgroep met deze naam of korte naam voor dit vak',
+ 'A course with this name already exists this year': 'Er bestaat dit jaar al een vak met deze naam',
+ 'A server error occurred.': 'Er is een fout opgetreden op de server.',
+ 'A server error occurred. Please try again later.': 'Er is een fout opgetreden op de server. Probeer het later opnieuw.',
+ 'A special day already exists on this date': 'Er bestaat al een speciale dag op deze datum',
+ 'Account is no longer active': 'Dit account is niet meer actief',
+ 'App version {version} ({build})': 'Appversie {version} ({build})',
+ 'Attendance saved successfully': 'Aanwezigheid opgeslagen',
+ 'Class not found': 'Lesgroep niet gevonden',
+ 'Class not found.': 'Lesgroep niet gevonden.',
+ 'Clear recent schools?': 'Recente scholen wissen?',
+ 'Connect': 'Verbinden',
+ 'Could not connect to server': 'Kan geen verbinding maken met de server',
+ 'Could not get Google credentials': 'Kan de Google-inloggegevens niet ophalen',
+ 'Could not get join link': 'Kan de link om deel te nemen niet ophalen',
+ 'Could not load children.': 'Kan de kinderen niet laden.',
+ 'Could not load data updates.': 'Kan de gegevensupdates niet laden.',
+ 'Could not load family data.': 'Kan de gezinsgegevens niet laden.',
+ 'Could not load finance data.': 'Kan de financiële gegevens niet laden.',
+ 'Could not load invoice detail.': 'Kan de factuurgegevens niet laden.',
+ 'Could not load invoices.': 'Kan de facturen niet laden.',
+ 'Could not load medical data.': 'Kan de medische gegevens niet laden.',
+ 'Could not load message count.': 'Kan het aantal berichten niet laden.',
+ 'Could not load messages.': 'Kan de berichten niet laden.',
+ 'Could not load personal data.': 'Kan de persoonsgegevens niet laden.',
+ 'Could not load report file.': 'Kan het rapportbestand niet laden.',
+ 'Could not load reports.': 'Kan de rapporten niet laden.',
+ 'Could not load staff data.': 'Kan de personeelsgegevens niet laden.',
+ 'Could not submit family data update.': 'Kan de update van de gezinsgegevens niet versturen.',
+ 'Could not submit finance data update.': 'Kan de update van de financiële gegevens niet versturen.',
+ 'Could not submit medical data update.': 'Kan de update van de medische gegevens niet versturen.',
+ 'Could not submit personal data update.': 'Kan de update van de persoonsgegevens niet versturen.',
+ 'Could not submit staff data update.': 'Kan de update van de personeelsgegevens niet versturen.',
+ 'Course not found': 'Vak niet gevonden',
+ 'Duplicate homework records found — please contact your school admin': 'Dubbel huiswerk gevonden: neem contact op met de schooladministratie',
+ 'Effort is not on the scale': 'De inzet staat niet op de schaal',
+ 'Enrolment not found': 'Inschrijving niet gevonden',
+ "Enter your school's Gibbon URL to get started": 'Voer het Gibbon-adres van je school in om te beginnen',
+ 'Facility not found': 'Lesruimte niet gevonden',
+ 'Family not found': 'Gezin niet gevonden',
+ 'First name, surname, preferred name, and role are needed to generate a username': 'Voornaam, achternaam, roepnaam en rol zijn nodig om een gebruikersnaam te maken',
+ 'Google email is not verified': 'Het Google-e-mailadres is niet geverifieerd',
+ 'Google sign-in failed': 'Inloggen met Google is mislukt',
+ 'Google sign-in failed on this device ({error})': 'Inloggen met Google is mislukt op dit apparaat ({error})',
+ 'Grade is not on the scale': 'Het cijfer staat niet op de schaal',
+ 'Invalid credentials': 'Ongeldige inloggegevens',
+ 'Invalid or expired Google credentials': 'Ongeldige of verlopen Google-inloggegevens',
+ 'Lesson not found, or not accessible': 'Les niet gevonden of niet toegankelijk',
+ 'Login failed': 'Inloggen mislukt',
+ 'Login not permitted for this account': 'Inloggen is niet toegestaan voor dit account',
+ 'Login not permitted for your role': 'Inloggen is niet toegestaan voor je rol',
+ 'Mark must be a number': 'Het cijfer moet een getal zijn',
+ 'More than one account uses this Google email. Please sign in with your username.': 'Meer dan één account gebruikt dit Google-e-mailadres. Log in met je gebruikersnaam.',
+ 'No account found': 'Geen account gevonden',
+ 'No active school year': 'Geen actief schooljaar',
+ 'No active school year found': 'Geen actief schooljaar gevonden',
+ 'No homework record found to update': 'Geen huiswerk gevonden om bij te werken',
+ 'No matching account found for this Google email': 'Geen account gevonden met dit Google-e-mailadres',
+ 'Not a student in this class': 'Geen leerling van deze lesgroep',
+ 'Not permitted': 'Niet toegestaan',
+ 'Not permitted to change School Connect settings.': 'Je mag de instellingen van School Connect niet wijzigen.',
+ 'Not permitted to enter grades for this class': 'Je mag geen cijfers invoeren voor deze lesgroep',
+ 'Not permitted to log behaviour records': 'Je mag geen gedrag registreren',
+ 'Not permitted to search students': 'Je mag geen leerlingen zoeken',
+ 'Not permitted to view markbook': 'Je mag de cijferlijst niet bekijken',
+ 'Not permitted to view the master timetable': 'Je mag het algemene lesrooster niet bekijken',
+ 'Not permitted to view this child': 'Je mag dit kind niet bekijken',
+ 'Not permitted to view this markbook': 'Je mag deze cijferlijst niet bekijken',
+ 'Not permitted to view this student': 'Je mag deze leerling niet bekijken',
+ 'Only Parent accounts can update family data.': 'Alleen ouderaccounts kunnen gezinsgegevens bijwerken.',
+ 'Only Parent accounts can update finance data.': 'Alleen ouderaccounts kunnen financiële gegevens bijwerken.',
+ 'Only Parent accounts can update medical data.': 'Alleen ouderaccounts kunnen medische gegevens bijwerken.',
+ "Only Parent accounts can view children's reports.": 'Alleen ouderaccounts kunnen de rapporten van kinderen bekijken.',
+ 'Only Parent accounts can view invoices.': 'Alleen ouderaccounts kunnen facturen bekijken.',
+ 'Only Staff accounts can update staff data.': 'Alleen personeelsaccounts kunnen personeelsgegevens bijwerken.',
+ 'Password must contain {requirements}.': 'Het wachtwoord moet {requirements} bevatten.',
+ 'Person not found': 'Persoon niet gevonden',
+ 'Recent': 'Recent',
+ 'Report file is missing on the server.': 'Het rapportbestand ontbreekt op de server.',
+ 'Report not found.': 'Rapport niet gevonden.',
+ 'Role not found': 'Rol niet gevonden',
+ 'School URL': 'Adres van de school',
+ 'School year not found': 'Schooljaar niet gevonden',
+ 'Session expired, please log in again': 'Sessie verlopen, log opnieuw in',
+ 'Sign In': 'Inloggen',
+ 'Sign in with Google': 'Inloggen met Google',
+ 'Something went wrong while signing in. Please try again.': 'Er ging iets mis bij het inloggen. Probeer het opnieuw.',
+ 'Staff member not found': 'Personeelslid niet gevonden',
+ 'Staff record not found': 'Personeelsgegevens niet gevonden',
+ 'Student not found': 'Leerling niet gevonden',
+ 'Student not found in this school year': 'Leerling niet gevonden in dit schooljaar',
+ 'Student not found or not active': 'Leerling niet gevonden of niet actief',
+ 'Term not found': 'Periode niet gevonden',
+ 'Thanks — your data is unchanged, so this has been recorded as reviewed and confirmed correct.': 'Bedankt: je gegevens zijn ongewijzigd, dus dit is vastgelegd als gecontroleerd en juist bevestigd.',
+ "That Google account isn't linked to a School Connect account yet. Make sure you picked the Google account matching your school email, or sign in with your username and password instead. If this keeps happening, contact your school's admin office.": 'Dat '
+                                                                                                                                                                                                                                                           'Google-account '
+                                                                                                                                                                                                                                                           'is '
+                                                                                                                                                                                                                                                           'nog '
+                                                                                                                                                                                                                                                           'niet '
+                                                                                                                                                                                                                                                           'gekoppeld '
+                                                                                                                                                                                                                                                           'aan '
+                                                                                                                                                                                                                                                           'een '
+                                                                                                                                                                                                                                                           'School '
+                                                                                                                                                                                                                                                           'Connect-account. '
+                                                                                                                                                                                                                                                           'Controleer '
+                                                                                                                                                                                                                                                           'of '
+                                                                                                                                                                                                                                                           'je '
+                                                                                                                                                                                                                                                           'het '
+                                                                                                                                                                                                                                                           'Google-account '
+                                                                                                                                                                                                                                                           'van '
+                                                                                                                                                                                                                                                           'je '
+                                                                                                                                                                                                                                                           'school-e-mailadres '
+                                                                                                                                                                                                                                                           'hebt '
+                                                                                                                                                                                                                                                           'gekozen, '
+                                                                                                                                                                                                                                                           'of '
+                                                                                                                                                                                                                                                           'log '
+                                                                                                                                                                                                                                                           'in '
+                                                                                                                                                                                                                                                           'met '
+                                                                                                                                                                                                                                                           'je '
+                                                                                                                                                                                                                                                           'gebruikersnaam '
+                                                                                                                                                                                                                                                           'en '
+                                                                                                                                                                                                                                                           'wachtwoord. '
+                                                                                                                                                                                                                                                           'Blijft '
+                                                                                                                                                                                                                                                           'dit '
+                                                                                                                                                                                                                                                           'gebeuren, '
+                                                                                                                                                                                                                                                           'neem '
+                                                                                                                                                                                                                                                           'dan '
+                                                                                                                                                                                                                                                           'contact '
+                                                                                                                                                                                                                                                           'op '
+                                                                                                                                                                                                                                                           'met '
+                                                                                                                                                                                                                                                           'de '
+                                                                                                                                                                                                                                                           'administratie '
+                                                                                                                                                                                                                                                           'van '
+                                                                                                                                                                                                                                                           'de '
+                                                                                                                                                                                                                                                           'school.',
+ 'That email is already in use': 'Dat e-mailadres is al in gebruik',
+ 'That roll order is already used in this form group': 'Dat volgnummer is al in gebruik in deze klas',
+ 'That user could not be found.': 'Die gebruiker is niet gevonden.',
+ 'That username is already taken': 'Die gebruikersnaam is al in gebruik',
+ 'The attendance code "{code}" isn\'t available to your role.': 'De aanwezigheidscode ‘{code}’ is niet beschikbaar voor je rol.',
+ 'The school server gave an unexpected answer. Please try again later.': 'De server van de school gaf een onverwacht antwoord. Probeer het later opnieuw.',
+ 'The selected student could not be found.': 'De gekozen leerling is niet gevonden.',
+ 'The virtual classroom closed at {time}.': 'Het virtuele klaslokaal is om {time} gesloten.',
+ 'The virtual classroom feature is disabled for this school.': 'Het virtuele klaslokaal is uitgeschakeld voor deze school.',
+ 'The virtual classroom opens 10 minutes before class starts, at {time}.': 'Het virtuele klaslokaal gaat 10 minuten voor het begin van de les open, om {time}.',
+ 'This account uses two-step verification, which the app does not support yet. Please sign in on the school website.': 'Dit account gebruikt verificatie in twee stappen, wat de app nog niet '
+                                                                                                                       'ondersteunt. Log in op de website van de school.',
+ 'This is not an impersonation session.': 'Dit is geen sessie waarin je als iemand anders bent ingelogd.',
+ 'This person is already linked to this family': 'Deze persoon is al aan dit gezin gekoppeld',
+ 'This person is already staff, or those initials are taken': 'Deze persoon is al personeelslid, of die initialen zijn al in gebruik',
+ 'This removes every school from the list and signs this device out of them.': 'Hiermee worden alle scholen uit de lijst verwijderd en wordt dit apparaat bij allemaal uitgelogd.',
+ 'This report is not yet available.': 'Dit rapport is nog niet beschikbaar.',
+ 'This student is already enrolled in this school year': 'Deze leerling is al ingeschreven in dit schooljaar',
+ 'Those initials are already taken': 'Die initialen zijn al in gebruik',
+ 'Timetable not found': 'Lesrooster niet gevonden',
+ "Too many failed logins: please reset your password on the school website (Forgot Password), or ask your school's Gibbon administrator.": 'Te veel mislukte inlogpogingen: stel je wachtwoord opnieuw '
+                                                                                                                                           'in op de website van de school (Wachtwoord vergeten?) of '
+                                                                                                                                           'vraag het aan de Gibbon-beheerder van je school.',
+ 'Type must be Positive or Negative.': 'Het type moet Positief of Negatief zijn.',
+ 'User not found': 'Gebruiker niet gevonden',
+ 'Virtual classroom is not configured for this school yet': 'Het virtuele klaslokaal is nog niet ingesteld voor deze school',
+ 'You are already signed in as this user.': 'Je bent al ingelogd als deze gebruiker.',
+ 'You are not enrolled as a student in this lesson': 'Je bent niet als leerling ingeschreven voor deze les',
+ 'You are not enrolled in this class': 'Je bent niet ingeschreven in deze lesgroep',
+ 'You cannot delete your own account': 'Je kunt je eigen account niet verwijderen',
+ 'You do not have access to this report.': 'Je hebt geen toegang tot dit rapport.',
+ "You do not have access to this student's profile.": 'Je hebt geen toegang tot het profiel van deze leerling.',
+ "You do not have access to this student's reports.": 'Je hebt geen toegang tot de rapporten van deze leerling.',
+ 'You do not hold that role': 'Je hebt die rol niet',
+ "You don't have access to this class.": 'Je hebt geen toegang tot deze lesgroep.',
+ "You don't have access to this form group.": 'Je hebt geen toegang tot deze klas.',
+ "You don't have access to this insight.": 'Je hebt geen toegang tot dit inzicht.',
+ "You're signed in, but this device couldn't save your sign-in. Please try again.": 'Je bent ingelogd, maar dit apparaat kon je aanmelding niet opslaan. Probeer het opnieuw.',
+ "Your request was submitted, but the new condition wasn't saved — both a name and a risk level are required to add one.": 'Je aanvraag is verstuurd, maar de nieuwe aandoening is niet opgeslagen: om '
+                                                                                                                           'die toe te voegen zijn een naam en een risiconiveau nodig.',
+ 'at least one number': 'minstens één cijfer',
+ 'at least one punctuation mark or space': 'minstens één leesteken of spatie',
+ 'both an uppercase and a lowercase letter': 'een hoofdletter en een kleine letter',
+ 'e.g. {example}': 'bijv. {example}',
+ 'or': 'of',
+ 'or enter a URL': 'of voer een adres in'}
 
 P = {'At least {count} character': ('Minstens {count} teken', 'Minstens {count} tekens'),
  'Behaviour records saved for {count} student!': ('Gedragsnotitie opgeslagen voor {count} leerling!', 'Gedragsnotities opgeslagen voor {count} leerlingen!'),
@@ -1112,7 +1293,8 @@ P = {'At least {count} character': ('Minstens {count} teken', 'Minstens {count} 
  '{count} family uses the app': ('{count} gezin gebruikt de app', '{count} gezinnen gebruiken de app'),
  '{count} parent': ('{count} ouder', '{count} ouders'),
  '{count} student this year is not in a family, so their parents are not counted.': ('{count} leerling van dit schooljaar hoort bij geen gezin, dus de ouders tellen niet mee.',
-                                                                                     '{count} leerlingen van dit schooljaar horen bij geen gezin, dus hun ouders tellen niet mee.')}
+                                                                                     '{count} leerlingen van dit schooljaar horen bij geen gezin, dus hun ouders tellen niet mee.'),
+ 'at least {count} character': ('minstens {count} teken', 'minstens {count} tekens')}
 
 EXTRA = {'Present - Late': 'Aanwezig - te laat', 'Present - Offsite': 'Aanwezig - buiten school',
          'Formative': 'Formatief', 'Summative': 'Summatief', 'Not Classified': 'Niet ingedeeld'}

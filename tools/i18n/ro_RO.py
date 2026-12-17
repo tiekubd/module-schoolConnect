@@ -1032,7 +1032,205 @@ T = {'A punctuation mark or space': 'Un semn de punctuație sau un spațiu',
  'Signed in before this term': 'Conectat înainte de acest semestru',
  'Signed in this school year': 'Conectat în acest an școlar',
  'Signed in this term': 'Conectat în acest semestru',
- 'uses the app': 'folosește aplicația'}
+ 'uses the app': 'folosește aplicația',
+ 'A class with this name or short name already exists for this course': 'Există deja o grupă cu acest nume sau nume scurt la această materie',
+ 'A course with this name already exists this year': 'Există deja o materie cu acest nume în acest an',
+ 'A server error occurred.': 'A apărut o eroare pe server.',
+ 'A server error occurred. Please try again later.': 'A apărut o eroare pe server. Încercați din nou mai târziu.',
+ 'A special day already exists on this date': 'Există deja o zi specială la această dată',
+ 'Account is no longer active': 'Acest cont nu mai este activ',
+ 'App version {version} ({build})': 'Versiunea aplicației {version} ({build})',
+ 'Attendance saved successfully': 'Prezența a fost salvată',
+ 'Class not found': 'Grupa nu a fost găsită',
+ 'Class not found.': 'Grupa nu a fost găsită.',
+ 'Clear recent schools?': 'Ștergeți școlile recente?',
+ 'Connect': 'Conectare',
+ 'Could not connect to server': 'Nu s-a putut face conexiunea cu serverul',
+ 'Could not get Google credentials': 'Nu s-au putut obține datele de autentificare Google',
+ 'Could not get join link': 'Nu s-a putut obține linkul de participare',
+ 'Could not load children.': 'Nu s-au putut încărca copiii.',
+ 'Could not load data updates.': 'Nu s-au putut încărca actualizările de date.',
+ 'Could not load family data.': 'Nu s-au putut încărca datele familiei.',
+ 'Could not load finance data.': 'Nu s-au putut încărca datele financiare.',
+ 'Could not load invoice detail.': 'Nu s-au putut încărca detaliile facturii.',
+ 'Could not load invoices.': 'Nu s-au putut încărca facturile.',
+ 'Could not load medical data.': 'Nu s-au putut încărca datele medicale.',
+ 'Could not load message count.': 'Nu s-a putut încărca numărul de mesaje.',
+ 'Could not load messages.': 'Nu s-au putut încărca mesajele.',
+ 'Could not load personal data.': 'Nu s-au putut încărca datele personale.',
+ 'Could not load report file.': 'Nu s-a putut încărca fișierul raportului.',
+ 'Could not load reports.': 'Nu s-au putut încărca rapoartele.',
+ 'Could not load staff data.': 'Nu s-au putut încărca datele personalului.',
+ 'Could not submit family data update.': 'Nu s-a putut trimite actualizarea datelor familiei.',
+ 'Could not submit finance data update.': 'Nu s-a putut trimite actualizarea datelor financiare.',
+ 'Could not submit medical data update.': 'Nu s-a putut trimite actualizarea datelor medicale.',
+ 'Could not submit personal data update.': 'Nu s-a putut trimite actualizarea datelor personale.',
+ 'Could not submit staff data update.': 'Nu s-a putut trimite actualizarea datelor personalului.',
+ 'Course not found': 'Materia nu a fost găsită',
+ 'Duplicate homework records found — please contact your school admin': 'S-au găsit teme duplicate: contactați secretariatul școlii',
+ 'Effort is not on the scale': 'Efortul nu este pe scală',
+ 'Enrolment not found': 'Înscrierea nu a fost găsită',
+ "Enter your school's Gibbon URL to get started": 'Introduceți adresa Gibbon a școlii pentru a începe',
+ 'Facility not found': 'Spațiul nu a fost găsit',
+ 'Family not found': 'Familia nu a fost găsită',
+ 'First name, surname, preferred name, and role are needed to generate a username': 'Pentru a genera un nume de utilizator sunt necesare prenumele, numele, prenumele preferat și rolul',
+ 'Google email is not verified': 'Adresa de e-mail Google nu este verificată',
+ 'Google sign-in failed': 'Conectarea cu Google a eșuat',
+ 'Google sign-in failed on this device ({error})': 'Conectarea cu Google a eșuat pe acest dispozitiv ({error})',
+ 'Grade is not on the scale': 'Nota nu este pe scală',
+ 'Invalid credentials': 'Date de conectare incorecte',
+ 'Invalid or expired Google credentials': 'Date de autentificare Google incorecte sau expirate',
+ 'Lesson not found, or not accessible': 'Lecția nu a fost găsită sau nu este accesibilă',
+ 'Login failed': 'Conectarea a eșuat',
+ 'Login not permitted for this account': 'Conectarea nu este permisă pentru acest cont',
+ 'Login not permitted for your role': 'Conectarea nu este permisă pentru rolul dvs.',
+ 'Mark must be a number': 'Nota trebuie să fie un număr',
+ 'More than one account uses this Google email. Please sign in with your username.': 'Mai multe conturi folosesc această adresă de e-mail Google. Conectați-vă cu numele de utilizator.',
+ 'No account found': 'Nu s-a găsit niciun cont',
+ 'No active school year': 'Nu există un an școlar activ',
+ 'No active school year found': 'Nu s-a găsit un an școlar activ',
+ 'No homework record found to update': 'Nu s-a găsit nicio temă de actualizat',
+ 'No matching account found for this Google email': 'Nu s-a găsit niciun cont cu această adresă de e-mail Google',
+ 'Not a student in this class': 'Nu este elev în această grupă',
+ 'Not permitted': 'Nu este permis',
+ 'Not permitted to change School Connect settings.': 'Nu aveți permisiunea de a modifica setările School Connect.',
+ 'Not permitted to enter grades for this class': 'Nu aveți permisiunea de a introduce note la această grupă',
+ 'Not permitted to log behaviour records': 'Nu aveți permisiunea de a înregistra comportamentul',
+ 'Not permitted to search students': 'Nu aveți permisiunea de a căuta elevi',
+ 'Not permitted to view markbook': 'Nu aveți permisiunea de a vedea catalogul',
+ 'Not permitted to view the master timetable': 'Nu aveți permisiunea de a vedea orarul general',
+ 'Not permitted to view this child': 'Nu aveți permisiunea de a vedea acest copil',
+ 'Not permitted to view this markbook': 'Nu aveți permisiunea de a vedea acest catalog',
+ 'Not permitted to view this student': 'Nu aveți permisiunea de a vedea acest elev',
+ 'Only Parent accounts can update family data.': 'Doar conturile de părinți pot actualiza datele familiei.',
+ 'Only Parent accounts can update finance data.': 'Doar conturile de părinți pot actualiza datele financiare.',
+ 'Only Parent accounts can update medical data.': 'Doar conturile de părinți pot actualiza datele medicale.',
+ "Only Parent accounts can view children's reports.": 'Doar conturile de părinți pot vedea rapoartele copiilor.',
+ 'Only Parent accounts can view invoices.': 'Doar conturile de părinți pot vedea facturile.',
+ 'Only Staff accounts can update staff data.': 'Doar conturile de personal pot actualiza datele personalului.',
+ 'Password must contain {requirements}.': 'Parola trebuie să conțină {requirements}.',
+ 'Person not found': 'Persoana nu a fost găsită',
+ 'Recent': 'Recente',
+ 'Report file is missing on the server.': 'Fișierul raportului lipsește de pe server.',
+ 'Report not found.': 'Raportul nu a fost găsit.',
+ 'Role not found': 'Rolul nu a fost găsit',
+ 'School URL': 'Adresa școlii',
+ 'School year not found': 'Anul școlar nu a fost găsit',
+ 'Session expired, please log in again': 'Sesiunea a expirat, conectați-vă din nou',
+ 'Sign In': 'Conectare',
+ 'Sign in with Google': 'Conectare cu Google',
+ 'Something went wrong while signing in. Please try again.': 'Ceva nu a mers bine la conectare. Încercați din nou.',
+ 'Staff member not found': 'Membrul personalului nu a fost găsit',
+ 'Staff record not found': 'Fișa de personal nu a fost găsită',
+ 'Student not found': 'Elevul nu a fost găsit',
+ 'Student not found in this school year': 'Elevul nu a fost găsit în acest an școlar',
+ 'Student not found or not active': 'Elevul nu a fost găsit sau nu este activ',
+ 'Term not found': 'Semestrul nu a fost găsit',
+ 'Thanks — your data is unchanged, so this has been recorded as reviewed and confirmed correct.': 'Mulțumim: datele dvs. nu s-au schimbat, așa că au fost înregistrate ca verificate și confirmate '
+                                                                                                  'drept corecte.',
+ "That Google account isn't linked to a School Connect account yet. Make sure you picked the Google account matching your school email, or sign in with your username and password instead. If this keeps happening, contact your school's admin office.": 'Acest '
+                                                                                                                                                                                                                                                           'cont '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'nu '
+                                                                                                                                                                                                                                                           'este '
+                                                                                                                                                                                                                                                           'încă '
+                                                                                                                                                                                                                                                           'legat '
+                                                                                                                                                                                                                                                           'de '
+                                                                                                                                                                                                                                                           'un '
+                                                                                                                                                                                                                                                           'cont '
+                                                                                                                                                                                                                                                           'School '
+                                                                                                                                                                                                                                                           'Connect. '
+                                                                                                                                                                                                                                                           'Asigurați-vă '
+                                                                                                                                                                                                                                                           'că '
+                                                                                                                                                                                                                                                           'ați '
+                                                                                                                                                                                                                                                           'ales '
+                                                                                                                                                                                                                                                           'contul '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'al '
+                                                                                                                                                                                                                                                           'adresei '
+                                                                                                                                                                                                                                                           'de '
+                                                                                                                                                                                                                                                           'e-mail '
+                                                                                                                                                                                                                                                           'de '
+                                                                                                                                                                                                                                                           'la '
+                                                                                                                                                                                                                                                           'școală '
+                                                                                                                                                                                                                                                           'sau '
+                                                                                                                                                                                                                                                           'conectați-vă '
+                                                                                                                                                                                                                                                           'cu '
+                                                                                                                                                                                                                                                           'numele '
+                                                                                                                                                                                                                                                           'de '
+                                                                                                                                                                                                                                                           'utilizator '
+                                                                                                                                                                                                                                                           'și '
+                                                                                                                                                                                                                                                           'parola. '
+                                                                                                                                                                                                                                                           'Dacă '
+                                                                                                                                                                                                                                                           'se '
+                                                                                                                                                                                                                                                           'repetă, '
+                                                                                                                                                                                                                                                           'contactați '
+                                                                                                                                                                                                                                                           'secretariatul '
+                                                                                                                                                                                                                                                           'școlii.',
+ 'That email is already in use': 'Această adresă de e-mail este deja folosită',
+ 'That roll order is already used in this form group': 'Acest număr în catalog este deja folosit în această clasă',
+ 'That user could not be found.': 'Utilizatorul nu a fost găsit.',
+ 'That username is already taken': 'Acest nume de utilizator este deja folosit',
+ 'The attendance code "{code}" isn\'t available to your role.': 'Codul de prezență „{code}” nu este disponibil pentru rolul dvs.',
+ 'The school server gave an unexpected answer. Please try again later.': 'Serverul școlii a dat un răspuns neașteptat. Încercați din nou mai târziu.',
+ 'The selected student could not be found.': 'Elevul selectat nu a fost găsit.',
+ 'The virtual classroom closed at {time}.': 'Clasa virtuală s-a închis la {time}.',
+ 'The virtual classroom feature is disabled for this school.': 'Clasa virtuală este dezactivată pentru această școală.',
+ 'The virtual classroom opens 10 minutes before class starts, at {time}.': 'Clasa virtuală se deschide cu 10 minute înainte de începerea orei, la {time}.',
+ 'This account uses two-step verification, which the app does not support yet. Please sign in on the school website.': 'Acest cont folosește verificarea în doi pași, pe care aplicația nu o acceptă '
+                                                                                                                       'încă. Conectați-vă pe site-ul școlii.',
+ 'This is not an impersonation session.': 'Aceasta nu este o sesiune în care sunteți conectat ca altă persoană.',
+ 'This person is already linked to this family': 'Această persoană este deja legată de această familie',
+ 'This person is already staff, or those initials are taken': 'Această persoană face deja parte din personal sau aceste inițiale sunt deja folosite',
+ 'This removes every school from the list and signs this device out of them.': 'Astfel se elimină toate școlile din listă și acest dispozitiv se deconectează de la toate.',
+ 'This report is not yet available.': 'Acest raport nu este încă disponibil.',
+ 'This student is already enrolled in this school year': 'Acest elev este deja înscris în acest an școlar',
+ 'Those initials are already taken': 'Aceste inițiale sunt deja folosite',
+ 'Timetable not found': 'Orarul nu a fost găsit',
+ "Too many failed logins: please reset your password on the school website (Forgot Password), or ask your school's Gibbon administrator.": 'Prea multe încercări de conectare eșuate: resetați parola '
+                                                                                                                                           'pe site-ul școlii (Parola uitată?) sau cereți ajutorul '
+                                                                                                                                           'administratorului Gibbon al școlii.',
+ 'Type must be Positive or Negative.': 'Tipul trebuie să fie Pozitiv sau Negativ.',
+ 'User not found': 'Utilizatorul nu a fost găsit',
+ 'Virtual classroom is not configured for this school yet': 'Clasa virtuală nu este încă configurată pentru această școală',
+ 'You are already signed in as this user.': 'Sunteți deja conectat ca acest utilizator.',
+ 'You are not enrolled as a student in this lesson': 'Nu sunteți înscris ca elev la această lecție',
+ 'You are not enrolled in this class': 'Nu sunteți înscris în această grupă',
+ 'You cannot delete your own account': 'Nu vă puteți șterge propriul cont',
+ 'You do not have access to this report.': 'Nu aveți acces la acest raport.',
+ "You do not have access to this student's profile.": 'Nu aveți acces la profilul acestui elev.',
+ "You do not have access to this student's reports.": 'Nu aveți acces la rapoartele acestui elev.',
+ 'You do not hold that role': 'Nu aveți acest rol',
+ "You don't have access to this class.": 'Nu aveți acces la această grupă.',
+ "You don't have access to this form group.": 'Nu aveți acces la această clasă.',
+ "You don't have access to this insight.": 'Nu aveți acces la această statistică.',
+ "You're signed in, but this device couldn't save your sign-in. Please try again.": 'V-ați conectat, dar acest dispozitiv nu a putut salva conectarea. Încercați din nou.',
+ "Your request was submitted, but the new condition wasn't saved — both a name and a risk level are required to add one.": 'Cererea a fost trimisă, dar noua afecțiune nu a fost salvată: pentru a o '
+                                                                                                                           'adăuga sunt necesare un nume și un nivel de risc.',
+ 'at least one number': 'cel puțin o cifră',
+ 'at least one punctuation mark or space': 'cel puțin un semn de punctuație sau un spațiu',
+ 'both an uppercase and a lowercase letter': 'o literă mare și o literă mică',
+ 'e.g. {example}': 'de ex. {example}',
+ 'or': 'sau',
+ 'or enter a URL': 'sau introduceți o adresă',
+ 'The selected column does not exist, or you do not have access to it.': 'Coloana selectată nu există sau nu aveți acces la ea.',
+ 'Your request was completed successfully. An administrator will process your request as soon as possible. You will not see the updated data in the system until it has been processed.': 'Cererea '
+                                                                                                                                                                                          'dvs. a fost '
+                                                                                                                                                                                          'trimisă cu '
+                                                                                                                                                                                          'succes. Un '
+                                                                                                                                                                                          'administrator '
+                                                                                                                                                                                          'o va '
+                                                                                                                                                                                          'procesa cât '
+                                                                                                                                                                                          'mai curând. '
+                                                                                                                                                                                          'Nu veți '
+                                                                                                                                                                                          'vedea '
+                                                                                                                                                                                          'datele '
+                                                                                                                                                                                          'actualizate '
+                                                                                                                                                                                          'în sistem '
+                                                                                                                                                                                          'până când '
+                                                                                                                                                                                          'nu sunt '
+                                                                                                                                                                                          'procesate.',
+ 'Cannot login during maintenance mode.': 'Nu vă puteți conecta în timpul mentenanței.'}
 
 P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cele {count} ore de azi s-au încheiat', 'Toate cele {count} de ore de azi s-au încheiat'),
  'At least {count} character': ('Cel puțin {count} caracter', 'Cel puțin {count} caractere', 'Cel puțin {count} de caractere'),
@@ -1100,7 +1298,8 @@ P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cel
  '{count} parent': ('Părinți: {count}', 'Părinți: {count}', 'Părinți: {count}'),
  '{count} student this year is not in a family, so their parents are not counted.': ('Elevi din acest an fără familie: {count}, deci părinții lor nu sunt numărați.',
                                                                                      'Elevi din acest an fără familie: {count}, deci părinții lor nu sunt numărați.',
-                                                                                     'Elevi din acest an fără familie: {count}, deci părinții lor nu sunt numărați.')}
+                                                                                     'Elevi din acest an fără familie: {count}, deci părinții lor nu sunt numărați.'),
+ 'at least {count} character': ('cel puțin {count} caracter', 'cel puțin {count} caractere', 'cel puțin {count} de caractere')}
 
 EXTRA = {'Present - Late': 'Prezent - Întârziat', 'Present - Offsite': 'Prezent - În afara școlii',
          'Formative': 'Formativă', 'Summative': 'Sumativă', 'Not Classified': 'Neclasificat'}

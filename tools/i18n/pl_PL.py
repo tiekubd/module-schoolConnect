@@ -1000,7 +1000,185 @@ T = {'A punctuation mark or space': 'Znak interpunkcyjny lub spacja',
  'Signed in before this term': 'Logowanie przed tym semestrem',
  'Signed in this school year': 'Logowanie w tym roku szkolnym',
  'Signed in this term': 'Logowanie w tym semestrze',
- 'uses the app': 'korzysta z aplikacji'}
+ 'uses the app': 'korzysta z aplikacji',
+ 'A class with this name or short name already exists for this course': 'W tym przedmiocie istnieją już zajęcia o tej nazwie lub skrócie',
+ 'A course with this name already exists this year': 'W tym roku istnieje już przedmiot o tej nazwie',
+ 'A server error occurred.': 'Wystąpił błąd serwera.',
+ 'A server error occurred. Please try again later.': 'Wystąpił błąd serwera. Spróbuj ponownie później.',
+ 'A special day already exists on this date': 'W tym dniu istnieje już dzień szczególny',
+ 'Account is no longer active': 'To konto nie jest już aktywne',
+ 'App version {version} ({build})': 'Wersja aplikacji {version} ({build})',
+ 'Attendance saved successfully': 'Obecność zapisana',
+ 'Class not found': 'Nie znaleziono zajęć',
+ 'Class not found.': 'Nie znaleziono zajęć.',
+ 'Clear recent schools?': 'Wyczyścić ostatnie szkoły?',
+ 'Connect': 'Połącz',
+ 'Could not connect to server': 'Nie można połączyć się z serwerem',
+ 'Could not get Google credentials': 'Nie można pobrać danych logowania Google',
+ 'Could not get join link': 'Nie można pobrać linku do dołączenia',
+ 'Could not load children.': 'Nie można wczytać dzieci.',
+ 'Could not load data updates.': 'Nie można wczytać aktualizacji danych.',
+ 'Could not load family data.': 'Nie można wczytać danych rodziny.',
+ 'Could not load finance data.': 'Nie można wczytać danych finansowych.',
+ 'Could not load invoice detail.': 'Nie można wczytać szczegółów dokumentu finansowego.',
+ 'Could not load invoices.': 'Nie można wczytać dokumentów finansowych.',
+ 'Could not load medical data.': 'Nie można wczytać danych medycznych.',
+ 'Could not load message count.': 'Nie można wczytać liczby wiadomości.',
+ 'Could not load messages.': 'Nie można wczytać wiadomości.',
+ 'Could not load personal data.': 'Nie można wczytać danych osobowych.',
+ 'Could not load report file.': 'Nie można wczytać pliku raportu.',
+ 'Could not load reports.': 'Nie można wczytać raportów.',
+ 'Could not load staff data.': 'Nie można wczytać danych pracownika.',
+ 'Could not submit family data update.': 'Nie można wysłać aktualizacji danych rodziny.',
+ 'Could not submit finance data update.': 'Nie można wysłać aktualizacji danych finansowych.',
+ 'Could not submit medical data update.': 'Nie można wysłać aktualizacji danych medycznych.',
+ 'Could not submit personal data update.': 'Nie można wysłać aktualizacji danych osobowych.',
+ 'Could not submit staff data update.': 'Nie można wysłać aktualizacji danych pracownika.',
+ 'Course not found': 'Nie znaleziono przedmiotu',
+ 'Duplicate homework records found — please contact your school admin': 'Znaleziono zdublowane zadania domowe: skontaktuj się z sekretariatem szkoły',
+ 'Effort is not on the scale': 'Wysiłku nie ma na skali',
+ 'Enrolment not found': 'Nie znaleziono zapisu',
+ "Enter your school's Gibbon URL to get started": 'Wpisz adres Gibbon swojej szkoły, aby zacząć',
+ 'Facility not found': 'Nie znaleziono obiektu',
+ 'Family not found': 'Nie znaleziono rodziny',
+ 'First name, surname, preferred name, and role are needed to generate a username': 'Do utworzenia loginu potrzebne są imię, nazwisko, imię preferowane i rola',
+ 'Google email is not verified': 'Adres e-mail Google nie jest zweryfikowany',
+ 'Google sign-in failed': 'Logowanie przez Google nie powiodło się',
+ 'Google sign-in failed on this device ({error})': 'Logowanie przez Google nie powiodło się na tym urządzeniu ({error})',
+ 'Grade is not on the scale': 'Stopnia nie ma na skali',
+ 'Invalid credentials': 'Nieprawidłowe dane logowania',
+ 'Invalid or expired Google credentials': 'Nieprawidłowe lub wygasłe dane logowania Google',
+ 'Lesson not found, or not accessible': 'Nie znaleziono lekcji lub nie masz do niej dostępu',
+ 'Login failed': 'Logowanie nie powiodło się',
+ 'Login not permitted for this account': 'To konto nie może się logować',
+ 'Login not permitted for your role': 'Twoja rola nie może się logować',
+ 'Mark must be a number': 'Ocena musi być liczbą',
+ 'More than one account uses this Google email. Please sign in with your username.': 'Tego adresu e-mail Google używa więcej niż jedno konto. Zaloguj się loginem.',
+ 'No account found': 'Nie znaleziono konta',
+ 'No active school year': 'Brak aktywnego roku szkolnego',
+ 'No active school year found': 'Nie znaleziono aktywnego roku szkolnego',
+ 'No homework record found to update': 'Nie znaleziono zadania domowego do aktualizacji',
+ 'No matching account found for this Google email': 'Nie znaleziono konta z tym adresem e-mail Google',
+ 'Not a student in this class': 'To nie jest uczeń tych zajęć',
+ 'Not permitted': 'Brak uprawnień',
+ 'Not permitted to change School Connect settings.': 'Nie masz uprawnień do zmiany ustawień School Connect.',
+ 'Not permitted to enter grades for this class': 'Nie masz uprawnień do wpisywania ocen w tych zajęciach',
+ 'Not permitted to log behaviour records': 'Nie masz uprawnień do zapisywania zachowania',
+ 'Not permitted to search students': 'Nie masz uprawnień do wyszukiwania uczniów',
+ 'Not permitted to view markbook': 'Nie masz uprawnień do przeglądania dziennika ocen',
+ 'Not permitted to view the master timetable': 'Nie masz uprawnień do przeglądania głównego planu lekcji',
+ 'Not permitted to view this child': 'Nie masz uprawnień do przeglądania tego dziecka',
+ 'Not permitted to view this markbook': 'Nie masz uprawnień do przeglądania tego dziennika ocen',
+ 'Not permitted to view this student': 'Nie masz uprawnień do przeglądania tego ucznia',
+ 'Only Parent accounts can update family data.': 'Tylko konta rodziców mogą aktualizować dane rodziny.',
+ 'Only Parent accounts can update finance data.': 'Tylko konta rodziców mogą aktualizować dane finansowe.',
+ 'Only Parent accounts can update medical data.': 'Tylko konta rodziców mogą aktualizować dane medyczne.',
+ "Only Parent accounts can view children's reports.": 'Tylko konta rodziców mogą przeglądać raporty dzieci.',
+ 'Only Parent accounts can view invoices.': 'Tylko konta rodziców mogą przeglądać dokumenty finansowe.',
+ 'Only Staff accounts can update staff data.': 'Tylko konta pracowników mogą aktualizować dane pracowników.',
+ 'Password must contain {requirements}.': 'Hasło musi zawierać {requirements}.',
+ 'Person not found': 'Nie znaleziono osoby',
+ 'Recent': 'Ostatnie',
+ 'Report file is missing on the server.': 'Na serwerze brakuje pliku raportu.',
+ 'Report not found.': 'Nie znaleziono raportu.',
+ 'Role not found': 'Nie znaleziono roli',
+ 'School URL': 'Adres szkoły',
+ 'School year not found': 'Nie znaleziono roku szkolnego',
+ 'Session expired, please log in again': 'Sesja wygasła, zaloguj się ponownie',
+ 'Sign In': 'Zaloguj się',
+ 'Sign in with Google': 'Zaloguj się przez Google',
+ 'Something went wrong while signing in. Please try again.': 'Podczas logowania coś poszło nie tak. Spróbuj ponownie.',
+ 'Staff member not found': 'Nie znaleziono pracownika',
+ 'Staff record not found': 'Nie znaleziono karty pracownika',
+ 'Student not found': 'Nie znaleziono ucznia',
+ 'Student not found in this school year': 'Nie znaleziono ucznia w tym roku szkolnym',
+ 'Student not found or not active': 'Nie znaleziono ucznia lub nie jest aktywny',
+ 'Term not found': 'Nie znaleziono semestru',
+ 'Thanks — your data is unchanged, so this has been recorded as reviewed and confirmed correct.': 'Dziękujemy: Twoje dane się nie zmieniły, więc zapisano je jako sprawdzone i potwierdzone jako '
+                                                                                                  'poprawne.',
+ "That Google account isn't linked to a School Connect account yet. Make sure you picked the Google account matching your school email, or sign in with your username and password instead. If this keeps happening, contact your school's admin office.": 'To '
+                                                                                                                                                                                                                                                           'konto '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'nie '
+                                                                                                                                                                                                                                                           'jest '
+                                                                                                                                                                                                                                                           'jeszcze '
+                                                                                                                                                                                                                                                           'połączone '
+                                                                                                                                                                                                                                                           'z '
+                                                                                                                                                                                                                                                           'kontem '
+                                                                                                                                                                                                                                                           'School '
+                                                                                                                                                                                                                                                           'Connect. '
+                                                                                                                                                                                                                                                           'Upewnij '
+                                                                                                                                                                                                                                                           'się, '
+                                                                                                                                                                                                                                                           'że '
+                                                                                                                                                                                                                                                           'wybrano '
+                                                                                                                                                                                                                                                           'konto '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'ze '
+                                                                                                                                                                                                                                                           'szkolnym '
+                                                                                                                                                                                                                                                           'adresem '
+                                                                                                                                                                                                                                                           'e-mail, '
+                                                                                                                                                                                                                                                           'albo '
+                                                                                                                                                                                                                                                           'zaloguj '
+                                                                                                                                                                                                                                                           'się '
+                                                                                                                                                                                                                                                           'loginem '
+                                                                                                                                                                                                                                                           'i '
+                                                                                                                                                                                                                                                           'hasłem. '
+                                                                                                                                                                                                                                                           'Jeśli '
+                                                                                                                                                                                                                                                           'problem '
+                                                                                                                                                                                                                                                           'się '
+                                                                                                                                                                                                                                                           'powtarza, '
+                                                                                                                                                                                                                                                           'skontaktuj '
+                                                                                                                                                                                                                                                           'się '
+                                                                                                                                                                                                                                                           'z '
+                                                                                                                                                                                                                                                           'sekretariatem '
+                                                                                                                                                                                                                                                           'szkoły.',
+ 'That email is already in use': 'Ten adres e-mail jest już używany',
+ 'That roll order is already used in this form group': 'Ten numer w dzienniku jest już używany w tej klasie',
+ 'That user could not be found.': 'Nie znaleziono tego użytkownika.',
+ 'That username is already taken': 'Ten login jest już zajęty',
+ 'The attendance code "{code}" isn\'t available to your role.': 'Kod obecności „{code}” nie jest dostępny dla Twojej roli.',
+ 'The school server gave an unexpected answer. Please try again later.': 'Serwer szkoły udzielił nieoczekiwanej odpowiedzi. Spróbuj ponownie później.',
+ 'The selected student could not be found.': 'Nie znaleziono wybranego ucznia.',
+ 'The virtual classroom closed at {time}.': 'Wirtualna klasa została zamknięta o {time}.',
+ 'The virtual classroom feature is disabled for this school.': 'Wirtualna klasa jest wyłączona w tej szkole.',
+ 'The virtual classroom opens 10 minutes before class starts, at {time}.': 'Wirtualna klasa otwiera się 10 minut przed początkiem zajęć, o {time}.',
+ 'This account uses two-step verification, which the app does not support yet. Please sign in on the school website.': 'To konto używa weryfikacji dwuetapowej, której aplikacja jeszcze nie '
+                                                                                                                       'obsługuje. Zaloguj się na stronie internetowej szkoły.',
+ 'This is not an impersonation session.': 'To nie jest sesja, w której zalogowano się jako inna osoba.',
+ 'This person is already linked to this family': 'Ta osoba jest już połączona z tą rodziną',
+ 'This person is already staff, or those initials are taken': 'Ta osoba jest już pracownikiem albo te inicjały są już zajęte',
+ 'This removes every school from the list and signs this device out of them.': 'Usuwa wszystkie szkoły z listy i wylogowuje to urządzenie ze wszystkich.',
+ 'This report is not yet available.': 'Ten raport nie jest jeszcze dostępny.',
+ 'This student is already enrolled in this school year': 'Ten uczeń jest już zapisany w tym roku szkolnym',
+ 'Those initials are already taken': 'Te inicjały są już zajęte',
+ 'Timetable not found': 'Nie znaleziono planu lekcji',
+ "Too many failed logins: please reset your password on the school website (Forgot Password), or ask your school's Gibbon administrator.": 'Zbyt wiele nieudanych logowań: zresetuj hasło na stronie '
+                                                                                                                                           'internetowej szkoły (Zapomniałeś hasła?) albo poproś '
+                                                                                                                                           'administratora Gibbon w swojej szkole.',
+ 'Type must be Positive or Negative.': 'Typ musi być Pozytywny albo Negatywny.',
+ 'User not found': 'Nie znaleziono użytkownika',
+ 'Virtual classroom is not configured for this school yet': 'Wirtualna klasa nie jest jeszcze skonfigurowana w tej szkole',
+ 'You are already signed in as this user.': 'Jesteś już zalogowany jako ten użytkownik.',
+ 'You are not enrolled as a student in this lesson': 'Nie jesteś zapisany jako uczeń na tę lekcję',
+ 'You are not enrolled in this class': 'Nie jesteś zapisany na te zajęcia',
+ 'You cannot delete your own account': 'Nie możesz usunąć własnego konta',
+ 'You do not have access to this report.': 'Nie masz dostępu do tego raportu.',
+ "You do not have access to this student's profile.": 'Nie masz dostępu do profilu tego ucznia.',
+ "You do not have access to this student's reports.": 'Nie masz dostępu do raportów tego ucznia.',
+ 'You do not hold that role': 'Nie masz tej roli',
+ "You don't have access to this class.": 'Nie masz dostępu do tych zajęć.',
+ "You don't have access to this form group.": 'Nie masz dostępu do tej klasy.',
+ "You don't have access to this insight.": 'Nie masz dostępu do tej statystyki.',
+ "You're signed in, but this device couldn't save your sign-in. Please try again.": 'Zalogowano, ale to urządzenie nie mogło zapisać logowania. Spróbuj ponownie.',
+ "Your request was submitted, but the new condition wasn't saved — both a name and a risk level are required to add one.": 'Wniosek został wysłany, ale nowa choroba nie została zapisana: aby ją '
+                                                                                                                           'dodać, potrzebne są nazwa i poziom ryzyka.',
+ 'at least one number': 'co najmniej jedną cyfrę',
+ 'at least one punctuation mark or space': 'co najmniej jeden znak interpunkcyjny lub spację',
+ 'both an uppercase and a lowercase letter': 'wielką i małą literę',
+ 'e.g. {example}': 'np. {example}',
+ 'or': 'lub',
+ 'or enter a URL': 'lub wpisz adres',
+ 'Cannot login during maintenance mode.': 'Nie można się zalogować w trybie konserwacji.'}
 
 P = {'All {count} class done for today': ('Zakończono dzisiejszą lekcję',
                                       'Zakończono wszystkie dzisiejsze lekcje ({count})',
@@ -1097,7 +1275,8 @@ P = {'All {count} class done for today': ('Zakończono dzisiejszą lekcję',
  '{count} student this year is not in a family, so their parents are not counted.': ('Uczniowie z tego roku bez rodziny: {count}, więc ich rodzice nie są liczeni.',
                                                                                      'Uczniowie z tego roku bez rodziny: {count}, więc ich rodzice nie są liczeni.',
                                                                                      'Uczniowie z tego roku bez rodziny: {count}, więc ich rodzice nie są liczeni.',
-                                                                                     'Uczniowie z tego roku bez rodziny: {count}, więc ich rodzice nie są liczeni.')}
+                                                                                     'Uczniowie z tego roku bez rodziny: {count}, więc ich rodzice nie są liczeni.'),
+ 'at least {count} character': ('co najmniej {count} znak', 'co najmniej {count} znaki', 'co najmniej {count} znaków', 'co najmniej {count} znaku')}
 
 EXTRA = {'Present - Late': 'Obecność - spóźnienie', 'Present - Offsite': 'Obecność - poza szkołą',
          'Formative': 'Kształtujące', 'Summative': 'Podsumowujące', 'Not Classified': 'Niesklasyfikowane'}

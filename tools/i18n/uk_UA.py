@@ -970,7 +970,197 @@ T = {'A punctuation mark or space': 'Розділовий знак або про
  'Signed in before this term': 'Входив до цього семестру',
  'Signed in this school year': 'Входив цього навчального року',
  'Signed in this term': 'Входив цього семестру',
- 'uses the app': 'користується застосунком'}
+ 'uses the app': 'користується застосунком',
+ 'A class with this name or short name already exists for this course': 'Для цього предмета вже є заняття з такою назвою або скороченою назвою',
+ 'A course with this name already exists this year': 'Цього року вже є предмет з такою назвою',
+ 'A server error occurred.': 'На сервері сталася помилка.',
+ 'A server error occurred. Please try again later.': 'На сервері сталася помилка. Спробуйте ще раз пізніше.',
+ 'A special day already exists on this date': 'На цю дату вже є особливий день',
+ 'Account is no longer active': 'Цей обліковий запис більше не активний',
+ 'App version {version} ({build})': 'Версія застосунку {version} ({build})',
+ 'Attendance saved successfully': 'Відвідуваність збережено',
+ 'Class not found': 'Заняття не знайдено',
+ 'Class not found.': 'Заняття не знайдено.',
+ 'Clear recent schools?': 'Очистити нещодавні школи?',
+ 'Connect': "Під'єднатися",
+ 'Could not connect to server': "Не вдалося під'єднатися до сервера",
+ 'Could not get Google credentials': 'Не вдалося отримати облікові дані Google',
+ 'Could not get join link': 'Не вдалося отримати посилання для приєднання',
+ 'Could not load children.': 'Не вдалося завантажити дітей.',
+ 'Could not load data updates.': 'Не вдалося завантажити оновлення даних.',
+ 'Could not load family data.': "Не вдалося завантажити дані про сім'ю.",
+ 'Could not load finance data.': 'Не вдалося завантажити фінансові дані.',
+ 'Could not load invoice detail.': 'Не вдалося завантажити подробиці рахунку-фактури.',
+ 'Could not load invoices.': 'Не вдалося завантажити рахунки-фактури.',
+ 'Could not load medical data.': 'Не вдалося завантажити медичні дані.',
+ 'Could not load message count.': 'Не вдалося завантажити кількість повідомлень.',
+ 'Could not load messages.': 'Не вдалося завантажити повідомлення.',
+ 'Could not load personal data.': 'Не вдалося завантажити особисті дані.',
+ 'Could not load report file.': 'Не вдалося завантажити файл звіту.',
+ 'Could not load reports.': 'Не вдалося завантажити звіти.',
+ 'Could not load staff data.': 'Не вдалося завантажити дані працівника.',
+ 'Could not submit family data update.': "Не вдалося надіслати оновлення даних про сім'ю.",
+ 'Could not submit finance data update.': 'Не вдалося надіслати оновлення фінансових даних.',
+ 'Could not submit medical data update.': 'Не вдалося надіслати оновлення медичних даних.',
+ 'Could not submit personal data update.': 'Не вдалося надіслати оновлення особистих даних.',
+ 'Could not submit staff data update.': 'Не вдалося надіслати оновлення даних працівника.',
+ 'Course not found': 'Предмет не знайдено',
+ 'Duplicate homework records found — please contact your school admin': 'Знайдено дублікати домашніх завдань: зверніться до адміністрації школи',
+ 'Effort is not on the scale': 'Зусилля немає на шкалі',
+ 'Enrolment not found': 'Зарахування не знайдено',
+ "Enter your school's Gibbon URL to get started": 'Введіть адресу Gibbon своєї школи, щоб почати',
+ 'Facility not found': "Об'єкт не знайдено",
+ 'Family not found': "Сім'ю не знайдено",
+ 'First name, surname, preferred name, and role are needed to generate a username': "Щоб створити логін, потрібні ім'я, прізвище, бажане ім'я та роль",
+ 'Google email is not verified': 'Адресу електронної пошти Google не підтверджено',
+ 'Google sign-in failed': 'Не вдалося увійти через Google',
+ 'Google sign-in failed on this device ({error})': 'Не вдалося увійти через Google на цьому пристрої ({error})',
+ 'Grade is not on the scale': 'Оцінки немає на шкалі',
+ 'Invalid credentials': 'Неправильні дані для входу',
+ 'Invalid or expired Google credentials': 'Неправильні або прострочені облікові дані Google',
+ 'Lesson not found, or not accessible': 'Урок не знайдено або він недоступний',
+ 'Login failed': 'Не вдалося увійти',
+ 'Login not permitted for this account': 'Вхід для цього облікового запису заборонено',
+ 'Login not permitted for your role': 'Вхід для вашої ролі заборонено',
+ 'Mark must be a number': 'Оцінка має бути числом',
+ 'More than one account uses this Google email. Please sign in with your username.': 'Цю адресу Google використовує кілька облікових записів. Увійдіть за своїм логіном.',
+ 'No account found': 'Обліковий запис не знайдено',
+ 'No active school year': 'Немає активного навчального року',
+ 'No active school year found': 'Активний навчальний рік не знайдено',
+ 'No homework record found to update': 'Не знайдено домашнього завдання для оновлення',
+ 'No matching account found for this Google email': 'Не знайдено облікового запису з цією адресою Google',
+ 'Not a student in this class': 'Не є учнем цього заняття',
+ 'Not permitted': 'Не дозволено',
+ 'Not permitted to change School Connect settings.': 'Вам не дозволено змінювати налаштування School Connect.',
+ 'Not permitted to enter grades for this class': 'Вам не дозволено ставити оцінки на цьому занятті',
+ 'Not permitted to log behaviour records': 'Вам не дозволено записувати поведінку',
+ 'Not permitted to search students': 'Вам не дозволено шукати учнів',
+ 'Not permitted to view markbook': 'Вам не дозволено переглядати журнал оцінок',
+ 'Not permitted to view the master timetable': 'Вам не дозволено переглядати загальний розклад',
+ 'Not permitted to view this child': 'Вам не дозволено переглядати цю дитину',
+ 'Not permitted to view this markbook': 'Вам не дозволено переглядати цей журнал оцінок',
+ 'Not permitted to view this student': 'Вам не дозволено переглядати цього учня',
+ 'Only Parent accounts can update family data.': "Лише облікові записи батьків можуть оновлювати дані про сім'ю.",
+ 'Only Parent accounts can update finance data.': 'Лише облікові записи батьків можуть оновлювати фінансові дані.',
+ 'Only Parent accounts can update medical data.': 'Лише облікові записи батьків можуть оновлювати медичні дані.',
+ "Only Parent accounts can view children's reports.": 'Лише облікові записи батьків можуть переглядати звіти дітей.',
+ 'Only Parent accounts can view invoices.': 'Лише облікові записи батьків можуть переглядати рахунки-фактури.',
+ 'Only Staff accounts can update staff data.': 'Лише облікові записи працівників можуть оновлювати дані працівників.',
+ 'Password must contain {requirements}.': 'Пароль має містити {requirements}.',
+ 'Person not found': 'Особу не знайдено',
+ 'Recent': 'Нещодавні',
+ 'Report file is missing on the server.': 'На сервері немає файлу звіту.',
+ 'Report not found.': 'Звіт не знайдено.',
+ 'Role not found': 'Роль не знайдено',
+ 'School URL': 'Адреса школи',
+ 'School year not found': 'Навчальний рік не знайдено',
+ 'Session expired, please log in again': 'Сеанс завершився, увійдіть знову',
+ 'Sign In': 'Увійти',
+ 'Sign in with Google': 'Увійти через Google',
+ 'Something went wrong while signing in. Please try again.': 'Під час входу щось пішло не так. Спробуйте ще раз.',
+ 'Staff member not found': 'Працівника не знайдено',
+ 'Staff record not found': 'Запис працівника не знайдено',
+ 'Student not found': 'Учня не знайдено',
+ 'Student not found in this school year': 'Учня не знайдено в цьому навчальному році',
+ 'Student not found or not active': 'Учня не знайдено або він неактивний',
+ 'Term not found': 'Семестр не знайдено',
+ 'Thanks — your data is unchanged, so this has been recorded as reviewed and confirmed correct.': 'Дякуємо: ваші дані не змінилися, тож їх записано як переглянуті та підтверджені як правильні.',
+ "That Google account isn't linked to a School Connect account yet. Make sure you picked the Google account matching your school email, or sign in with your username and password instead. If this keeps happening, contact your school's admin office.": 'Цей '
+                                                                                                                                                                                                                                                           'обліковий '
+                                                                                                                                                                                                                                                           'запис '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'ще '
+                                                                                                                                                                                                                                                           'не '
+                                                                                                                                                                                                                                                           "пов'язано "
+                                                                                                                                                                                                                                                           'з '
+                                                                                                                                                                                                                                                           'обліковим '
+                                                                                                                                                                                                                                                           'записом '
+                                                                                                                                                                                                                                                           'School '
+                                                                                                                                                                                                                                                           'Connect. '
+                                                                                                                                                                                                                                                           'Переконайтеся, '
+                                                                                                                                                                                                                                                           'що '
+                                                                                                                                                                                                                                                           'вибрали '
+                                                                                                                                                                                                                                                           'обліковий '
+                                                                                                                                                                                                                                                           'запис '
+                                                                                                                                                                                                                                                           'Google '
+                                                                                                                                                                                                                                                           'зі '
+                                                                                                                                                                                                                                                           'шкільною '
+                                                                                                                                                                                                                                                           'адресою '
+                                                                                                                                                                                                                                                           'пошти, '
+                                                                                                                                                                                                                                                           'або '
+                                                                                                                                                                                                                                                           'увійдіть '
+                                                                                                                                                                                                                                                           'за '
+                                                                                                                                                                                                                                                           'логіном '
+                                                                                                                                                                                                                                                           'і '
+                                                                                                                                                                                                                                                           'паролем. '
+                                                                                                                                                                                                                                                           'Якщо '
+                                                                                                                                                                                                                                                           'це '
+                                                                                                                                                                                                                                                           'повторюється, '
+                                                                                                                                                                                                                                                           'зверніться '
+                                                                                                                                                                                                                                                           'до '
+                                                                                                                                                                                                                                                           'канцелярії '
+                                                                                                                                                                                                                                                           'школи.',
+ 'That email is already in use': 'Ця адреса пошти вже використовується',
+ 'That roll order is already used in this form group': 'Цей номер у журналі вже використовується в цьому класі',
+ 'That user could not be found.': 'Цього користувача не знайдено.',
+ 'That username is already taken': 'Цей логін уже зайнятий',
+ 'The attendance code "{code}" isn\'t available to your role.': 'Код відвідуваності «{code}» недоступний для вашої ролі.',
+ 'The school server gave an unexpected answer. Please try again later.': 'Сервер школи дав неочікувану відповідь. Спробуйте ще раз пізніше.',
+ 'The selected student could not be found.': 'Вибраного учня не знайдено.',
+ 'The virtual classroom closed at {time}.': 'Віртуальний клас закрився о {time}.',
+ 'The virtual classroom feature is disabled for this school.': 'Віртуальний клас вимкнено для цієї школи.',
+ 'The virtual classroom opens 10 minutes before class starts, at {time}.': 'Віртуальний клас відкривається за 10 хвилин до початку заняття, о {time}.',
+ 'This account uses two-step verification, which the app does not support yet. Please sign in on the school website.': 'Цей обліковий запис використовує двоетапну перевірку, яку застосунок ще не '
+                                                                                                                       'підтримує. Увійдіть на вебсайті школи.',
+ 'This is not an impersonation session.': 'Це не сеанс, у якому ви увійшли як інша особа.',
+ 'This person is already linked to this family': "Цю особу вже пов'язано з цією сім'єю",
+ 'This person is already staff, or those initials are taken': 'Ця особа вже є працівником, або ці ініціали вже зайняті',
+ 'This removes every school from the list and signs this device out of them.': 'Усі школи буде видалено зі списку, а цей пристрій вийде з кожної з них.',
+ 'This report is not yet available.': 'Цей звіт ще недоступний.',
+ 'This student is already enrolled in this school year': 'Цього учня вже зараховано на цей навчальний рік',
+ 'Those initials are already taken': 'Ці ініціали вже зайняті',
+ 'Timetable not found': 'Розклад не знайдено',
+ "Too many failed logins: please reset your password on the school website (Forgot Password), or ask your school's Gibbon administrator.": 'Забагато невдалих спроб входу: скиньте пароль на вебсайті '
+                                                                                                                                           'школи (Забули пароль?) або зверніться до адміністратора '
+                                                                                                                                           'Gibbon вашої школи.',
+ 'Type must be Positive or Negative.': 'Тип має бути Позитивна або Негативна.',
+ 'User not found': 'Користувача не знайдено',
+ 'Virtual classroom is not configured for this school yet': 'Віртуальний клас ще не налаштовано для цієї школи',
+ 'You are already signed in as this user.': 'Ви вже увійшли як цей користувач.',
+ 'You are not enrolled as a student in this lesson': 'Ви не зараховані як учень на цей урок',
+ 'You are not enrolled in this class': 'Ви не зараховані на це заняття',
+ 'You cannot delete your own account': 'Ви не можете видалити власний обліковий запис',
+ 'You do not have access to this report.': 'У вас немає доступу до цього звіту.',
+ "You do not have access to this student's profile.": 'У вас немає доступу до профілю цього учня.',
+ "You do not have access to this student's reports.": 'У вас немає доступу до звітів цього учня.',
+ 'You do not hold that role': 'У вас немає цієї ролі',
+ "You don't have access to this class.": 'У вас немає доступу до цього заняття.',
+ "You don't have access to this form group.": 'У вас немає доступу до цього класу.',
+ "You don't have access to this insight.": 'У вас немає доступу до цієї аналітики.',
+ "You're signed in, but this device couldn't save your sign-in. Please try again.": 'Ви увійшли, але цей пристрій не зміг зберегти вхід. Спробуйте ще раз.',
+ "Your request was submitted, but the new condition wasn't saved — both a name and a risk level are required to add one.": "Запит надіслано, але новий стан здоров'я не збережено: щоб його додати, "
+                                                                                                                           'потрібні назва та рівень ризику.',
+ 'at least one number': 'щонайменше одну цифру',
+ 'at least one punctuation mark or space': 'щонайменше один розділовий знак або пробіл',
+ 'both an uppercase and a lowercase letter': 'велику та малу літеру',
+ 'e.g. {example}': 'напр. {example}',
+ 'or': 'або',
+ 'or enter a URL': 'або введіть адресу',
+ 'Your request was completed successfully. An administrator will process your request as soon as possible. You will not see the updated data in the system until it has been processed.': 'Ваш запит '
+                                                                                                                                                                                          'успішно '
+                                                                                                                                                                                          'надіслано. '
+                                                                                                                                                                                          'Адміністратор '
+                                                                                                                                                                                          'опрацює '
+                                                                                                                                                                                          'його '
+                                                                                                                                                                                          'якомога '
+                                                                                                                                                                                          'швидше. '
+                                                                                                                                                                                          'Оновлені '
+                                                                                                                                                                                          'дані '
+                                                                                                                                                                                          "з'являться "
+                                                                                                                                                                                          'в системі '
+                                                                                                                                                                                          'лише після '
+                                                                                                                                                                                          'опрацювання.',
+ 'Cannot login during maintenance mode.': 'Під час технічного обслуговування увійти неможливо.'}
 
 P = {'All {count} class done for today': ('Усі уроки на сьогодні завершено ({count})',
                                       'Усі уроки на сьогодні завершено ({count})',
@@ -1073,7 +1263,8 @@ P = {'All {count} class done for today': ('Усі уроки на сьогодн
  '{count} student this year is not in a family, so their parents are not counted.': ('Учні цього року без сім’ї: {count}, тому їхніх батьків не враховано.',
                                                                                      'Учні цього року без сім’ї: {count}, тому їхніх батьків не враховано.',
                                                                                      'Учні цього року без сім’ї: {count}, тому їхніх батьків не враховано.',
-                                                                                     'Учні цього року без сім’ї: {count}, тому їхніх батьків не враховано.')}
+                                                                                     'Учні цього року без сім’ї: {count}, тому їхніх батьків не враховано.'),
+ 'at least {count} character': ('щонайменше {count} символ', 'щонайменше {count} символи', 'щонайменше {count} символів', 'щонайменше {count} символу')}
 
 EXTRA = {'Present - Late': 'Присутність - запізнення', 'Present - Offsite': 'Присутність - поза школою',
          'Formative': 'Формувальне', 'Summative': 'Підсумкове', 'Not Classified': 'Не класифіковано'}
