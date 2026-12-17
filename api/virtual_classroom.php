@@ -113,6 +113,9 @@ try {
                     echo json_encode([
                         'success' => false,
                         'message' => 'The virtual classroom opens 10 minutes before class starts, at ' . $opensAt->format('H:i') . '.',
+                        // 1.16.35: the app translates the key and fills {time}.
+                        'messageKey' => 'The virtual classroom opens 10 minutes before class starts, at {time}.',
+                        'messageParams' => ['time' => $opensAt->format('H:i')],
                         'opensAt' => $opensAt->format('Y-m-d\TH:i:s'),
                     ]);
                     exit;
@@ -126,6 +129,8 @@ try {
                             echo json_encode([
                                 'success' => false,
                                 'message' => 'The virtual classroom closed at ' . $closesAt->format('H:i') . '.',
+                                'messageKey' => 'The virtual classroom closed at {time}.',
+                                'messageParams' => ['time' => $closesAt->format('H:i')],
                                 'closedAt' => $closesAt->format('Y-m-d\TH:i:s'),
                             ]);
                             exit;

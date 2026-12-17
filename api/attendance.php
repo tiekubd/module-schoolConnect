@@ -139,14 +139,22 @@ function gibbonConnectCheckCodes(PDO $pdo, array $records, $personID, string $da
     return null;
 }
 
-/** Error text for a save that can't go ahead, or null. */
-function gibbonConnectSaveBlocked(PDO $pdo, array $records, $personID, string $date, string $context, string $groupColumn, $groupID): ?string
+/** The JSON error for a save that can't go ahead, or null. 'message' is the
+ *  English; 1.16.35 adds 'messageKey'/'messageParams' where it has a value
+ *  in it, so the app can translate it. */
+function gibbonConnectSaveBlocked(PDO $pdo, array $records, $personID, string $date, string $context, string $groupColumn, $groupID): ?array
 {
-    if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $date)) return 'Invalid date';
+    if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $date)) return ['message' => 'Invalid date'];
     // As core: "The specified date is in the future: it must be today or earlier."
-    if ($date > date('Y-m-d')) return 'The specified date is in the future: it must be today or earlier.';
+    if ($date > date('Y-m-d')) return ['message' => 'The specified date is in the future: it must be today or earlier.'];
     $code = gibbonConnectCheckCodes($pdo, $records, $personID, $date, $context, $groupColumn, $groupID);
-    if ($code !== null) return "The attendance code \"$code\" isn't available to your role.";
+    if ($code !== null) {
+        return [
+            'message' => "The attendance code \"$code\" isn't available to your role.",
+            'messageKey' => 'The attendance code "{code}" isn\'t available to your role.',
+            'messageParams' => ['code' => $code],
+        ];
+    }
     return null;
 }
 
@@ -517,7 +525,7 @@ try {
         }
         $blocked = gibbonConnectSaveBlocked($pdo, $records, $takerID, $date, 'Class', 'gibbonCourseClassID', $classID);
         if ($blocked !== null) {
-            echo json_encode(['success' => false, 'message' => $blocked]);
+            echo json_encode(['success' => false] + $blocked);
             exit;
         }
 
@@ -757,7 +765,7 @@ try {
         }
         $blocked = gibbonConnectSaveBlocked($pdo, $records, $takerID, $date, 'Form Group', 'gibbonFormGroupID', $formGroupID);
         if ($blocked !== null) {
-            echo json_encode(['success' => false, 'message' => $blocked]);
+            echo json_encode(['success' => false] + $blocked);
             exit;
         }
 
