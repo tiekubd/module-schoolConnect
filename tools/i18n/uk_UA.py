@@ -1160,7 +1160,25 @@ T = {'A punctuation mark or space': 'Розділовий знак або про
                                                                                                                                                                                           'в системі '
                                                                                                                                                                                           'лише після '
                                                                                                                                                                                           'опрацювання.',
- 'Cannot login during maintenance mode.': 'Під час технічного обслуговування увійти неможливо.'}
+ 'Cannot login during maintenance mode.': 'Під час технічного обслуговування увійти неможливо.',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": 'School Connect ще '
+                                                                                                                                                                                   'не налаштовано для '
+                                                                                                                                                                                   'цієї школи. '
+                                                                                                                                                                                   'Зверніться до '
+                                                                                                                                                                                   'адміністратора '
+                                                                                                                                                                                   'Gibbon вашої '
+                                                                                                                                                                                   'школи: він може '
+                                                                                                                                                                                   'почати '
+                                                                                                                                                                                   'безкоштовний '
+                                                                                                                                                                                   'пробний період на '
+                                                                                                                                                                                   'portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": 'Пробний період School Connect для цієї школи '
+                                                                                                                                               'завершився. Попросіть адміністратора Gibbon вашої '
+                                                                                                                                               'школи звернутися на tieku@highpointedu.com, щоб '
+                                                                                                                                               'продовжити.',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect зараз не активний для цієї школи. '
+                                                                                                                                             'Попросіть адміністратора Gibbon вашої школи звернутися '
+                                                                                                                                             'на tieku@highpointedu.com.'}
 
 P = {'All {count} class done for today': ('Усі уроки на сьогодні завершено ({count})',
                                       'Усі уроки на сьогодні завершено ({count})',

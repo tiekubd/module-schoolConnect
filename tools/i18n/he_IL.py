@@ -1104,7 +1104,21 @@ T = {'A punctuation mark or space': 'סימן פיסוק או רווח',
                                                                                                                                                                                           'לא יופיעו '
                                                                                                                                                                                           'במערכת עד '
                                                                                                                                                                                           'שהבקשה '
-                                                                                                                                                                                          'תטופל.'}
+                                                                                                                                                                                          'תטופל.',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": 'School Connect '
+                                                                                                                                                                                   'עדיין לא הוגדר '
+                                                                                                                                                                                   'עבור בית הספר הזה. '
+                                                                                                                                                                                   'פנו למנהל ה-Gibbon '
+                                                                                                                                                                                   'של בית הספר: הוא '
+                                                                                                                                                                                   'יכול להתחיל תקופת '
+                                                                                                                                                                                   'ניסיון בחינם '
+                                                                                                                                                                                   'בכתובת '
+                                                                                                                                                                                   'portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": 'תקופת הניסיון של School Connect בבית הספר הזה הסתיימה. '
+                                                                                                                                               'בקשו ממנהל ה-Gibbon של בית הספר לפנות אל '
+                                                                                                                                               'tieku@highpointedu.com כדי להמשיך.',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect אינו פעיל כרגע בבית הספר הזה. בקשו ממנהל '
+                                                                                                                                             'ה-Gibbon של בית הספר לפנות אל tieku@highpointedu.com.'}
 
 P = {'All {count} class done for today': ('השיעור של היום הסתיים', 'כל {count} השיעורים של היום הסתיימו'),
  'At least {count} character': ('לפחות תו אחד', 'לפחות {count} תווים'),

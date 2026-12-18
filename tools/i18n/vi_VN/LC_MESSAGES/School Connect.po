@@ -160,7 +160,7 @@ msgid "App version"
 msgstr "Phiên bản ứng dụng"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/school_url_screen.dart:328
+#: lib/screens/school_url_screen.dart:329
 msgid "App version {version} ({build})"
 msgstr "Phiên bản ứng dụng {version} ({build})"
 
@@ -378,7 +378,7 @@ msgstr "Đang học: {class}"
 msgid "Classes I teach"
 msgstr "Lớp học tôi dạy"
 
-#: lib/screens/school_url_screen.dart:158
+#: lib/screens/school_url_screen.dart:159
 msgid "Clear recent schools?"
 msgstr "Xóa danh sách trường gần đây?"
 
@@ -420,7 +420,7 @@ msgstr "Các địa chỉ email, cách nhau bằng dấu phẩy"
 msgid "Confirm Password *"
 msgstr "Xác nhận mật khẩu *"
 
-#: lib/screens/school_url_screen.dart:323
+#: lib/screens/school_url_screen.dart:324
 msgid "Connect"
 msgstr "Kết nối"
 
@@ -467,7 +467,7 @@ msgstr "Không thể thêm người lớn"
 msgid "Could not add child"
 msgstr "Không thể thêm con"
 
-#: lib/screens/login_screen.dart:150
+#: lib/screens/login_screen.dart:151
 msgid "Could not connect to server"
 msgstr "Không thể kết nối với máy chủ"
 
@@ -484,7 +484,7 @@ msgstr "Không thể tải phiếu báo điểm"
 msgid "Could not generate username"
 msgstr "Không thể tạo tên đăng nhập"
 
-#: lib/screens/login_screen.dart:170
+#: lib/screens/login_screen.dart:171
 msgid "Could not get Google credentials"
 msgstr "Không thể lấy thông tin đăng nhập Google"
 
@@ -1008,7 +1008,7 @@ msgstr "Ghi danh học sinh hiện có vào năm học hiện tại"
 msgid "Enrolment not found"
 msgstr "Không tìm thấy thông tin nhập học"
 
-#: lib/screens/school_url_screen.dart:235
+#: lib/screens/school_url_screen.dart:236
 msgid "Enter your school's Gibbon URL to get started"
 msgstr "Nhập địa chỉ Gibbon của trường để bắt đầu"
 
@@ -1119,12 +1119,12 @@ msgstr "Đăng nhập bằng Google, chỉ khi trường bạn dùng và bạn c
 msgid "Google email is not verified"
 msgstr "Email Google chưa được xác minh"
 
-#: lib/screens/login_screen.dart:197
+#: lib/screens/login_screen.dart:198
 msgid "Google sign-in failed"
 msgstr "Đăng nhập bằng Google không thành công"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/login_screen.dart:204
+#: lib/screens/login_screen.dart:205
 msgid "Google sign-in failed on this device ({error})"
 msgstr "Đăng nhập bằng Google không thành công trên thiết bị này ({error})"
 
@@ -1347,7 +1347,7 @@ msgstr "Ghi nhận hành vi"
 msgid "Logged in as"
 msgstr "Đăng nhập với tư cách"
 
-#: lib/screens/login_screen.dart:116
+#: lib/screens/login_screen.dart:117
 msgid "Login failed"
 msgstr "Đăng nhập không thành công"
 
@@ -1462,7 +1462,7 @@ msgstr "Không tìm thấy lớp chủ nhiệm"
 msgid "No Learning Area"
 msgstr "Không có lĩnh vực học tập"
 
-#: lib/screens/login_screen.dart:332
+#: lib/screens/login_screen.dart:334
 msgid "No account found"
 msgstr "Không tìm thấy tài khoản"
 
@@ -2083,7 +2083,7 @@ msgstr "Số biên lai"
 msgid "Received each month"
 msgstr "Nhận theo tháng"
 
-#: lib/screens/school_url_screen.dart:244
+#: lib/screens/school_url_screen.dart:245
 msgid "Recent"
 msgstr "Gần đây"
 
@@ -2201,6 +2201,16 @@ msgid "Saved for {count}, but failed for: {names}"
 msgid_plural "Saved for {count}, but failed for: {names}"
 msgstr[0] "Đã lưu cho {count} người, nhưng không thành công cho: {names}"
 
+#: lib/server_messages.dart:14
+msgid ""
+"School Connect hasn't been set up for this school yet. Please ask your "
+"school's Gibbon administrator: they can start a free trial at "
+"portal.highpointedu.com/license/trial.php"
+msgstr ""
+"School Connect chưa được thiết lập cho trường này. Vui lòng hỏi quản trị "
+"viên Gibbon của trường: họ có thể bắt đầu dùng thử miễn phí tại "
+"portal.highpointedu.com/license/trial.php"
+
 #: lib/screens/about_screen.dart:349
 msgid ""
 "School Connect is a third-party application that is compatible with Gibbon, "
@@ -2212,6 +2222,14 @@ msgstr ""
 " quản lý trường học miễn phí và mã nguồn mở. Đây không phải là sản phẩm "
 "chính thức của Gibbon Foundation, không liên kết với và không được Gibbon "
 "Foundation bảo trợ."
+
+#: lib/server_messages.dart:14
+msgid ""
+"School Connect is not currently active for this school. Please ask your "
+"school's Gibbon administrator to contact tieku@highpointedu.com."
+msgstr ""
+"School Connect hiện chưa hoạt động cho trường này. Vui lòng nhờ quản trị "
+"viên Gibbon của trường liên hệ tieku@highpointedu.com."
 
 #: lib/screens/about_screen.dart:200
 msgid "School Connect module on the school server"
@@ -2239,7 +2257,7 @@ msgstr ""
 "Giờ mở cửa, vào học, tan học và đóng cửa của trường không được cài đặt ở đây"
 " — hãy hoàn tất trên trang web."
 
-#: lib/screens/school_url_screen.dart:301
+#: lib/screens/school_url_screen.dart:302
 msgid "School URL"
 msgstr "Địa chỉ của trường"
 
@@ -2316,11 +2334,11 @@ msgstr "Đã đặt trước"
 msgid "Share"
 msgstr "Chia sẻ"
 
-#: lib/screens/login_screen.dart:233
+#: lib/screens/login_screen.dart:234
 msgid "Sign In"
 msgstr "Đăng nhập"
 
-#: lib/screens/login_screen.dart:308
+#: lib/screens/login_screen.dart:310
 msgid "Sign in with Google"
 msgstr "Đăng nhập bằng Google"
 
@@ -2348,7 +2366,7 @@ msgstr ""
 "Khi đăng xuất, mã đăng nhập, tên đăng nhập và các phiếu báo điểm đã tải sẽ "
 "bị xóa. Gỡ ứng dụng sẽ xóa mọi thứ còn lại."
 
-#: lib/screens/login_screen.dart:152
+#: lib/screens/login_screen.dart:153
 msgid "Something went wrong while signing in. Please try again."
 msgstr "Đã xảy ra sự cố khi đăng nhập. Vui lòng thử lại."
 
@@ -2484,7 +2502,7 @@ msgstr ""
 "Cảm ơn: dữ liệu của bạn không thay đổi, nên đã được ghi nhận là đã xem lại "
 "và xác nhận đúng."
 
-#: lib/screens/login_screen.dart:338
+#: lib/screens/login_screen.dart:340
 msgid ""
 "That Google account isn't linked to a School Connect account yet. Make sure "
 "you picked the Google account matching your school email, or sign in with "
@@ -2539,7 +2557,7 @@ msgstr "Quy đổi thành {grade}"
 msgid "The order in which the school should contact family members."
 msgstr "Thứ tự nhà trường liên hệ với các thành viên trong gia đình."
 
-#: lib/screens/login_screen.dart:147
+#: lib/screens/login_screen.dart:148
 msgid "The school server gave an unexpected answer. Please try again later."
 msgstr "Máy chủ của trường trả lời không như mong đợi. Vui lòng thử lại sau."
 
@@ -2652,7 +2670,7 @@ msgstr ""
 "Thao tác này xóa toàn bộ dữ liệu ghi danh và thời khóa biểu của lớp học này."
 " Không thể hoàn tác."
 
-#: lib/screens/school_url_screen.dart:160
+#: lib/screens/school_url_screen.dart:161
 msgid ""
 "This removes every school from the list and signs this device out of them."
 msgstr ""
@@ -2662,6 +2680,14 @@ msgstr ""
 #: lib/server_messages.dart:14
 msgid "This report is not yet available."
 msgstr "Phiếu báo điểm này chưa có."
+
+#: lib/server_messages.dart:14
+msgid ""
+"This school's School Connect trial has ended. Please ask your school's "
+"Gibbon administrator to contact tieku@highpointedu.com to continue."
+msgstr ""
+"Thời gian dùng thử School Connect của trường này đã kết thúc. Vui lòng nhờ "
+"quản trị viên Gibbon của trường liên hệ tieku@highpointedu.com để tiếp tục."
 
 #: lib/server_messages.dart:14
 msgid "This student is already enrolled in this school year"
@@ -3051,7 +3077,7 @@ msgstr ""
 "Bạn đã gửi yêu cầu và yêu cầu đang chờ quản trị viên xem xét. Bạn vẫn có thể"
 " thay đổi bên dưới."
 
-#: lib/screens/login_screen.dart:143
+#: lib/screens/login_screen.dart:144
 msgid ""
 "You're signed in, but this device couldn't save your sign-in. Please try "
 "again."
@@ -3117,7 +3143,7 @@ msgstr "Phiên của bạn sẽ chuyển sang {name} ({role})."
 msgid "a previous year"
 msgstr "một năm trước đó"
 
-#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:231
+#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:232
 msgid "an app for Gibbon™"
 msgstr "ứng dụng dành cho Gibbon™"
 
@@ -3130,7 +3156,7 @@ msgid "at least one punctuation mark or space"
 msgstr "ít nhất một dấu câu hoặc khoảng trắng"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/server_messages.dart:155
+#: lib/server_messages.dart:158
 msgid "at least {count} character"
 msgid_plural "at least {count} characters"
 msgstr[0] "ít nhất {count} ký tự"
@@ -3140,7 +3166,7 @@ msgid "both an uppercase and a lowercase letter"
 msgstr "chữ hoa và chữ thường"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/school_url_screen.dart:302
+#: lib/screens/school_url_screen.dart:303
 msgid "e.g. {example}"
 msgstr "vd: {example}"
 
@@ -3150,11 +3176,11 @@ msgstr "vd: {example}"
 msgid "optional"
 msgstr "không bắt buộc"
 
-#: lib/screens/login_screen.dart:295
+#: lib/screens/login_screen.dart:297
 msgid "or"
 msgstr "hoặc"
 
-#: lib/screens/school_url_screen.dart:287
+#: lib/screens/school_url_screen.dart:288
 msgid "or enter a URL"
 msgstr "hoặc nhập địa chỉ"
 

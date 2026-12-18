@@ -1255,7 +1255,26 @@ T = {'A punctuation mark or space': 'Um sinal de pontuação ou um espaço',
  'e.g. {example}': 'p. ex. {example}',
  'or': 'ou',
  'or enter a URL': 'ou introduza um endereço',
- 'The specified date is in the future: it must be today or earlier.': 'A data indicada é no futuro: tem de ser hoje ou anterior.'}
+ 'The specified date is in the future: it must be today or earlier.': 'A data indicada é no futuro: tem de ser hoje ou anterior.',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": 'O School Connect '
+                                                                                                                                                                                   'ainda não foi '
+                                                                                                                                                                                   'configurado para '
+                                                                                                                                                                                   'esta escola. Fale '
+                                                                                                                                                                                   'com o '
+                                                                                                                                                                                   'administrador do '
+                                                                                                                                                                                   'Gibbon da sua '
+                                                                                                                                                                                   'escola: pode '
+                                                                                                                                                                                   'iniciar um período '
+                                                                                                                                                                                   'experimental '
+                                                                                                                                                                                   'gratuito em '
+                                                                                                                                                                                   'portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": 'O período experimental do School Connect desta escola '
+                                                                                                                                               'terminou. Peça ao administrador do Gibbon da sua '
+                                                                                                                                               'escola que contacte tieku@highpointedu.com para '
+                                                                                                                                               'continuar.',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'O School Connect não está ativo para esta escola neste '
+                                                                                                                                             'momento. Peça ao administrador do Gibbon da sua escola '
+                                                                                                                                             'que contacte tieku@highpointedu.com.'}
 
 P = {'At least {count} character': ('Pelo menos {count} caráter', 'Pelo menos {count} carateres'),
  'Behaviour records saved for {count} student!': ('Registo de comportamento guardado para {count} estudante!', 'Registos de comportamento guardados para {count} estudantes!'),

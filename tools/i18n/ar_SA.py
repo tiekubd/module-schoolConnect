@@ -1133,7 +1133,22 @@ T = {'A punctuation mark or space': 'علامة ترقيم أو مسافة',
                                                                                                                                                                                           'المحدّثة في '
                                                                                                                                                                                           'النظام حتى '
                                                                                                                                                                                           'تتم '
-                                                                                                                                                                                          'معالجتها.'}
+                                                                                                                                                                                          'معالجتها.',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": 'لم يتم إعداد '
+                                                                                                                                                                                   'School Connect '
+                                                                                                                                                                                   'لهذه المدرسة بعد. '
+                                                                                                                                                                                   'يُرجى التواصل مع '
+                                                                                                                                                                                   'مسؤول Gibbon في '
+                                                                                                                                                                                   'مدرستك: يمكنه بدء '
+                                                                                                                                                                                   'فترة تجريبية '
+                                                                                                                                                                                   'مجانية على '
+                                                                                                                                                                                   'portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": 'انتهت الفترة التجريبية لـ School Connect في هذه '
+                                                                                                                                               'المدرسة. يُرجى أن تطلب من مسؤول Gibbon في مدرستك '
+                                                                                                                                               'التواصل مع tieku@highpointedu.com للمتابعة.',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect غير مفعّل حاليًا لهذه المدرسة. يُرجى أن '
+                                                                                                                                             'تطلب من مسؤول Gibbon في مدرستك التواصل مع '
+                                                                                                                                             'tieku@highpointedu.com.'}
 
 P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف واحد على الأقل', 'حرفان على الأقل', '{count} أحرف على الأقل', '{count} حرفًا على الأقل', '{count} حرف على الأقل'),
  'Behaviour records saved for {count} student!': ('تم حفظ سجلات السلوك لـ {count} طالب!',

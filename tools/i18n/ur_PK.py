@@ -1341,7 +1341,23 @@ T = {'A punctuation mark or space': 'کوئی رموزِ اوقاف کا نشا�
                                                                                                                                                                                           'ڈیٹا نظر '
                                                                                                                                                                                           'نہیں آئے '
                                                                                                                                                                                           'گا۔',
- 'Cannot login during maintenance mode.': 'مینٹیننس کے دوران لاگ اِن نہیں ہو سکتا۔'}
+ 'Cannot login during maintenance mode.': 'مینٹیننس کے دوران لاگ اِن نہیں ہو سکتا۔',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": 'اس اسکول کے لیے '
+                                                                                                                                                                                   'School Connect '
+                                                                                                                                                                                   'ابھی سیٹ نہیں کیا '
+                                                                                                                                                                                   'گیا۔ براہ کرم اپنے '
+                                                                                                                                                                                   'اسکول کے Gibbon '
+                                                                                                                                                                                   'ایڈمنسٹریٹر سے '
+                                                                                                                                                                                   'کہیں: وہ یہاں مفت '
+                                                                                                                                                                                   'ٹرائل شروع کر سکتے '
+                                                                                                                                                                                   'ہیں: '
+                                                                                                                                                                                   'portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": 'اس اسکول کا School Connect ٹرائل ختم ہو گیا ہے۔ جاری '
+                                                                                                                                               'رکھنے کے لیے براہ کرم اپنے اسکول کے Gibbon ایڈمنسٹریٹر '
+                                                                                                                                               'سے کہیں کہ tieku@highpointedu.com سے رابطہ کریں۔',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'اس اسکول کے لیے School Connect فی الحال فعال نہیں۔ براہ '
+                                                                                                                                             'کرم اپنے اسکول کے Gibbon ایڈمنسٹریٹر سے کہیں کہ '
+                                                                                                                                             'tieku@highpointedu.com سے رابطہ کریں۔'}
 
 P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل ہو گیا', 'آج کے تمام {count} پیریڈ مکمل ہو گئے'),
  'At least {count} character': ('کم از کم {count} حرف', 'کم از کم {count} حروف'),

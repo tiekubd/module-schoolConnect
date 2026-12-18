@@ -721,7 +721,15 @@ T = {'A punctuation mark or space': '一个标点符号或空格',
  'both an uppercase and a lowercase letter': '大写和小写字母',
  'e.g. {example}': '例如 {example}',
  'or': '或',
- 'or enter a URL': '或输入网址'}
+ 'or enter a URL': '或输入网址',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": '本校尚未设置 School '
+                                                                                                                                                                                   'Connect。请联系学校的 '
+                                                                                                                                                                                   'Gibbon '
+                                                                                                                                                                                   '管理员：管理员可在此开始免费试用：portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": '本校的 School Connect 试用已结束。请让学校的 Gibbon 管理员联系 '
+                                                                                                                                               'tieku@highpointedu.com 以继续使用。',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": '本校目前未启用 School Connect。请让学校的 Gibbon 管理员联系 '
+                                                                                                                                             'tieku@highpointedu.com。'}
 
 P = {'All {count} class done for today': ('今天全部 {count} 节已完成',),
  'At least {count} character': ('至少 {count} 个字符',),

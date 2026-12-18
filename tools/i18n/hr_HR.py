@@ -1192,7 +1192,24 @@ T = {'A punctuation mark or space': 'Interpunkcijski znak ili razmak',
                                                                                                                                                                                           'se zahtjev '
                                                                                                                                                                                           'ne obradi.',
  'Cannot login during maintenance mode.': 'Prijava nije moguća tijekom održavanja.',
- 'The specified date is in the future: it must be today or earlier.': 'Navedeni datum je u budućnosti: mora biti današnji ili raniji.'}
+ 'The specified date is in the future: it must be today or earlier.': 'Navedeni datum je u budućnosti: mora biti današnji ili raniji.',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": 'School Connect još '
+                                                                                                                                                                                   'nije postavljen za '
+                                                                                                                                                                                   'ovu školu. '
+                                                                                                                                                                                   'Obratite se Gibbon '
+                                                                                                                                                                                   'administratoru '
+                                                                                                                                                                                   'svoje škole: može '
+                                                                                                                                                                                   'pokrenuti '
+                                                                                                                                                                                   'besplatno probno '
+                                                                                                                                                                                   'razdoblje na '
+                                                                                                                                                                                   'portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": 'Probno razdoblje za School Connect ove škole je '
+                                                                                                                                               'završilo. Zamolite Gibbon administratora svoje škole '
+                                                                                                                                               'da se obrati na tieku@highpointedu.com kako biste '
+                                                                                                                                               'nastavili.',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect trenutačno nije aktivan za ovu školu. '
+                                                                                                                                             'Zamolite Gibbon administratora svoje škole da se obrati '
+                                                                                                                                             'na tieku@highpointedu.com.'}
 
 P = {'All {count} class done for today': ('Današnja nastava je završena ({count} sat)', 'Današnja nastava je završena ({count} sata)', 'Današnja nastava je završena ({count} sati)'),
  'At least {count} character': ('Barem {count} znak', 'Barem {count} znaka', 'Barem {count} znakova'),

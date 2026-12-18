@@ -813,7 +813,19 @@ T = {'A punctuation mark or space': 'เครื่องหมายวรร�
  'e.g. {example}': 'เช่น {example}',
  'or': 'หรือ',
  'or enter a URL': 'หรือป้อนที่อยู่',
- 'Cannot login during maintenance mode.': 'เข้าสู่ระบบไม่ได้ระหว่างการปรับปรุงระบบ'}
+ 'Cannot login during maintenance mode.': 'เข้าสู่ระบบไม่ได้ระหว่างการปรับปรุงระบบ',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": 'โรงเรียนนี้ยังไม่ได้ตั้งค่า '
+                                                                                                                                                                                   'School Connect '
+                                                                                                                                                                                   'โปรดติดต่อผู้ดูแลระบบ '
+                                                                                                                                                                                   'Gibbon ของโรงเรียน '
+                                                                                                                                                                                   'ซึ่งสามารถเริ่มทดลองใช้ฟรีได้ที่ '
+                                                                                                                                                                                   'portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": 'การทดลองใช้ School Connect ของโรงเรียนนี้สิ้นสุดแล้ว '
+                                                                                                                                               'โปรดขอให้ผู้ดูแลระบบ Gibbon ของโรงเรียนติดต่อ '
+                                                                                                                                               'tieku@highpointedu.com เพื่อใช้งานต่อ',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'ขณะนี้ School Connect ไม่ได้เปิดใช้งานสำหรับโรงเรียนนี้ '
+                                                                                                                                             'โปรดขอให้ผู้ดูแลระบบ Gibbon ของโรงเรียนติดต่อ '
+                                                                                                                                             'tieku@highpointedu.com'}
 
 P = {'All {count} class done for today': ('วันนี้เรียนครบทั้ง {count} คาบแล้ว',),
  'At least {count} character': ('อย่างน้อย {count} ตัวอักษร',),

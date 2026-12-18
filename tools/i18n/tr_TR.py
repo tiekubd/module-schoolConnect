@@ -1091,7 +1091,24 @@ T = {'A punctuation mark or space': 'Bir noktalama işareti veya boşluk',
  'both an uppercase and a lowercase letter': 'bir büyük ve bir küçük harf',
  'e.g. {example}': 'örn. {example}',
  'or': 'veya',
- 'or enter a URL': 'veya bir adres girin'}
+ 'or enter a URL': 'veya bir adres girin',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": 'School Connect bu '
+                                                                                                                                                                                   'okul için henüz '
+                                                                                                                                                                                   'kurulmadı. Lütfen '
+                                                                                                                                                                                   'okulunuzun Gibbon '
+                                                                                                                                                                                   'yöneticisine '
+                                                                                                                                                                                   'başvurun: ücretsiz '
+                                                                                                                                                                                   'denemeyi şu '
+                                                                                                                                                                                   'adresten '
+                                                                                                                                                                                   'başlatabilir: '
+                                                                                                                                                                                   'portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": 'Bu okulun School Connect deneme süresi sona erdi. '
+                                                                                                                                               'Devam etmek için lütfen okulunuzun Gibbon '
+                                                                                                                                               'yöneticisinden tieku@highpointedu.com ile iletişime '
+                                                                                                                                               'geçmesini isteyin.',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect şu anda bu okul için etkin değil. Lütfen '
+                                                                                                                                             'okulunuzun Gibbon yöneticisinden tieku@highpointedu.com '
+                                                                                                                                             'ile iletişime geçmesini isteyin.'}
 
 P = {'At least {count} character': ('En az {count} karakter', 'En az {count} karakter'),
  'Behaviour records saved for {count} student!': ('{count} öğrenci için davranış kaydı kaydedildi!', '{count} öğrenci için davranış kayıtları kaydedildi!'),

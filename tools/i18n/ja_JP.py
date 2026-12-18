@@ -720,7 +720,17 @@ T = {'A punctuation mark or space': '句読点またはスペース',
  'both an uppercase and a lowercase letter': '大文字と小文字',
  'e.g. {example}': '例：{example}',
  'or': 'または',
- 'or enter a URL': 'またはアドレスを入力'}
+ 'or enter a URL': 'またはアドレスを入力',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": 'この学校では School '
+                                                                                                                                                                                   'Connect '
+                                                                                                                                                                                   'がまだ設定されていません。学校の '
+                                                                                                                                                                                   'Gibbon '
+                                                                                                                                                                                   '管理者にお問い合わせください。管理者は次のページから無料トライアルを開始できます: '
+                                                                                                                                                                                   'portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": 'この学校の School Connect の無料トライアルは終了しました。続けて利用するには、学校の '
+                                                                                                                                               'Gibbon 管理者から tieku@highpointedu.com に連絡するよう依頼してください。',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'この学校では現在 School Connect が有効になっていません。学校の Gibbon 管理者から '
+                                                                                                                                             'tieku@highpointedu.com に連絡するよう依頼してください。'}
 
 P = {'At least {count} character': ('{count}文字以上',),
  'Behaviour records saved for {count} student!': ('{count}人の生徒の行動記録を保存しました！',),

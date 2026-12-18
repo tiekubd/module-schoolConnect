@@ -1178,7 +1178,24 @@ T = {'A punctuation mark or space': 'Znak interpunkcyjny lub spacja',
  'e.g. {example}': 'np. {example}',
  'or': 'lub',
  'or enter a URL': 'lub wpisz adres',
- 'Cannot login during maintenance mode.': 'Nie można się zalogować w trybie konserwacji.'}
+ 'Cannot login during maintenance mode.': 'Nie można się zalogować w trybie konserwacji.',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": 'School Connect nie '
+                                                                                                                                                                                   'został jeszcze '
+                                                                                                                                                                                   'skonfigurowany dla '
+                                                                                                                                                                                   'tej szkoły. Poproś '
+                                                                                                                                                                                   'administratora '
+                                                                                                                                                                                   'Gibbon w swojej '
+                                                                                                                                                                                   'szkole: może '
+                                                                                                                                                                                   'rozpocząć '
+                                                                                                                                                                                   'bezpłatny okres '
+                                                                                                                                                                                   'próbny na stronie '
+                                                                                                                                                                                   'portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": 'Okres próbny School Connect w tej szkole dobiegł '
+                                                                                                                                               'końca. Poproś administratora Gibbon w swojej szkole o '
+                                                                                                                                               'kontakt z tieku@highpointedu.com, aby kontynuować.',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect nie jest obecnie aktywny w tej szkole. '
+                                                                                                                                             'Poproś administratora Gibbon w swojej szkole o kontakt z '
+                                                                                                                                             'tieku@highpointedu.com.'}
 
 P = {'All {count} class done for today': ('Zakończono dzisiejszą lekcję',
                                       'Zakończono wszystkie dzisiejsze lekcje ({count})',

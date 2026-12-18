@@ -162,7 +162,7 @@ msgid "App version"
 msgstr "Uygulama sürümü"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/school_url_screen.dart:328
+#: lib/screens/school_url_screen.dart:329
 msgid "App version {version} ({build})"
 msgstr "Uygulama sürümü {version} ({build})"
 
@@ -378,7 +378,7 @@ msgstr "Şu anki ders: {class}"
 msgid "Classes I teach"
 msgstr "Ders verdiğim sınıflar"
 
-#: lib/screens/school_url_screen.dart:158
+#: lib/screens/school_url_screen.dart:159
 msgid "Clear recent schools?"
 msgstr "Son kullanılan okullar temizlensin mi?"
 
@@ -421,7 +421,7 @@ msgstr "Virgülle ayrılmış e-posta adresleri listesi"
 msgid "Confirm Password *"
 msgstr "Şifreyi Onayla *"
 
-#: lib/screens/school_url_screen.dart:323
+#: lib/screens/school_url_screen.dart:324
 msgid "Connect"
 msgstr "Bağlan"
 
@@ -468,7 +468,7 @@ msgstr "Yetişkin eklenemedi"
 msgid "Could not add child"
 msgstr "Çocuk eklenemedi"
 
-#: lib/screens/login_screen.dart:150
+#: lib/screens/login_screen.dart:151
 msgid "Could not connect to server"
 msgstr "Sunucuya bağlanılamadı"
 
@@ -485,7 +485,7 @@ msgstr "Karne indirilemedi"
 msgid "Could not generate username"
 msgstr "Kullanıcı adı oluşturulamadı"
 
-#: lib/screens/login_screen.dart:170
+#: lib/screens/login_screen.dart:171
 msgid "Could not get Google credentials"
 msgstr "Google kimlik bilgileri alınamadı"
 
@@ -1011,7 +1011,7 @@ msgstr "Mevcut öğrencileri etkin eğitim öğretim yılına kaydedin"
 msgid "Enrolment not found"
 msgstr "Kayıt bulunamadı"
 
-#: lib/screens/school_url_screen.dart:235
+#: lib/screens/school_url_screen.dart:236
 msgid "Enter your school's Gibbon URL to get started"
 msgstr "Başlamak için okulunuzun Gibbon adresini girin"
 
@@ -1124,12 +1124,12 @@ msgstr ""
 msgid "Google email is not verified"
 msgstr "Google e-posta adresi doğrulanmamış"
 
-#: lib/screens/login_screen.dart:197
+#: lib/screens/login_screen.dart:198
 msgid "Google sign-in failed"
 msgstr "Google ile giriş başarısız oldu"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/login_screen.dart:204
+#: lib/screens/login_screen.dart:205
 msgid "Google sign-in failed on this device ({error})"
 msgstr "Bu cihazda Google ile giriş başarısız oldu ({error})"
 
@@ -1353,7 +1353,7 @@ msgstr "Davranış Kaydet"
 msgid "Logged in as"
 msgstr "Oturum açan"
 
-#: lib/screens/login_screen.dart:116
+#: lib/screens/login_screen.dart:117
 msgid "Login failed"
 msgstr "Giriş başarısız oldu"
 
@@ -1468,7 +1468,7 @@ msgstr "Şube bulunamadı"
 msgid "No Learning Area"
 msgstr "Öğrenme Alanı Yok"
 
-#: lib/screens/login_screen.dart:332
+#: lib/screens/login_screen.dart:334
 msgid "No account found"
 msgstr "Hesap bulunamadı"
 
@@ -2091,7 +2091,7 @@ msgstr "Makbuz No"
 msgid "Received each month"
 msgstr "Aylık alınan"
 
-#: lib/screens/school_url_screen.dart:244
+#: lib/screens/school_url_screen.dart:245
 msgid "Recent"
 msgstr "Son kullanılanlar"
 
@@ -2210,6 +2210,16 @@ msgid_plural "Saved for {count}, but failed for: {names}"
 msgstr[0] "{count} kişi için kaydedildi, ancak şunlar için başarısız: {names}"
 msgstr[1] "{count} kişi için kaydedildi, ancak şunlar için başarısız: {names}"
 
+#: lib/server_messages.dart:14
+msgid ""
+"School Connect hasn't been set up for this school yet. Please ask your "
+"school's Gibbon administrator: they can start a free trial at "
+"portal.highpointedu.com/license/trial.php"
+msgstr ""
+"School Connect bu okul için henüz kurulmadı. Lütfen okulunuzun Gibbon "
+"yöneticisine başvurun: ücretsiz denemeyi şu adresten başlatabilir: "
+"portal.highpointedu.com/license/trial.php"
+
 #: lib/screens/about_screen.dart:349
 msgid ""
 "School Connect is a third-party application that is compatible with Gibbon, "
@@ -2221,6 +2231,14 @@ msgstr ""
 "uyumlu üçüncü taraf bir uygulamadır. Resmî bir Gibbon Foundation sürümü "
 "değildir; Gibbon Foundation ile bağlantılı değildir ve onun tarafından "
 "onaylanmamıştır."
+
+#: lib/server_messages.dart:14
+msgid ""
+"School Connect is not currently active for this school. Please ask your "
+"school's Gibbon administrator to contact tieku@highpointedu.com."
+msgstr ""
+"School Connect şu anda bu okul için etkin değil. Lütfen okulunuzun Gibbon "
+"yöneticisinden tieku@highpointedu.com ile iletişime geçmesini isteyin."
 
 #: lib/screens/about_screen.dart:200
 msgid "School Connect module on the school server"
@@ -2248,7 +2266,7 @@ msgstr ""
 "Okulun açılış, başlangıç, bitiş ve kapanış saatleri burada ayarlanmaz — bu "
 "ayrıntıları web sitesinde tamamlayın."
 
-#: lib/screens/school_url_screen.dart:301
+#: lib/screens/school_url_screen.dart:302
 msgid "School URL"
 msgstr "Okul adresi"
 
@@ -2325,11 +2343,11 @@ msgstr "Önceden girildi"
 msgid "Share"
 msgstr "Paylaş"
 
-#: lib/screens/login_screen.dart:233
+#: lib/screens/login_screen.dart:234
 msgid "Sign In"
 msgstr "Giriş yap"
 
-#: lib/screens/login_screen.dart:308
+#: lib/screens/login_screen.dart:310
 msgid "Sign in with Google"
 msgstr "Google ile giriş yap"
 
@@ -2357,7 +2375,7 @@ msgstr ""
 "Oturumu kapatmak oturum anahtarını, kullanıcı adınızı ve indirilen karneleri"
 " siler. Uygulamayı kaldırmak geri kalan her şeyi siler."
 
-#: lib/screens/login_screen.dart:152
+#: lib/screens/login_screen.dart:153
 msgid "Something went wrong while signing in. Please try again."
 msgstr "Giriş yapılırken bir sorun oluştu. Lütfen tekrar deneyin."
 
@@ -2497,7 +2515,7 @@ msgstr ""
 "Teşekkürler: bilgileriniz değişmedi, bu nedenle gözden geçirilmiş ve doğru "
 "olarak onaylanmış şekilde kaydedildi."
 
-#: lib/screens/login_screen.dart:338
+#: lib/screens/login_screen.dart:340
 msgid ""
 "That Google account isn't linked to a School Connect account yet. Make sure "
 "you picked the Google account matching your school email, or sign in with "
@@ -2552,7 +2570,7 @@ msgstr "Karşılığı: {grade}"
 msgid "The order in which the school should contact family members."
 msgstr "Okulun aile üyeleriyle iletişime geçme sırası."
 
-#: lib/screens/login_screen.dart:147
+#: lib/screens/login_screen.dart:148
 msgid "The school server gave an unexpected answer. Please try again later."
 msgstr ""
 "Okulun sunucusu beklenmeyen bir yanıt verdi. Lütfen daha sonra tekrar "
@@ -2665,7 +2683,7 @@ msgstr ""
 "Bu işlem bu sınıfın tüm kayıt ve ders programı verilerini siler. Geri "
 "alınamaz."
 
-#: lib/screens/school_url_screen.dart:160
+#: lib/screens/school_url_screen.dart:161
 msgid ""
 "This removes every school from the list and signs this device out of them."
 msgstr ""
@@ -2675,6 +2693,15 @@ msgstr ""
 #: lib/server_messages.dart:14
 msgid "This report is not yet available."
 msgstr "Bu karne henüz hazır değil."
+
+#: lib/server_messages.dart:14
+msgid ""
+"This school's School Connect trial has ended. Please ask your school's "
+"Gibbon administrator to contact tieku@highpointedu.com to continue."
+msgstr ""
+"Bu okulun School Connect deneme süresi sona erdi. Devam etmek için lütfen "
+"okulunuzun Gibbon yöneticisinden tieku@highpointedu.com ile iletişime "
+"geçmesini isteyin."
 
 #: lib/server_messages.dart:14
 msgid "This student is already enrolled in this school year"
@@ -3071,7 +3098,7 @@ msgstr ""
 "Bir yöneticinin incelemesini bekleyen bir talep zaten gönderdiniz. Aşağıda "
 "yine de değişiklik yapabilirsiniz."
 
-#: lib/screens/login_screen.dart:143
+#: lib/screens/login_screen.dart:144
 msgid ""
 "You're signed in, but this device couldn't save your sign-in. Please try "
 "again."
@@ -3126,7 +3153,7 @@ msgstr "Oturumunuz {name} ({role}) olarak değiştirilecek."
 msgid "a previous year"
 msgstr "önceki bir yıl"
 
-#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:231
+#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:232
 msgid "an app for Gibbon™"
 msgstr "Gibbon™ için bir uygulama"
 
@@ -3139,7 +3166,7 @@ msgid "at least one punctuation mark or space"
 msgstr "en az bir noktalama işareti veya boşluk"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/server_messages.dart:155
+#: lib/server_messages.dart:158
 msgid "at least {count} character"
 msgid_plural "at least {count} characters"
 msgstr[0] "en az {count} karakter"
@@ -3150,7 +3177,7 @@ msgid "both an uppercase and a lowercase letter"
 msgstr "bir büyük ve bir küçük harf"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/school_url_screen.dart:302
+#: lib/screens/school_url_screen.dart:303
 msgid "e.g. {example}"
 msgstr "örn. {example}"
 
@@ -3160,11 +3187,11 @@ msgstr "örn. {example}"
 msgid "optional"
 msgstr "isteğe bağlı"
 
-#: lib/screens/login_screen.dart:295
+#: lib/screens/login_screen.dart:297
 msgid "or"
 msgstr "veya"
 
-#: lib/screens/school_url_screen.dart:287
+#: lib/screens/school_url_screen.dart:288
 msgid "or enter a URL"
 msgstr "veya bir adres girin"
 

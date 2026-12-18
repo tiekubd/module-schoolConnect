@@ -167,7 +167,7 @@ msgid "App version"
 msgstr "Версія застосунку"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/school_url_screen.dart:328
+#: lib/screens/school_url_screen.dart:329
 msgid "App version {version} ({build})"
 msgstr "Версія застосунку {version} ({build})"
 
@@ -391,7 +391,7 @@ msgstr "Зараз: {class}"
 msgid "Classes I teach"
 msgstr "Заняття, які я веду"
 
-#: lib/screens/school_url_screen.dart:158
+#: lib/screens/school_url_screen.dart:159
 msgid "Clear recent schools?"
 msgstr "Очистити нещодавні школи?"
 
@@ -434,7 +434,7 @@ msgstr "Адреси електронної пошти через кому"
 msgid "Confirm Password *"
 msgstr "Підтвердьте пароль *"
 
-#: lib/screens/school_url_screen.dart:323
+#: lib/screens/school_url_screen.dart:324
 msgid "Connect"
 msgstr "Під'єднатися"
 
@@ -481,7 +481,7 @@ msgstr "Не вдалося додати дорослого"
 msgid "Could not add child"
 msgstr "Не вдалося додати дитину"
 
-#: lib/screens/login_screen.dart:150
+#: lib/screens/login_screen.dart:151
 msgid "Could not connect to server"
 msgstr "Не вдалося під'єднатися до сервера"
 
@@ -498,7 +498,7 @@ msgstr "Не вдалося завантажити звіт"
 msgid "Could not generate username"
 msgstr "Не вдалося створити логін"
 
-#: lib/screens/login_screen.dart:170
+#: lib/screens/login_screen.dart:171
 msgid "Could not get Google credentials"
 msgstr "Не вдалося отримати облікові дані Google"
 
@@ -1028,7 +1028,7 @@ msgstr "Зарахуйте наявних учнів на поточний на�
 msgid "Enrolment not found"
 msgstr "Зарахування не знайдено"
 
-#: lib/screens/school_url_screen.dart:235
+#: lib/screens/school_url_screen.dart:236
 msgid "Enter your school's Gibbon URL to get started"
 msgstr "Введіть адресу Gibbon своєї школи, щоб почати"
 
@@ -1140,12 +1140,12 @@ msgstr ""
 msgid "Google email is not verified"
 msgstr "Адресу електронної пошти Google не підтверджено"
 
-#: lib/screens/login_screen.dart:197
+#: lib/screens/login_screen.dart:198
 msgid "Google sign-in failed"
 msgstr "Не вдалося увійти через Google"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/login_screen.dart:204
+#: lib/screens/login_screen.dart:205
 msgid "Google sign-in failed on this device ({error})"
 msgstr "Не вдалося увійти через Google на цьому пристрої ({error})"
 
@@ -1372,7 +1372,7 @@ msgstr "Записати поведінку"
 msgid "Logged in as"
 msgstr "Ви увійшли як"
 
-#: lib/screens/login_screen.dart:116
+#: lib/screens/login_screen.dart:117
 msgid "Login failed"
 msgstr "Не вдалося увійти"
 
@@ -1487,7 +1487,7 @@ msgstr "Класів не знайдено"
 msgid "No Learning Area"
 msgstr "Без освітньої галузі"
 
-#: lib/screens/login_screen.dart:332
+#: lib/screens/login_screen.dart:334
 msgid "No account found"
 msgstr "Обліковий запис не знайдено"
 
@@ -2105,7 +2105,7 @@ msgstr "Номер квитанції"
 msgid "Received each month"
 msgstr "Отримано щомісяця"
 
-#: lib/screens/school_url_screen.dart:244
+#: lib/screens/school_url_screen.dart:245
 msgid "Recent"
 msgstr "Нещодавні"
 
@@ -2226,6 +2226,16 @@ msgstr[1] "Збережено для {count} осіб, не вдалося дл�
 msgstr[2] "Збережено для {count} осіб, не вдалося для: {names}"
 msgstr[3] "Збережено для {count} особи, не вдалося для: {names}"
 
+#: lib/server_messages.dart:14
+msgid ""
+"School Connect hasn't been set up for this school yet. Please ask your "
+"school's Gibbon administrator: they can start a free trial at "
+"portal.highpointedu.com/license/trial.php"
+msgstr ""
+"School Connect ще не налаштовано для цієї школи. Зверніться до "
+"адміністратора Gibbon вашої школи: він може почати безкоштовний пробний "
+"період на portal.highpointedu.com/license/trial.php"
+
 #: lib/screens/about_screen.dart:349
 msgid ""
 "School Connect is a third-party application that is compatible with Gibbon, "
@@ -2237,6 +2247,14 @@ msgstr ""
 "платформою для керування школою з відкритим кодом. Це не офіційний випуск "
 "Gibbon Foundation, і він не пов’язаний із Gibbon Foundation та не схвалений "
 "нею."
+
+#: lib/server_messages.dart:14
+msgid ""
+"School Connect is not currently active for this school. Please ask your "
+"school's Gibbon administrator to contact tieku@highpointedu.com."
+msgstr ""
+"School Connect зараз не активний для цієї школи. Попросіть адміністратора "
+"Gibbon вашої школи звернутися на tieku@highpointedu.com."
 
 #: lib/screens/about_screen.dart:200
 msgid "School Connect module on the school server"
@@ -2264,7 +2282,7 @@ msgstr ""
 "Час відкриття, початку, завершення й закриття школи тут не задається — "
 "заповніть ці дані на вебсайті."
 
-#: lib/screens/school_url_screen.dart:301
+#: lib/screens/school_url_screen.dart:302
 msgid "School URL"
 msgstr "Адреса школи"
 
@@ -2341,11 +2359,11 @@ msgstr "Внесено заздалегідь"
 msgid "Share"
 msgstr "Поділитися"
 
-#: lib/screens/login_screen.dart:233
+#: lib/screens/login_screen.dart:234
 msgid "Sign In"
 msgstr "Увійти"
 
-#: lib/screens/login_screen.dart:308
+#: lib/screens/login_screen.dart:310
 msgid "Sign in with Google"
 msgstr "Увійти через Google"
 
@@ -2373,7 +2391,7 @@ msgstr ""
 "Вихід видаляє токен входу, ваш логін і завантажені звіти. Видалення "
 "застосунку видаляє все інше."
 
-#: lib/screens/login_screen.dart:152
+#: lib/screens/login_screen.dart:153
 msgid "Something went wrong while signing in. Please try again."
 msgstr "Під час входу щось пішло не так. Спробуйте ще раз."
 
@@ -2508,7 +2526,7 @@ msgstr ""
 "Дякуємо: ваші дані не змінилися, тож їх записано як переглянуті та "
 "підтверджені як правильні."
 
-#: lib/screens/login_screen.dart:338
+#: lib/screens/login_screen.dart:340
 msgid ""
 "That Google account isn't linked to a School Connect account yet. Make sure "
 "you picked the Google account matching your school email, or sign in with "
@@ -2563,7 +2581,7 @@ msgstr "Це відповідає {grade}"
 msgid "The order in which the school should contact family members."
 msgstr "Порядок, у якому школа має зв’язуватися з членами сім’ї."
 
-#: lib/screens/login_screen.dart:147
+#: lib/screens/login_screen.dart:148
 msgid "The school server gave an unexpected answer. Please try again later."
 msgstr "Сервер школи дав неочікувану відповідь. Спробуйте ще раз пізніше."
 
@@ -2672,7 +2690,7 @@ msgstr ""
 "Це видалить усі зарахування й дані розкладу для цього заняття. Цю дію не "
 "можна скасувати."
 
-#: lib/screens/school_url_screen.dart:160
+#: lib/screens/school_url_screen.dart:161
 msgid ""
 "This removes every school from the list and signs this device out of them."
 msgstr ""
@@ -2681,6 +2699,15 @@ msgstr ""
 #: lib/server_messages.dart:14
 msgid "This report is not yet available."
 msgstr "Цей звіт ще недоступний."
+
+#: lib/server_messages.dart:14
+msgid ""
+"This school's School Connect trial has ended. Please ask your school's "
+"Gibbon administrator to contact tieku@highpointedu.com to continue."
+msgstr ""
+"Пробний період School Connect для цієї школи завершився. Попросіть "
+"адміністратора Gibbon вашої школи звернутися на tieku@highpointedu.com, щоб "
+"продовжити."
 
 #: lib/server_messages.dart:14
 msgid "This student is already enrolled in this school year"
@@ -3080,7 +3107,7 @@ msgstr ""
 "Запит уже надіслано, він очікує на перевірку адміністратором. Ви ще можете "
 "вносити зміни нижче."
 
-#: lib/screens/login_screen.dart:143
+#: lib/screens/login_screen.dart:144
 msgid ""
 "You're signed in, but this device couldn't save your sign-in. Please try "
 "again."
@@ -3141,7 +3168,7 @@ msgstr "Ваш сеанс буде переключено на {name} ({role})."
 msgid "a previous year"
 msgstr "попередній рік"
 
-#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:231
+#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:232
 msgid "an app for Gibbon™"
 msgstr "застосунок для Gibbon™"
 
@@ -3154,7 +3181,7 @@ msgid "at least one punctuation mark or space"
 msgstr "щонайменше один розділовий знак або пробіл"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/server_messages.dart:155
+#: lib/server_messages.dart:158
 msgid "at least {count} character"
 msgid_plural "at least {count} characters"
 msgstr[0] "щонайменше {count} символ"
@@ -3167,7 +3194,7 @@ msgid "both an uppercase and a lowercase letter"
 msgstr "велику та малу літеру"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/school_url_screen.dart:302
+#: lib/screens/school_url_screen.dart:303
 msgid "e.g. {example}"
 msgstr "напр. {example}"
 
@@ -3177,11 +3204,11 @@ msgstr "напр. {example}"
 msgid "optional"
 msgstr "необов’язково"
 
-#: lib/screens/login_screen.dart:295
+#: lib/screens/login_screen.dart:297
 msgid "or"
 msgstr "або"
 
-#: lib/screens/school_url_screen.dart:287
+#: lib/screens/school_url_screen.dart:288
 msgid "or enter a URL"
 msgstr "або введіть адресу"
 

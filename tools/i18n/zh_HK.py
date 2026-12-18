@@ -733,7 +733,15 @@ T = {'A punctuation mark or space': '一個標點符號或空格',
  'or': '或',
  'or enter a URL': '或輸入網址',
  'The selected column does not exist, or you do not have access to it.': '所選的欄目不存在，或你無權存取。',
- 'Your request was completed successfully. An administrator will process your request as soon as possible. You will not see the updated data in the system until it has been processed.': '你的申請已成功提交。管理員會盡快處理。處理完成前，你不會在系統中看到更新後的資料。'}
+ 'Your request was completed successfully. An administrator will process your request as soon as possible. You will not see the updated data in the system until it has been processed.': '你的申請已成功提交。管理員會盡快處理。處理完成前，你不會在系統中看到更新後的資料。',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": '本校尚未設定 School '
+                                                                                                                                                                                   'Connect。請聯絡學校的 '
+                                                                                                                                                                                   'Gibbon '
+                                                                                                                                                                                   '管理員：管理員可在此開始免費試用：portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": '本校的 School Connect 試用期已結束。請讓學校的 Gibbon 管理員聯絡 '
+                                                                                                                                               'tieku@highpointedu.com 以繼續使用。',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": '本校目前未啟用 School Connect。請讓學校的 Gibbon 管理員聯絡 '
+                                                                                                                                             'tieku@highpointedu.com。'}
 
 P = {'All {count} class done for today': ('今天全部 {count} 節已完成',),
  'At least {count} character': ('最少 {count} 個字元',),

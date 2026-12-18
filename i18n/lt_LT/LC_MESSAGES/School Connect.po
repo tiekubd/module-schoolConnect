@@ -164,7 +164,7 @@ msgid "App version"
 msgstr "Programėlės versija"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/school_url_screen.dart:328
+#: lib/screens/school_url_screen.dart:329
 msgid "App version {version} ({build})"
 msgstr "Programėlės versija {version} ({build})"
 
@@ -382,7 +382,7 @@ msgstr "Dabar: {class}"
 msgid "Classes I teach"
 msgstr "Grupės, kurias mokau"
 
-#: lib/screens/school_url_screen.dart:158
+#: lib/screens/school_url_screen.dart:159
 msgid "Clear recent schools?"
 msgstr "Išvalyti paskutines mokyklas?"
 
@@ -426,7 +426,7 @@ msgstr "El. pašto adresai, atskirti kableliais"
 msgid "Confirm Password *"
 msgstr "Pakartokite slaptažodį *"
 
-#: lib/screens/school_url_screen.dart:323
+#: lib/screens/school_url_screen.dart:324
 msgid "Connect"
 msgstr "Prisijungti"
 
@@ -473,7 +473,7 @@ msgstr "Nepavyko pridėti suaugusio asmens"
 msgid "Could not add child"
 msgstr "Nepavyko pridėti vaiko"
 
-#: lib/screens/login_screen.dart:150
+#: lib/screens/login_screen.dart:151
 msgid "Could not connect to server"
 msgstr "Nepavyko prisijungti prie serverio"
 
@@ -490,7 +490,7 @@ msgstr "Nepavyko atsisiųsti pažangos ataskaitos"
 msgid "Could not generate username"
 msgstr "Nepavyko sukurti prisijungimo vardo"
 
-#: lib/screens/login_screen.dart:170
+#: lib/screens/login_screen.dart:171
 msgid "Could not get Google credentials"
 msgstr "Nepavyko gauti „Google“ prisijungimo duomenų"
 
@@ -1018,7 +1018,7 @@ msgstr "Registruokite esamus mokinius į einamuosius mokslo metus"
 msgid "Enrolment not found"
 msgstr "Įrašas nerastas"
 
-#: lib/screens/school_url_screen.dart:235
+#: lib/screens/school_url_screen.dart:236
 msgid "Enter your school's Gibbon URL to get started"
 msgstr "Norėdami pradėti, įveskite savo mokyklos Gibbon adresą"
 
@@ -1134,12 +1134,12 @@ msgstr ""
 msgid "Google email is not verified"
 msgstr "„Google“ el. pašto adresas nepatvirtintas"
 
-#: lib/screens/login_screen.dart:197
+#: lib/screens/login_screen.dart:198
 msgid "Google sign-in failed"
 msgstr "Nepavyko prisijungti per „Google“"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/login_screen.dart:204
+#: lib/screens/login_screen.dart:205
 msgid "Google sign-in failed on this device ({error})"
 msgstr "Šiame įrenginyje nepavyko prisijungti per „Google“ ({error})"
 
@@ -1364,7 +1364,7 @@ msgstr "Įrašyti elgesį"
 msgid "Logged in as"
 msgstr "Prisijungta kaip"
 
-#: lib/screens/login_screen.dart:116
+#: lib/screens/login_screen.dart:117
 msgid "Login failed"
 msgstr "Nepavyko prisijungti"
 
@@ -1479,7 +1479,7 @@ msgstr "Klasių nerasta"
 msgid "No Learning Area"
 msgstr "Be ugdymo srities"
 
-#: lib/screens/login_screen.dart:332
+#: lib/screens/login_screen.dart:334
 msgid "No account found"
 msgstr "Paskyra nerasta"
 
@@ -2100,7 +2100,7 @@ msgstr "Kvito numeris"
 msgid "Received each month"
 msgstr "Gauta kiekvieną mėnesį"
 
-#: lib/screens/school_url_screen.dart:244
+#: lib/screens/school_url_screen.dart:245
 msgid "Recent"
 msgstr "Paskutinės"
 
@@ -2220,6 +2220,16 @@ msgstr[0] "Išsaugota {count} asmeniui, nepavyko: {names}"
 msgstr[1] "Išsaugota {count} asmenims, nepavyko: {names}"
 msgstr[2] "Išsaugota {count} asmenų, nepavyko: {names}"
 
+#: lib/server_messages.dart:14
+msgid ""
+"School Connect hasn't been set up for this school yet. Please ask your "
+"school's Gibbon administrator: they can start a free trial at "
+"portal.highpointedu.com/license/trial.php"
+msgstr ""
+"School Connect šiai mokyklai dar nenustatytas. Kreipkitės į savo mokyklos "
+"Gibbon administratorių: jis gali pradėti nemokamą bandomąjį laikotarpį "
+"adresu portal.highpointedu.com/license/trial.php"
+
 #: lib/screens/about_screen.dart:349
 msgid ""
 "School Connect is a third-party application that is compatible with Gibbon, "
@@ -2231,6 +2241,14 @@ msgstr ""
 "nemokama atvirojo kodo mokyklų valdymo platforma. Tai nėra oficialus Gibbon "
 "Foundation leidinys, ji nėra susijusi su Gibbon Foundation ir jos nėra "
 "patvirtinta."
+
+#: lib/server_messages.dart:14
+msgid ""
+"School Connect is not currently active for this school. Please ask your "
+"school's Gibbon administrator to contact tieku@highpointedu.com."
+msgstr ""
+"School Connect šiuo metu šiai mokyklai neaktyvus. Paprašykite savo mokyklos "
+"Gibbon administratoriaus susisiekti su tieku@highpointedu.com."
 
 #: lib/screens/about_screen.dart:200
 msgid "School Connect module on the school server"
@@ -2258,7 +2276,7 @@ msgstr ""
 "Mokyklos atidarymo, pamokų pradžios, pabaigos ir uždarymo laikas čia "
 "nenustatomas — užbaikite tai svetainėje."
 
-#: lib/screens/school_url_screen.dart:301
+#: lib/screens/school_url_screen.dart:302
 msgid "School URL"
 msgstr "Mokyklos adresas"
 
@@ -2335,11 +2353,11 @@ msgstr "Nustatyta iš anksto"
 msgid "Share"
 msgstr "Bendrinti"
 
-#: lib/screens/login_screen.dart:233
+#: lib/screens/login_screen.dart:234
 msgid "Sign In"
 msgstr "Prisijungti"
 
-#: lib/screens/login_screen.dart:308
+#: lib/screens/login_screen.dart:310
 msgid "Sign in with Google"
 msgstr "Prisijungti per „Google“"
 
@@ -2367,7 +2385,7 @@ msgstr ""
 "Atsijungus pašalinamas prisijungimo raktas, Jūsų prisijungimo vardas ir "
 "atsisiųstos pažangos ataskaitos. Pašalinus programėlę, ištrinama visa kita."
 
-#: lib/screens/login_screen.dart:152
+#: lib/screens/login_screen.dart:153
 msgid "Something went wrong while signing in. Please try again."
 msgstr "Jungiantis kažkas nepavyko. Bandykite dar kartą."
 
@@ -2503,7 +2521,7 @@ msgstr ""
 "Ačiū: jūsų duomenys nepasikeitė, todėl užregistruota, kad jie peržiūrėti ir "
 "patvirtinti kaip teisingi."
 
-#: lib/screens/login_screen.dart:338
+#: lib/screens/login_screen.dart:340
 msgid ""
 "That Google account isn't linked to a School Connect account yet. Make sure "
 "you picked the Google account matching your school email, or sign in with "
@@ -2558,7 +2576,7 @@ msgstr "Tai atitinka {grade}"
 msgid "The order in which the school should contact family members."
 msgstr "Tvarka, kuria mokykla turi kreiptis į šeimos narius."
 
-#: lib/screens/login_screen.dart:147
+#: lib/screens/login_screen.dart:148
 msgid "The school server gave an unexpected answer. Please try again later."
 msgstr "Mokyklos serveris pateikė netikėtą atsakymą. Bandykite vėliau."
 
@@ -2669,7 +2687,7 @@ msgstr ""
 "Bus pašalinti visi šios grupės registracijos ir tvarkaraščio duomenys. To "
 "atšaukti negalima."
 
-#: lib/screens/school_url_screen.dart:160
+#: lib/screens/school_url_screen.dart:161
 msgid ""
 "This removes every school from the list and signs this device out of them."
 msgstr ""
@@ -2679,6 +2697,15 @@ msgstr ""
 #: lib/server_messages.dart:14
 msgid "This report is not yet available."
 msgstr "Ši pažangos ataskaita dar neprieinama."
+
+#: lib/server_messages.dart:14
+msgid ""
+"This school's School Connect trial has ended. Please ask your school's "
+"Gibbon administrator to contact tieku@highpointedu.com to continue."
+msgstr ""
+"Šios mokyklos School Connect bandomasis laikotarpis baigėsi. Paprašykite "
+"savo mokyklos Gibbon administratoriaus susisiekti su tieku@highpointedu.com,"
+" kad galėtumėte tęsti."
 
 #: lib/server_messages.dart:14
 msgid "This student is already enrolled in this school year"
@@ -3077,7 +3104,7 @@ msgstr ""
 "Jau pateikėte prašymą, kurį turi peržiūrėti administratorius. Toliau dar "
 "galite daryti pakeitimus."
 
-#: lib/screens/login_screen.dart:143
+#: lib/screens/login_screen.dart:144
 msgid ""
 "You're signed in, but this device couldn't save your sign-in. Please try "
 "again."
@@ -3133,7 +3160,7 @@ msgstr "Jūsų sesija bus perjungta į {name} ({role})."
 msgid "a previous year"
 msgstr "ankstesni metai"
 
-#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:231
+#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:232
 msgid "an app for Gibbon™"
 msgstr "programėlė Gibbon™ sistemai"
 
@@ -3146,7 +3173,7 @@ msgid "at least one punctuation mark or space"
 msgstr "bent vieną skyrybos ženklą arba tarpą"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/server_messages.dart:155
+#: lib/server_messages.dart:158
 msgid "at least {count} character"
 msgid_plural "at least {count} characters"
 msgstr[0] "bent {count} simbolį"
@@ -3158,7 +3185,7 @@ msgid "both an uppercase and a lowercase letter"
 msgstr "didžiąją ir mažąją raidę"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/school_url_screen.dart:302
+#: lib/screens/school_url_screen.dart:303
 msgid "e.g. {example}"
 msgstr "pvz., {example}"
 
@@ -3168,11 +3195,11 @@ msgstr "pvz., {example}"
 msgid "optional"
 msgstr "neprivaloma"
 
-#: lib/screens/login_screen.dart:295
+#: lib/screens/login_screen.dart:297
 msgid "or"
 msgstr "arba"
 
-#: lib/screens/school_url_screen.dart:287
+#: lib/screens/school_url_screen.dart:288
 msgid "or enter a URL"
 msgstr "arba įveskite adresą"
 
