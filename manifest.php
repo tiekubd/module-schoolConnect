@@ -15,7 +15,7 @@ $description = "Mobile app API for School Connect, an app for Gibbon — provide
 $entryURL    = "index.php";
 $type        = "Additional";
 $category    = "Other";
-$version     = "1.16.35"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
+$version     = "1.16.36"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
                           // bump this whenever a change on the PHP side ships, matching
                           // whichever app version it was released alongside. Not every
                           // Flutter build number needs a bump here, just PHP module
@@ -380,6 +380,15 @@ $version     = "1.16.35"; // Tracks the Flutter app's marketing version (pubspec
                           // translate; the English message stays for older apps.
                           // Four Gibbon-worded messages translated where Gibbon's
                           // own language files don't. No schema change.
+                          //
+                          // 1.16.36: The module's page shows the licence
+                          // (trial end, paid until, or a Start your free trial
+                          // button when the site isn't registered) and is now in
+                          // the main menu (Other > School Connect) for roles
+                          // with Manage School Connect. When the licence server
+                          // refuses the site, everyone who can Manage Modules
+                          // gets one Gibbon notification (setting licenceNotice).
+                          // Licence messages translated. CHANGEDB: menuShow.
 $author      = "Tieku Bortei-Doku / High Point Education";
 $url         = "https://highpointedu.com";
 
@@ -392,7 +401,7 @@ $actionRows[$count]['description']             = 'Install and manage the School 
 $actionRows[$count]['URLList']                 = 'index.php';
 $actionRows[$count]['entryURL']                = 'index.php';
 $actionRows[$count]['entrySidebar']            = 'N';
-$actionRows[$count]['menuShow']                = 'N';   // hidden from main menu
+$actionRows[$count]['menuShow']                = 'Y';   // Other > School Connect, for roles with this permission (from 1.16.36)
 $actionRows[$count]['defaultPermissionAdmin']  = 'Y';
 $actionRows[$count]['defaultPermissionTeacher']= 'N';
 $actionRows[$count]['defaultPermissionStudent']= 'N';

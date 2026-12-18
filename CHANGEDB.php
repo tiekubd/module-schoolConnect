@@ -61,3 +61,13 @@ CREATE TABLE IF NOT EXISTS `gibbonConnectImpersonation` (
   KEY `idx_gibbonConnectImpersonation_expires` (`expires`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;end
 ";
+
+// v1.16.36 — the module's page (Manage School Connect) appears in Gibbon's
+// main menu, under Other, for roles that have its permission (by default
+// Administrator only). It was hidden before, so admins rarely found the
+// licence status and update notice it shows.
+++$count;
+$sql[$count][0] = "1.16.36";
+$sql[$count][1] = "
+UPDATE gibbonAction JOIN gibbonModule ON (gibbonModule.gibbonModuleID=gibbonAction.gibbonModuleID) SET gibbonAction.menuShow='Y' WHERE gibbonModule.name='School Connect' AND gibbonAction.name='Manage School Connect';end
+";
