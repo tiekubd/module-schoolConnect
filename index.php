@@ -64,7 +64,8 @@ if (isActionAccessible($guid, $connection2, '/modules/School Connect/index.php')
     echo '<h3>' . __('Licence') . '</h3>';
     try {
         require_once __DIR__ . '/api/license.php';
-        [$licenceAllowed, $licence] = gibbonConnectCheckLicense($connection2);
+        // No notification from here: the admin is already looking at this page.
+        [$licenceAllowed, $licence] = gibbonConnectCheckLicense($connection2, false);
         $licence = is_array($licence) ? $licence : [];
         $status = $licence['status'] ?? '';
         $reason = $licence['reason'] ?? '';

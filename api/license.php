@@ -38,6 +38,16 @@ Copyright (C) 2026, High Point Education
 // Connect setting updateNotices = 'N' (app Settings). Nothing extra is
 // sent to the licence server for this: it is only part of its answer.
 //
+// Licence notice (module 1.16.36): when the licence server refuses this
+// site (not registered, trial ended, licence expired, suspended),
+// gibbonConnectNotifyLicence() puts one Gibbon notification in front of
+// everyone allowed to Manage Modules, linking to the module's page, which
+// shows the licence and a Start your free trial button. Once per state,
+// again after 7 days if nothing has changed (setting licenceNotice), and
+// the state is cleared as soon as the site is allowed again. So the person
+// who installed the module hears about it the first time a teacher or
+// parent is refused, instead of only through that teacher or parent.
+//
 // Returns [bool $allowed, ?array $licenseData].
 //
 // gibbonConnectLicenseMessage() below turns a refusal into the message the
@@ -105,7 +115,7 @@ function gibbonConnectStudentCount(PDO $pdo): ?int
     }
 }
 
-function gibbonConnectCheckLicense(PDO $pdo): array
+function gibbonConnectCheckLicense(PDO $pdo, bool $notify = true): array
 {
     $host = strtolower(trim($_SERVER['HTTP_HOST'] ?? ''));
 
@@ -173,8 +183,12 @@ function gibbonConnectCheckLicense(PDO $pdo): array
         }
 
         if (isset($licenseData['allowed']) && $licenseData['allowed'] === false) {
+            if ($notify) {
+                gibbonConnectNotifyLicence($pdo, (string) ($licenseData['reason'] ?? ''));
+            }
             return [false, $licenseData]; // never cached, see header
         }
+        gibbonConnectClearLicenceNotice($pdo);
 
         if ($cacheAvailable) {
             try {
@@ -237,35 +251,10 @@ function gibbonConnectNotifyUpdate(PDO $pdo, $latest): void
             return;
         }
 
-        $moduleID = $pdo->query("SELECT gibbonModuleID FROM gibbonModule WHERE name = 'School Connect'")->fetchColumn() ?: null;
-        $recipients = $pdo->query("
-            SELECT DISTINCT gibbonPerson.gibbonPersonID
-            FROM gibbonPerson
-            JOIN gibbonPermission ON (FIND_IN_SET(gibbonPermission.gibbonRoleID, gibbonPerson.gibbonRoleIDAll))
-            JOIN gibbonAction ON (gibbonAction.gibbonActionID = gibbonPermission.gibbonActionID)
-            JOIN gibbonModule ON (gibbonModule.gibbonModuleID = gibbonAction.gibbonModuleID)
-            WHERE gibbonModule.name = 'System Admin' AND gibbonAction.name = 'Manage Modules'
-            AND gibbonPerson.status = 'Full' AND gibbonPerson.canLogin = 'Y'
-        ")->fetchAll(PDO::FETCH_COLUMN);
-
-        $text = sprintf(
+        gibbonConnectNotifyModuleAdmins($pdo, sprintf(
             'School Connect %s is available (this server has %s). Download it, copy the School Connect folder over the old one, then click Update in System Admin > Manage Modules.',
             $latest, $moduleVersion
-        );
-        $link = '/index.php?q=/modules/School Connect/index.php';
-
-        $find = $pdo->prepare("SELECT gibbonNotificationID FROM gibbonNotification WHERE gibbonPersonID = ? AND text = ? AND status = 'New' LIMIT 1");
-        $bump = $pdo->prepare('UPDATE gibbonNotification SET count = count + 1, timestamp = NOW() WHERE gibbonNotificationID = ?');
-        $add  = $pdo->prepare("INSERT INTO gibbonNotification (gibbonPersonID, status, gibbonModuleID, count, text, actionLink, timestamp) VALUES (?, 'New', ?, 1, ?, ?, NOW())");
-        foreach ($recipients as $personID) {
-            $find->execute([$personID, $text]);
-            $existing = $find->fetchColumn();
-            if ($existing) {
-                $bump->execute([$existing]);
-            } else {
-                $add->execute([$personID, $moduleID, $text, $link]);
-            }
-        }
+        ));
 
         if ($last) {
             $pdo->prepare('UPDATE gibbonSetting SET value = ? WHERE gibbonSettingID = ?')->execute([$latest, $last['gibbonSettingID']]);
@@ -274,5 +263,96 @@ function gibbonConnectNotifyUpdate(PDO $pdo, $latest): void
         }
     } catch (Throwable $e) {
         // A notice is a nicety: never let it affect sign-in.
+    }
+}
+
+/**
+ * One Gibbon notification, linking to the module's page, for everyone with
+ * permission for System Admin > Manage Modules (the people who install and
+ * update modules). Same duplicate rule as Gibbon core's NotificationSender:
+ * an identical unread notification is bumped instead of added again.
+ * Throws on database errors; callers catch.
+ */
+function gibbonConnectNotifyModuleAdmins(PDO $pdo, string $text): void
+{
+    $moduleID = $pdo->query("SELECT gibbonModuleID FROM gibbonModule WHERE name = 'School Connect'")->fetchColumn() ?: null;
+    $recipients = $pdo->query("
+        SELECT DISTINCT gibbonPerson.gibbonPersonID
+        FROM gibbonPerson
+        JOIN gibbonPermission ON (FIND_IN_SET(gibbonPermission.gibbonRoleID, gibbonPerson.gibbonRoleIDAll))
+        JOIN gibbonAction ON (gibbonAction.gibbonActionID = gibbonPermission.gibbonActionID)
+        JOIN gibbonModule ON (gibbonModule.gibbonModuleID = gibbonAction.gibbonModuleID)
+        WHERE gibbonModule.name = 'System Admin' AND gibbonAction.name = 'Manage Modules'
+        AND gibbonPerson.status = 'Full' AND gibbonPerson.canLogin = 'Y'
+    ")->fetchAll(PDO::FETCH_COLUMN);
+
+    $link = '/index.php?q=/modules/School Connect/index.php';
+    $find = $pdo->prepare("SELECT gibbonNotificationID FROM gibbonNotification WHERE gibbonPersonID = ? AND text = ? AND status = 'New' LIMIT 1");
+    $bump = $pdo->prepare('UPDATE gibbonNotification SET count = count + 1, timestamp = NOW() WHERE gibbonNotificationID = ?');
+    $add  = $pdo->prepare("INSERT INTO gibbonNotification (gibbonPersonID, status, gibbonModuleID, count, text, actionLink, timestamp) VALUES (?, 'New', ?, 1, ?, ?, NOW())");
+    foreach ($recipients as $personID) {
+        $find->execute([$personID, $text]);
+        $existing = $find->fetchColumn();
+        if ($existing) {
+            $bump->execute([$existing]);
+        } else {
+            $add->execute([$personID, $moduleID, $text, $link]);
+        }
+    }
+}
+
+/**
+ * Tells this school's module administrators that the licence server has
+ * refused this site, so they can act (see the header). $reason is
+ * check.php's: school_not_registered, trial_expired, licence_expired or
+ * school_suspended. Notifies once per reason, and again once 7 days have
+ * passed with the same reason; the last notice is kept in the School
+ * Connect setting licenceNotice as "reason|YYYY-MM-DD".
+ *
+ * Never throws and never affects sign-in.
+ */
+function gibbonConnectNotifyLicence(PDO $pdo, string $reason): void
+{
+    try {
+        $texts = [
+            'school_not_registered' => "School Connect: teachers, students and parents can't sign in to the app yet, because this Gibbon site isn't registered. Open School Connect to start a free 30-day trial.",
+            'trial_expired'         => 'School Connect: the free trial for this Gibbon site has ended, so nobody can sign in to the app. Open School Connect to see how to continue.',
+            'licence_expired'       => 'School Connect: the licence for this Gibbon site has expired, so nobody can sign in to the app. Open School Connect to see how to renew.',
+        ];
+        $key  = isset($texts[$reason]) ? $reason : 'not_active';
+        $text = $texts[$key] ?? 'School Connect: the app is not active for this Gibbon site, so nobody can sign in. Open School Connect to see who to contact.';
+
+        $setting = $pdo->prepare("SELECT gibbonSettingID, value FROM gibbonSetting WHERE scope = 'School Connect' AND name = 'licenceNotice'");
+        $setting->execute();
+        $row = $setting->fetch(PDO::FETCH_ASSOC);
+        [$lastKey, $lastDate] = array_pad(explode('|', (string) ($row['value'] ?? '')), 2, '');
+        $today = date('Y-m-d');
+        if ($lastKey === $key && $lastDate !== '' && $lastDate > date('Y-m-d', strtotime('-7 days'))) {
+            return; // told them about this less than a week ago
+        }
+
+        gibbonConnectNotifyModuleAdmins($pdo, $text);
+
+        $value = $key . '|' . $today;
+        if ($row) {
+            $pdo->prepare('UPDATE gibbonSetting SET value = ? WHERE gibbonSettingID = ?')->execute([$value, $row['gibbonSettingID']]);
+        } else {
+            $pdo->prepare("INSERT INTO gibbonSetting (scope, name, nameDisplay, description, value) VALUES ('School Connect', 'licenceNotice', 'licenceNotice', '', ?)")->execute([$value]);
+        }
+    } catch (Throwable $e) {
+        // A notice is a nicety: never let it affect sign-in.
+    }
+}
+
+/**
+ * Forgets the last licence notice once the site is allowed again, so a
+ * later refusal is announced at once. Runs only after a fresh (not cached)
+ * "allowed" answer, so at most once a day. Never throws.
+ */
+function gibbonConnectClearLicenceNotice(PDO $pdo): void
+{
+    try {
+        $pdo->exec("UPDATE gibbonSetting SET value = '' WHERE scope = 'School Connect' AND name = 'licenceNotice' AND value <> ''");
+    } catch (Throwable $e) {
     }
 }
