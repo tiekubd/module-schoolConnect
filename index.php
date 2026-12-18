@@ -47,6 +47,64 @@ if (isActionAccessible($guid, $connection2, '/modules/School Connect/index.php')
             . __('Please reinstall the module.') . '</div>';
     }
 
+    // ── Licence ──────────────────────────────────────────────────────────────
+    // The same check the app makes at sign-in (api/license.php): an
+    // "allowed" answer is cached for a day, a refusal is asked again each
+    // time, and an unreachable licence server never blocks anything. Shown
+    // here so the person who installed the module sees straight away
+    // whether this site needs a trial, instead of finding out from a
+    // teacher or parent whose sign-in was refused.
+    $licenceHost = strtolower(trim($_SERVER['HTTP_HOST'] ?? ''));
+    $trialUrl = 'https://portal.highpointedu.com/license/trial.php' . ($licenceHost !== '' ? '?url=' . rawurlencode($licenceHost) : '');
+    $contact = '<a href="mailto:tieku@highpointedu.com">tieku@highpointedu.com</a>';
+    $niceDate = function ($ymd) {
+        $t = is_string($ymd) && preg_match('/^\d{4}-\d{2}-\d{2}$/', $ymd) ? strtotime($ymd) : false;
+        return $t ? date('j F Y', $t) : '';
+    };
+    echo '<h3>' . __('Licence') . '</h3>';
+    try {
+        require_once __DIR__ . '/api/license.php';
+        [$licenceAllowed, $licence] = gibbonConnectCheckLicense($connection2);
+        $licence = is_array($licence) ? $licence : [];
+        $status = $licence['status'] ?? '';
+        $reason = $licence['reason'] ?? '';
+
+        if (!$licenceAllowed && $reason === 'school_not_registered') {
+            echo '<div class="warning"><b>' . __('School Connect is not set up for this site yet.') . '</b> '
+                . sprintf(__('Until it is, teachers, students and parents who try to sign in to the app are told to ask you. Start a free 30-day trial for %1$s: no payment details are needed.'), '<code>' . htmlspecialchars($licenceHost) . '</code>')
+                . '<br><br><a class="button" style="display:inline-block;padding:8px 16px;" href="' . htmlspecialchars($trialUrl) . '" target="_blank" rel="noopener">' . __('Start your free trial') . '</a></div>';
+        } elseif (!$licenceAllowed && $reason === 'trial_expired') {
+            echo '<div class="error"><b>' . __('The School Connect trial for this site has ended.') . '</b> '
+                . ($niceDate($licence['trial_expires'] ?? null) !== '' ? sprintf(__('It ended on %1$s.'), $niceDate($licence['trial_expires'])) . ' ' : '')
+                . sprintf(__('The app can no longer sign in. To keep using School Connect, contact %1$s.'), $contact) . '</div>';
+        } elseif (!$licenceAllowed && $reason === 'licence_expired') {
+            echo '<div class="error"><b>' . __('The School Connect licence for this site has expired.') . '</b> '
+                . ($niceDate($licence['paid_until'] ?? null) !== '' ? sprintf(__('It was paid until %1$s.'), $niceDate($licence['paid_until'])) . ' ' : '')
+                . sprintf(__('The app can no longer sign in. To renew, contact %1$s.'), $contact) . '</div>';
+        } elseif (!$licenceAllowed) {
+            echo '<div class="error"><b>' . __('School Connect is not active for this site.') . '</b> '
+                . sprintf(__('The app can no longer sign in. Please contact %1$s.'), $contact) . '</div>';
+        } elseif ($status === 'trial') {
+            $ends = $niceDate($licence['trial_expires'] ?? null);
+            $daysLeft = !empty($licence['trial_expires'])
+                ? max(0, (int) floor((strtotime($licence['trial_expires']) - strtotime(date('Y-m-d'))) / 86400)) : null;
+            echo '<div class="message"><b>' . __('Free trial') . '</b>'
+                . ($ends !== '' ? ': ' . sprintf(__('ends on %1$s (%2$s days left).'), $ends, $daysLeft) : '.') . ' '
+                . sprintf(__('To keep using School Connect after the trial, contact %1$s.'), $contact) . '</div>';
+        } elseif ($status === 'active' && !empty($licence['grace_until'])) {
+            echo '<div class="warning"><b>' . __('Licence renewal due') . '</b>: '
+                . sprintf(__('paid until %1$s. The app keeps working until %2$s; please renew before then by contacting %3$s.'),
+                    $niceDate($licence['paid_until'] ?? null), $niceDate($licence['grace_until']), $contact) . '</div>';
+        } elseif ($status === 'active') {
+            echo '<div class="success"><b>✓ ' . __('Licence active') . '</b>'
+                . (!empty($licence['paid_until']) ? ': ' . sprintf(__('paid until %1$s.'), $niceDate($licence['paid_until'])) : '.') . '</div>';
+        } else {
+            echo '<div class="message">' . __("The licence server couldn't be reached just now, so the licence couldn't be checked. The app still works; this page will check again next time.") . '</div>';
+        }
+    } catch (Throwable $e) {
+        echo '<div class="message">' . __("The licence couldn't be checked just now. The app still works.") . '</div>';
+    }
+
     echo '<h3>' . __('API File Status') . '</h3>';
     echo '<table class="fullWidth colorOdd" cellspacing="0">';
     echo '<tr class="head"><td>' . __('File') . '</td><td>' . __('Status') . '</td></tr>';
