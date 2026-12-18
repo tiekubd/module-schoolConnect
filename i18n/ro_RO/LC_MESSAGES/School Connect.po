@@ -165,7 +165,7 @@ msgid "App version"
 msgstr "Versiunea aplicației"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/school_url_screen.dart:328
+#: lib/screens/school_url_screen.dart:329
 msgid "App version {version} ({build})"
 msgstr "Versiunea aplicației {version} ({build})"
 
@@ -392,7 +392,7 @@ msgstr "Acum: {class}"
 msgid "Classes I teach"
 msgstr "Grupe la care predau"
 
-#: lib/screens/school_url_screen.dart:158
+#: lib/screens/school_url_screen.dart:159
 msgid "Clear recent schools?"
 msgstr "Ștergeți școlile recente?"
 
@@ -435,7 +435,7 @@ msgstr "Adrese de e-mail separate prin virgulă"
 msgid "Confirm Password *"
 msgstr "Confirmă parola *"
 
-#: lib/screens/school_url_screen.dart:323
+#: lib/screens/school_url_screen.dart:324
 msgid "Connect"
 msgstr "Conectare"
 
@@ -482,7 +482,7 @@ msgstr "Adăugarea adultului nu a reușit"
 msgid "Could not add child"
 msgstr "Adăugarea copilului nu a reușit"
 
-#: lib/screens/login_screen.dart:150
+#: lib/screens/login_screen.dart:151
 msgid "Could not connect to server"
 msgstr "Nu s-a putut face conexiunea cu serverul"
 
@@ -499,7 +499,7 @@ msgstr "Descărcarea situației școlare nu a reușit"
 msgid "Could not generate username"
 msgstr "Generarea numelui de utilizator nu a reușit"
 
-#: lib/screens/login_screen.dart:170
+#: lib/screens/login_screen.dart:171
 msgid "Could not get Google credentials"
 msgstr "Nu s-au putut obține datele de autentificare Google"
 
@@ -1027,7 +1027,7 @@ msgstr "Înscrieți elevii existenți în anul școlar activ"
 msgid "Enrolment not found"
 msgstr "Înscrierea nu a fost găsită"
 
-#: lib/screens/school_url_screen.dart:235
+#: lib/screens/school_url_screen.dart:236
 msgid "Enter your school's Gibbon URL to get started"
 msgstr "Introduceți adresa Gibbon a școlii pentru a începe"
 
@@ -1143,12 +1143,12 @@ msgstr "Autentificarea cu Google, doar dacă școala o folosește și o alegeți
 msgid "Google email is not verified"
 msgstr "Adresa de e-mail Google nu este verificată"
 
-#: lib/screens/login_screen.dart:197
+#: lib/screens/login_screen.dart:198
 msgid "Google sign-in failed"
 msgstr "Conectarea cu Google a eșuat"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/login_screen.dart:204
+#: lib/screens/login_screen.dart:205
 msgid "Google sign-in failed on this device ({error})"
 msgstr "Conectarea cu Google a eșuat pe acest dispozitiv ({error})"
 
@@ -1377,7 +1377,7 @@ msgstr "Notează comportamentul"
 msgid "Logged in as"
 msgstr "Conectat ca"
 
-#: lib/screens/login_screen.dart:116
+#: lib/screens/login_screen.dart:117
 msgid "Login failed"
 msgstr "Conectarea a eșuat"
 
@@ -1492,7 +1492,7 @@ msgstr "Nu s-au găsit clase"
 msgid "No Learning Area"
 msgstr "Fără arie curriculară"
 
-#: lib/screens/login_screen.dart:332
+#: lib/screens/login_screen.dart:334
 msgid "No account found"
 msgstr "Nu s-a găsit niciun cont"
 
@@ -2119,7 +2119,7 @@ msgstr "Număr chitanță"
 msgid "Received each month"
 msgstr "Primite în fiecare lună"
 
-#: lib/screens/school_url_screen.dart:244
+#: lib/screens/school_url_screen.dart:245
 msgid "Recent"
 msgstr "Recente"
 
@@ -2245,6 +2245,16 @@ msgstr[0] "Salvat pentru {count} persoană, dar nu a reușit pentru: {names}"
 msgstr[1] "Salvat pentru {count} persoane, dar nu a reușit pentru: {names}"
 msgstr[2] "Salvat pentru {count} de persoane, dar nu a reușit pentru: {names}"
 
+#: lib/server_messages.dart:14
+msgid ""
+"School Connect hasn't been set up for this school yet. Please ask your "
+"school's Gibbon administrator: they can start a free trial at "
+"portal.highpointedu.com/license/trial.php"
+msgstr ""
+"School Connect nu a fost încă configurat pentru această școală. Adresați-vă "
+"administratorului Gibbon al școlii: poate începe o perioadă de probă "
+"gratuită la portal.highpointedu.com/license/trial.php"
+
 #: lib/screens/about_screen.dart:349
 msgid ""
 "School Connect is a third-party application that is compatible with Gibbon, "
@@ -2256,6 +2266,14 @@ msgstr ""
 "gratuită și open-source de administrare școlară. Nu este o versiune oficială"
 " a Gibbon Foundation și nu este afiliată cu Gibbon Foundation sau aprobată "
 "de aceasta."
+
+#: lib/server_messages.dart:14
+msgid ""
+"School Connect is not currently active for this school. Please ask your "
+"school's Gibbon administrator to contact tieku@highpointedu.com."
+msgstr ""
+"School Connect nu este activ în prezent pentru această școală. Rugați "
+"administratorul Gibbon al școlii să contacteze tieku@highpointedu.com."
 
 #: lib/screens/about_screen.dart:200
 msgid "School Connect module on the school server"
@@ -2283,7 +2301,7 @@ msgstr ""
 "Orele de deschidere, începere, încheiere și închidere a școlii nu se setează"
 " aici — completați aceste detalii pe site."
 
-#: lib/screens/school_url_screen.dart:301
+#: lib/screens/school_url_screen.dart:302
 msgid "School URL"
 msgstr "Adresa școlii"
 
@@ -2360,11 +2378,11 @@ msgstr "Introdus în avans"
 msgid "Share"
 msgstr "Partajează"
 
-#: lib/screens/login_screen.dart:233
+#: lib/screens/login_screen.dart:234
 msgid "Sign In"
 msgstr "Conectare"
 
-#: lib/screens/login_screen.dart:308
+#: lib/screens/login_screen.dart:310
 msgid "Sign in with Google"
 msgstr "Conectare cu Google"
 
@@ -2392,7 +2410,7 @@ msgstr ""
 "Deconectarea șterge tokenul de autentificare, numele de utilizator și "
 "situațiile școlare descărcate. Dezinstalarea aplicației șterge tot restul."
 
-#: lib/screens/login_screen.dart:152
+#: lib/screens/login_screen.dart:153
 msgid "Something went wrong while signing in. Please try again."
 msgstr "Ceva nu a mers bine la conectare. Încercați din nou."
 
@@ -2528,7 +2546,7 @@ msgstr ""
 "Mulțumim: datele dvs. nu s-au schimbat, așa că au fost înregistrate ca "
 "verificate și confirmate drept corecte."
 
-#: lib/screens/login_screen.dart:338
+#: lib/screens/login_screen.dart:340
 msgid ""
 "That Google account isn't linked to a School Connect account yet. Make sure "
 "you picked the Google account matching your school email, or sign in with "
@@ -2583,7 +2601,7 @@ msgstr "Rezultă {grade}"
 msgid "The order in which the school should contact family members."
 msgstr "Ordinea în care școala trebuie să contacteze membrii familiei."
 
-#: lib/screens/login_screen.dart:147
+#: lib/screens/login_screen.dart:148
 msgid "The school server gave an unexpected answer. Please try again later."
 msgstr ""
 "Serverul școlii a dat un răspuns neașteptat. Încercați din nou mai târziu."
@@ -2712,7 +2730,7 @@ msgstr ""
 "Se șterg toate datele de înscriere și de orar pentru această grupă. Acțiunea"
 " nu poate fi anulată."
 
-#: lib/screens/school_url_screen.dart:160
+#: lib/screens/school_url_screen.dart:161
 msgid ""
 "This removes every school from the list and signs this device out of them."
 msgstr ""
@@ -2722,6 +2740,15 @@ msgstr ""
 #: lib/server_messages.dart:14
 msgid "This report is not yet available."
 msgstr "Acest raport nu este încă disponibil."
+
+#: lib/server_messages.dart:14
+msgid ""
+"This school's School Connect trial has ended. Please ask your school's "
+"Gibbon administrator to contact tieku@highpointedu.com to continue."
+msgstr ""
+"Perioada de probă School Connect a acestei școli s-a încheiat. Rugați "
+"administratorul Gibbon al școlii să contacteze tieku@highpointedu.com pentru"
+" a continua."
 
 #: lib/server_messages.dart:14
 msgid "This student is already enrolled in this school year"
@@ -3123,7 +3150,7 @@ msgstr ""
 "Ați trimis deja o cerere, care așteaptă verificarea unui administrator. "
 "Puteți face în continuare modificări mai jos."
 
-#: lib/screens/login_screen.dart:143
+#: lib/screens/login_screen.dart:144
 msgid ""
 "You're signed in, but this device couldn't save your sign-in. Please try "
 "again."
@@ -3189,7 +3216,7 @@ msgstr "Sesiunea dvs. va fi comutată pe {name} ({role})."
 msgid "a previous year"
 msgstr "un an anterior"
 
-#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:231
+#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:232
 msgid "an app for Gibbon™"
 msgstr "o aplicație pentru Gibbon™"
 
@@ -3202,7 +3229,7 @@ msgid "at least one punctuation mark or space"
 msgstr "cel puțin un semn de punctuație sau un spațiu"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/server_messages.dart:155
+#: lib/server_messages.dart:158
 msgid "at least {count} character"
 msgid_plural "at least {count} characters"
 msgstr[0] "cel puțin {count} caracter"
@@ -3214,7 +3241,7 @@ msgid "both an uppercase and a lowercase letter"
 msgstr "o literă mare și o literă mică"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/school_url_screen.dart:302
+#: lib/screens/school_url_screen.dart:303
 msgid "e.g. {example}"
 msgstr "de ex. {example}"
 
@@ -3224,11 +3251,11 @@ msgstr "de ex. {example}"
 msgid "optional"
 msgstr "opțional"
 
-#: lib/screens/login_screen.dart:295
+#: lib/screens/login_screen.dart:297
 msgid "or"
 msgstr "sau"
 
-#: lib/screens/school_url_screen.dart:287
+#: lib/screens/school_url_screen.dart:288
 msgid "or enter a URL"
 msgstr "sau introduceți o adresă"
 

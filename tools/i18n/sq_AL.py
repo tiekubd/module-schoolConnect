@@ -1264,7 +1264,23 @@ T = {'A punctuation mark or space': 'Një shenjë pikësimi ose hapësirë',
                                                                                                                                                                                           'sistem '
                                                                                                                                                                                           'derisa të '
                                                                                                                                                                                           'përpunohen.',
- 'Cannot login during maintenance mode.': 'Nuk mund të hyni gjatë mirëmbajtjes.'}
+ 'Cannot login during maintenance mode.': 'Nuk mund të hyni gjatë mirëmbajtjes.',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": 'School Connect nuk '
+                                                                                                                                                                                   'është konfiguruar '
+                                                                                                                                                                                   'ende për këtë '
+                                                                                                                                                                                   'shkollë. Pyetni '
+                                                                                                                                                                                   'administratorin e '
+                                                                                                                                                                                   'Gibbon të shkollës '
+                                                                                                                                                                                   'suaj: ai mund të '
+                                                                                                                                                                                   'nisë një provë '
+                                                                                                                                                                                   'falas te '
+                                                                                                                                                                                   'portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": 'Prova e School Connect për këtë shkollë ka mbaruar. '
+                                                                                                                                               'Kërkojini administratorit të Gibbon të shkollës suaj '
+                                                                                                                                               'të kontaktojë tieku@highpointedu.com për të vazhduar.',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect nuk është aktiv aktualisht për këtë '
+                                                                                                                                             'shkollë. Kërkojini administratorit të Gibbon të shkollës '
+                                                                                                                                             'suaj të kontaktojë tieku@highpointedu.com.'}
 
 P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count} orët e sotme përfunduan'),
  'At least {count} character': ('Të paktën {count} karakter', 'Të paktën {count} karaktere'),

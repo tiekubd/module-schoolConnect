@@ -153,7 +153,7 @@ msgid "App version"
 msgstr "アプリのバージョン"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/school_url_screen.dart:328
+#: lib/screens/school_url_screen.dart:329
 msgid "App version {version} ({build})"
 msgstr "アプリのバージョン {version}（{build}）"
 
@@ -357,7 +357,7 @@ msgstr "現在の授業：{class}"
 msgid "Classes I teach"
 msgstr "担当しているクラス"
 
-#: lib/screens/school_url_screen.dart:158
+#: lib/screens/school_url_screen.dart:159
 msgid "Clear recent schools?"
 msgstr "最近の学校を消去しますか？"
 
@@ -394,7 +394,7 @@ msgstr "メールアドレスをカンマ区切りで入力"
 msgid "Confirm Password *"
 msgstr "パスワード（確認） *"
 
-#: lib/screens/school_url_screen.dart:323
+#: lib/screens/school_url_screen.dart:324
 msgid "Connect"
 msgstr "接続"
 
@@ -439,7 +439,7 @@ msgstr "保護者等を追加できませんでした"
 msgid "Could not add child"
 msgstr "子どもを追加できませんでした"
 
-#: lib/screens/login_screen.dart:150
+#: lib/screens/login_screen.dart:151
 msgid "Could not connect to server"
 msgstr "サーバーに接続できませんでした"
 
@@ -456,7 +456,7 @@ msgstr "通知表をダウンロードできませんでした"
 msgid "Could not generate username"
 msgstr "ユーザー名を生成できませんでした"
 
-#: lib/screens/login_screen.dart:170
+#: lib/screens/login_screen.dart:171
 msgid "Could not get Google credentials"
 msgstr "Google の認証情報を取得できませんでした"
 
@@ -975,7 +975,7 @@ msgstr "既存の生徒を現在の年度に登録"
 msgid "Enrolment not found"
 msgstr "登録が見つかりません"
 
-#: lib/screens/school_url_screen.dart:235
+#: lib/screens/school_url_screen.dart:236
 msgid "Enter your school's Gibbon URL to get started"
 msgstr "始めるには、学校の Gibbon のアドレスを入力してください"
 
@@ -1081,12 +1081,12 @@ msgstr "Google でのサインイン（学校が採用し、あなたが選ん�
 msgid "Google email is not verified"
 msgstr "Google のメールアドレスが確認されていません"
 
-#: lib/screens/login_screen.dart:197
+#: lib/screens/login_screen.dart:198
 msgid "Google sign-in failed"
 msgstr "Google でのログインに失敗しました"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/login_screen.dart:204
+#: lib/screens/login_screen.dart:205
 msgid "Google sign-in failed on this device ({error})"
 msgstr "この端末で Google でのログインに失敗しました（{error}）"
 
@@ -1300,7 +1300,7 @@ msgstr "行動を記録"
 msgid "Logged in as"
 msgstr "ログイン中のユーザー"
 
-#: lib/screens/login_screen.dart:116
+#: lib/screens/login_screen.dart:117
 msgid "Login failed"
 msgstr "ログインに失敗しました"
 
@@ -1413,7 +1413,7 @@ msgstr "ホームルームが見つかりません"
 msgid "No Learning Area"
 msgstr "教科領域なし"
 
-#: lib/screens/login_screen.dart:332
+#: lib/screens/login_screen.dart:334
 msgid "No account found"
 msgstr "アカウントが見つかりません"
 
@@ -2017,7 +2017,7 @@ msgstr "領収書番号"
 msgid "Received each month"
 msgstr "月別の受付数"
 
-#: lib/screens/school_url_screen.dart:244
+#: lib/screens/school_url_screen.dart:245
 msgid "Recent"
 msgstr "最近"
 
@@ -2135,6 +2135,16 @@ msgid "Saved for {count}, but failed for: {names}"
 msgid_plural "Saved for {count}, but failed for: {names}"
 msgstr[0] "{count}人分を保存しましたが、保存できなかった生徒：{names}"
 
+#: lib/server_messages.dart:14
+msgid ""
+"School Connect hasn't been set up for this school yet. Please ask your "
+"school's Gibbon administrator: they can start a free trial at "
+"portal.highpointedu.com/license/trial.php"
+msgstr ""
+"この学校では School Connect がまだ設定されていません。学校の Gibbon "
+"管理者にお問い合わせください。管理者は次のページから無料トライアルを開始できます: "
+"portal.highpointedu.com/license/trial.php"
+
 #: lib/screens/about_screen.dart:349
 msgid ""
 "School Connect is a third-party application that is compatible with Gibbon, "
@@ -2144,6 +2154,14 @@ msgid ""
 msgstr ""
 "School Connect は、無料のオープンソース学校管理プラットフォーム Gibbon に対応したサードパーティ製アプリです。Gibbon "
 "Foundation の公式リリースではなく、Gibbon Foundation とは提携しておらず、その承認も受けていません。"
+
+#: lib/server_messages.dart:14
+msgid ""
+"School Connect is not currently active for this school. Please ask your "
+"school's Gibbon administrator to contact tieku@highpointedu.com."
+msgstr ""
+"この学校では現在 School Connect が有効になっていません。学校の Gibbon 管理者から tieku@highpointedu.com "
+"に連絡するよう依頼してください。"
 
 #: lib/screens/about_screen.dart:200
 msgid "School Connect module on the school server"
@@ -2167,7 +2185,7 @@ msgid ""
 " on the website."
 msgstr "開門・始業・終業・閉門の時刻はここでは設定しません — ウェブサイトで設定してください。"
 
-#: lib/screens/school_url_screen.dart:301
+#: lib/screens/school_url_screen.dart:302
 msgid "School URL"
 msgstr "学校のアドレス"
 
@@ -2244,11 +2262,11 @@ msgstr "事前に登録済み"
 msgid "Share"
 msgstr "共有"
 
-#: lib/screens/login_screen.dart:233
+#: lib/screens/login_screen.dart:234
 msgid "Sign In"
 msgstr "ログイン"
 
-#: lib/screens/login_screen.dart:308
+#: lib/screens/login_screen.dart:310
 msgid "Sign in with Google"
 msgstr "Google でログイン"
 
@@ -2275,7 +2293,7 @@ msgid ""
 msgstr ""
 "サインアウトすると、サインイン用トークン、ユーザー名、ダウンロードした通知表が削除されます。アプリをアンインストールすると、それ以外もすべて削除されます。"
 
-#: lib/screens/login_screen.dart:152
+#: lib/screens/login_screen.dart:153
 msgid "Something went wrong while signing in. Please try again."
 msgstr "ログイン中に問題が発生しました。もう一度お試しください。"
 
@@ -2408,7 +2426,7 @@ msgid ""
 "confirmed correct."
 msgstr "ありがとうございます。データに変更がないため、確認済みで正しいものとして記録しました。"
 
-#: lib/screens/login_screen.dart:338
+#: lib/screens/login_screen.dart:340
 msgid ""
 "That Google account isn't linked to a School Connect account yet. Make sure "
 "you picked the Google account matching your school email, or sign in with "
@@ -2459,7 +2477,7 @@ msgstr "換算すると {grade}"
 msgid "The order in which the school should contact family members."
 msgstr "学校が家族に連絡する順番。"
 
-#: lib/screens/login_screen.dart:147
+#: lib/screens/login_screen.dart:148
 msgid "The school server gave an unexpected answer. Please try again later."
 msgstr "学校のサーバーから予期しない応答がありました。しばらくしてからもう一度お試しください。"
 
@@ -2557,7 +2575,7 @@ msgid ""
 " undone."
 msgstr "このクラスの登録と時間割のデータがすべて削除されます。元に戻すことはできません。"
 
-#: lib/screens/school_url_screen.dart:160
+#: lib/screens/school_url_screen.dart:161
 msgid ""
 "This removes every school from the list and signs this device out of them."
 msgstr "リストからすべての学校を削除し、この端末をすべての学校からログアウトします。"
@@ -2565,6 +2583,14 @@ msgstr "リストからすべての学校を削除し、この端末をすべて
 #: lib/server_messages.dart:14
 msgid "This report is not yet available."
 msgstr "この通知表はまだ公開されていません。"
+
+#: lib/server_messages.dart:14
+msgid ""
+"This school's School Connect trial has ended. Please ask your school's "
+"Gibbon administrator to contact tieku@highpointedu.com to continue."
+msgstr ""
+"この学校の School Connect の無料トライアルは終了しました。続けて利用するには、学校の Gibbon 管理者から "
+"tieku@highpointedu.com に連絡するよう依頼してください。"
 
 #: lib/server_messages.dart:14
 msgid "This student is already enrolled in this school year"
@@ -2937,7 +2963,7 @@ msgid ""
 "administrator. You can still make changes below."
 msgstr "申請は送信済みで、管理者の確認待ちです。以下で変更することもできます。"
 
-#: lib/screens/login_screen.dart:143
+#: lib/screens/login_screen.dart:144
 msgid ""
 "You're signed in, but this device couldn't save your sign-in. Please try "
 "again."
@@ -2987,7 +3013,7 @@ msgstr "セッションを {name}（{role}）に切り替えます。"
 msgid "a previous year"
 msgstr "過去の年度"
 
-#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:231
+#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:232
 msgid "an app for Gibbon™"
 msgstr "Gibbon™ 用アプリ"
 
@@ -3000,7 +3026,7 @@ msgid "at least one punctuation mark or space"
 msgstr "記号またはスペース 1 文字以上"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/server_messages.dart:155
+#: lib/server_messages.dart:158
 msgid "at least {count} character"
 msgid_plural "at least {count} characters"
 msgstr[0] "{count} 文字以上"
@@ -3010,7 +3036,7 @@ msgid "both an uppercase and a lowercase letter"
 msgstr "大文字と小文字"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/school_url_screen.dart:302
+#: lib/screens/school_url_screen.dart:303
 msgid "e.g. {example}"
 msgstr "例：{example}"
 
@@ -3020,11 +3046,11 @@ msgstr "例：{example}"
 msgid "optional"
 msgstr "任意"
 
-#: lib/screens/login_screen.dart:295
+#: lib/screens/login_screen.dart:297
 msgid "or"
 msgstr "または"
 
-#: lib/screens/school_url_screen.dart:287
+#: lib/screens/school_url_screen.dart:288
 msgid "or enter a URL"
 msgstr "またはアドレスを入力"
 

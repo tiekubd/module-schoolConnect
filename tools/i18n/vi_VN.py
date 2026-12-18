@@ -1352,7 +1352,23 @@ T = {'A punctuation mark or space': 'Một dấu câu hoặc khoảng trắng',
                                                                                                                                                                                           'đến khi yêu '
                                                                                                                                                                                           'cầu được xử '
                                                                                                                                                                                           'lý.',
- 'Cannot login during maintenance mode.': 'Không thể đăng nhập trong thời gian bảo trì.'}
+ 'Cannot login during maintenance mode.': 'Không thể đăng nhập trong thời gian bảo trì.',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": 'School Connect '
+                                                                                                                                                                                   'chưa được thiết '
+                                                                                                                                                                                   'lập cho trường '
+                                                                                                                                                                                   'này. Vui lòng hỏi '
+                                                                                                                                                                                   'quản trị viên '
+                                                                                                                                                                                   'Gibbon của trường: '
+                                                                                                                                                                                   'họ có thể bắt đầu '
+                                                                                                                                                                                   'dùng thử miễn phí '
+                                                                                                                                                                                   'tại '
+                                                                                                                                                                                   'portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": 'Thời gian dùng thử School Connect của trường này đã '
+                                                                                                                                               'kết thúc. Vui lòng nhờ quản trị viên Gibbon của trường '
+                                                                                                                                               'liên hệ tieku@highpointedu.com để tiếp tục.',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect hiện chưa hoạt động cho trường này. Vui '
+                                                                                                                                             'lòng nhờ quản trị viên Gibbon của trường liên hệ '
+                                                                                                                                             'tieku@highpointedu.com.'}
 
 P = {'All {count} class done for today': ('Đã xong cả {count} tiết học hôm nay',),
  'At least {count} character': ('Ít nhất {count} ký tự',),

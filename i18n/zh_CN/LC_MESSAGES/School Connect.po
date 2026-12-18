@@ -152,7 +152,7 @@ msgid "App version"
 msgstr "应用版本"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/school_url_screen.dart:328
+#: lib/screens/school_url_screen.dart:329
 msgid "App version {version} ({build})"
 msgstr "应用版本 {version}（{build}）"
 
@@ -356,7 +356,7 @@ msgstr "当前课程：{class}"
 msgid "Classes I teach"
 msgstr "我任教的教学班"
 
-#: lib/screens/school_url_screen.dart:158
+#: lib/screens/school_url_screen.dart:159
 msgid "Clear recent schools?"
 msgstr "清除最近的学校？"
 
@@ -393,7 +393,7 @@ msgstr "以逗号分隔的电子邮件地址"
 msgid "Confirm Password *"
 msgstr "确认密码 *"
 
-#: lib/screens/school_url_screen.dart:323
+#: lib/screens/school_url_screen.dart:324
 msgid "Connect"
 msgstr "连接"
 
@@ -438,7 +438,7 @@ msgstr "无法添加成人"
 msgid "Could not add child"
 msgstr "无法添加子女"
 
-#: lib/screens/login_screen.dart:150
+#: lib/screens/login_screen.dart:151
 msgid "Could not connect to server"
 msgstr "无法连接到服务器"
 
@@ -455,7 +455,7 @@ msgstr "无法下载成绩报告"
 msgid "Could not generate username"
 msgstr "无法生成用户名"
 
-#: lib/screens/login_screen.dart:170
+#: lib/screens/login_screen.dart:171
 msgid "Could not get Google credentials"
 msgstr "无法获取 Google 登录凭据"
 
@@ -972,7 +972,7 @@ msgstr "为现有学生注册目前学年"
 msgid "Enrolment not found"
 msgstr "未找到注册记录"
 
-#: lib/screens/school_url_screen.dart:235
+#: lib/screens/school_url_screen.dart:236
 msgid "Enter your school's Gibbon URL to get started"
 msgstr "输入学校的 Gibbon 网址以开始"
 
@@ -1077,12 +1077,12 @@ msgstr "Google 登录，仅限学校有使用而您也选择使用时"
 msgid "Google email is not verified"
 msgstr "Google 邮箱未经验证"
 
-#: lib/screens/login_screen.dart:197
+#: lib/screens/login_screen.dart:198
 msgid "Google sign-in failed"
 msgstr "Google 登录失败"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/login_screen.dart:204
+#: lib/screens/login_screen.dart:205
 msgid "Google sign-in failed on this device ({error})"
 msgstr "此设备上的 Google 登录失败（{error}）"
 
@@ -1295,7 +1295,7 @@ msgstr "记录表现"
 msgid "Logged in as"
 msgstr "登录身份"
 
-#: lib/screens/login_screen.dart:116
+#: lib/screens/login_screen.dart:117
 msgid "Login failed"
 msgstr "登录失败"
 
@@ -1408,7 +1408,7 @@ msgstr "找不到班级"
 msgid "No Learning Area"
 msgstr "没有学习领域"
 
-#: lib/screens/login_screen.dart:332
+#: lib/screens/login_screen.dart:334
 msgid "No account found"
 msgstr "未找到账户"
 
@@ -2010,7 +2010,7 @@ msgstr "收据编号"
 msgid "Received each month"
 msgstr "每月收到"
 
-#: lib/screens/school_url_screen.dart:244
+#: lib/screens/school_url_screen.dart:245
 msgid "Recent"
 msgstr "最近"
 
@@ -2128,6 +2128,15 @@ msgid "Saved for {count}, but failed for: {names}"
 msgid_plural "Saved for {count}, but failed for: {names}"
 msgstr[0] "已为 {count} 人保存，以下人员保存失败：{names}"
 
+#: lib/server_messages.dart:14
+msgid ""
+"School Connect hasn't been set up for this school yet. Please ask your "
+"school's Gibbon administrator: they can start a free trial at "
+"portal.highpointedu.com/license/trial.php"
+msgstr ""
+"本校尚未设置 School Connect。请联系学校的 Gibbon "
+"管理员：管理员可在此开始免费试用：portal.highpointedu.com/license/trial.php"
+
 #: lib/screens/about_screen.dart:349
 msgid ""
 "School Connect is a third-party application that is compatible with Gibbon, "
@@ -2137,6 +2146,12 @@ msgid ""
 msgstr ""
 "School Connect 是与 Gibbon（免费开源的学校管理平台）兼容的第三方应用程序。它并非 Gibbon Foundation "
 "的官方版本，与 Gibbon Foundation 没有关连，也未获其认可。"
+
+#: lib/server_messages.dart:14
+msgid ""
+"School Connect is not currently active for this school. Please ask your "
+"school's Gibbon administrator to contact tieku@highpointedu.com."
+msgstr "本校目前未启用 School Connect。请让学校的 Gibbon 管理员联系 tieku@highpointedu.com。"
 
 #: lib/screens/about_screen.dart:200
 msgid "School Connect module on the school server"
@@ -2159,7 +2174,7 @@ msgid ""
 " on the website."
 msgstr "学校开门、上课、放学和关门时间不在此设置 — 请在网站完成这些详情。"
 
-#: lib/screens/school_url_screen.dart:301
+#: lib/screens/school_url_screen.dart:302
 msgid "School URL"
 msgstr "学校网址"
 
@@ -2236,11 +2251,11 @@ msgstr "已提前登记"
 msgid "Share"
 msgstr "分享"
 
-#: lib/screens/login_screen.dart:233
+#: lib/screens/login_screen.dart:234
 msgid "Sign In"
 msgstr "登录"
 
-#: lib/screens/login_screen.dart:308
+#: lib/screens/login_screen.dart:310
 msgid "Sign in with Google"
 msgstr "使用 Google 登录"
 
@@ -2266,7 +2281,7 @@ msgid ""
 "report cards. Uninstalling the app removes everything else."
 msgstr "退出登录会删除登录凭证、您的用户名和已下载的成绩报告。卸载 App 会删除其余所有数据。"
 
-#: lib/screens/login_screen.dart:152
+#: lib/screens/login_screen.dart:153
 msgid "Something went wrong while signing in. Please try again."
 msgstr "登录时出现问题。请重试。"
 
@@ -2399,7 +2414,7 @@ msgid ""
 "confirmed correct."
 msgstr "谢谢：您的信息没有变化，已记录为已核对并确认无误。"
 
-#: lib/screens/login_screen.dart:338
+#: lib/screens/login_screen.dart:340
 msgid ""
 "That Google account isn't linked to a School Connect account yet. Make sure "
 "you picked the Google account matching your school email, or sign in with "
@@ -2450,7 +2465,7 @@ msgstr "折算为 {grade}"
 msgid "The order in which the school should contact family members."
 msgstr "学校联系家庭成员的顺序。"
 
-#: lib/screens/login_screen.dart:147
+#: lib/screens/login_screen.dart:148
 msgid "The school server gave an unexpected answer. Please try again later."
 msgstr "学校服务器返回了意外的响应。请稍后再试。"
 
@@ -2547,7 +2562,7 @@ msgid ""
 " undone."
 msgstr "这会删除此教学班的所有注册和课程表数据。此操作无法复原。"
 
-#: lib/screens/school_url_screen.dart:160
+#: lib/screens/school_url_screen.dart:161
 msgid ""
 "This removes every school from the list and signs this device out of them."
 msgstr "这会从列表中移除所有学校，并让此设备退出所有学校的登录。"
@@ -2555,6 +2570,13 @@ msgstr "这会从列表中移除所有学校，并让此设备退出所有学校
 #: lib/server_messages.dart:14
 msgid "This report is not yet available."
 msgstr "此成绩报告尚未发布。"
+
+#: lib/server_messages.dart:14
+msgid ""
+"This school's School Connect trial has ended. Please ask your school's "
+"Gibbon administrator to contact tieku@highpointedu.com to continue."
+msgstr ""
+"本校的 School Connect 试用已结束。请让学校的 Gibbon 管理员联系 tieku@highpointedu.com 以继续使用。"
 
 #: lib/server_messages.dart:14
 msgid "This student is already enrolled in this school year"
@@ -2924,7 +2946,7 @@ msgid ""
 "administrator. You can still make changes below."
 msgstr "您已提交申请，正等待管理员审批。您仍可在下方修改。"
 
-#: lib/screens/login_screen.dart:143
+#: lib/screens/login_screen.dart:144
 msgid ""
 "You're signed in, but this device couldn't save your sign-in. Please try "
 "again."
@@ -2972,7 +2994,7 @@ msgstr "您的会话将切换至 {name}（{role}）。"
 msgid "a previous year"
 msgstr "以往学年"
 
-#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:231
+#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:232
 msgid "an app for Gibbon™"
 msgstr "Gibbon™ 的 App"
 
@@ -2985,7 +3007,7 @@ msgid "at least one punctuation mark or space"
 msgstr "至少一个标点符号或空格"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/server_messages.dart:155
+#: lib/server_messages.dart:158
 msgid "at least {count} character"
 msgid_plural "at least {count} characters"
 msgstr[0] "至少 {count} 个字符"
@@ -2995,7 +3017,7 @@ msgid "both an uppercase and a lowercase letter"
 msgstr "大写和小写字母"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/school_url_screen.dart:302
+#: lib/screens/school_url_screen.dart:303
 msgid "e.g. {example}"
 msgstr "例如 {example}"
 
@@ -3005,11 +3027,11 @@ msgstr "例如 {example}"
 msgid "optional"
 msgstr "选填"
 
-#: lib/screens/login_screen.dart:295
+#: lib/screens/login_screen.dart:297
 msgid "or"
 msgstr "或"
 
-#: lib/screens/school_url_screen.dart:287
+#: lib/screens/school_url_screen.dart:288
 msgid "or enter a URL"
 msgstr "或输入网址"
 

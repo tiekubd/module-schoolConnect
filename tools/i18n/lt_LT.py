@@ -1109,7 +1109,24 @@ T = {'A punctuation mark or space': 'Skyrybos ženklas arba tarpas',
  'both an uppercase and a lowercase letter': 'didžiąją ir mažąją raidę',
  'e.g. {example}': 'pvz., {example}',
  'or': 'arba',
- 'or enter a URL': 'arba įveskite adresą'}
+ 'or enter a URL': 'arba įveskite adresą',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": 'School Connect '
+                                                                                                                                                                                   'šiai mokyklai dar '
+                                                                                                                                                                                   'nenustatytas. '
+                                                                                                                                                                                   'Kreipkitės į savo '
+                                                                                                                                                                                   'mokyklos Gibbon '
+                                                                                                                                                                                   'administratorių: '
+                                                                                                                                                                                   'jis gali pradėti '
+                                                                                                                                                                                   'nemokamą bandomąjį '
+                                                                                                                                                                                   'laikotarpį adresu '
+                                                                                                                                                                                   'portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": 'Šios mokyklos School Connect bandomasis laikotarpis '
+                                                                                                                                               'baigėsi. Paprašykite savo mokyklos Gibbon '
+                                                                                                                                               'administratoriaus susisiekti su '
+                                                                                                                                               'tieku@highpointedu.com, kad galėtumėte tęsti.',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect šiuo metu šiai mokyklai neaktyvus. '
+                                                                                                                                             'Paprašykite savo mokyklos Gibbon administratoriaus '
+                                                                                                                                             'susisiekti su tieku@highpointedu.com.'}
 
 P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})'),
  'At least {count} character': ('Bent {count} simbolis', 'Bent {count} simboliai', 'Bent {count} simbolių'),

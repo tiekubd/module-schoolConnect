@@ -1233,7 +1233,24 @@ T = {'A punctuation mark or space': 'Een leesteken of een spatie',
  'both an uppercase and a lowercase letter': 'een hoofdletter en een kleine letter',
  'e.g. {example}': 'bijv. {example}',
  'or': 'of',
- 'or enter a URL': 'of voer een adres in'}
+ 'or enter a URL': 'of voer een adres in',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": 'School Connect is '
+                                                                                                                                                                                   'nog niet ingesteld '
+                                                                                                                                                                                   'voor deze school. '
+                                                                                                                                                                                   'Vraag de '
+                                                                                                                                                                                   'Gibbon-beheerder '
+                                                                                                                                                                                   'van je school: die '
+                                                                                                                                                                                   'kan een gratis '
+                                                                                                                                                                                   'proefperiode '
+                                                                                                                                                                                   'starten op '
+                                                                                                                                                                                   'portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": 'De proefperiode van School Connect voor deze school is '
+                                                                                                                                               'afgelopen. Vraag de Gibbon-beheerder van je school '
+                                                                                                                                               'contact op te nemen met tieku@highpointedu.com om '
+                                                                                                                                               'verder te gaan.',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect is op dit moment niet actief voor deze '
+                                                                                                                                             'school. Vraag de Gibbon-beheerder van je school contact '
+                                                                                                                                             'op te nemen met tieku@highpointedu.com.'}
 
 P = {'At least {count} character': ('Minstens {count} teken', 'Minstens {count} tekens'),
  'Behaviour records saved for {count} student!': ('Gedragsnotitie opgeslagen voor {count} leerling!', 'Gedragsnotities opgeslagen voor {count} leerlingen!'),

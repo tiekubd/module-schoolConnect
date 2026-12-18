@@ -1220,7 +1220,28 @@ T = {'A punctuation mark or space': 'Ein Satzzeichen oder ein Leerzeichen',
                                                                                                                                                                                           'sie '
                                                                                                                                                                                           'bearbeitet '
                                                                                                                                                                                           'wurden.',
- 'Cannot login during maintenance mode.': 'Während der Wartung ist keine Anmeldung möglich.'}
+ 'Cannot login during maintenance mode.': 'Während der Wartung ist keine Anmeldung möglich.',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": 'School Connect ist '
+                                                                                                                                                                                   'für diese Schule '
+                                                                                                                                                                                   'noch nicht '
+                                                                                                                                                                                   'eingerichtet. '
+                                                                                                                                                                                   'Bitte wenden Sie '
+                                                                                                                                                                                   'sich an die '
+                                                                                                                                                                                   'Gibbon-Administration '
+                                                                                                                                                                                   'Ihrer Schule: Dort '
+                                                                                                                                                                                   'kann eine '
+                                                                                                                                                                                   'kostenlose '
+                                                                                                                                                                                   'Testphase '
+                                                                                                                                                                                   'gestartet werden '
+                                                                                                                                                                                   'unter '
+                                                                                                                                                                                   'portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": 'Die School-Connect-Testphase dieser Schule ist '
+                                                                                                                                               'abgelaufen. Bitte bitten Sie die Gibbon-Administration '
+                                                                                                                                               'Ihrer Schule, sich an tieku@highpointedu.com zu '
+                                                                                                                                               'wenden, um fortzufahren.',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect ist für diese Schule derzeit nicht aktiv. '
+                                                                                                                                             'Bitte bitten Sie die Gibbon-Administration Ihrer Schule, '
+                                                                                                                                             'sich an tieku@highpointedu.com zu wenden.'}
 
 P = {'At least {count} character': ('Mindestens {count} Zeichen', 'Mindestens {count} Zeichen'),
  'Behaviour records saved for {count} student!': ('Verhaltenseintrag für {count} Schüler/in gespeichert!', 'Verhaltenseinträge für {count} Schüler/innen gespeichert!'),

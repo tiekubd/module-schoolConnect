@@ -1273,7 +1273,24 @@ T = {'A punctuation mark or space': 'Un signo de puntuación o un espacio',
                                                                                                                                                                                           'hasta que '
                                                                                                                                                                                           'se hayan '
                                                                                                                                                                                           'procesado.',
- 'Cannot login during maintenance mode.': 'No se puede iniciar sesión durante el modo de mantenimiento.'}
+ 'Cannot login during maintenance mode.': 'No se puede iniciar sesión durante el modo de mantenimiento.',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": 'School Connect aún '
+                                                                                                                                                                                   'no está '
+                                                                                                                                                                                   'configurado para '
+                                                                                                                                                                                   'este centro. Pide '
+                                                                                                                                                                                   'al administrador '
+                                                                                                                                                                                   'de Gibbon de tu '
+                                                                                                                                                                                   'centro que empiece '
+                                                                                                                                                                                   'una prueba '
+                                                                                                                                                                                   'gratuita en '
+                                                                                                                                                                                   'portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": 'La prueba de School Connect de este centro ha '
+                                                                                                                                               'terminado. Pide al administrador de Gibbon de tu '
+                                                                                                                                               'centro que escriba a tieku@highpointedu.com para '
+                                                                                                                                               'continuar.',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect no está activo ahora mismo para este '
+                                                                                                                                             'centro. Pide al administrador de Gibbon de tu centro que '
+                                                                                                                                             'escriba a tieku@highpointedu.com.'}
 
 P = {'All {count} class done for today': ('{count} clase terminada por hoy', 'Las {count} clases han terminado por hoy'),
  'At least {count} character': ('Al menos {count} carácter', 'Al menos {count} caracteres'),

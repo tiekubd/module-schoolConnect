@@ -1207,7 +1207,26 @@ T = {'A punctuation mark or space': "'n Leesteken of spasie",
  'both an uppercase and a lowercase letter': "'n hoofletter en 'n kleinletter",
  'e.g. {example}': 'bv. {example}',
  'or': 'of',
- 'or enter a URL': "of tik 'n adres in"}
+ 'or enter a URL': "of tik 'n adres in",
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": 'School Connect is '
+                                                                                                                                                                                   'nog nie vir '
+                                                                                                                                                                                   'hierdie skool '
+                                                                                                                                                                                   'opgestel nie. Vra '
+                                                                                                                                                                                   'asseblief jou '
+                                                                                                                                                                                   'skool se '
+                                                                                                                                                                                   'Gibbon-administrateur: '
+                                                                                                                                                                                   "hulle kan 'n "
+                                                                                                                                                                                   'gratis '
+                                                                                                                                                                                   'proeftydperk begin '
+                                                                                                                                                                                   'by '
+                                                                                                                                                                                   'portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": 'Hierdie skool se School Connect-proeftydperk het '
+                                                                                                                                               'verstryk. Vra asseblief jou skool se '
+                                                                                                                                               'Gibbon-administrateur om tieku@highpointedu.com te '
+                                                                                                                                               'kontak om voort te gaan.',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect is tans nie vir hierdie skool aktief nie. '
+                                                                                                                                             'Vra asseblief jou skool se Gibbon-administrateur om '
+                                                                                                                                             'tieku@highpointedu.com te kontak.'}
 
 P = {'All {count} class done for today': ('Vandag se klas is klaar', 'Al {count} klasse vir vandag is klaar'),
  'At least {count} character': ('Minstens {count} karakter', 'Minstens {count} karakters'),

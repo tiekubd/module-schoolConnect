@@ -1265,7 +1265,25 @@ T = {'A punctuation mark or space': 'Un signe de ponctuation ou une espace',
  'both an uppercase and a lowercase letter': 'une majuscule et une minuscule',
  'e.g. {example}': 'p. ex. {example}',
  'or': 'ou',
- 'or enter a URL': 'ou saisissez une adresse'}
+ 'or enter a URL': 'ou saisissez une adresse',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": 'School Connect '
+                                                                                                                                                                                   "n'est pas encore "
+                                                                                                                                                                                   'configuré pour cet '
+                                                                                                                                                                                   'établissement. '
+                                                                                                                                                                                   'Demandez à '
+                                                                                                                                                                                   "l'administrateur "
+                                                                                                                                                                                   'Gibbon de votre '
+                                                                                                                                                                                   'établissement : il '
+                                                                                                                                                                                   'peut démarrer un '
+                                                                                                                                                                                   'essai gratuit sur '
+                                                                                                                                                                                   'portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": "L'essai de School Connect de cet établissement est "
+                                                                                                                                               "terminé. Demandez à l'administrateur Gibbon de votre "
+                                                                                                                                               'établissement de contacter tieku@highpointedu.com pour '
+                                                                                                                                               'continuer.',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": "School Connect n'est pas actif pour cet établissement "
+                                                                                                                                             "actuellement. Demandez à l'administrateur Gibbon de "
+                                                                                                                                             'votre établissement de contacter tieku@highpointedu.com.'}
 
 P = {'At least {count} character': ('Au moins {count} caractère', 'Au moins {count} caractères'),
  'Behaviour records saved for {count} student!': ('Fiche de comportement enregistrée pour {count} élève\xa0!', 'Fiches de comportement enregistrées pour {count} élèves\xa0!'),

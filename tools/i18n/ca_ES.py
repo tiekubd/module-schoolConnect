@@ -1259,7 +1259,24 @@ T = {'A punctuation mark or space': 'Un signe de puntuació o un espai',
  'both an uppercase and a lowercase letter': 'una lletra majúscula i una minúscula',
  'e.g. {example}': 'p. ex. {example}',
  'or': 'o',
- 'or enter a URL': 'o escriviu una adreça'}
+ 'or enter a URL': 'o escriviu una adreça',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": 'School Connect '
+                                                                                                                                                                                   "encara no s'ha "
+                                                                                                                                                                                   'configurat per a '
+                                                                                                                                                                                   'aquesta escola. '
+                                                                                                                                                                                   'Demaneu-ho a '
+                                                                                                                                                                                   "l'administrador de "
+                                                                                                                                                                                   'Gibbon de '
+                                                                                                                                                                                   "l'escola: pot "
+                                                                                                                                                                                   'començar una prova '
+                                                                                                                                                                                   'gratuïta a '
+                                                                                                                                                                                   'portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": "La prova de School Connect d'aquesta escola ha acabat. "
+                                                                                                                                               "Demaneu a l'administrador de Gibbon de l'escola que "
+                                                                                                                                               'contacti amb tieku@highpointedu.com per continuar.',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect no està actiu ara mateix per a aquesta '
+                                                                                                                                             "escola. Demaneu a l'administrador de Gibbon de l'escola "
+                                                                                                                                             'que contacti amb tieku@highpointedu.com.'}
 
 P = {'All {count} class done for today': ("S'ha acabat la classe d'avui", "S'han acabat les {count} classes d'avui"),
  'At least {count} character': ('Com a mínim {count} caràcter', 'Com a mínim {count} caràcters'),

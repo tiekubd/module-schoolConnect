@@ -163,7 +163,7 @@ msgid "App version"
 msgstr "Toepweergawe"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/school_url_screen.dart:328
+#: lib/screens/school_url_screen.dart:329
 msgid "App version {version} ({build})"
 msgstr "Toepassingweergawe {version} ({build})"
 
@@ -379,7 +379,7 @@ msgstr "Klas nou: {class}"
 msgid "Classes I teach"
 msgstr "Klasse wat ek gee"
 
-#: lib/screens/school_url_screen.dart:158
+#: lib/screens/school_url_screen.dart:159
 msgid "Clear recent schools?"
 msgstr "Onlangse skole uitvee?"
 
@@ -421,7 +421,7 @@ msgstr "E-posadresse, geskei deur kommas"
 msgid "Confirm Password *"
 msgstr "Bevestig wagwoord *"
 
-#: lib/screens/school_url_screen.dart:323
+#: lib/screens/school_url_screen.dart:324
 msgid "Connect"
 msgstr "Koppel"
 
@@ -468,7 +468,7 @@ msgstr "Kon nie die volwassene byvoeg nie"
 msgid "Could not add child"
 msgstr "Kon nie die kind byvoeg nie"
 
-#: lib/screens/login_screen.dart:150
+#: lib/screens/login_screen.dart:151
 msgid "Could not connect to server"
 msgstr "Kon nie aan die bediener koppel nie"
 
@@ -485,7 +485,7 @@ msgstr "Kon nie die rapport aflaai nie"
 msgid "Could not generate username"
 msgstr "Kon nie 'n gebruikersnaam skep nie"
 
-#: lib/screens/login_screen.dart:170
+#: lib/screens/login_screen.dart:171
 msgid "Could not get Google credentials"
 msgstr "Kon nie die Google-aanmeldbewyse kry nie"
 
@@ -1011,7 +1011,7 @@ msgstr "Skryf bestaande leerders vir die huidige skooljaar in"
 msgid "Enrolment not found"
 msgstr "Inskrywing nie gevind nie"
 
-#: lib/screens/school_url_screen.dart:235
+#: lib/screens/school_url_screen.dart:236
 msgid "Enter your school's Gibbon URL to get started"
 msgstr "Tik jou skool se Gibbon-adres in om te begin"
 
@@ -1123,12 +1123,12 @@ msgstr "Aanmelding met Google, slegs as jou skool dit gebruik en jy dit kies"
 msgid "Google email is not verified"
 msgstr "Die Google-e-posadres is nie geverifieer nie"
 
-#: lib/screens/login_screen.dart:197
+#: lib/screens/login_screen.dart:198
 msgid "Google sign-in failed"
 msgstr "Aanmelding met Google het misluk"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/login_screen.dart:204
+#: lib/screens/login_screen.dart:205
 msgid "Google sign-in failed on this device ({error})"
 msgstr "Aanmelding met Google het op hierdie toestel misluk ({error})"
 
@@ -1350,7 +1350,7 @@ msgstr "Teken gedrag aan"
 msgid "Logged in as"
 msgstr "Aangemeld as"
 
-#: lib/screens/login_screen.dart:116
+#: lib/screens/login_screen.dart:117
 msgid "Login failed"
 msgstr "Aanmelding het misluk"
 
@@ -1465,7 +1465,7 @@ msgstr "Geen registerklasse gevind nie"
 msgid "No Learning Area"
 msgstr "Geen leerarea nie"
 
-#: lib/screens/login_screen.dart:332
+#: lib/screens/login_screen.dart:334
 msgid "No account found"
 msgstr "Geen rekening gevind nie"
 
@@ -2091,7 +2091,7 @@ msgstr "Kwitansienommer"
 msgid "Received each month"
 msgstr "Elke maand ontvang"
 
-#: lib/screens/school_url_screen.dart:244
+#: lib/screens/school_url_screen.dart:245
 msgid "Recent"
 msgstr "Onlangs"
 
@@ -2210,6 +2210,16 @@ msgid_plural "Saved for {count}, but failed for: {names}"
 msgstr[0] "Gestoor vir {count} persoon, maar misluk vir: {names}"
 msgstr[1] "Gestoor vir {count} mense, maar misluk vir: {names}"
 
+#: lib/server_messages.dart:14
+msgid ""
+"School Connect hasn't been set up for this school yet. Please ask your "
+"school's Gibbon administrator: they can start a free trial at "
+"portal.highpointedu.com/license/trial.php"
+msgstr ""
+"School Connect is nog nie vir hierdie skool opgestel nie. Vra asseblief jou "
+"skool se Gibbon-administrateur: hulle kan 'n gratis proeftydperk begin by "
+"portal.highpointedu.com/license/trial.php"
+
 #: lib/screens/about_screen.dart:349
 msgid ""
 "School Connect is a third-party application that is compatible with Gibbon, "
@@ -2221,6 +2231,14 @@ msgstr ""
 "oopbron-skoolbestuurplatform. Dit is nie 'n amptelike vrystelling van die "
 "Gibbon Foundation nie, en is nie daaraan verbonde of deur hom onderskryf "
 "nie."
+
+#: lib/server_messages.dart:14
+msgid ""
+"School Connect is not currently active for this school. Please ask your "
+"school's Gibbon administrator to contact tieku@highpointedu.com."
+msgstr ""
+"School Connect is tans nie vir hierdie skool aktief nie. Vra asseblief jou "
+"skool se Gibbon-administrateur om tieku@highpointedu.com te kontak."
 
 #: lib/screens/about_screen.dart:200
 msgid "School Connect module on the school server"
@@ -2248,7 +2266,7 @@ msgstr ""
 "Die skool se oop-, begin-, eind- en sluitingstye word nie hier ingestel nie "
 "— voltooi dit op die webwerf."
 
-#: lib/screens/school_url_screen.dart:301
+#: lib/screens/school_url_screen.dart:302
 msgid "School URL"
 msgstr "Skool se adres"
 
@@ -2325,11 +2343,11 @@ msgstr "Vooraf ingestel"
 msgid "Share"
 msgstr "Deel"
 
-#: lib/screens/login_screen.dart:233
+#: lib/screens/login_screen.dart:234
 msgid "Sign In"
 msgstr "Meld aan"
 
-#: lib/screens/login_screen.dart:308
+#: lib/screens/login_screen.dart:310
 msgid "Sign in with Google"
 msgstr "Meld aan met Google"
 
@@ -2357,7 +2375,7 @@ msgstr ""
 "Afmelding verwyder die aanmeldtoken, jou gebruikersnaam en enige afgelaaide "
 "rapporte. Deïnstallering van die toepassing verwyder alles anders."
 
-#: lib/screens/login_screen.dart:152
+#: lib/screens/login_screen.dart:153
 msgid "Something went wrong while signing in. Please try again."
 msgstr "Iets het verkeerd geloop met die aanmelding. Probeer asseblief weer."
 
@@ -2493,7 +2511,7 @@ msgstr ""
 "Dankie: jou data is onveranderd, so dit is aangeteken as nagegaan en as "
 "korrek bevestig."
 
-#: lib/screens/login_screen.dart:338
+#: lib/screens/login_screen.dart:340
 msgid ""
 "That Google account isn't linked to a School Connect account yet. Make sure "
 "you picked the Google account matching your school email, or sign in with "
@@ -2548,7 +2566,7 @@ msgstr "Dit kom neer op {grade}"
 msgid "The order in which the school should contact family members."
 msgstr "Die volgorde waarin die skool gesinslede moet kontak."
 
-#: lib/screens/login_screen.dart:147
+#: lib/screens/login_screen.dart:148
 msgid "The school server gave an unexpected answer. Please try again later."
 msgstr ""
 "Die skool se bediener het 'n onverwagte antwoord gegee. Probeer asseblief "
@@ -2662,7 +2680,7 @@ msgstr ""
 "Dit verwyder alle inskrywings- en roosterdata vir hierdie klas. Dit kan nie "
 "ontdoen word nie."
 
-#: lib/screens/school_url_screen.dart:160
+#: lib/screens/school_url_screen.dart:161
 msgid ""
 "This removes every school from the list and signs this device out of them."
 msgstr ""
@@ -2671,6 +2689,15 @@ msgstr ""
 #: lib/server_messages.dart:14
 msgid "This report is not yet available."
 msgstr "Hierdie rapport is nog nie beskikbaar nie."
+
+#: lib/server_messages.dart:14
+msgid ""
+"This school's School Connect trial has ended. Please ask your school's "
+"Gibbon administrator to contact tieku@highpointedu.com to continue."
+msgstr ""
+"Hierdie skool se School Connect-proeftydperk het verstryk. Vra asseblief jou"
+" skool se Gibbon-administrateur om tieku@highpointedu.com te kontak om voort"
+" te gaan."
 
 #: lib/server_messages.dart:14
 msgid "This student is already enrolled in this school year"
@@ -3063,7 +3090,7 @@ msgstr ""
 "Jy het reeds 'n versoek ingedien wat wag om deur 'n administrateur nagegaan "
 "te word. Jy kan steeds hieronder veranderings maak."
 
-#: lib/screens/login_screen.dart:143
+#: lib/screens/login_screen.dart:144
 msgid ""
 "You're signed in, but this device couldn't save your sign-in. Please try "
 "again."
@@ -3119,7 +3146,7 @@ msgstr "Jou sessie sal oorgeskakel word na {name} ({role})."
 msgid "a previous year"
 msgstr "'n vorige jaar"
 
-#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:231
+#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:232
 msgid "an app for Gibbon™"
 msgstr "'n toepassing vir Gibbon™"
 
@@ -3132,7 +3159,7 @@ msgid "at least one punctuation mark or space"
 msgstr "minstens een leesteken of spasie"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/server_messages.dart:155
+#: lib/server_messages.dart:158
 msgid "at least {count} character"
 msgid_plural "at least {count} characters"
 msgstr[0] "minstens {count} karakter"
@@ -3143,7 +3170,7 @@ msgid "both an uppercase and a lowercase letter"
 msgstr "'n hoofletter en 'n kleinletter"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/school_url_screen.dart:302
+#: lib/screens/school_url_screen.dart:303
 msgid "e.g. {example}"
 msgstr "bv. {example}"
 
@@ -3153,11 +3180,11 @@ msgstr "bv. {example}"
 msgid "optional"
 msgstr "opsioneel"
 
-#: lib/screens/login_screen.dart:295
+#: lib/screens/login_screen.dart:297
 msgid "or"
 msgstr "of"
 
-#: lib/screens/school_url_screen.dart:287
+#: lib/screens/school_url_screen.dart:288
 msgid "or enter a URL"
 msgstr "of tik 'n adres in"
 

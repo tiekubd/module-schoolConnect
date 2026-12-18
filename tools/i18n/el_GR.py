@@ -1241,7 +1241,27 @@ T = {'A punctuation mark or space': 'Ένα σημείο στίξης ή κεν�
  'both an uppercase and a lowercase letter': 'ένα κεφαλαίο και ένα πεζό γράμμα',
  'e.g. {example}': 'π.χ. {example}',
  'or': 'ή',
- 'or enter a URL': 'ή πληκτρολογήστε μια διεύθυνση'}
+ 'or enter a URL': 'ή πληκτρολογήστε μια διεύθυνση',
+ "School Connect hasn't been set up for this school yet. Please ask your school's Gibbon administrator: they can start a free trial at portal.highpointedu.com/license/trial.php": 'Το School Connect '
+                                                                                                                                                                                   'δεν έχει ρυθμιστεί '
+                                                                                                                                                                                   'ακόμα για αυτό το '
+                                                                                                                                                                                   'σχολείο. '
+                                                                                                                                                                                   'Απευθυνθείτε στον '
+                                                                                                                                                                                   'διαχειριστή του '
+                                                                                                                                                                                   'Gibbon του '
+                                                                                                                                                                                   'σχολείου σας: '
+                                                                                                                                                                                   'μπορεί να '
+                                                                                                                                                                                   'ξεκινήσει δωρεάν '
+                                                                                                                                                                                   'δοκιμή στο '
+                                                                                                                                                                                   'portal.highpointedu.com/license/trial.php',
+ "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": 'Η δοκιμαστική περίοδος του School Connect για αυτό το '
+                                                                                                                                               'σχολείο έληξε. Ζητήστε από τον διαχειριστή του Gibbon '
+                                                                                                                                               'του σχολείου σας να επικοινωνήσει με το '
+                                                                                                                                               'tieku@highpointedu.com για να συνεχίσετε.',
+ "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'Το School Connect δεν είναι ενεργό αυτή τη στιγμή για '
+                                                                                                                                             'αυτό το σχολείο. Ζητήστε από τον διαχειριστή του Gibbon '
+                                                                                                                                             'του σχολείου σας να επικοινωνήσει με το '
+                                                                                                                                             'tieku@highpointedu.com.'}
 
 P = {'All {count} class done for today': ('Το σημερινό μάθημα ολοκληρώθηκε', 'Και τα {count} σημερινά μαθήματα ολοκληρώθηκαν'),
  'At least {count} character': ('Τουλάχιστον {count} χαρακτήρας', 'Τουλάχιστον {count} χαρακτήρες'),

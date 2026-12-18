@@ -164,7 +164,7 @@ msgid "App version"
 msgstr "Inačica aplikacije"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/school_url_screen.dart:328
+#: lib/screens/school_url_screen.dart:329
 msgid "App version {version} ({build})"
 msgstr "Verzija aplikacije {version} ({build})"
 
@@ -386,7 +386,7 @@ msgstr "Sada: {class}"
 msgid "Classes I teach"
 msgstr "Grupe kojima predajem"
 
-#: lib/screens/school_url_screen.dart:158
+#: lib/screens/school_url_screen.dart:159
 msgid "Clear recent schools?"
 msgstr "Izbrisati nedavne škole?"
 
@@ -429,7 +429,7 @@ msgstr "Adrese e-pošte odvojene zarezom"
 msgid "Confirm Password *"
 msgstr "Potvrdi lozinku *"
 
-#: lib/screens/school_url_screen.dart:323
+#: lib/screens/school_url_screen.dart:324
 msgid "Connect"
 msgstr "Poveži se"
 
@@ -476,7 +476,7 @@ msgstr "Dodavanje odrasle osobe nije uspjelo"
 msgid "Could not add child"
 msgstr "Dodavanje djeteta nije uspjelo"
 
-#: lib/screens/login_screen.dart:150
+#: lib/screens/login_screen.dart:151
 msgid "Could not connect to server"
 msgstr "Povezivanje s poslužiteljem nije uspjelo"
 
@@ -493,7 +493,7 @@ msgstr "Preuzimanje izvještaja nije uspjelo"
 msgid "Could not generate username"
 msgstr "Stvaranje korisničkog imena nije uspjelo"
 
-#: lib/screens/login_screen.dart:170
+#: lib/screens/login_screen.dart:171
 msgid "Could not get Google credentials"
 msgstr "Nije moguće dohvatiti Googleove podatke za prijavu"
 
@@ -1020,7 +1020,7 @@ msgstr "Upišite postojeće učenike u aktivnu školsku godinu"
 msgid "Enrolment not found"
 msgstr "Upis nije pronađen"
 
-#: lib/screens/school_url_screen.dart:235
+#: lib/screens/school_url_screen.dart:236
 msgid "Enter your school's Gibbon URL to get started"
 msgstr "Unesite Gibbon adresu svoje škole za početak"
 
@@ -1133,12 +1133,12 @@ msgstr ""
 msgid "Google email is not verified"
 msgstr "Googleova adresa e-pošte nije potvrđena"
 
-#: lib/screens/login_screen.dart:197
+#: lib/screens/login_screen.dart:198
 msgid "Google sign-in failed"
 msgstr "Prijava putem Googlea nije uspjela"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/login_screen.dart:204
+#: lib/screens/login_screen.dart:205
 msgid "Google sign-in failed on this device ({error})"
 msgstr "Prijava putem Googlea nije uspjela na ovom uređaju ({error})"
 
@@ -1365,7 +1365,7 @@ msgstr "Zabilježi ponašanje"
 msgid "Logged in as"
 msgstr "Prijavljeni ste kao"
 
-#: lib/screens/login_screen.dart:116
+#: lib/screens/login_screen.dart:117
 msgid "Login failed"
 msgstr "Prijava nije uspjela"
 
@@ -1480,7 +1480,7 @@ msgstr "Nema razrednih odjela"
 msgid "No Learning Area"
 msgstr "Bez područja učenja"
 
-#: lib/screens/login_screen.dart:332
+#: lib/screens/login_screen.dart:334
 msgid "No account found"
 msgstr "Račun nije pronađen"
 
@@ -2099,7 +2099,7 @@ msgstr "Broj potvrde"
 msgid "Received each month"
 msgstr "Zaprimljeno po mjesecima"
 
-#: lib/screens/school_url_screen.dart:244
+#: lib/screens/school_url_screen.dart:245
 msgid "Recent"
 msgstr "Nedavno"
 
@@ -2219,6 +2219,16 @@ msgstr[0] "Spremljeno za {count} osobu, ali nije uspjelo za: {names}"
 msgstr[1] "Spremljeno za {count} osobe, ali nije uspjelo za: {names}"
 msgstr[2] "Spremljeno za {count} osoba, ali nije uspjelo za: {names}"
 
+#: lib/server_messages.dart:14
+msgid ""
+"School Connect hasn't been set up for this school yet. Please ask your "
+"school's Gibbon administrator: they can start a free trial at "
+"portal.highpointedu.com/license/trial.php"
+msgstr ""
+"School Connect još nije postavljen za ovu školu. Obratite se Gibbon "
+"administratoru svoje škole: može pokrenuti besplatno probno razdoblje na "
+"portal.highpointedu.com/license/trial.php"
+
 #: lib/screens/about_screen.dart:349
 msgid ""
 "School Connect is a third-party application that is compatible with Gibbon, "
@@ -2230,6 +2240,14 @@ msgstr ""
 "besplatnom platformom otvorenog koda za upravljanje školom. Nije službeno "
 "izdanje zaklade Gibbon Foundation niti je s njom povezana ili od nje "
 "odobrena."
+
+#: lib/server_messages.dart:14
+msgid ""
+"School Connect is not currently active for this school. Please ask your "
+"school's Gibbon administrator to contact tieku@highpointedu.com."
+msgstr ""
+"School Connect trenutačno nije aktivan za ovu školu. Zamolite Gibbon "
+"administratora svoje škole da se obrati na tieku@highpointedu.com."
 
 #: lib/screens/about_screen.dart:200
 msgid "School Connect module on the school server"
@@ -2257,7 +2275,7 @@ msgstr ""
 "Vrijeme otvaranja, početka, završetka i zatvaranja škole ovdje se ne "
 "postavlja — te podatke dovršite na web-stranici."
 
-#: lib/screens/school_url_screen.dart:301
+#: lib/screens/school_url_screen.dart:302
 msgid "School URL"
 msgstr "Adresa škole"
 
@@ -2334,11 +2352,11 @@ msgstr "Uneseno unaprijed"
 msgid "Share"
 msgstr "Podijeli"
 
-#: lib/screens/login_screen.dart:233
+#: lib/screens/login_screen.dart:234
 msgid "Sign In"
 msgstr "Prijava"
 
-#: lib/screens/login_screen.dart:308
+#: lib/screens/login_screen.dart:310
 msgid "Sign in with Google"
 msgstr "Prijava putem Googlea"
 
@@ -2366,7 +2384,7 @@ msgstr ""
 "Odjava uklanja token za prijavu, vaše korisničko ime i preuzete izvještaje o"
 " uspjehu. Deinstalacija aplikacije uklanja sve ostalo."
 
-#: lib/screens/login_screen.dart:152
+#: lib/screens/login_screen.dart:153
 msgid "Something went wrong while signing in. Please try again."
 msgstr "Nešto je pošlo po zlu tijekom prijave. Pokušajte ponovno."
 
@@ -2501,7 +2519,7 @@ msgstr ""
 "Hvala: vaši se podaci nisu promijenili, pa je zabilježeno da su pregledani i"
 " potvrđeni kao točni."
 
-#: lib/screens/login_screen.dart:338
+#: lib/screens/login_screen.dart:340
 msgid ""
 "That Google account isn't linked to a School Connect account yet. Make sure "
 "you picked the Google account matching your school email, or sign in with "
@@ -2556,7 +2574,7 @@ msgstr "To odgovara ocjeni {grade}"
 msgid "The order in which the school should contact family members."
 msgstr "Redoslijed kojim škola treba kontaktirati članove obitelji."
 
-#: lib/screens/login_screen.dart:147
+#: lib/screens/login_screen.dart:148
 msgid "The school server gave an unexpected answer. Please try again later."
 msgstr ""
 "Poslužitelj škole dao je neočekivan odgovor. Pokušajte ponovno kasnije."
@@ -2679,7 +2697,7 @@ msgstr ""
 "Time se uklanjaju svi podaci o upisu i rasporedu za ovu grupu. To se ne može"
 " poništiti."
 
-#: lib/screens/school_url_screen.dart:160
+#: lib/screens/school_url_screen.dart:161
 msgid ""
 "This removes every school from the list and signs this device out of them."
 msgstr ""
@@ -2688,6 +2706,15 @@ msgstr ""
 #: lib/server_messages.dart:14
 msgid "This report is not yet available."
 msgstr "Ovaj izvještaj još nije dostupan."
+
+#: lib/server_messages.dart:14
+msgid ""
+"This school's School Connect trial has ended. Please ask your school's "
+"Gibbon administrator to contact tieku@highpointedu.com to continue."
+msgstr ""
+"Probno razdoblje za School Connect ove škole je završilo. Zamolite Gibbon "
+"administratora svoje škole da se obrati na tieku@highpointedu.com kako biste"
+" nastavili."
 
 #: lib/server_messages.dart:14
 msgid "This student is already enrolled in this school year"
@@ -3083,7 +3110,7 @@ msgstr ""
 "Već ste poslali zahtjev koji čeka da ga pregleda administrator. Ispod još "
 "možete unijeti izmjene."
 
-#: lib/screens/login_screen.dart:143
+#: lib/screens/login_screen.dart:144
 msgid ""
 "You're signed in, but this device couldn't save your sign-in. Please try "
 "again."
@@ -3148,7 +3175,7 @@ msgstr "Vaša sesija bit će prebačena na korisnika {name} ({role})."
 msgid "a previous year"
 msgstr "prethodna godina"
 
-#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:231
+#: lib/screens/about_screen.dart:176 lib/screens/school_url_screen.dart:232
 msgid "an app for Gibbon™"
 msgstr "aplikacija za Gibbon™"
 
@@ -3161,7 +3188,7 @@ msgid "at least one punctuation mark or space"
 msgstr "barem jedan interpunkcijski znak ili razmak"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/server_messages.dart:155
+#: lib/server_messages.dart:158
 msgid "at least {count} character"
 msgid_plural "at least {count} characters"
 msgstr[0] "najmanje {count} znak"
@@ -3173,7 +3200,7 @@ msgid "both an uppercase and a lowercase letter"
 msgstr "veliko i malo slovo"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/school_url_screen.dart:302
+#: lib/screens/school_url_screen.dart:303
 msgid "e.g. {example}"
 msgstr "npr. {example}"
 
@@ -3183,11 +3210,11 @@ msgstr "npr. {example}"
 msgid "optional"
 msgstr "neobavezno"
 
-#: lib/screens/login_screen.dart:295
+#: lib/screens/login_screen.dart:297
 msgid "or"
 msgstr "ili"
 
-#: lib/screens/school_url_screen.dart:287
+#: lib/screens/school_url_screen.dart:288
 msgid "or enter a URL"
 msgstr "ili unesite adresu"
 
