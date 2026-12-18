@@ -24,6 +24,7 @@ Keep the module up to date: each app release is built for a module version, list
 
 | App | Built for module |
 |---|---|
+| 1.16.38 | 1.16.35 |
 | 1.16.37 | 1.16.35 |
 | 1.16.36 | 1.16.35 |
 | 1.16.35 | 1.16.34 |
