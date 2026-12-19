@@ -727,6 +727,11 @@ function gibbonConnectPushSend(PDO $pdo, array $messages): array
                 $report['sent']++;
             } else {
                 $report['failed']++;
+                // The relay passes on Firebase's reason (e.g. an iPhone
+                // key problem); keep the first one for the Manage page.
+                if ($report['error'] === '' && !empty($r['error'])) {
+                    $report['error'] = 'firebase: ' . substr(preg_replace('/[^A-Za-z0-9_ .:\-]/', '', (string) $r['error']), 0, 120);
+                }
                 if (!empty($r['unregistered'])) {
                     $pdo->prepare("DELETE FROM gibbonConnectPushDevice WHERE token = ?")->execute([$m['token']]);
                 }
@@ -970,6 +975,9 @@ function gibbonConnectPushRun(PDO $pdo, string $trigger = 'cron'): array
         $report = gibbonConnectPushSend($pdo, $messages);
         $report = ['status' => 'done', 'trigger' => $trigger, 'time' => date('Y-m-d H:i'), 'alerts' => count($alerts)] + $report;
         gibbonConnectPushSet($pdo, 'pushLastResult', json_encode($report));
+        // The last run that had something to send, so the Manage page can
+        // still show it after later runs found nothing new.
+        if ($messages) gibbonConnectPushSet($pdo, 'pushLastSend', json_encode($report));
 
         // Devices nobody has opened the app on for 60 days
         $pdo->exec("DELETE FROM gibbonConnectPushDevice WHERE lastSeen < (NOW() - INTERVAL 60 DAY)");

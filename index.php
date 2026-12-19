@@ -123,6 +123,15 @@ if (isActionAccessible($guid, $connection2, '/modules/School Connect/index.php')
             $devices = (int) $connection2->query("SELECT COUNT(*) FROM gibbonConnectPushDevice")->fetchColumn();
             echo '<div class="success"><b>✓ ' . __('Phone alerts are on.') . '</b> '
                 . sprintf(__('%1$s devices are signed up for alerts.'), $devices) . '</div>';
+            $lastSend = json_decode(gibbonConnectPushGet($connection2, 'pushLastSend'), true);
+            if (is_array($lastSend)) {
+                echo '<p>' . sprintf(__('Last alerts sent: %1$s at %2$s (%3$s failed).'),
+                    (int) ($lastSend['sent'] ?? 0), htmlspecialchars((string) ($lastSend['time'] ?? '')), (int) ($lastSend['failed'] ?? 0));
+                if (!empty($lastSend['error'])) echo ' ' . htmlspecialchars((string) $lastSend['error']);
+                echo '</p>';
+            } else {
+                echo '<p>' . __('No alerts have been sent yet.') . '</p>';
+            }
             if (is_array($lastResult) && !empty($lastResult['error'])) {
                 echo '<div class="warning">' . sprintf(__('The last alerts could not all be sent (%1$s, %2$s). The next run tries again.'),
                     htmlspecialchars((string) ($lastResult['time'] ?? '')), htmlspecialchars((string) $lastResult['error'])) . '</div>';
