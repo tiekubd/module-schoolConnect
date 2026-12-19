@@ -917,7 +917,9 @@ function gibbonConnectPushRun(PDO $pdo, string $trigger = 'cron'): array
             $schoolYearID = gibbonConnectPushSchoolYear($pdo);
             if ($schoolYearID !== null) {
                 foreach (array_keys(gibbonConnectPushDevices($pdo, 'wall')) as $personID) {
-                    $ids = gibbonConnectWallMessageIDs($pdo, ['personID' => $personID, 'schoolYearID' => $schoolYearID], $today);
+                    // Gibbon stores person IDs zero-padded ('0000000001'),
+                    // and Individuals targets compare them as text.
+                    $ids = gibbonConnectWallMessageIDs($pdo, ['personID' => str_pad($personID, 10, '0', STR_PAD_LEFT), 'schoolYearID' => $schoolYearID], $today);
                     if (array_intersect($ids, $new)) {
                         $add($personID, 'wall', gibbonConnectPushText($pdo, $personID, 'New message from your school.'));
                     }
