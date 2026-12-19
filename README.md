@@ -54,7 +54,21 @@ Keep the module up to date: each app release is built for a module version, list
 1. Download the latest `School-Connect-x.y.zz.zip` from [Releases](../../releases).
 2. Unzip it into your Gibbon `modules` folder, so the files sit in `modules/School Connect/`. The folder name must be exactly `School Connect`.
 3. In Gibbon, go to **System Admin → Manage Modules**, find School Connect and click **Install**.
-4. Visit `https://your-gibbon-site/index.php?q=/modules/School%20Connect/index.php` as an administrator. That page confirms the API files are present and shows the address to enter in the app. (It is deliberately hidden from Gibbon's main menu.)
+4. Visit `https://your-gibbon-site/index.php?q=/modules/School%20Connect/index.php` as an administrator. That page shows the licence, confirms the API files are present and shows the address to enter in the app. From module 1.16.36 it is also in Gibbon's main menu, under **Other → School Connect**, for roles with its permission.
+
+## Phone alerts (module 1.16.38 and later)
+
+School Connect can alert the app on people's phones when something new lands in their Gibbon notifications (the bell), when a new message reaches their Message Wall and, if the school chooses, when their child is marked absent (or late) at a time the school sets. Alerts are off until an administrator turns them on in the app.
+
+The alerts carry no names or details ("You have a new notification."); the app loads the details from your Gibbon when the alert is tapped. They are sent through High Point Education's relay and Google Firebase Cloud Messaging (and Apple, for iPhones).
+
+For alerts to go out on time, run the alerts task every 5 minutes:
+
+```
+*/5 * * * * cd "/path/to/gibbon/modules/School Connect/cli" && php pushAlerts.php
+```
+
+Hosts without cron can call `https://your-gibbon-site/modules/School%20Connect/cli/pushAlerts.php?remoteCLIKey=…` from an outside scheduler, using Gibbon's Remote CLI Key (**System Admin → Privacy Settings**). Without either, alerts only go out while people are using the app. No alerts are sent between 20:00 and 06:30 school time.
 
 ## Updating
 

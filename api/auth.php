@@ -438,6 +438,24 @@ function gibbonConnectRequireAuth(PDO $pdo): array {
         }
     }
 
+    // Phone alerts (module 1.16.38): a catch-up run after this request, for
+    // schools whose cron isn't running. Only when alerts are on; the run
+    // itself starts after the app has its answer (see push_lib.php,
+    // gibbonConnectPushMaybeRun). Never allowed to break the request.
+    static $pushChecked = false;
+    if (!$pushChecked) {
+        $pushChecked = true;
+        try {
+            $pushStmt = $pdo->query("SELECT value FROM gibbonSetting WHERE scope = 'School Connect' AND name = 'pushEnabled' LIMIT 1");
+            if ($pushStmt->fetchColumn() === 'Y') {
+                require_once __DIR__ . '/push_lib.php';
+                gibbonConnectPushMaybeRun($pdo);
+            }
+        } catch (Throwable $e) {
+            error_log('School Connect push catch-up check: ' . $e->getMessage());
+        }
+    }
+
     return [
         'personID'         => $session['gibbonPersonID'],
         'role'             => $roleName,

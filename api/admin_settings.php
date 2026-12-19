@@ -30,7 +30,20 @@ header('Content-Type: application/json');
 // updateNotices (module 1.16.25): 'Y' (default) lets license.php notify
 // module administrators in Gibbon when a newer module is released; 'N'
 // turns those notices off.
-const SETTABLE_NAMES = ['virtualClassroomEnabled', 'otherRegistersAdminOnly', 'updateNotices'];
+// Phone alerts (module 1.16.38, see push_lib.php): pushEnabled (default
+// 'N'), pushBell and pushWall (default 'Y'), pushAbsence and
+// pushAbsenceLate (default 'N'), pushAbsenceTime ('HH:MM', default 10:00)
+// and pushAbsenceText (the parents' alert; empty = the standard sentence).
+const SETTABLE_NAMES = ['virtualClassroomEnabled', 'otherRegistersAdminOnly', 'updateNotices',
+    'pushEnabled', 'pushBell', 'pushWall', 'pushAbsence', 'pushAbsenceLate', 'pushAbsenceTime', 'pushAbsenceText'];
+
+/** Whether $value is allowed for setting $name. */
+function gibbonConnectSettingValid(string $name, string $value): bool
+{
+    if ($name === 'pushAbsenceTime') return (bool) preg_match('/^([01]\d|2[0-3]):[0-5]\d$/', $value);
+    if ($name === 'pushAbsenceText') return mb_strlen($value) <= 150 && strpos($value, '<') === false;
+    return in_array($value, ['Y', 'N'], true);
+}
 
 try {
     $pdo = new PDO(
@@ -70,8 +83,29 @@ try {
         $settings['virtualClassroomEnabled'] = $settings['virtualClassroomEnabled'] ?? 'N';
         $settings['otherRegistersAdminOnly'] = $settings['otherRegistersAdminOnly'] ?? 'N';
         $settings['updateNotices'] = $settings['updateNotices'] ?? 'Y';
+        $settings['pushEnabled'] = $settings['pushEnabled'] ?? 'N';
+        $settings['pushBell'] = $settings['pushBell'] ?? 'Y';
+        $settings['pushWall'] = $settings['pushWall'] ?? 'Y';
+        $settings['pushAbsence'] = $settings['pushAbsence'] ?? 'N';
+        $settings['pushAbsenceLate'] = $settings['pushAbsenceLate'] ?? 'N';
+        $settings['pushAbsenceTime'] = $settings['pushAbsenceTime'] ?? '10:00';
+        $settings['pushAbsenceText'] = $settings['pushAbsenceText'] ?? '';
 
-        echo json_encode(['success' => true, 'settings' => $settings]);
+        $answer = ['success' => true, 'settings' => $settings];
+        // For people who manage School Connect: whether the alerts sender
+        // is running (cron, or catch-up runs after app requests).
+        if (gibbonConnectFeatureAccess($pdo, $authUser)['schoolConnect']) {
+            $status = [];
+            $stmt = $pdo->query("SELECT name, value FROM gibbonSetting WHERE scope = 'School Connect' AND name IN ('pushLastCron', 'pushLastRun', 'pushLastResult')");
+            foreach ($stmt->fetchAll(PDO::FETCH_ASSOC) as $row) $status[$row['name']] = $row['value'];
+            $answer['push'] = [
+                'serverTime' => time(),
+                'lastCron'   => (int) ($status['pushLastCron'] ?? 0),
+                'lastRun'    => (int) ($status['pushLastRun'] ?? 0),
+                'lastResult' => json_decode($status['pushLastResult'] ?? 'null', true),
+            ];
+        }
+        echo json_encode($answer);
         exit;
     }
 
@@ -90,7 +124,7 @@ try {
             echo json_encode(['success' => false, 'message' => 'Unknown setting.']);
             exit;
         }
-        if (!in_array($value, ['Y', 'N'], true)) {
+        if (!gibbonConnectSettingValid($name, $value)) {
             echo json_encode(['success' => false, 'message' => 'Invalid value.']);
             exit;
         }
@@ -131,6 +165,13 @@ try {
                         ->execute(['name' => $defaultName, 'value' => $defaultValue]);
                 }
             }
+        }
+
+        // Phone alerts turned off: forget where the sender had got to, so
+        // turning them on again starts fresh instead of sending alerts for
+        // everything that happened while they were off.
+        if ($name === 'pushEnabled' && $value === 'N') {
+            $pdo->prepare("UPDATE gibbonSetting SET value = '' WHERE scope = 'School Connect' AND name = 'pushState'")->execute();
         }
 
         echo json_encode(['success' => true]);

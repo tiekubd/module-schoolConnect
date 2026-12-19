@@ -71,3 +71,26 @@ $sql[$count][0] = "1.16.36";
 $sql[$count][1] = "
 UPDATE gibbonAction JOIN gibbonModule ON (gibbonModule.gibbonModuleID=gibbonAction.gibbonModuleID) SET gibbonAction.menuShow='Y' WHERE gibbonModule.name='School Connect' AND gibbonAction.name='Manage School Connect';end
 ";
+
+// v1.16.38 — phone alerts: each device the app registers for alerts (see
+// api/push_lib.php and push_register.php). push_lib.php also creates this
+// table itself on first use, so IF NOT EXISTS keeps this safe.
+++$count;
+$sql[$count][0] = "1.16.38";
+$sql[$count][1] = "
+CREATE TABLE IF NOT EXISTS `gibbonConnectPushDevice` (
+  `gibbonConnectPushDeviceID` int(11) NOT NULL AUTO_INCREMENT,
+  `token` varchar(255) NOT NULL,
+  `gibbonPersonID` varchar(20) NOT NULL,
+  `platform` varchar(10) NOT NULL,
+  `appVersion` varchar(30) NOT NULL DEFAULT '',
+  `bell` enum('Y','N') NOT NULL DEFAULT 'Y',
+  `wall` enum('Y','N') NOT NULL DEFAULT 'Y',
+  `absence` enum('Y','N') NOT NULL DEFAULT 'Y',
+  `created` datetime NOT NULL,
+  `lastSeen` datetime NOT NULL,
+  PRIMARY KEY (`gibbonConnectPushDeviceID`),
+  UNIQUE KEY `token` (`token`),
+  KEY `idx_gibbonConnectPushDevice_person` (`gibbonPersonID`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;end
+";
