@@ -15,7 +15,7 @@ $description = "Mobile app API for School Connect, an app for Gibbon — provide
 $entryURL    = "index.php";
 $type        = "Additional";
 $category    = "Other";
-$version     = "1.16.36"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
+$version     = "1.16.37"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
                           // bump this whenever a change on the PHP side ships, matching
                           // whichever app version it was released alongside. Not every
                           // Flutter build number needs a bump here, just PHP module
@@ -389,6 +389,11 @@ $version     = "1.16.36"; // Tracks the Flutter app's marketing version (pubspec
                           // refuses the site, everyone who can Manage Modules
                           // gets one Gibbon notification (setting licenceNotice).
                           // Licence messages translated. CHANGEDB: menuShow.
+                          //
+                          // 1.16.37: The daily licence check also sends this
+                          // module's version (from version.php), so High Point
+                          // can see which schools need an update. Nothing else
+                          // is added. No schema change.
 $author      = "Tieku Bortei-Doku / High Point Education";
 $url         = "https://highpointedu.com";
 
