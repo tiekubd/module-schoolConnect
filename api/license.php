@@ -8,10 +8,11 @@ Copyright (C) 2026, High Point Education
 // login_google.php and session_check.php (not an endpoint itself).
 //
 // Asks High Point's licence server whether this school may use School
-// Connect, sending ONLY this server's own host name (HTTP_HOST) and the
+// Connect, sending ONLY this server's own host name (HTTP_HOST), the
 // number of students enrolled this school year (one whole number, see
-// gibbonConnectStudentCount below). No names, records, user, student or
-// session data are ever sent.
+// gibbonConnectStudentCount below) and, from module 1.16.37, the version
+// of this School Connect module (from version.php). No names, records,
+// user, student or session data are ever sent.
 //
 // A successful "allowed" answer is cached on the school's own server for
 // 24 hours (table gibbonConnectLicenseCache), so the licence server is
@@ -156,6 +157,13 @@ function gibbonConnectCheckLicense(PDO $pdo, bool $notify = true): array
         $students = gibbonConnectStudentCount($pdo);
         if ($students !== null) {
             $licenseUrl .= '&students=' . $students;
+        }
+        $moduleVersion = null; // set by version.php
+        if (is_file(__DIR__ . '/../version.php')) {
+            include __DIR__ . '/../version.php';
+        }
+        if (is_string($moduleVersion) && preg_match('/^\d+(\.\d+){1,3}$/', $moduleVersion)) {
+            $licenseUrl .= '&version=' . rawurlencode($moduleVersion);
         }
 
         if (function_exists('curl_init')) {
