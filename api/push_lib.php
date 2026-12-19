@@ -133,8 +133,10 @@ function gibbonConnectPushSystem(PDO $pdo, string $name): string
 /** This school's host name, from Gibbon's absoluteURL (cron has no HTTP_HOST). */
 function gibbonConnectPushHost(PDO $pdo): string
 {
-    $host = parse_url(gibbonConnectPushSystem($pdo, 'absoluteURL'), PHP_URL_HOST);
-    if (!is_string($host) || $host === '') $host = $_SERVER['HTTP_HOST'] ?? '';
+    // With the port if there is one, like HTTP_HOST in the licence check.
+    $parts = parse_url(gibbonConnectPushSystem($pdo, 'absoluteURL'));
+    $host = ($parts['host'] ?? '') . (isset($parts['port']) ? ':' . $parts['port'] : '');
+    if ($host === '') $host = $_SERVER['HTTP_HOST'] ?? '';
     return strtolower(trim($host));
 }
 
