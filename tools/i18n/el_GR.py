@@ -1261,7 +1261,41 @@ T = {'A punctuation mark or space': 'Ένα σημείο στίξης ή κεν�
  "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'Το School Connect δεν είναι ενεργό αυτή τη στιγμή για '
                                                                                                                                              'αυτό το σχολείο. Ζητήστε από τον διαχειριστή του Gibbon '
                                                                                                                                              'του σχολείου σας να επικοινωνήσει με το '
-                                                                                                                                             'tieku@highpointedu.com.'}
+                                                                                                                                             'tieku@highpointedu.com.',
+ 'Absence alert to parents': 'Ειδοποίηση απουσίας προς γονείς',
+ 'After registers are usually taken': 'Αφού συνήθως έχουν περαστεί οι παρουσίες',
+ 'Alert text': 'Κείμενο ειδοποίησης',
+ 'Alerts say only that something new has arrived. The details open in the app.': 'Οι ειδοποιήσεις λένε μόνο ότι έφτασε κάτι νέο. Οι λεπτομέρειες ανοίγουν στην εφαρμογή.',
+ 'Also when the latest mark is late': 'Και όταν η τελευταία καταχώριση είναι καθυστέρηση',
+ 'Get an alert on this phone when something new arrives from your school.': 'Λάβετε ειδοποίηση σε αυτό το τηλέφωνο όταν φτάνει κάτι νέο από το σχολείο σας.',
+ 'Include late': 'Συμπερίληψη καθυστερήσεων',
+ 'New message from your school.': 'Νέο μήνυμα από το σχολείο σας.',
+ 'New messages for you on the Message Wall': 'Νέα μηνύματα για εσάς στον Πίνακα μηνυμάτων',
+ 'New messages on the Message Wall, for the people each message is for': 'Νέα μηνύματα στον Πίνακα μηνυμάτων, για όσους απευθύνεται κάθε μήνυμα',
+ 'New notifications from Gibbon': 'Νέες ειδοποιήσεις από το Gibbon',
+ 'New notifications in Gibbon, for everyone who gets them': 'Νέες ειδοποιήσεις στο Gibbon, για όλους όσοι τις λαμβάνουν',
+ 'No alerts are sent to phones.': 'Δεν αποστέλλονται ειδοποιήσεις σε τηλέφωνα.',
+ "Notifications for School Connect are turned off in your phone's settings. Turn them on there to get alerts.": 'Οι ειδοποιήσεις για το School Connect είναι απενεργοποιημένες στις ρυθμίσεις του '
+                                                                                                                'τηλεφώνου σας. Ενεργοποιήστε τις εκεί για να λαμβάνετε ειδοποιήσεις.',
+ "Once a day, to parents whose child's latest mark today is absent": 'Μία φορά την ημέρα, προς γονείς των οποίων το παιδί έχει σήμερα τελευταία καταχώριση απουσία',
+ 'People who use the app get an alert on their phone. Alerts say only that something new has arrived; the details open in the app.': 'Όσοι χρησιμοποιούν την εφαρμογή λαμβάνουν ειδοποίηση στο '
+                                                                                                                                     'τηλέφωνό τους. Οι ειδοποιήσεις λένε μόνο ότι έφτασε κάτι νέο· οι '
+                                                                                                                                     'λεπτομέρειες ανοίγουν στην εφαρμογή.',
+ 'Phone alerts': 'Ειδοποιήσεις τηλεφώνου',
+ "Phone alerts aren't available for your school yet.": 'Οι ειδοποιήσεις τηλεφώνου δεν είναι ακόμα διαθέσιμες για το σχολείο σας.',
+ 'School alerts': 'Ειδοποιήσεις σχολείου',
+ 'Send at': 'Αποστολή στις',
+ 'The alerts task is running on your server.': 'Η εργασία ειδοποιήσεων εκτελείται στον διακομιστή σας.',
+ "The alerts task isn't running on your server, so alerts only go out while people are using the app. School Connect's page in Gibbon shows how to set it up.": 'Η εργασία ειδοποιήσεων δεν εκτελείται '
+                                                                                                                                                                'στον διακομιστή σας, οπότε οι '
+                                                                                                                                                                'ειδοποιήσεις φεύγουν μόνο όσο κάποιος '
+                                                                                                                                                                'χρησιμοποιεί την εφαρμογή. Η σελίδα '
+                                                                                                                                                                'του School Connect στο Gibbon δείχνει '
+                                                                                                                                                                'πώς να τη ρυθμίσετε.',
+ 'The last alerts could not all be sent: {error}': 'Δεν ήταν δυνατή η αποστολή όλων των τελευταίων ειδοποιήσεων: {error}',
+ 'Turn on alerts': 'Ενεργοποίηση ειδοποιήσεων',
+ 'When your child is marked absent': 'Όταν το παιδί σας καταχωρίζεται απών',
+ "Your school hasn't turned on phone alerts.": 'Το σχολείο σας δεν έχει ενεργοποιήσει ακόμα τις ειδοποιήσεις τηλεφώνου.'}
 
 P = {'All {count} class done for today': ('Το σημερινό μάθημα ολοκληρώθηκε', 'Και τα {count} σημερινά μαθήματα ολοκληρώθηκαν'),
  'At least {count} character': ('Τουλάχιστον {count} χαρακτήρας', 'Τουλάχιστον {count} χαρακτήρες'),
@@ -1322,7 +1356,9 @@ P = {'All {count} class done for today': ('Το σημερινό μάθημα ο
  '{count} parent': ('{count} γονέας', '{count} γονείς'),
  '{count} student this year is not in a family, so their parents are not counted.': ('{count} μαθητής αυτής της χρονιάς δεν ανήκει σε οικογένεια, οπότε οι γονείς του δεν μετρούν.',
                                                                                      '{count} μαθητές αυτής της χρονιάς δεν ανήκουν σε οικογένεια, οπότε οι γονείς τους δεν μετρούν.'),
- 'at least {count} character': ('τουλάχιστον {count} χαρακτήρα', 'τουλάχιστον {count} χαρακτήρες')}
+ 'at least {count} character': ('τουλάχιστον {count} χαρακτήρα', 'τουλάχιστον {count} χαρακτήρες'),
+ 'You have {count} new notification.': ('Έχετε {count} νέα ειδοποίηση.', 'Έχετε {count} νέες ειδοποιήσεις.'),
+ 'Attendance update for your child.': ('Ενημέρωση παρουσιών για το παιδί σας.', 'Ενημέρωση παρουσιών για τα παιδιά σας.')}
 
 EXTRA = {'Present - Late': 'Παρών/ούσα - Καθυστέρηση', 'Present - Offsite': 'Παρών/ούσα - Εκτός σχολείου',
          'Formative': 'Διαμορφωτική', 'Summative': 'Τελική', 'Not Classified': 'Χωρίς κατάταξη'}

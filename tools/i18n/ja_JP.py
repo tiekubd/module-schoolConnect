@@ -730,7 +730,34 @@ T = {'A punctuation mark or space': '句読点またはスペース',
  "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": 'この学校の School Connect の無料トライアルは終了しました。続けて利用するには、学校の '
                                                                                                                                                'Gibbon 管理者から tieku@highpointedu.com に連絡するよう依頼してください。',
  "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'この学校では現在 School Connect が有効になっていません。学校の Gibbon 管理者から '
-                                                                                                                                             'tieku@highpointedu.com に連絡するよう依頼してください。'}
+                                                                                                                                             'tieku@highpointedu.com に連絡するよう依頼してください。',
+ 'Absence alert to parents': '保護者への欠席通知',
+ 'After registers are usually taken': '通常、出欠を取り終えた後',
+ 'Alert text': '通知の文面',
+ 'Alerts say only that something new has arrived. The details open in the app.': '通知には新しい情報が届いたことだけが表示されます。詳細はアプリで開きます。',
+ 'Also when the latest mark is late': '最新の記録が遅刻の場合も',
+ 'Get an alert on this phone when something new arrives from your school.': '学校から新しい情報が届いたら、この端末に通知を受け取ります。',
+ 'Include late': '遅刻も含める',
+ 'New message from your school.': '学校から新しいメッセージがあります。',
+ 'New messages for you on the Message Wall': '掲示板のあなた宛ての新しいメッセージ',
+ 'New messages on the Message Wall, for the people each message is for': '掲示板の新しいメッセージ(各メッセージの宛先の人へ)',
+ 'New notifications from Gibbon': 'Gibbon からの新しいお知らせ',
+ 'New notifications in Gibbon, for everyone who gets them': 'Gibbon の新しいお知らせ(受け取る全員へ)',
+ 'No alerts are sent to phones.': '端末に通知は送信されません。',
+ "Notifications for School Connect are turned off in your phone's settings. Turn them on there to get alerts.": 'School Connect の通知が端末の設定でオフになっています。通知を受け取るには、設定でオンにしてください。',
+ "Once a day, to parents whose child's latest mark today is absent": '1日1回、今日の最新の記録が欠席になっているお子さんの保護者へ',
+ 'People who use the app get an alert on their phone. Alerts say only that something new has arrived; the details open in the app.': 'アプリを利用している人の端末に通知が届きます。通知には新しい情報が届いたことだけが表示され、詳細はアプリで開きます。',
+ 'Phone alerts': '端末への通知',
+ "Phone alerts aren't available for your school yet.": 'あなたの学校では、端末への通知はまだ利用できません。',
+ 'School alerts': '学校からの通知',
+ 'Send at': '送信時刻',
+ 'The alerts task is running on your server.': '通知タスクはサーバーで実行されています。',
+ "The alerts task isn't running on your server, so alerts only go out while people are using the app. School Connect's page in Gibbon shows how to set it up.": '通知タスクがサーバーで実行されていないため、通知はアプリの利用中にしか送信されません。設定方法は '
+                                                                                                                                                                'Gibbon の School Connect のページをご覧ください。',
+ 'The last alerts could not all be sent: {error}': '最近の通知の一部を送信できませんでした: {error}',
+ 'Turn on alerts': '通知をオンにする',
+ 'When your child is marked absent': 'お子さんが欠席と記録されたとき',
+ "Your school hasn't turned on phone alerts.": 'あなたの学校では、端末への通知がまだオンになっていません。'}
 
 P = {'At least {count} character': ('{count}文字以上',),
  'Behaviour records saved for {count} student!': ('{count}人の生徒の行動記録を保存しました！',),
@@ -789,7 +816,9 @@ P = {'At least {count} character': ('{count}文字以上',),
  '{count} family uses the app': ('アプリを使っている家族 {count}',),
  '{count} parent': ('保護者 {count}人',),
  '{count} student this year is not in a family, so their parents are not counted.': ('今年度の生徒 {count}人が家族に登録されていないため、その保護者は数えていません。',),
- 'at least {count} character': ('{count} 文字以上',)}
+ 'at least {count} character': ('{count} 文字以上',),
+ 'You have {count} new notification.': ('新しいお知らせが {count} 件あります。',),
+ 'Attendance update for your child.': ('お子さんの出欠の更新があります。',)}
 
 EXTRA = {'Present - Late': '出席 - 遅刻', 'Present - Offsite': '出席 - 校外',
          'Formative': '形成的評価', 'Summative': '総括的評価', 'Not Classified': '未分類'}

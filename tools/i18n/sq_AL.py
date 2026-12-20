@@ -1280,7 +1280,40 @@ T = {'A punctuation mark or space': 'Një shenjë pikësimi ose hapësirë',
                                                                                                                                                'të kontaktojë tieku@highpointedu.com për të vazhduar.',
  "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect nuk është aktiv aktualisht për këtë '
                                                                                                                                              'shkollë. Kërkojini administratorit të Gibbon të shkollës '
-                                                                                                                                             'suaj të kontaktojë tieku@highpointedu.com.'}
+                                                                                                                                             'suaj të kontaktojë tieku@highpointedu.com.',
+ 'Absence alert to parents': 'Njoftim mungese për prindërit',
+ 'After registers are usually taken': 'Pasi zakonisht është mbajtur frekuentimi',
+ 'Alert text': 'Teksti i njoftimit',
+ 'Alerts say only that something new has arrived. The details open in the app.': 'Njoftimet thonë vetëm se ka mbërritur diçka e re. Hollësitë hapen në aplikacion.',
+ 'Also when the latest mark is late': 'Edhe kur shënimi i fundit është vonesë',
+ 'Get an alert on this phone when something new arrives from your school.': 'Merr një njoftim në këtë telefon kur vjen diçka e re nga shkolla.',
+ 'Include late': 'Përfshi vonesat',
+ 'New message from your school.': 'Mesazh i ri nga shkolla juaj.',
+ 'New messages for you on the Message Wall': 'Mesazhe të reja për ju në Tabelën e mesazheve',
+ 'New messages on the Message Wall, for the people each message is for': 'Mesazhe të reja në Tabelën e mesazheve, për personat të cilëve u drejtohet çdo mesazh',
+ 'New notifications from Gibbon': 'Njoftime të reja nga Gibbon',
+ 'New notifications in Gibbon, for everyone who gets them': 'Njoftime të reja në Gibbon, për të gjithë ata që i marrin',
+ 'No alerts are sent to phones.': 'Nuk dërgohen njoftime në telefona.',
+ "Notifications for School Connect are turned off in your phone's settings. Turn them on there to get alerts.": 'Njoftimet e School Connect janë çaktivizuar në cilësimet e telefonit. Aktivizojini '
+                                                                                                                'atje për të marrë njoftime.',
+ "Once a day, to parents whose child's latest mark today is absent": 'Një herë në ditë, te prindërit, fëmija i të cilëve ka sot shënimin e fundit mungesë',
+ 'People who use the app get an alert on their phone. Alerts say only that something new has arrived; the details open in the app.': 'Kush përdor aplikacionin merr një njoftim në telefon. Njoftimet '
+                                                                                                                                     'thonë vetëm se ka mbërritur diçka e re; hollësitë hapen në '
+                                                                                                                                     'aplikacion.',
+ 'Phone alerts': 'Njoftime në telefon',
+ "Phone alerts aren't available for your school yet.": 'Njoftimet në telefon nuk janë ende të disponueshme për shkollën tuaj.',
+ 'School alerts': 'Njoftime të shkollës',
+ 'Send at': 'Dërgo në',
+ 'The alerts task is running on your server.': 'Detyra e njoftimeve po funksionon në serverin tuaj.',
+ "The alerts task isn't running on your server, so alerts only go out while people are using the app. School Connect's page in Gibbon shows how to set it up.": 'Detyra e njoftimeve nuk po funksionon '
+                                                                                                                                                                'në serverin tuaj, ndaj njoftimet '
+                                                                                                                                                                'dalin vetëm kur dikush po përdor '
+                                                                                                                                                                'aplikacionin. Faqja e School Connect '
+                                                                                                                                                                'në Gibbon tregon si ta konfiguroni.',
+ 'The last alerts could not all be sent: {error}': 'Nuk u dërguan dot të gjitha njoftimet e fundit: {error}',
+ 'Turn on alerts': 'Aktivizo njoftimet',
+ 'When your child is marked absent': 'Kur fëmija juaj shënohet si mungon',
+ "Your school hasn't turned on phone alerts.": 'Shkolla juaj nuk i ka aktivizuar ende njoftimet në telefon.'}
 
 P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count} orët e sotme përfunduan'),
  'At least {count} character': ('Të paktën {count} karakter', 'Të paktën {count} karaktere'),
@@ -1341,7 +1374,9 @@ P = {'All {count} class done for today': ('Ora e sotme përfundoi', 'Të {count}
  '{count} parent': ('{count} prind', '{count} prindër'),
  '{count} student this year is not in a family, so their parents are not counted.': ('{count} nxënës i këtij viti nuk është në asnjë familje, prandaj prindërit e tij nuk numërohen.',
                                                                                      '{count} nxënës të këtij viti nuk janë në asnjë familje, prandaj prindërit e tyre nuk numërohen.'),
- 'at least {count} character': ('të paktën {count} karakter', 'të paktën {count} karaktere')}
+ 'at least {count} character': ('të paktën {count} karakter', 'të paktën {count} karaktere'),
+ 'You have {count} new notification.': ('Keni {count} njoftim të ri.', 'Keni {count} njoftime të reja.'),
+ 'Attendance update for your child.': ('Përditësim frekuentimi për fëmijën tuaj.', 'Përditësim frekuentimi për fëmijët tuaj.')}
 
 EXTRA = {'Present - Late': 'I pranishëm - Vonesë', 'Present - Offsite': 'I pranishëm - Jashtë shkollës',
          'Formative': 'Formuese', 'Summative': 'Përmbledhëse', 'Not Classified': 'E paklasifikuar'}

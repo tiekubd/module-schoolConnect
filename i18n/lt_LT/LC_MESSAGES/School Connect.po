@@ -73,10 +73,14 @@ msgstr ""
 msgid "A special day already exists on this date"
 msgstr "Šiai datai jau yra ypatinga diena"
 
-#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:964
-#: lib/screens/parent_dashboard_screen.dart:250
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:1002
+#: lib/screens/parent_dashboard_screen.dart:346
 msgid "About & Privacy"
 msgstr "Apie programėlę ir privatumas"
+
+#: lib/screens/admin_settings_screen.dart:322
+msgid "Absence alert to parents"
+msgstr "Pranešimas tėvams apie nebuvimą"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/insights_screen.dart:1442
@@ -123,6 +127,22 @@ msgstr "Nustato dalykų tvarką pažangos ataskaitose."
 msgid "Adult settings updated"
 msgstr "Suaugusio asmens nustatymai atnaujinti"
 
+#: lib/screens/admin_settings_screen.dart:332
+msgid "After registers are usually taken"
+msgstr "Kai lankomumas paprastai jau pažymėtas"
+
+#: lib/screens/admin_settings_screen.dart:238
+#: lib/screens/admin_settings_screen.dart:339
+msgid "Alert text"
+msgstr "Pranešimo tekstas"
+
+#: lib/screens/phone_alerts_screen.dart:101
+msgid ""
+"Alerts say only that something new has arrived. The details open in the app."
+msgstr ""
+"Pranešimuose tik sakoma, kad gauta kažkas nauja. Išsami informacija atsidaro"
+" programėlėje."
+
 #: lib/screens/enter_marks_screen.dart:220
 msgid "All I can mark"
 msgstr "Visi, kuriuos galiu vertinti"
@@ -143,12 +163,16 @@ msgid "All marks are entered in the marked columns."
 msgstr "Visi pažymiai užbaigtuose stulpeliuose įrašyti."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1123
+#: lib/screens/dashboard_screen.dart:1161
 msgid "All {count} class done for today"
 msgid_plural "All {count} classes done for today"
 msgstr[0] "Visos šiandienos pamokos baigtos ({count})"
 msgstr[1] "Visos šiandienos pamokos baigtos ({count})"
 msgstr[2] "Visos šiandienos pamokos baigtos ({count})"
+
+#: lib/screens/admin_settings_screen.dart:327
+msgid "Also when the latest mark is late"
+msgstr "Taip pat kai paskutinė žyma – pavėlavo"
 
 #: lib/screens/user_edit_screen.dart:141
 #: lib/screens/user_password_screen.dart:102
@@ -168,7 +192,7 @@ msgstr "Programėlės versija"
 msgid "App version {version} ({build})"
 msgstr "Programėlės versija {version} ({build})"
 
-#: lib/screens/dashboard_screen.dart:966
+#: lib/screens/dashboard_screen.dart:1004
 msgid "App version, connected school and your data"
 msgstr "Programėlės versija, prijungta mokykla ir Jūsų duomenys"
 
@@ -207,7 +231,7 @@ msgstr "Lankomumas šiais metais"
 msgid "Attendance not taken"
 msgstr "Lankomumas nepažymėtas"
 
-#: lib/screens/dashboard_screen.dart:1184
+#: lib/screens/dashboard_screen.dart:1222
 msgid "Attendance not taken yet today"
 msgstr "Šiandien lankomumas dar nepažymėtas"
 
@@ -227,6 +251,14 @@ msgstr "Lankomumas išsaugotas!"
 #: lib/screens/insights_screen.dart:392
 msgid "Attendance taken"
 msgstr "Lankomumas pažymėtas"
+
+#: (module api/push_lib.php) lib/screens/admin_settings_screen.dart:243
+#: lib/screens/admin_settings_screen.dart:341
+msgid "Attendance update for your child."
+msgid_plural "Attendance update for your children."
+msgstr[0] "Jūsų vaiko lankomumo naujiena."
+msgstr[1] "Jūsų vaikų lankomumo naujiena."
+msgstr[2] "Jūsų vaikų lankomumo naujiena."
 
 #: lib/screens/insights_screen.dart:1229
 msgid "Average"
@@ -260,7 +292,7 @@ msgstr ""
 "Jūsų sukurti dabartinių mokinių elgesio įrašai, kaip Gibbon modulyje "
 "„Elgesys“."
 
-#: lib/screens/dashboard_screen.dart:910
+#: lib/screens/dashboard_screen.dart:948
 msgid "Browse staff profiles"
 msgstr "Peržiūrėkite darbuotojų profilius"
 
@@ -269,7 +301,7 @@ msgstr "Peržiūrėkite darbuotojų profilius"
 msgid "By Class"
 msgstr "Pagal grupę"
 
-#: lib/screens/admin_settings_screen.dart:219
+#: lib/screens/admin_settings_screen.dart:404
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -281,11 +313,11 @@ msgstr ""
 msgid "By Date"
 msgstr "Pagal datą"
 
-#: lib/screens/dashboard_screen.dart:1326
+#: lib/screens/dashboard_screen.dart:1364
 msgid "By class"
 msgstr "Pagal grupę"
 
-#: lib/screens/dashboard_screen.dart:1335
+#: lib/screens/dashboard_screen.dart:1373
 msgid "By student"
 msgstr "Pagal mokinį"
 
@@ -507,7 +539,7 @@ msgstr "Nepavyko įkelti klasių"
 msgid "Could not load Insights"
 msgstr "Nepavyko įkelti įžvalgų"
 
-#: lib/screens/parent_dashboard_screen.dart:389
+#: lib/screens/parent_dashboard_screen.dart:485
 msgid "Could not load activities"
 msgstr "Nepavyko įkelti būrelių"
 
@@ -672,7 +704,7 @@ msgstr "Nepavyko įkelti žinučių"
 msgid "Could not load messages."
 msgstr "Nepavyko įkelti žinučių."
 
-#: lib/screens/notifications_screen.dart:57
+#: lib/screens/notifications_screen.dart:59
 msgid "Could not load notifications"
 msgstr "Nepavyko įkelti pranešimų"
 
@@ -732,7 +764,7 @@ msgstr "Nepavyko įkelti grupės sąrašo"
 msgid "Could not load school years"
 msgstr "Nepavyko įkelti mokslo metų"
 
-#: lib/screens/admin_settings_screen.dart:61
+#: lib/screens/admin_settings_screen.dart:75
 msgid "Could not load settings"
 msgstr "Nepavyko įkelti nustatymų"
 
@@ -780,7 +812,7 @@ msgstr "Nepavyko įkelti naudotojo"
 msgid "Could not load users"
 msgstr "Nepavyko įkelti naudotojų"
 
-#: lib/screens/parent_dashboard_screen.dart:101
+#: lib/screens/parent_dashboard_screen.dart:187
 msgid "Could not load your children"
 msgstr "Nepavyko įkelti Jūsų vaikų"
 
@@ -817,9 +849,9 @@ msgstr "Nepavyko išsaugoti lankomumo"
 msgid "Could not save for: {names}"
 msgstr "Nepavyko išsaugoti: {names}"
 
-#: lib/screens/admin_settings_screen.dart:120
-#: lib/screens/admin_settings_screen.dart:130
-#: lib/screens/admin_settings_screen.dart:152
+#: lib/screens/admin_settings_screen.dart:102
+#: lib/screens/admin_settings_screen.dart:112
+#: lib/screens/admin_settings_screen.dart:134
 msgid "Could not save setting"
 msgstr "Nepavyko išsaugoti nustatymo"
 
@@ -917,7 +949,7 @@ msgstr "Sukurti susietą mokinio registraciją"
 msgid "Current year"
 msgstr "Einamieji metai"
 
-#: lib/screens/dashboard_screen.dart:463
+#: lib/screens/dashboard_screen.dart:509
 #: lib/widgets/dashboard_home_action.dart:19
 msgid "Dashboard"
 msgstr "Pradžia"
@@ -1022,7 +1054,7 @@ msgstr "Įrašas nerastas"
 msgid "Enter your school's Gibbon URL to get started"
 msgstr "Norėdami pradėti, įveskite savo mokyklos Gibbon adresą"
 
-#: lib/screens/admin_settings_screen.dart:235
+#: lib/screens/admin_settings_screen.dart:420
 msgid ""
 "Everyone who can manage modules in Gibbon gets a notification when a new "
 "School Connect module is released."
@@ -1116,6 +1148,12 @@ msgstr "Mokėjimų paslauga"
 msgid "Gender *"
 msgstr "Lytis *"
 
+#: lib/screens/phone_alerts_screen.dart:84
+msgid ""
+"Get an alert on this phone when something new arrives from your school."
+msgstr ""
+"Gaukite pranešimą šiame telefone, kai iš mokyklos ateina kas nors nauja."
+
 #: lib/screens/about_screen.dart:357
 msgid ""
 "Gibbon™ is a trademark of Gibbon Education Ltd. (Hong Kong), used with "
@@ -1147,13 +1185,13 @@ msgstr "Šiame įrenginyje nepavyko prisijungti per „Google“ ({error})"
 msgid "Grade is not on the scale"
 msgstr "Įvertinimo nėra skalėje"
 
-#: lib/screens/dashboard_screen.dart:930
+#: lib/screens/dashboard_screen.dart:968
 #: lib/screens/student_grades_screen.dart:105
 #: lib/screens/student_profile_screen.dart:291
 msgid "Grades"
 msgstr "Pažymiai"
 
-#: lib/screens/dashboard_screen.dart:1318
+#: lib/screens/dashboard_screen.dart:1356
 msgid "Grades, effort and comments for your classes"
 msgstr "Pažymiai, pastangos ir komentarai jūsų grupėms"
 
@@ -1221,7 +1259,11 @@ msgstr ""
 "Funkcijai „Prisijungti kaip naudotojas“ mokyklos serveryje reikia School "
 "Connect modulio 1.16.09 ar naujesnės versijos."
 
-#: lib/screens/dashboard_screen.dart:816 lib/screens/insights_screen.dart:138
+#: lib/screens/admin_settings_screen.dart:326
+msgid "Include late"
+msgstr "Įtraukti pavėlavimus"
+
+#: lib/screens/dashboard_screen.dart:854 lib/screens/insights_screen.dart:138
 msgid "Insights"
 msgstr "Įžvalgos"
 
@@ -1246,7 +1288,7 @@ msgstr ""
 "Baigiasi po 2 valandų. Norėdami grįžti anksčiau, ekrano viršuje spustelėkite"
 " „Grįžti į savo paskyrą“."
 
-#: lib/screens/admin_settings_screen.dart:199
+#: lib/screens/admin_settings_screen.dart:384
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -1254,11 +1296,11 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "Prisijungti prie nuotolinės pamokos"
 
-#: lib/screens/admin_settings_screen.dart:203
+#: lib/screens/admin_settings_screen.dart:388
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr "Mygtukas „Prisijungti prie nuotolinės pamokos“ paslėptas visur"
 
-#: lib/screens/admin_settings_screen.dart:202
+#: lib/screens/admin_settings_screen.dart:387
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr ""
 "Mygtukas „Prisijungti prie nuotolinės pamokos“ rodomas tvarkaraštyje ir "
@@ -1284,7 +1326,7 @@ msgstr "Paskutinės 20 mokslo dienų"
 msgid "Last absent"
 msgstr "Paskutinį kartą neatvyko"
 
-#: lib/screens/dashboard_screen.dart:1117
+#: lib/screens/dashboard_screen.dart:1155
 msgid "Last class of the day"
 msgstr "Paskutinė dienos pamoka"
 
@@ -1355,7 +1397,7 @@ msgstr "Matoma nuo {date}"
 msgid "Live since {date}"
 msgstr "Matoma nuo {date}"
 
-#: lib/screens/dashboard_screen.dart:802
+#: lib/screens/dashboard_screen.dart:840
 #: lib/screens/log_behaviour_screen.dart:239
 msgid "Log Behaviour"
 msgstr "Įrašyti elgesį"
@@ -1376,11 +1418,11 @@ msgstr "Šiai paskyrai prisijungti neleidžiama"
 msgid "Login not permitted for your role"
 msgstr "Jūsų vaidmeniui prisijungti neleidžiama"
 
-#: lib/screens/dashboard_screen.dart:889
+#: lib/screens/dashboard_screen.dart:927
 msgid "Manage users and school settings"
 msgstr "Tvarkykite naudotojus ir mokyklos nustatymus"
 
-#: lib/screens/notifications_screen.dart:119
+#: lib/screens/notifications_screen.dart:150
 msgid "Mark all read"
 msgstr "Pažymėti visus kaip perskaitytus"
 
@@ -1396,7 +1438,7 @@ msgstr "Pažymėti šiandienos lankomumą"
 msgid "Mark must be a number"
 msgstr "Pažymys turi būti skaičius"
 
-#: lib/screens/notifications_screen.dart:267
+#: lib/screens/notifications_screen.dart:298
 msgid "Mark read"
 msgstr "Pažymėti kaip perskaitytą"
 
@@ -1405,7 +1447,7 @@ msgstr "Pažymėti kaip perskaitytą"
 msgid "Marked {date}"
 msgstr "Įvertinta {date}"
 
-#: lib/screens/dashboard_screen.dart:826
+#: lib/screens/dashboard_screen.dart:864
 #: lib/screens/master_timetable_screen.dart:117
 msgid "Master Timetable"
 msgstr "Bendras tvarkaraštis"
@@ -1434,8 +1476,8 @@ msgstr ""
 msgid "Must be unique if set"
 msgstr "Jei nurodytas, turi būti unikalus"
 
-#: lib/screens/dashboard_screen.dart:1159
-#: lib/screens/dashboard_screen.dart:919
+#: lib/screens/dashboard_screen.dart:1197
+#: lib/screens/dashboard_screen.dart:957
 #: lib/screens/form_groups_screen.dart:55
 msgid "My Form Groups"
 msgstr "Mano klasės"
@@ -1453,13 +1495,34 @@ msgstr "Būtina nurodyti pavadinimą ir trumpą pavadinimą"
 msgid "Never signed in"
 msgstr "Niekada neprisijungė"
 
+#: (module api/push_lib.php)
+msgid "New message from your school."
+msgstr "Nauja žinutė iš jūsų mokyklos."
+
+#: lib/screens/phone_alerts_screen.dart:120
+msgid "New messages for you on the Message Wall"
+msgstr "Naujos žinutės jums Žinučių lentoje"
+
+#: lib/screens/admin_settings_screen.dart:320
+msgid "New messages on the Message Wall, for the people each message is for"
+msgstr ""
+"Naujos žinutės Žinučių lentoje – žmonėms, kuriems skirta kiekviena žinutė"
+
+#: lib/screens/phone_alerts_screen.dart:110
+msgid "New notifications from Gibbon"
+msgstr "Nauji pranešimai iš Gibbon"
+
+#: lib/screens/admin_settings_screen.dart:317
+msgid "New notifications in Gibbon, for everyone who gets them"
+msgstr "Nauji pranešimai Gibbon – visiems, kurie juos gauna"
+
 #: lib/screens/insights_screen.dart:2180 lib/screens/insights_screen.dart:2181
 msgid "New this year"
 msgstr "Nauji šiais metais"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:152
-#: lib/screens/dashboard_screen.dart:786
+#: lib/screens/dashboard_screen.dart:824
 msgid "Next class: {class}"
 msgstr "Kita pamoka: {class}"
 
@@ -1491,7 +1554,7 @@ msgstr "Nėra aktyvių mokslo metų"
 msgid "No active school year found"
 msgstr "Aktyvūs mokslo metai nerasti"
 
-#: lib/screens/parent_dashboard_screen.dart:498
+#: lib/screens/parent_dashboard_screen.dart:594
 msgid "No activities on record"
 msgstr "Būrelių nėra"
 
@@ -1506,6 +1569,10 @@ msgid ""
 msgstr ""
 "Jokių reklamų, analitikos, sekimo, klaidų ataskaitų ir tiesioginių pranešimų"
 " paslaugų. Programėlė niekada neparduoda ir nesidalija Jūsų duomenimis."
+
+#: lib/screens/admin_settings_screen.dart:310
+msgid "No alerts are sent to phones."
+msgstr "Į telefonus pranešimai nesiunčiami."
 
 #: lib/screens/insights_screen.dart:2519
 msgid "No applications for this school year yet."
@@ -1527,7 +1594,7 @@ msgstr "Vaikų nerasta"
 msgid "No children linked"
 msgstr "Susietų vaikų nėra"
 
-#: lib/screens/parent_dashboard_screen.dart:272
+#: lib/screens/parent_dashboard_screen.dart:368
 msgid "No children linked to this account"
 msgstr "Su šia paskyra nesusietas joks vaikas"
 
@@ -1557,7 +1624,7 @@ msgstr "Nė viena klasė neatitinka šio filtro."
 msgid "No classes scheduled"
 msgstr "Suplanuotų pamokų nėra"
 
-#: lib/screens/dashboard_screen.dart:1087
+#: lib/screens/dashboard_screen.dart:1125
 msgid "No classes scheduled today"
 msgstr "Šiandien suplanuotų pamokų nėra"
 
@@ -1652,11 +1719,11 @@ msgstr "Nerasta paskyros su šiuo „Google“ el. pašto adresu"
 msgid "No negative records in this period."
 msgstr "Šiuo laikotarpiu neigiamų įrašų nėra."
 
-#: lib/screens/notifications_screen.dart:137
+#: lib/screens/notifications_screen.dart:168
 msgid "No notifications"
 msgstr "Pranešimų nėra"
 
-#: lib/screens/admin_settings_screen.dart:236
+#: lib/screens/admin_settings_screen.dart:421
 msgid "No notifications about new School Connect module versions."
 msgstr "Jokių pranešimų apie naujas School Connect modulio versijas."
 
@@ -1733,7 +1800,7 @@ msgstr "Tvarkaraščio duomenų nerasta"
 msgid "No timetable for this day"
 msgstr "Šiai dienai tvarkaraščio nėra"
 
-#: lib/screens/dashboard_screen.dart:1081
+#: lib/screens/dashboard_screen.dart:1119
 msgid "No timetable for today"
 msgstr "Šiandienai tvarkaraščio nėra"
 
@@ -1868,12 +1935,20 @@ msgstr "Dar nieko neįvertinta"
 msgid "Nothing scheduled"
 msgstr "Nieko nesuplanuota"
 
-#: lib/screens/admin_settings_screen.dart:232
+#: lib/screens/phone_alerts_screen.dart:83
+msgid ""
+"Notifications for School Connect are turned off in your phone's settings. "
+"Turn them on there to get alerts."
+msgstr ""
+"School Connect pranešimai išjungti jūsų telefono nustatymuose. Įjunkite juos"
+" ten, kad gautumėte pranešimus."
+
+#: lib/screens/admin_settings_screen.dart:417
 msgid "Notify administrators about module updates"
 msgstr "Pranešti administratoriams apie modulio atnaujinimus"
 
 #: lib/screens/attendance_menu_screen.dart:164
-#: lib/screens/dashboard_screen.dart:1243
+#: lib/screens/dashboard_screen.dart:1281
 #: lib/screens/facility_timetable_screen.dart:394
 msgid "Now"
 msgstr "Dabar"
@@ -1881,6 +1956,12 @@ msgstr "Dabar"
 #: lib/screens/user_edit_screen.dart:502
 msgid "Official Name *"
 msgstr "Oficialus vardas ir pavardė *"
+
+#: lib/screens/admin_settings_screen.dart:323
+msgid "Once a day, to parents whose child's latest mark today is absent"
+msgstr ""
+"Kartą per dieną – tėvams, kurių vaiko paskutinė šiandienos žyma yra "
+"„neatvyko“"
 
 #: lib/screens/about_screen.dart:295
 msgid ""
@@ -1891,7 +1972,7 @@ msgstr ""
 " adresą, kad patvirtintų mokyklos prenumeratą. Jokia asmeninė informacija "
 "nesiunčiama."
 
-#: lib/screens/admin_settings_screen.dart:218
+#: lib/screens/admin_settings_screen.dart:403
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1941,7 +2022,7 @@ msgstr "Atidaroma"
 msgid "Other Registers"
 msgstr "Kiti žiniaraščiai"
 
-#: lib/screens/admin_settings_screen.dart:215
+#: lib/screens/admin_settings_screen.dart:400
 msgid "Other Registers for Administrators only"
 msgstr "Kiti žiniaraščiai tik administratoriams"
 
@@ -1998,6 +2079,14 @@ msgstr "Slaptažodžiai nesutampa"
 msgid "Passwords must be filled in and match"
 msgstr "Slaptažodžiai turi būti įvesti ir sutapti"
 
+#: lib/screens/admin_settings_screen.dart:309
+msgid ""
+"People who use the app get an alert on their phone. Alerts say only that "
+"something new has arrived; the details open in the app."
+msgstr ""
+"Programėlės naudotojai gauna pranešimą į telefoną. Pranešimuose tik sakoma, "
+"kad gauta kažkas nauja; išsami informacija atsidaro programėlėje."
+
 #: lib/screens/user_list_screen.dart:203
 msgid "Permanently delete"
 msgstr "Ištrinti visam laikui"
@@ -2018,6 +2107,16 @@ msgstr "Asmuo *"
 #: lib/server_messages.dart:14
 msgid "Person not found"
 msgstr "Asmuo nerastas"
+
+#: lib/screens/admin_settings_screen.dart:305
+#: lib/screens/admin_settings_screen.dart:307
+#: lib/screens/notifications_screen.dart:142
+msgid "Phone alerts"
+msgstr "Pranešimai telefone"
+
+#: lib/screens/phone_alerts_screen.dart:73
+msgid "Phone alerts aren't available for your school yet."
+msgstr "Pranešimai telefone jūsų mokyklai dar neprieinami."
 
 #: lib/screens/user_edit_screen.dart:390
 msgid "Please enter a Staff Type"
@@ -2084,7 +2183,7 @@ msgstr "1 prioriteto kontaktai visada gauna visų tipų pranešimus."
 msgid "Qualified"
 msgstr "Kvalifikuotas"
 
-#: lib/screens/dashboard_screen.dart:846
+#: lib/screens/dashboard_screen.dart:884
 msgid "Quick Access"
 msgstr "Greita prieiga"
 
@@ -2280,11 +2379,15 @@ msgstr ""
 msgid "School URL"
 msgstr "Mokyklos adresas"
 
+#: lib/push_alerts.dart:152
+msgid "School alerts"
+msgstr "Mokyklos pranešimai"
+
 #: lib/server_messages.dart:14
 msgid "School year not found"
 msgstr "Mokslo metai nerasti"
 
-#: lib/screens/dashboard_screen.dart:899
+#: lib/screens/dashboard_screen.dart:937
 msgid "Search and view student profiles"
 msgstr "Ieškokite ir peržiūrėkite mokinių profilius"
 
@@ -2336,6 +2439,10 @@ msgstr "Ieškoti mokinių..."
 #: lib/screens/student_search_screen.dart:235
 msgid "Select Student"
 msgstr "Pasirinkti mokinį"
+
+#: lib/screens/admin_settings_screen.dart:331
+msgid "Send at"
+msgstr "Siųsti"
 
 #: lib/server_messages.dart:14
 msgid "Session expired, please log in again"
@@ -2468,13 +2575,13 @@ msgstr "Pateikta"
 msgid "Surname *"
 msgstr "Pavardė *"
 
-#: lib/screens/dashboard_screen.dart:507
-#: lib/screens/parent_dashboard_screen.dart:237
+#: lib/screens/dashboard_screen.dart:553
+#: lib/screens/parent_dashboard_screen.dart:333
 msgid "Switch Role"
 msgstr "Keisti vaidmenį"
 
-#: lib/screens/dashboard_screen.dart:513
-#: lib/screens/parent_dashboard_screen.dart:242
+#: lib/screens/dashboard_screen.dart:559
+#: lib/screens/parent_dashboard_screen.dart:338
 #: lib/screens/school_year_picker_screen.dart:88
 msgid "Switch School Year"
 msgstr "Keisti mokslo metus"
@@ -2490,7 +2597,7 @@ msgid "Taken"
 msgstr "Pažymėta"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1180
+#: lib/screens/dashboard_screen.dart:1218
 msgid "Taken at {time}"
 msgstr "Pažymėta {time}"
 
@@ -2549,6 +2656,20 @@ msgstr "Šis naudotojas nerastas."
 msgid "That username is already taken"
 msgstr "Šis prisijungimo vardas jau užimtas"
 
+#: lib/screens/admin_settings_screen.dart:276
+msgid "The alerts task is running on your server."
+msgstr "Pranešimų užduotis veikia jūsų serveryje."
+
+#: lib/screens/admin_settings_screen.dart:277
+msgid ""
+"The alerts task isn't running on your server, so alerts only go out while "
+"people are using the app. School Connect's page in Gibbon shows how to set "
+"it up."
+msgstr ""
+"Pranešimų užduotis jūsų serveryje neveikia, todėl pranešimai siunčiami tik "
+"tada, kai kas nors naudoja programėlę. School Connect puslapyje Gibbon "
+"parodyta, kaip ją nustatyti."
+
 #. Keep {placeholders} exactly as they are.
 #: lib/server_messages.dart:14
 msgid "The attendance code \"{code}\" isn't available to your role."
@@ -2565,6 +2686,11 @@ msgid ""
 msgstr ""
 "Prisijungimas kito naudotojo vardu baigėsi po 2 valandų. Grįžote į savo "
 "paskyrą."
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/admin_settings_screen.dart:286
+msgid "The last alerts could not all be sent: {error}"
+msgstr "Nepavyko išsiųsti visų paskutinių pranešimų: {error}"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/markbook_entry_screen.dart:712
@@ -2750,7 +2876,7 @@ msgstr[1] ""
 msgstr[2] ""
 "Pažymėta atviruose prašymuose (laukiama arba laukiančiųjų sąraše): {count}"
 
-#: lib/screens/dashboard_screen.dart:835
+#: lib/screens/dashboard_screen.dart:873
 #: lib/screens/facility_list_screen.dart:119
 msgid "Timetable by Facility"
 msgstr "Tvarkaraštis pagal kabinetą"
@@ -2759,7 +2885,7 @@ msgstr "Tvarkaraštis pagal kabinetą"
 msgid "Timetable not found"
 msgstr "Tvarkaraštis nerastas"
 
-#: lib/screens/dashboard_screen.dart:1040
+#: lib/screens/dashboard_screen.dart:1078
 msgid "Today's Timetable"
 msgstr "Šiandienos tvarkaraštis"
 
@@ -2776,12 +2902,12 @@ msgstr ""
 msgid "Trends"
 msgstr "Tendencijos"
 
-#: lib/screens/dashboard_screen.dart:615
+#: lib/screens/dashboard_screen.dart:653
 msgid "Trial access"
 msgstr "Bandomoji prieiga"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:614
+#: lib/screens/dashboard_screen.dart:652
 msgid "Trial — {count} day left"
 msgid_plural "Trial — {count} days left"
 msgstr[0] "Bandomasis laikotarpis — liko {count} diena"
@@ -2795,6 +2921,10 @@ msgstr "Spręskite problemas matydami programėlę kito naudotojo akimis"
 #: lib/screens/insights_screen.dart:201
 msgid "Try Again"
 msgstr "Bandyti dar kartą"
+
+#: lib/screens/phone_alerts_screen.dart:88
+msgid "Turn on alerts"
+msgstr "Įjungti pranešimus"
 
 #: lib/screens/student_personal_screen.dart:120
 #: lib/screens/student_profile_screen.dart:181
@@ -2857,7 +2987,7 @@ msgstr ""
 "Atnaujinkite School Connect modulį iki {version} versijos, kad veiktų visos "
 "funkcijos."
 
-#: lib/screens/admin_settings_screen.dart:228
+#: lib/screens/admin_settings_screen.dart:413
 msgid "Updates"
 msgstr "Atnaujinimai"
 
@@ -2909,16 +3039,16 @@ msgstr ""
 "Vaizdo pamokos: nuotolinėms pamokoms naudojama Jūsų mokyklos pasirinkta "
 "vaizdo paslauga (numatytoji — viešoji Jitsi Meet paslauga)"
 
-#: lib/screens/parent_dashboard_screen.dart:623
+#: lib/screens/parent_dashboard_screen.dart:719
 msgid "View Attendance"
 msgstr "Peržiūrėti lankomumą"
 
-#: lib/screens/dashboard_screen.dart:1059
-#: lib/screens/parent_dashboard_screen.dart:594
+#: lib/screens/dashboard_screen.dart:1097
+#: lib/screens/parent_dashboard_screen.dart:690
 msgid "View Full Timetable"
 msgstr "Peržiūrėti visą tvarkaraštį"
 
-#: lib/screens/parent_dashboard_screen.dart:644
+#: lib/screens/parent_dashboard_screen.dart:740
 msgid "View Grades"
 msgstr "Peržiūrėti pažymius"
 
@@ -2930,7 +3060,7 @@ msgstr "Peržiūrėti namų darbų kalendorių"
 msgid "View Timetable"
 msgstr "Peržiūrėti tvarkaraštį"
 
-#: lib/screens/dashboard_screen.dart:921
+#: lib/screens/dashboard_screen.dart:959
 msgid "View and manage Form Groups"
 msgstr "Peržiūrėkite ir tvarkykite klases"
 
@@ -2958,11 +3088,11 @@ msgstr "Peržiūrėti įrašus"
 msgid "View students in this class"
 msgstr "Peržiūrėti šios grupės mokinius"
 
-#: lib/screens/dashboard_screen.dart:932
+#: lib/screens/dashboard_screen.dart:970
 msgid "View your grades"
 msgstr "Peržiūrėkite savo pažymius"
 
-#: lib/screens/dashboard_screen.dart:950
+#: lib/screens/dashboard_screen.dart:988
 msgid "View your report cards"
 msgstr "Peržiūrėkite savo pažangos ataskaitas"
 
@@ -2971,7 +3101,7 @@ msgstr "Peržiūrėkite savo pažangos ataskaitas"
 msgid "Viewing as {name}"
 msgstr "Peržiūrima kaip {name}"
 
-#: lib/screens/admin_settings_screen.dart:193
+#: lib/screens/admin_settings_screen.dart:378
 msgid "Virtual Classroom"
 msgstr "Virtuali klasė"
 
@@ -2988,7 +3118,7 @@ msgstr ""
 "arba nedalyvavę. Dienos, kai mokykla uždaryta, neskaičiuojamos."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:562
+#: lib/screens/dashboard_screen.dart:600
 msgid "Welcome, {name}!"
 msgstr "Sveiki, {name}!"
 
@@ -2999,6 +3129,10 @@ msgstr "Ko programėlė nedaro"
 #: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "Ką programėlė saugo šiame įrenginyje"
+
+#: lib/screens/phone_alerts_screen.dart:130
+msgid "When your child is marked absent"
+msgstr "Kai jūsų vaikas pažymimas kaip neatvykęs"
 
 #: lib/screens/insights_screen.dart:935 lib/screens/insights_screen.dart:946
 msgid "Whole School"
@@ -3104,6 +3238,14 @@ msgstr ""
 "Jau pateikėte prašymą, kurį turi peržiūrėti administratorius. Toliau dar "
 "galite daryti pakeitimus."
 
+#. Keep {placeholders} exactly as they are.
+#: (module api/push_lib.php)
+msgid "You have {count} new notification."
+msgid_plural "You have {count} new notifications."
+msgstr[0] "Turite {count} naują pranešimą."
+msgstr[1] "Turite {count} naujus pranešimus."
+msgstr[2] "Turite {count} naujų pranešimų."
+
 #: lib/screens/login_screen.dart:144
 msgid ""
 "You're signed in, but this device couldn't save your sign-in. Please try "
@@ -3139,6 +3281,10 @@ msgstr ""
 #: lib/screens/about_screen.dart:310
 msgid "Your rights and questions"
 msgstr "Jūsų teisės ir klausimai"
+
+#: lib/screens/phone_alerts_screen.dart:76
+msgid "Your school hasn't turned on phone alerts."
+msgstr "Jūsų mokykla dar neįjungė pranešimų telefone."
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:315
@@ -3243,7 +3389,7 @@ msgstr[1] "Neatvykimai: {count}"
 msgstr[2] "Neatvykimai: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1181 lib/screens/insights_screen.dart:724
+#: lib/screens/dashboard_screen.dart:1219 lib/screens/insights_screen.dart:724
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} nedalyvauja"
@@ -3285,7 +3431,7 @@ msgstr[1] "{count} grupės"
 msgstr[2] "{count} grupių"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1119
+#: lib/screens/dashboard_screen.dart:1157
 msgid "{count} class remaining · {done} done"
 msgid_plural "{count} classes remaining · {done} done"
 msgstr[0] "Liko {count} pamoka · baigta: {done}"
@@ -3293,7 +3439,7 @@ msgstr[1] "Liko {count} pamokos · baigta: {done}"
 msgstr[2] "Liko {count} pamokų · baigta: {done}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1121
+#: lib/screens/dashboard_screen.dart:1159
 msgid "{count} class today"
 msgid_plural "{count} classes today"
 msgstr[0] "Šiandien {count} pamoka"
@@ -3384,7 +3530,7 @@ msgstr[1] "{count} elementai"
 msgstr[2] "{count} elementų"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1182
+#: lib/screens/dashboard_screen.dart:1220
 msgid "{count} late"
 msgid_plural "{count} late"
 msgstr[0] "{count} vėluoja"
@@ -3409,7 +3555,7 @@ msgstr[1] "Trūkstami pažymiai: {count}"
 msgstr[2] "Trūkstami pažymiai: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1115
+#: lib/screens/dashboard_screen.dart:1153
 msgid "{count} more class after this · {total} today"
 msgid_plural "{count} more classes after this · {total} today"
 msgstr[0] "Po šios dar {count} pamoka · iš viso šiandien: {total}"
@@ -3576,7 +3722,7 @@ msgstr[2] ""
 "Šių metų mokiniai be šeimos: {count}, todėl jų tėvai neskaičiuojami."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:254
+#: lib/screens/notifications_screen.dart:285
 msgid "{count} time"
 msgid_plural "{count} times"
 msgstr[0] "{count} kartą"
@@ -3600,17 +3746,17 @@ msgstr[1] "Su namų darbais: {count}"
 msgstr[2] "Su namų darbais: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:101
+#: lib/screens/notifications_screen.dart:123
 msgid "{count}d ago"
 msgstr "prieš {count} d."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:100
+#: lib/screens/notifications_screen.dart:122
 msgid "{count}h ago"
 msgstr "prieš {count} val."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:99
+#: lib/screens/notifications_screen.dart:121
 msgid "{count}m ago"
 msgstr "prieš {count} min."
 

@@ -1274,7 +1274,41 @@ T = {'A punctuation mark or space': 'Um sinal de pontuação ou um espaço',
                                                                                                                                                'continuar.',
  "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'O School Connect não está ativo para esta escola neste '
                                                                                                                                              'momento. Peça ao administrador do Gibbon da sua escola '
-                                                                                                                                             'que contacte tieku@highpointedu.com.'}
+                                                                                                                                             'que contacte tieku@highpointedu.com.',
+ 'Absence alert to parents': 'Alerta de falta aos encarregados de educação',
+ 'After registers are usually taken': 'Depois de a presença ser habitualmente registada',
+ 'Alert text': 'Texto do alerta',
+ 'Alerts say only that something new has arrived. The details open in the app.': 'Os alertas dizem apenas que chegou algo novo. Os detalhes abrem na aplicação.',
+ 'Also when the latest mark is late': 'Também quando o último registo é atraso',
+ 'Get an alert on this phone when something new arrives from your school.': 'Receba um alerta neste telemóvel quando chegar algo novo da sua escola.',
+ 'Include late': 'Incluir atrasos',
+ 'New message from your school.': 'Nova mensagem da sua escola.',
+ 'New messages for you on the Message Wall': 'Novas mensagens para si no Mural de Mensagens',
+ 'New messages on the Message Wall, for the people each message is for': 'Novas mensagens no Mural de Mensagens, para as pessoas a quem cada mensagem se destina',
+ 'New notifications from Gibbon': 'Novas notificações do Gibbon',
+ 'New notifications in Gibbon, for everyone who gets them': 'Novas notificações no Gibbon, para todos os que as recebem',
+ 'No alerts are sent to phones.': 'Não são enviados alertas para telemóveis.',
+ "Notifications for School Connect are turned off in your phone's settings. Turn them on there to get alerts.": 'As notificações do School Connect estão desativadas nas definições do seu telemóvel. '
+                                                                                                                'Ative-as lá para receber alertas.',
+ "Once a day, to parents whose child's latest mark today is absent": 'Uma vez por dia, aos encarregados de educação cujo educando tem hoje falta como último registo',
+ 'People who use the app get an alert on their phone. Alerts say only that something new has arrived; the details open in the app.': 'Quem usa a aplicação recebe um alerta no telemóvel. Os alertas '
+                                                                                                                                     'dizem apenas que chegou algo novo; os detalhes abrem na '
+                                                                                                                                     'aplicação.',
+ 'Phone alerts': 'Alertas no telemóvel',
+ "Phone alerts aren't available for your school yet.": 'Os alertas no telemóvel ainda não estão disponíveis para a sua escola.',
+ 'School alerts': 'Alertas da escola',
+ 'Send at': 'Enviar às',
+ 'The alerts task is running on your server.': 'A tarefa de alertas está a ser executada no vosso servidor.',
+ "The alerts task isn't running on your server, so alerts only go out while people are using the app. School Connect's page in Gibbon shows how to set it up.": 'A tarefa de alertas não está a ser '
+                                                                                                                                                                'executada no vosso servidor, por isso '
+                                                                                                                                                                'os alertas só saem enquanto alguém '
+                                                                                                                                                                'usa a aplicação. A página do School '
+                                                                                                                                                                'Connect no Gibbon mostra como '
+                                                                                                                                                                'configurá-la.',
+ 'The last alerts could not all be sent: {error}': 'Não foi possível enviar todos os últimos alertas: {error}',
+ 'Turn on alerts': 'Ativar alertas',
+ 'When your child is marked absent': 'Quando o seu educando tem falta',
+ "Your school hasn't turned on phone alerts.": 'A sua escola ainda não ativou os alertas no telemóvel.'}
 
 P = {'At least {count} character': ('Pelo menos {count} caráter', 'Pelo menos {count} carateres'),
  'Behaviour records saved for {count} student!': ('Registo de comportamento guardado para {count} estudante!', 'Registos de comportamento guardados para {count} estudantes!'),
@@ -1335,7 +1369,9 @@ P = {'At least {count} character': ('Pelo menos {count} caráter', 'Pelo menos {
  '{count} parent': ('{count} encarregado', '{count} encarregados'),
  '{count} student this year is not in a family, so their parents are not counted.': ('{count} estudante deste ano não está em nenhuma família, por isso os seus encarregados não são contados.',
                                                                                      '{count} estudantes deste ano não estão em nenhuma família, por isso os seus encarregados não são contados.'),
- 'at least {count} character': ('pelo menos {count} carácter', 'pelo menos {count} caracteres')}
+ 'at least {count} character': ('pelo menos {count} carácter', 'pelo menos {count} caracteres'),
+ 'You have {count} new notification.': ('Tem {count} nova notificação.', 'Tem {count} novas notificações.'),
+ 'Attendance update for your child.': ('Atualização de assiduidade do seu educando.', 'Atualização de assiduidade dos seus educandos.')}
 
 EXTRA = {'Present - Late': 'Presente - Atrasado', 'Present - Offsite': 'Presente - Fora da Escola',
          'Formative': 'Formativa', 'Summative': 'Sumativa', 'Not Classified': 'Não Classificada'}

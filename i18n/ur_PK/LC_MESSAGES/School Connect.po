@@ -73,10 +73,14 @@ msgstr ""
 msgid "A special day already exists on this date"
 msgstr "اس تاریخ پر پہلے سے ایک خاص دن موجود ہے"
 
-#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:964
-#: lib/screens/parent_dashboard_screen.dart:250
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:1002
+#: lib/screens/parent_dashboard_screen.dart:346
 msgid "About & Privacy"
 msgstr "ایپ کے بارے میں اور پرائیویسی"
+
+#: lib/screens/admin_settings_screen.dart:322
+msgid "Absence alert to parents"
+msgstr "والدین کو غیر حاضری کی اطلاع"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/insights_screen.dart:1442
@@ -122,6 +126,22 @@ msgstr "رپورٹ کارڈ میں مضامین کی ترتیب طے کرتا ہ
 msgid "Adult settings updated"
 msgstr "بالغ کی ترتیبات اپ ڈیٹ ہو گئیں"
 
+#: lib/screens/admin_settings_screen.dart:332
+msgid "After registers are usually taken"
+msgstr "عام طور پر حاضری لگ جانے کے بعد"
+
+#: lib/screens/admin_settings_screen.dart:238
+#: lib/screens/admin_settings_screen.dart:339
+msgid "Alert text"
+msgstr "اطلاع کا متن"
+
+#: lib/screens/phone_alerts_screen.dart:101
+msgid ""
+"Alerts say only that something new has arrived. The details open in the app."
+msgstr ""
+"اطلاعات میں صرف یہ بتایا جاتا ہے کہ کچھ نیا آیا ہے۔ تفصیلات ایپ میں کھلتی "
+"ہیں۔"
+
 #: lib/screens/enter_marks_screen.dart:220
 msgid "All I can mark"
 msgstr "وہ سب جنہیں میں نمبر دے سکتا ہوں"
@@ -142,11 +162,15 @@ msgid "All marks are entered in the marked columns."
 msgstr "مکمل کالموں میں تمام نمبر درج ہیں۔"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1123
+#: lib/screens/dashboard_screen.dart:1161
 msgid "All {count} class done for today"
 msgid_plural "All {count} classes done for today"
 msgstr[0] "آج کا {count} پیریڈ مکمل ہو گیا"
 msgstr[1] "آج کے تمام {count} پیریڈ مکمل ہو گئے"
+
+#: lib/screens/admin_settings_screen.dart:327
+msgid "Also when the latest mark is late"
+msgstr "اور جب آخری اندراج تاخیر ہو"
 
 #: lib/screens/user_edit_screen.dart:141
 #: lib/screens/user_password_screen.dart:102
@@ -166,7 +190,7 @@ msgstr "ایپ کا ورژن"
 msgid "App version {version} ({build})"
 msgstr "ایپ ورژن {version} ({build})"
 
-#: lib/screens/dashboard_screen.dart:966
+#: lib/screens/dashboard_screen.dart:1004
 msgid "App version, connected school and your data"
 msgstr "ایپ کا ورژن، منسلک اسکول اور آپ کا ڈیٹا"
 
@@ -208,7 +232,7 @@ msgstr "اس سال کی حاضری"
 msgid "Attendance not taken"
 msgstr "حاضری نہیں لگی"
 
-#: lib/screens/dashboard_screen.dart:1184
+#: lib/screens/dashboard_screen.dart:1222
 msgid "Attendance not taken yet today"
 msgstr "آج ابھی حاضری نہیں لگی"
 
@@ -228,6 +252,13 @@ msgstr "حاضری محفوظ ہو گئی!"
 #: lib/screens/insights_screen.dart:392
 msgid "Attendance taken"
 msgstr "حاضری لگ گئی"
+
+#: (module api/push_lib.php) lib/screens/admin_settings_screen.dart:243
+#: lib/screens/admin_settings_screen.dart:341
+msgid "Attendance update for your child."
+msgid_plural "Attendance update for your children."
+msgstr[0] "آپ کے بچے کی حاضری کی تازہ کاری۔"
+msgstr[1] "آپ کے بچوں کی حاضری کی تازہ کاری۔"
 
 #: lib/screens/insights_screen.dart:1229
 msgid "Average"
@@ -260,7 +291,7 @@ msgstr ""
 "موجودہ طلبہ کے لیے آپ کے بنائے ہوئے رویے کے ریکارڈ، جیسے Gibbon کے رویہ "
 "ماڈیول میں۔"
 
-#: lib/screens/dashboard_screen.dart:910
+#: lib/screens/dashboard_screen.dart:948
 msgid "Browse staff profiles"
 msgstr "عملے کے پروفائل دیکھیں"
 
@@ -269,7 +300,7 @@ msgstr "عملے کے پروفائل دیکھیں"
 msgid "By Class"
 msgstr "کلاس کے لحاظ سے"
 
-#: lib/screens/admin_settings_screen.dart:219
+#: lib/screens/admin_settings_screen.dart:404
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -281,11 +312,11 @@ msgstr ""
 msgid "By Date"
 msgstr "تاریخ کے لحاظ سے"
 
-#: lib/screens/dashboard_screen.dart:1326
+#: lib/screens/dashboard_screen.dart:1364
 msgid "By class"
 msgstr "کلاس کے لحاظ سے"
 
-#: lib/screens/dashboard_screen.dart:1335
+#: lib/screens/dashboard_screen.dart:1373
 msgid "By student"
 msgstr "طالب علم کے لحاظ سے"
 
@@ -510,7 +541,7 @@ msgstr "سیکشنز لوڈ کرنے میں ناکام"
 msgid "Could not load Insights"
 msgstr "اعداد و شمار لوڈ کرنے میں ناکام"
 
-#: lib/screens/parent_dashboard_screen.dart:389
+#: lib/screens/parent_dashboard_screen.dart:485
 msgid "Could not load activities"
 msgstr "سرگرمیاں لوڈ کرنے میں ناکام"
 
@@ -675,7 +706,7 @@ msgstr "پیغامات لوڈ کرنے میں ناکام"
 msgid "Could not load messages."
 msgstr "پیغامات لوڈ نہیں ہو سکے۔"
 
-#: lib/screens/notifications_screen.dart:57
+#: lib/screens/notifications_screen.dart:59
 msgid "Could not load notifications"
 msgstr "اطلاعات لوڈ کرنے میں ناکام"
 
@@ -735,7 +766,7 @@ msgstr "فہرست لوڈ کرنے میں ناکام"
 msgid "Could not load school years"
 msgstr "تعلیمی سال لوڈ کرنے میں ناکام"
 
-#: lib/screens/admin_settings_screen.dart:61
+#: lib/screens/admin_settings_screen.dart:75
 msgid "Could not load settings"
 msgstr "ترتیبات لوڈ کرنے میں ناکام"
 
@@ -783,7 +814,7 @@ msgstr "صارف لوڈ کرنے میں ناکام"
 msgid "Could not load users"
 msgstr "صارفین لوڈ کرنے میں ناکام"
 
-#: lib/screens/parent_dashboard_screen.dart:101
+#: lib/screens/parent_dashboard_screen.dart:187
 msgid "Could not load your children"
 msgstr "آپ کے بچوں کی معلومات لوڈ کرنے میں ناکام"
 
@@ -820,9 +851,9 @@ msgstr "حاضری محفوظ کرنے میں ناکام"
 msgid "Could not save for: {names}"
 msgstr "ان کے لیے محفوظ نہیں ہو سکا: {names}"
 
-#: lib/screens/admin_settings_screen.dart:120
-#: lib/screens/admin_settings_screen.dart:130
-#: lib/screens/admin_settings_screen.dart:152
+#: lib/screens/admin_settings_screen.dart:102
+#: lib/screens/admin_settings_screen.dart:112
+#: lib/screens/admin_settings_screen.dart:134
 msgid "Could not save setting"
 msgstr "ترتیب محفوظ کرنے میں ناکام"
 
@@ -920,7 +951,7 @@ msgstr "منسلک طالب علم کا داخلہ بنائیں"
 msgid "Current year"
 msgstr "موجودہ سال"
 
-#: lib/screens/dashboard_screen.dart:463
+#: lib/screens/dashboard_screen.dart:509
 #: lib/widgets/dashboard_home_action.dart:19
 msgid "Dashboard"
 msgstr "ہوم"
@@ -1022,7 +1053,7 @@ msgstr "داخلہ نہیں ملا"
 msgid "Enter your school's Gibbon URL to get started"
 msgstr "شروع کرنے کے لیے اپنے اسکول کا Gibbon پتہ درج کریں"
 
-#: lib/screens/admin_settings_screen.dart:235
+#: lib/screens/admin_settings_screen.dart:420
 msgid ""
 "Everyone who can manage modules in Gibbon gets a notification when a new "
 "School Connect module is released."
@@ -1114,6 +1145,11 @@ msgstr "ادائیگی کی سروس"
 msgid "Gender *"
 msgstr "جنس *"
 
+#: lib/screens/phone_alerts_screen.dart:84
+msgid ""
+"Get an alert on this phone when something new arrives from your school."
+msgstr "جب آپ کے اسکول سے کچھ نیا آئے تو اس فون پر اطلاع پائیں۔"
+
 #: lib/screens/about_screen.dart:357
 msgid ""
 "Gibbon™ is a trademark of Gibbon Education Ltd. (Hong Kong), used with "
@@ -1145,13 +1181,13 @@ msgstr "اس ڈیوائس پر Google کے ذریعے لاگ اِن ناکام �
 msgid "Grade is not on the scale"
 msgstr "گریڈ پیمانے پر نہیں ہے"
 
-#: lib/screens/dashboard_screen.dart:930
+#: lib/screens/dashboard_screen.dart:968
 #: lib/screens/student_grades_screen.dart:105
 #: lib/screens/student_profile_screen.dart:291
 msgid "Grades"
 msgstr "گریڈز"
 
-#: lib/screens/dashboard_screen.dart:1318
+#: lib/screens/dashboard_screen.dart:1356
 msgid "Grades, effort and comments for your classes"
 msgstr "آپ کی کلاسوں کے گریڈز، کوشش اور تبصرے"
 
@@ -1224,7 +1260,11 @@ msgstr ""
 msgid "In"
 msgstr "حاضر"
 
-#: lib/screens/dashboard_screen.dart:816 lib/screens/insights_screen.dart:138
+#: lib/screens/admin_settings_screen.dart:326
+msgid "Include late"
+msgstr "تاخیر بھی شامل کریں"
+
+#: lib/screens/dashboard_screen.dart:854 lib/screens/insights_screen.dart:138
 msgid "Insights"
 msgstr "اعداد و شمار"
 
@@ -1249,7 +1289,7 @@ msgstr ""
 "یہ 2 گھنٹے بعد ختم ہو جاتا ہے۔ جلدی واپس آنے کے لیے اسکرین کے اوپر \"اپنے "
 "اکاؤنٹ میں واپس جائیں\" استعمال کریں۔"
 
-#: lib/screens/admin_settings_screen.dart:199
+#: lib/screens/admin_settings_screen.dart:384
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -1257,11 +1297,11 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "ورچوئل کلاس میں شامل ہوں"
 
-#: lib/screens/admin_settings_screen.dart:203
+#: lib/screens/admin_settings_screen.dart:388
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr "\"ورچوئل کلاس میں شامل ہوں\" ہر جگہ سے چھپا دیا گیا ہے"
 
-#: lib/screens/admin_settings_screen.dart:202
+#: lib/screens/admin_settings_screen.dart:387
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr "\"ورچوئل کلاس میں شامل ہوں\" ٹائم ٹیبل اور پلانر میں نظر آتا ہے"
 
@@ -1285,7 +1325,7 @@ msgstr "پچھلے 20 تعلیمی دن"
 msgid "Last absent"
 msgstr "آخری غیر حاضری"
 
-#: lib/screens/dashboard_screen.dart:1117
+#: lib/screens/dashboard_screen.dart:1155
 msgid "Last class of the day"
 msgstr "دن کا آخری پیریڈ"
 
@@ -1355,7 +1395,7 @@ msgstr "{date} سے نظر آئیں گے"
 msgid "Live since {date}"
 msgstr "{date} سے نظر آ رہے ہیں"
 
-#: lib/screens/dashboard_screen.dart:802
+#: lib/screens/dashboard_screen.dart:840
 #: lib/screens/log_behaviour_screen.dart:239
 msgid "Log Behaviour"
 msgstr "رویہ درج کریں"
@@ -1376,11 +1416,11 @@ msgstr "اس اکاؤنٹ کو لاگ اِن کی اجازت نہیں"
 msgid "Login not permitted for your role"
 msgstr "آپ کے کردار کو لاگ اِن کی اجازت نہیں"
 
-#: lib/screens/dashboard_screen.dart:889
+#: lib/screens/dashboard_screen.dart:927
 msgid "Manage users and school settings"
 msgstr "صارفین اور اسکول کی ترتیبات کا انتظام کریں"
 
-#: lib/screens/notifications_screen.dart:119
+#: lib/screens/notifications_screen.dart:150
 msgid "Mark all read"
 msgstr "سب کو پڑھا ہوا نشان زد کریں"
 
@@ -1396,7 +1436,7 @@ msgstr "آج کی حاضری لگائیں"
 msgid "Mark must be a number"
 msgstr "نمبر ایک عدد ہونا چاہیے"
 
-#: lib/screens/notifications_screen.dart:267
+#: lib/screens/notifications_screen.dart:298
 msgid "Mark read"
 msgstr "پڑھا ہوا نشان زد کریں"
 
@@ -1405,7 +1445,7 @@ msgstr "پڑھا ہوا نشان زد کریں"
 msgid "Marked {date}"
 msgstr "{date} کو نمبر لگے"
 
-#: lib/screens/dashboard_screen.dart:826
+#: lib/screens/dashboard_screen.dart:864
 #: lib/screens/master_timetable_screen.dart:117
 msgid "Master Timetable"
 msgstr "ماسٹر ٹائم ٹیبل"
@@ -1434,8 +1474,8 @@ msgstr ""
 msgid "Must be unique if set"
 msgstr "اگر درج ہو تو منفرد ہونا ضروری ہے"
 
-#: lib/screens/dashboard_screen.dart:1159
-#: lib/screens/dashboard_screen.dart:919
+#: lib/screens/dashboard_screen.dart:1197
+#: lib/screens/dashboard_screen.dart:957
 #: lib/screens/form_groups_screen.dart:55
 msgid "My Form Groups"
 msgstr "میرے سیکشنز"
@@ -1453,13 +1493,34 @@ msgstr "نام اور مختصر نام ضروری ہیں"
 msgid "Never signed in"
 msgstr "کبھی لاگ اِن نہیں کیا"
 
+#: (module api/push_lib.php)
+msgid "New message from your school."
+msgstr "آپ کے اسکول سے نیا پیغام۔"
+
+#: lib/screens/phone_alerts_screen.dart:120
+msgid "New messages for you on the Message Wall"
+msgstr "پیغامات کی دیوار پر آپ کے لیے نئے پیغامات"
+
+#: lib/screens/admin_settings_screen.dart:320
+msgid "New messages on the Message Wall, for the people each message is for"
+msgstr ""
+"پیغامات کی دیوار پر نئے پیغامات، ان لوگوں کے لیے جن کے لیے ہر پیغام ہے"
+
+#: lib/screens/phone_alerts_screen.dart:110
+msgid "New notifications from Gibbon"
+msgstr "Gibbon سے نئی اطلاعات"
+
+#: lib/screens/admin_settings_screen.dart:317
+msgid "New notifications in Gibbon, for everyone who gets them"
+msgstr "Gibbon میں نئی اطلاعات، ہر اس شخص کے لیے جسے یہ ملتی ہیں"
+
 #: lib/screens/insights_screen.dart:2180 lib/screens/insights_screen.dart:2181
 msgid "New this year"
 msgstr "اس سال نئے"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:152
-#: lib/screens/dashboard_screen.dart:786
+#: lib/screens/dashboard_screen.dart:824
 msgid "Next class: {class}"
 msgstr "اگلی کلاس: {class}"
 
@@ -1491,7 +1552,7 @@ msgstr "کوئی فعال تعلیمی سال نہیں"
 msgid "No active school year found"
 msgstr "کوئی فعال تعلیمی سال نہیں ملا"
 
-#: lib/screens/parent_dashboard_screen.dart:498
+#: lib/screens/parent_dashboard_screen.dart:594
 msgid "No activities on record"
 msgstr "کوئی سرگرمی ریکارڈ میں نہیں"
 
@@ -1506,6 +1567,10 @@ msgid ""
 msgstr ""
 "نہ اشتہارات، نہ اینالیٹکس، نہ ٹریکنگ، نہ کریش رپورٹنگ اور نہ پُش نوٹیفکیشن "
 "سروسز۔ ایپ آپ کا ڈیٹا کبھی نہ بیچتی ہے نہ کسی کو دیتی ہے۔"
+
+#: lib/screens/admin_settings_screen.dart:310
+msgid "No alerts are sent to phones."
+msgstr "فونز پر کوئی اطلاع نہیں بھیجی جاتی۔"
 
 #: lib/screens/insights_screen.dart:2519
 msgid "No applications for this school year yet."
@@ -1527,7 +1592,7 @@ msgstr "کوئی بچہ نہیں ملا"
 msgid "No children linked"
 msgstr "کوئی بچہ منسلک نہیں"
 
-#: lib/screens/parent_dashboard_screen.dart:272
+#: lib/screens/parent_dashboard_screen.dart:368
 msgid "No children linked to this account"
 msgstr "اس اکاؤنٹ سے کوئی بچہ منسلک نہیں"
 
@@ -1557,7 +1622,7 @@ msgstr "کوئی کلاس اس فلٹر سے میل نہیں کھاتی۔"
 msgid "No classes scheduled"
 msgstr "کوئی کلاس طے نہیں"
 
-#: lib/screens/dashboard_screen.dart:1087
+#: lib/screens/dashboard_screen.dart:1125
 msgid "No classes scheduled today"
 msgstr "آج کوئی کلاس طے نہیں"
 
@@ -1652,11 +1717,11 @@ msgstr "اس Google ای میل سے ملتا کوئی اکاؤنٹ نہیں م�
 msgid "No negative records in this period."
 msgstr "اس مدت میں کوئی منفی ریکارڈ نہیں۔"
 
-#: lib/screens/notifications_screen.dart:137
+#: lib/screens/notifications_screen.dart:168
 msgid "No notifications"
 msgstr "کوئی اطلاع نہیں"
 
-#: lib/screens/admin_settings_screen.dart:236
+#: lib/screens/admin_settings_screen.dart:421
 msgid "No notifications about new School Connect module versions."
 msgstr "School Connect ماڈیول کے نئے ورژنز کی کوئی اطلاع نہیں۔"
 
@@ -1733,7 +1798,7 @@ msgstr "ٹائم ٹیبل کا کوئی ڈیٹا نہیں ملا"
 msgid "No timetable for this day"
 msgstr "اس دن کا کوئی ٹائم ٹیبل نہیں"
 
-#: lib/screens/dashboard_screen.dart:1081
+#: lib/screens/dashboard_screen.dart:1119
 msgid "No timetable for today"
 msgstr "آج کا کوئی ٹائم ٹیبل نہیں"
 
@@ -1868,12 +1933,20 @@ msgstr "ابھی تک کچھ نمبر نہیں لگے"
 msgid "Nothing scheduled"
 msgstr "کچھ طے نہیں"
 
-#: lib/screens/admin_settings_screen.dart:232
+#: lib/screens/phone_alerts_screen.dart:83
+msgid ""
+"Notifications for School Connect are turned off in your phone's settings. "
+"Turn them on there to get alerts."
+msgstr ""
+"آپ کے فون کی ترتیبات میں School Connect کی اطلاعات بند ہیں۔ اطلاعات پانے کے "
+"لیے انہیں وہاں آن کریں۔"
+
+#: lib/screens/admin_settings_screen.dart:417
 msgid "Notify administrators about module updates"
 msgstr "منتظمین کو ماڈیول اپ ڈیٹس کی اطلاع دیں"
 
 #: lib/screens/attendance_menu_screen.dart:164
-#: lib/screens/dashboard_screen.dart:1243
+#: lib/screens/dashboard_screen.dart:1281
 #: lib/screens/facility_timetable_screen.dart:394
 msgid "Now"
 msgstr "ابھی"
@@ -1881,6 +1954,11 @@ msgstr "ابھی"
 #: lib/screens/user_edit_screen.dart:502
 msgid "Official Name *"
 msgstr "سرکاری نام *"
+
+#: lib/screens/admin_settings_screen.dart:323
+msgid "Once a day, to parents whose child's latest mark today is absent"
+msgstr ""
+"دن میں ایک بار، ان والدین کو جن کے بچے کا آج کا آخری اندراج غیر حاضر ہے"
 
 #: lib/screens/about_screen.dart:295
 msgid ""
@@ -1890,7 +1968,7 @@ msgstr ""
 "دن میں ایک بار آپ کے اسکول کا سرور اسکول کی سبسکرپشن کی تصدیق کے لیے High "
 "Point کو صرف اپنا ویب ایڈریس بتاتا ہے۔ کوئی ذاتی معلومات نہیں بھیجی جاتیں۔"
 
-#: lib/screens/admin_settings_screen.dart:218
+#: lib/screens/admin_settings_screen.dart:403
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1939,7 +2017,7 @@ msgstr "کھلنے کا وقت"
 msgid "Other Registers"
 msgstr "دیگر رجسٹر"
 
-#: lib/screens/admin_settings_screen.dart:215
+#: lib/screens/admin_settings_screen.dart:400
 msgid "Other Registers for Administrators only"
 msgstr "دیگر رجسٹر صرف منتظمین کے لیے"
 
@@ -2001,6 +2079,14 @@ msgstr "پاس ورڈ ایک جیسے نہیں"
 msgid "Passwords must be filled in and match"
 msgstr "پاس ورڈ درج کرنا اور دونوں کا ایک جیسا ہونا ضروری ہے"
 
+#: lib/screens/admin_settings_screen.dart:309
+msgid ""
+"People who use the app get an alert on their phone. Alerts say only that "
+"something new has arrived; the details open in the app."
+msgstr ""
+"ایپ استعمال کرنے والوں کو ان کے فون پر اطلاع ملتی ہے۔ اطلاعات میں صرف یہ "
+"بتایا جاتا ہے کہ کچھ نیا آیا ہے؛ تفصیلات ایپ میں کھلتی ہیں۔"
+
 #: lib/screens/user_list_screen.dart:203
 msgid "Permanently delete"
 msgstr "مستقل طور پر حذف کریں"
@@ -2021,6 +2107,16 @@ msgstr "فرد *"
 #: lib/server_messages.dart:14
 msgid "Person not found"
 msgstr "فرد نہیں ملا"
+
+#: lib/screens/admin_settings_screen.dart:305
+#: lib/screens/admin_settings_screen.dart:307
+#: lib/screens/notifications_screen.dart:142
+msgid "Phone alerts"
+msgstr "فون اطلاعات"
+
+#: lib/screens/phone_alerts_screen.dart:73
+msgid "Phone alerts aren't available for your school yet."
+msgstr "فون اطلاعات ابھی آپ کے اسکول کے لیے دستیاب نہیں۔"
 
 #: lib/screens/user_edit_screen.dart:390
 msgid "Please enter a Staff Type"
@@ -2086,7 +2182,7 @@ msgstr "ترجیح 1 والے رابطوں کو ہمیشہ ہر قسم کا را
 msgid "Qualified"
 msgstr "تربیت یافتہ"
 
-#: lib/screens/dashboard_screen.dart:846
+#: lib/screens/dashboard_screen.dart:884
 msgid "Quick Access"
 msgstr "فوری رسائی"
 
@@ -2286,11 +2382,15 @@ msgstr ""
 msgid "School URL"
 msgstr "اسکول کا پتہ"
 
+#: lib/push_alerts.dart:152
+msgid "School alerts"
+msgstr "اسکول کی اطلاعات"
+
 #: lib/server_messages.dart:14
 msgid "School year not found"
 msgstr "تعلیمی سال نہیں ملا"
 
-#: lib/screens/dashboard_screen.dart:899
+#: lib/screens/dashboard_screen.dart:937
 msgid "Search and view student profiles"
 msgstr "طلبہ کے پروفائل تلاش کریں اور دیکھیں"
 
@@ -2342,6 +2442,10 @@ msgstr "طلبہ تلاش کریں..."
 #: lib/screens/student_search_screen.dart:235
 msgid "Select Student"
 msgstr "طالب علم منتخب کریں"
+
+#: lib/screens/admin_settings_screen.dart:331
+msgid "Send at"
+msgstr "بھیجنے کا وقت"
 
 #: lib/server_messages.dart:14
 msgid "Session expired, please log in again"
@@ -2475,13 +2579,13 @@ msgstr "جمع ہو گیا"
 msgid "Surname *"
 msgstr "خاندانی نام *"
 
-#: lib/screens/dashboard_screen.dart:507
-#: lib/screens/parent_dashboard_screen.dart:237
+#: lib/screens/dashboard_screen.dart:553
+#: lib/screens/parent_dashboard_screen.dart:333
 msgid "Switch Role"
 msgstr "رول تبدیل کریں"
 
-#: lib/screens/dashboard_screen.dart:513
-#: lib/screens/parent_dashboard_screen.dart:242
+#: lib/screens/dashboard_screen.dart:559
+#: lib/screens/parent_dashboard_screen.dart:338
 #: lib/screens/school_year_picker_screen.dart:88
 msgid "Switch School Year"
 msgstr "تعلیمی سال تبدیل کریں"
@@ -2497,7 +2601,7 @@ msgid "Taken"
 msgstr "لگ گئی"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1180
+#: lib/screens/dashboard_screen.dart:1218
 msgid "Taken at {time}"
 msgstr "{time} پر لگی"
 
@@ -2555,6 +2659,20 @@ msgstr "وہ صارف نہیں ملا۔"
 msgid "That username is already taken"
 msgstr "یہ یوزر نیم پہلے سے لیا جا چکا ہے"
 
+#: lib/screens/admin_settings_screen.dart:276
+msgid "The alerts task is running on your server."
+msgstr "اطلاعات کا کام آپ کے سرور پر چل رہا ہے۔"
+
+#: lib/screens/admin_settings_screen.dart:277
+msgid ""
+"The alerts task isn't running on your server, so alerts only go out while "
+"people are using the app. School Connect's page in Gibbon shows how to set "
+"it up."
+msgstr ""
+"اطلاعات کا کام آپ کے سرور پر نہیں چل رہا، اس لیے اطلاعات صرف اسی وقت جاتی "
+"ہیں جب لوگ ایپ استعمال کر رہے ہوں۔ Gibbon میں School Connect کا صفحہ بتاتا "
+"ہے کہ اسے کیسے سیٹ کریں۔"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/server_messages.dart:14
 msgid "The attendance code \"{code}\" isn't available to your role."
@@ -2571,6 +2689,11 @@ msgid ""
 msgstr ""
 "دوسرے صارف کے طور پر دیکھنا 2 گھنٹے بعد ختم ہو گیا۔ آپ اپنے اکاؤنٹ میں واپس "
 "آ گئے ہیں۔"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/admin_settings_screen.dart:286
+msgid "The last alerts could not all be sent: {error}"
+msgstr "آخری تمام اطلاعات نہیں بھیجی جا سکیں: {error}"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/markbook_entry_screen.dart:712
@@ -2750,7 +2873,7 @@ msgid_plural "Ticked on {count} open applications (Pending or Waiting List)"
 msgstr[0] "{count} کھلی درخواست پر نشان لگا (زیر التواء یا انتظار کی فہرست)"
 msgstr[1] "{count} کھلی درخواستوں پر نشان لگا (زیر التواء یا انتظار کی فہرست)"
 
-#: lib/screens/dashboard_screen.dart:835
+#: lib/screens/dashboard_screen.dart:873
 #: lib/screens/facility_list_screen.dart:119
 msgid "Timetable by Facility"
 msgstr "کمرہ وار ٹائم ٹیبل"
@@ -2759,7 +2882,7 @@ msgstr "کمرہ وار ٹائم ٹیبل"
 msgid "Timetable not found"
 msgstr "ٹائم ٹیبل نہیں ملا"
 
-#: lib/screens/dashboard_screen.dart:1040
+#: lib/screens/dashboard_screen.dart:1078
 msgid "Today's Timetable"
 msgstr "آج کا ٹائم ٹیبل"
 
@@ -2776,12 +2899,12 @@ msgstr ""
 msgid "Trends"
 msgstr "رجحانات"
 
-#: lib/screens/dashboard_screen.dart:615
+#: lib/screens/dashboard_screen.dart:653
 msgid "Trial access"
 msgstr "آزمائشی رسائی"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:614
+#: lib/screens/dashboard_screen.dart:652
 msgid "Trial — {count} day left"
 msgid_plural "Trial — {count} days left"
 msgstr[0] "آزمائشی مدت — {count} دن باقی"
@@ -2794,6 +2917,10 @@ msgstr "ایپ کو کسی دوسرے صارف کی نظر سے دیکھ کر م
 #: lib/screens/insights_screen.dart:201
 msgid "Try Again"
 msgstr "دوبارہ کوشش کریں"
+
+#: lib/screens/phone_alerts_screen.dart:88
+msgid "Turn on alerts"
+msgstr "اطلاعات آن کریں"
 
 #: lib/screens/student_personal_screen.dart:120
 #: lib/screens/student_profile_screen.dart:181
@@ -2855,7 +2982,7 @@ msgid "Update the School Connect module to {version} for all features."
 msgstr ""
 "تمام سہولیات کے لیے School Connect ماڈیول کو ورژن {version} پر اپ ڈیٹ کریں۔"
 
-#: lib/screens/admin_settings_screen.dart:228
+#: lib/screens/admin_settings_screen.dart:413
 msgid "Updates"
 msgstr "اپ ڈیٹس"
 
@@ -2907,7 +3034,7 @@ msgstr ""
 "ویڈیو اسباق: ورچوئل کلاسیں آپ کے اسکول کی منتخب کردہ ویڈیو سروس استعمال کرتی"
 " ہیں (بطورِ طے شدہ عوامی Jitsi Meet سروس)"
 
-#: lib/screens/parent_dashboard_screen.dart:623
+#: lib/screens/parent_dashboard_screen.dart:719
 msgid "View Attendance"
 msgstr "حاضری دیکھیں"
 
@@ -2915,12 +3042,12 @@ msgstr "حاضری دیکھیں"
 msgid "View Daily Attendance"
 msgstr "روزانہ حاضری دیکھیں"
 
-#: lib/screens/dashboard_screen.dart:1059
-#: lib/screens/parent_dashboard_screen.dart:594
+#: lib/screens/dashboard_screen.dart:1097
+#: lib/screens/parent_dashboard_screen.dart:690
 msgid "View Full Timetable"
 msgstr "مکمل ٹائم ٹیبل دیکھیں"
 
-#: lib/screens/parent_dashboard_screen.dart:644
+#: lib/screens/parent_dashboard_screen.dart:740
 msgid "View Grades"
 msgstr "گریڈز دیکھیں"
 
@@ -2932,7 +3059,7 @@ msgstr "ہوم ورک کیلنڈر دیکھیں"
 msgid "View Timetable"
 msgstr "ٹائم ٹیبل دیکھیں"
 
-#: lib/screens/dashboard_screen.dart:921
+#: lib/screens/dashboard_screen.dart:959
 msgid "View and manage Form Groups"
 msgstr "سیکشنز دیکھیں اور ان کا انتظام کریں"
 
@@ -2960,11 +3087,11 @@ msgstr "ریکارڈ دیکھیں"
 msgid "View students in this class"
 msgstr "اس کلاس کے طلبہ دیکھیں"
 
-#: lib/screens/dashboard_screen.dart:932
+#: lib/screens/dashboard_screen.dart:970
 msgid "View your grades"
 msgstr "اپنے گریڈز دیکھیں"
 
-#: lib/screens/dashboard_screen.dart:950
+#: lib/screens/dashboard_screen.dart:988
 msgid "View your report cards"
 msgstr "اپنے رپورٹ کارڈ دیکھیں"
 
@@ -2973,7 +3100,7 @@ msgstr "اپنے رپورٹ کارڈ دیکھیں"
 msgid "Viewing as {name}"
 msgstr "بطور {name} دیکھ رہے ہیں"
 
-#: lib/screens/admin_settings_screen.dart:193
+#: lib/screens/admin_settings_screen.dart:378
 msgid "Virtual Classroom"
 msgstr "ورچوئل کلاس روم"
 
@@ -2990,7 +3117,7 @@ msgstr ""
 " ہونے کے دن شامل نہیں کیے جاتے۔"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:562
+#: lib/screens/dashboard_screen.dart:600
 msgid "Welcome, {name}!"
 msgstr "خوش آمدید، {name}!"
 
@@ -3001,6 +3128,10 @@ msgstr "ایپ کیا نہیں کرتی"
 #: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "ایپ اس ڈیوائس پر کیا رکھتی ہے"
+
+#: lib/screens/phone_alerts_screen.dart:130
+msgid "When your child is marked absent"
+msgstr "جب آپ کے بچے کو غیر حاضر لگایا جائے"
 
 #: lib/screens/insights_screen.dart:935 lib/screens/insights_screen.dart:946
 msgid "Whole School"
@@ -3106,6 +3237,13 @@ msgstr ""
 "آپ پہلے ہی ایک درخواست جمع کرا چکے ہیں جو منتظم کے جائزے کی منتظر ہے۔ آپ اب "
 "بھی نیچے تبدیلیاں کر سکتے ہیں۔"
 
+#. Keep {placeholders} exactly as they are.
+#: (module api/push_lib.php)
+msgid "You have {count} new notification."
+msgid_plural "You have {count} new notifications."
+msgstr[0] "آپ کے لیے {count} نئی اطلاع ہے۔"
+msgstr[1] "آپ کے لیے {count} نئی اطلاعات ہیں۔"
+
 #: lib/screens/login_screen.dart:144
 msgid ""
 "You're signed in, but this device couldn't save your sign-in. Please try "
@@ -3151,6 +3289,10 @@ msgstr ""
 #: lib/screens/about_screen.dart:310
 msgid "Your rights and questions"
 msgstr "آپ کے حقوق اور سوالات"
+
+#: lib/screens/phone_alerts_screen.dart:76
+msgid "Your school hasn't turned on phone alerts."
+msgstr "آپ کے اسکول نے ابھی فون اطلاعات آن نہیں کیں۔"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:315
@@ -3252,7 +3394,7 @@ msgstr[0] "{count} غیر حاضری"
 msgstr[1] "{count} غیر حاضریاں"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1181 lib/screens/insights_screen.dart:724
+#: lib/screens/dashboard_screen.dart:1219 lib/screens/insights_screen.dart:724
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} غیر حاضر"
@@ -3289,14 +3431,14 @@ msgstr[0] "{count} کلاس"
 msgstr[1] "{count} کلاسیں"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1119
+#: lib/screens/dashboard_screen.dart:1157
 msgid "{count} class remaining · {done} done"
 msgid_plural "{count} classes remaining · {done} done"
 msgstr[0] "{count} پیریڈ باقی · {done} مکمل"
 msgstr[1] "{count} پیریڈ باقی · {done} مکمل"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1121
+#: lib/screens/dashboard_screen.dart:1159
 msgid "{count} class today"
 msgid_plural "{count} classes today"
 msgstr[0] "آج {count} پیریڈ"
@@ -3376,7 +3518,7 @@ msgstr[0] "{count} آئٹم"
 msgstr[1] "{count} آئٹمز"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1182
+#: lib/screens/dashboard_screen.dart:1220
 msgid "{count} late"
 msgid_plural "{count} late"
 msgstr[0] "{count} دیر سے"
@@ -3398,7 +3540,7 @@ msgstr[0] "{count} غائب نمبر"
 msgstr[1] "{count} غائب نمبر"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1115
+#: lib/screens/dashboard_screen.dart:1153
 msgid "{count} more class after this · {total} today"
 msgid_plural "{count} more classes after this · {total} today"
 msgstr[0] "اس کے بعد {count} اور پیریڈ · آج کل {total}"
@@ -3548,7 +3690,7 @@ msgstr[1] ""
 "کیے گئے۔"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:254
+#: lib/screens/notifications_screen.dart:285
 msgid "{count} time"
 msgid_plural "{count} times"
 msgstr[0] "{count} بار"
@@ -3569,17 +3711,17 @@ msgstr[0] "{count} ہوم ورک کے ساتھ"
 msgstr[1] "{count} ہوم ورک کے ساتھ"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:101
+#: lib/screens/notifications_screen.dart:123
 msgid "{count}d ago"
 msgstr "{count} دن پہلے"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:100
+#: lib/screens/notifications_screen.dart:122
 msgid "{count}h ago"
 msgstr "{count} گھنٹے پہلے"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:99
+#: lib/screens/notifications_screen.dart:121
 msgid "{count}m ago"
 msgstr "{count} منٹ پہلے"
 

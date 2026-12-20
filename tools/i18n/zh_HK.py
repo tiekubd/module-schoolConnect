@@ -741,7 +741,34 @@ T = {'A punctuation mark or space': '一個標點符號或空格',
  "This school's School Connect trial has ended. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com to continue.": '本校的 School Connect 試用期已結束。請讓學校的 Gibbon 管理員聯絡 '
                                                                                                                                                'tieku@highpointedu.com 以繼續使用。',
  "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": '本校目前未啟用 School Connect。請讓學校的 Gibbon 管理員聯絡 '
-                                                                                                                                             'tieku@highpointedu.com。'}
+                                                                                                                                             'tieku@highpointedu.com。',
+ 'Absence alert to parents': '向家長發送缺席提示',
+ 'After registers are usually taken': '通常點名完成之後',
+ 'Alert text': '提示文字',
+ 'Alerts say only that something new has arrived. The details open in the app.': '提示只會說明有新內容。詳細資料會在應用程式中打開。',
+ 'Also when the latest mark is late': '最新紀錄為遲到時亦發送',
+ 'Get an alert on this phone when something new arrives from your school.': '學校有新內容時，在這部手機收到提示。',
+ 'Include late': '包括遲到',
+ 'New message from your school.': '學校有新訊息。',
+ 'New messages for you on the Message Wall': '訊息牆上給你的新訊息',
+ 'New messages on the Message Wall, for the people each message is for': '訊息牆上的新訊息，發給每則訊息的對象',
+ 'New notifications from Gibbon': '來自 Gibbon 的新通知',
+ 'New notifications in Gibbon, for everyone who gets them': 'Gibbon 中的新通知，發給所有收到通知的人',
+ 'No alerts are sent to phones.': '不會向手機發送提示。',
+ "Notifications for School Connect are turned off in your phone's settings. Turn them on there to get alerts.": 'School Connect 的通知已在手機設定中關閉。請在設定中開啟以接收提示。',
+ "Once a day, to parents whose child's latest mark today is absent": '每天一次，發給子女今天最新紀錄為缺席的家長',
+ 'People who use the app get an alert on their phone. Alerts say only that something new has arrived; the details open in the app.': '使用應用程式的人會在手機收到提示。提示只會說明有新內容；詳細資料會在應用程式中打開。',
+ 'Phone alerts': '手機提示',
+ "Phone alerts aren't available for your school yet.": '你的學校暫時未能使用手機提示。',
+ 'School alerts': '學校提示',
+ 'Send at': '發送時間',
+ 'The alerts task is running on your server.': '提示工作正在你們的伺服器上運行。',
+ "The alerts task isn't running on your server, so alerts only go out while people are using the app. School Connect's page in Gibbon shows how to set it up.": '提示工作沒有在你們的伺服器上運行，因此只有在有人使用應用程式時才會發出提示。Gibbon '
+                                                                                                                                                                '中的 School Connect 頁面說明了設定方法。',
+ 'The last alerts could not all be sent: {error}': '最近的提示未能全部發送：{error}',
+ 'Turn on alerts': '開啟提示',
+ 'When your child is marked absent': '子女被記錄為缺席時',
+ "Your school hasn't turned on phone alerts.": '你的學校尚未開啟手機提示。'}
 
 P = {'All {count} class done for today': ('今天全部 {count} 節已完成',),
  'At least {count} character': ('最少 {count} 個字元',),
@@ -800,7 +827,9 @@ P = {'All {count} class done for today': ('今天全部 {count} 節已完成',),
  '{count} family uses the app': ('{count} 個家庭使用 App',),
  '{count} parent': ('{count} 名家長',),
  '{count} student this year is not in a family, so their parents are not counted.': ('本學年有 {count} 名學生不屬於任何家庭，因此其家長未計算在內。',),
- 'at least {count} character': ('至少 {count} 個字元',)}
+ 'at least {count} character': ('至少 {count} 個字元',),
+ 'You have {count} new notification.': ('你有 {count} 則新通知。',),
+ 'Attendance update for your child.': ('子女的出席紀錄有更新。',)}
 
 EXTRA = {'Present - Late': '出席 - 遲到', 'Present - Offsite': '出席 - 校外',
          'Formative': '進展性', 'Summative': '總結性', 'Not Classified': '未分類'}

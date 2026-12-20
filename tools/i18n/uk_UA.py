@@ -1178,7 +1178,41 @@ T = {'A punctuation mark or space': 'Розділовий знак або про
                                                                                                                                                'продовжити.',
  "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect зараз не активний для цієї школи. '
                                                                                                                                              'Попросіть адміністратора Gibbon вашої школи звернутися '
-                                                                                                                                             'на tieku@highpointedu.com.'}
+                                                                                                                                             'на tieku@highpointedu.com.',
+ 'Absence alert to parents': 'Сповіщення батькам про відсутність',
+ 'After registers are usually taken': 'Після того, як зазвичай відмічають присутність',
+ 'Alert text': 'Текст сповіщення',
+ 'Alerts say only that something new has arrived. The details open in the app.': 'Сповіщення лише повідомляють, що надійшло щось нове. Подробиці відкриваються в застосунку.',
+ 'Also when the latest mark is late': 'Також коли остання відмітка — запізнення',
+ 'Get an alert on this phone when something new arrives from your school.': 'Отримуйте сповіщення на цей телефон, коли від школи надходить щось нове.',
+ 'Include late': 'Враховувати запізнення',
+ 'New message from your school.': 'Нове повідомлення від вашої школи.',
+ 'New messages for you on the Message Wall': 'Нові повідомлення для вас на Дошці повідомлень',
+ 'New messages on the Message Wall, for the people each message is for': 'Нові повідомлення на Дошці повідомлень — для тих, кому адресовано кожне повідомлення',
+ 'New notifications from Gibbon': 'Нові сповіщення з Gibbon',
+ 'New notifications in Gibbon, for everyone who gets them': 'Нові сповіщення в Gibbon — для всіх, хто їх отримує',
+ 'No alerts are sent to phones.': 'Сповіщення на телефони не надсилаються.',
+ "Notifications for School Connect are turned off in your phone's settings. Turn them on there to get alerts.": 'Сповіщення School Connect вимкнено в налаштуваннях телефону. Увімкніть їх там, щоб '
+                                                                                                                'отримувати сповіщення.',
+ "Once a day, to parents whose child's latest mark today is absent": 'Раз на день — батькам, у дитини яких сьогодні остання відмітка «відсутній»',
+ 'People who use the app get an alert on their phone. Alerts say only that something new has arrived; the details open in the app.': 'Користувачі застосунку отримують сповіщення на телефон. '
+                                                                                                                                     'Сповіщення лише повідомляють, що надійшло щось нове; подробиці '
+                                                                                                                                     'відкриваються в застосунку.',
+ 'Phone alerts': 'Сповіщення на телефон',
+ "Phone alerts aren't available for your school yet.": 'Сповіщення на телефон для вашої школи поки недоступні.',
+ 'School alerts': 'Шкільні сповіщення',
+ 'Send at': 'Надсилати о',
+ 'The alerts task is running on your server.': 'Завдання сповіщень працює на вашому сервері.',
+ "The alerts task isn't running on your server, so alerts only go out while people are using the app. School Connect's page in Gibbon shows how to set it up.": 'Завдання сповіщень не працює на '
+                                                                                                                                                                'вашому сервері, тож сповіщення '
+                                                                                                                                                                'надсилаються лише тоді, коли хтось '
+                                                                                                                                                                'користується застосунком. Сторінка '
+                                                                                                                                                                'School Connect у Gibbon показує, як '
+                                                                                                                                                                'його налаштувати.',
+ 'The last alerts could not all be sent: {error}': 'Не вдалося надіслати всі останні сповіщення: {error}',
+ 'Turn on alerts': 'Увімкнути сповіщення',
+ 'When your child is marked absent': 'Коли вашу дитину відмічено як відсутню',
+ "Your school hasn't turned on phone alerts.": 'Ваша школа ще не ввімкнула сповіщення на телефон.'}
 
 P = {'All {count} class done for today': ('Усі уроки на сьогодні завершено ({count})',
                                       'Усі уроки на сьогодні завершено ({count})',
@@ -1282,7 +1316,12 @@ P = {'All {count} class done for today': ('Усі уроки на сьогодн
                                                                                      'Учні цього року без сім’ї: {count}, тому їхніх батьків не враховано.',
                                                                                      'Учні цього року без сім’ї: {count}, тому їхніх батьків не враховано.',
                                                                                      'Учні цього року без сім’ї: {count}, тому їхніх батьків не враховано.'),
- 'at least {count} character': ('щонайменше {count} символ', 'щонайменше {count} символи', 'щонайменше {count} символів', 'щонайменше {count} символу')}
+ 'at least {count} character': ('щонайменше {count} символ', 'щонайменше {count} символи', 'щонайменше {count} символів', 'щонайменше {count} символу'),
+ 'You have {count} new notification.': ('У вас {count} нове сповіщення.', 'У вас {count} нові сповіщення.', 'У вас {count} нових сповіщень.', 'У вас {count} нового сповіщення.'),
+ 'Attendance update for your child.': ('Оновлення відвідуваності вашої дитини.',
+                                       'Оновлення відвідуваності ваших дітей.',
+                                       'Оновлення відвідуваності ваших дітей.',
+                                       'Оновлення відвідуваності ваших дітей.')}
 
 EXTRA = {'Present - Late': 'Присутність - запізнення', 'Present - Offsite': 'Присутність - поза школою',
          'Formative': 'Формувальне', 'Summative': 'Підсумкове', 'Not Classified': 'Не класифіковано'}

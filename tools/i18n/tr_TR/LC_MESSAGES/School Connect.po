@@ -73,10 +73,14 @@ msgstr ""
 msgid "A special day already exists on this date"
 msgstr "Bu tarihte zaten özel bir gün var"
 
-#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:964
-#: lib/screens/parent_dashboard_screen.dart:250
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:1002
+#: lib/screens/parent_dashboard_screen.dart:346
 msgid "About & Privacy"
 msgstr "Hakkında ve Gizlilik"
+
+#: lib/screens/admin_settings_screen.dart:322
+msgid "Absence alert to parents"
+msgstr "Velilere devamsızlık uyarısı"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/insights_screen.dart:1442
@@ -122,6 +126,22 @@ msgstr "Derslerin karnedeki sırasını ayarlar."
 msgid "Adult settings updated"
 msgstr "Yetişkin ayarları güncellendi"
 
+#: lib/screens/admin_settings_screen.dart:332
+msgid "After registers are usually taken"
+msgstr "Yoklamanın genellikle alındığı saatten sonra"
+
+#: lib/screens/admin_settings_screen.dart:238
+#: lib/screens/admin_settings_screen.dart:339
+msgid "Alert text"
+msgstr "Uyarı metni"
+
+#: lib/screens/phone_alerts_screen.dart:101
+msgid ""
+"Alerts say only that something new has arrived. The details open in the app."
+msgstr ""
+"Uyarılar yalnızca yeni bir şey geldiğini söyler. Ayrıntılar uygulamada "
+"açılır."
+
 #: lib/screens/enter_marks_screen.dart:220
 msgid "All I can mark"
 msgstr "Not verebildiklerimin tümü"
@@ -142,11 +162,15 @@ msgid "All marks are entered in the marked columns."
 msgstr "Tamamlanan sütunlardaki tüm notlar girildi."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1123
+#: lib/screens/dashboard_screen.dart:1161
 msgid "All {count} class done for today"
 msgid_plural "All {count} classes done for today"
 msgstr[0] "Bugünkü {count} ders tamamlandı"
 msgstr[1] "Bugünkü {count} dersin tamamı bitti"
+
+#: lib/screens/admin_settings_screen.dart:327
+msgid "Also when the latest mark is late"
+msgstr "Son kayıt geç olduğunda da"
 
 #: lib/screens/user_edit_screen.dart:141
 #: lib/screens/user_password_screen.dart:102
@@ -166,7 +190,7 @@ msgstr "Uygulama sürümü"
 msgid "App version {version} ({build})"
 msgstr "Uygulama sürümü {version} ({build})"
 
-#: lib/screens/dashboard_screen.dart:966
+#: lib/screens/dashboard_screen.dart:1004
 msgid "App version, connected school and your data"
 msgstr "Uygulama sürümü, bağlı okul ve verileriniz"
 
@@ -204,7 +228,7 @@ msgstr "Bu Yılki Yoklama"
 msgid "Attendance not taken"
 msgstr "Yoklama alınmadı"
 
-#: lib/screens/dashboard_screen.dart:1184
+#: lib/screens/dashboard_screen.dart:1222
 msgid "Attendance not taken yet today"
 msgstr "Bugün henüz yoklama alınmadı"
 
@@ -224,6 +248,13 @@ msgstr "Yoklama kaydedildi!"
 #: lib/screens/insights_screen.dart:392
 msgid "Attendance taken"
 msgstr "Yoklama alındı"
+
+#: (module api/push_lib.php) lib/screens/admin_settings_screen.dart:243
+#: lib/screens/admin_settings_screen.dart:341
+msgid "Attendance update for your child."
+msgid_plural "Attendance update for your children."
+msgstr[0] "Çocuğunuz için yoklama güncellemesi."
+msgstr[1] "Çocuklarınız için yoklama güncellemesi."
 
 #: lib/screens/insights_screen.dart:1229
 msgid "Average"
@@ -256,7 +287,7 @@ msgstr ""
 "Mevcut öğrenciler için oluşturduğunuz davranış kayıtları, Gibbon’un Davranış"
 " modülündeki gibi."
 
-#: lib/screens/dashboard_screen.dart:910
+#: lib/screens/dashboard_screen.dart:948
 msgid "Browse staff profiles"
 msgstr "Personel profillerine göz atın"
 
@@ -265,7 +296,7 @@ msgstr "Personel profillerine göz atın"
 msgid "By Class"
 msgstr "Sınıfa Göre"
 
-#: lib/screens/admin_settings_screen.dart:219
+#: lib/screens/admin_settings_screen.dart:404
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -277,11 +308,11 @@ msgstr ""
 msgid "By Date"
 msgstr "Tarihe Göre"
 
-#: lib/screens/dashboard_screen.dart:1326
+#: lib/screens/dashboard_screen.dart:1364
 msgid "By class"
 msgstr "Sınıfa göre"
 
-#: lib/screens/dashboard_screen.dart:1335
+#: lib/screens/dashboard_screen.dart:1373
 msgid "By student"
 msgstr "Öğrenciye göre"
 
@@ -502,7 +533,7 @@ msgstr "Şubeler yüklenemedi"
 msgid "Could not load Insights"
 msgstr "İstatistikler yüklenemedi"
 
-#: lib/screens/parent_dashboard_screen.dart:389
+#: lib/screens/parent_dashboard_screen.dart:485
 msgid "Could not load activities"
 msgstr "Etkinlikler yüklenemedi"
 
@@ -667,7 +698,7 @@ msgstr "Mesajlar yüklenemedi"
 msgid "Could not load messages."
 msgstr "Mesajlar yüklenemedi."
 
-#: lib/screens/notifications_screen.dart:57
+#: lib/screens/notifications_screen.dart:59
 msgid "Could not load notifications"
 msgstr "Bildirimler yüklenemedi"
 
@@ -727,7 +758,7 @@ msgstr "Liste yüklenemedi"
 msgid "Could not load school years"
 msgstr "Eğitim öğretim yılları yüklenemedi"
 
-#: lib/screens/admin_settings_screen.dart:61
+#: lib/screens/admin_settings_screen.dart:75
 msgid "Could not load settings"
 msgstr "Ayarlar yüklenemedi"
 
@@ -775,7 +806,7 @@ msgstr "Kullanıcı yüklenemedi"
 msgid "Could not load users"
 msgstr "Kullanıcılar yüklenemedi"
 
-#: lib/screens/parent_dashboard_screen.dart:101
+#: lib/screens/parent_dashboard_screen.dart:187
 msgid "Could not load your children"
 msgstr "Çocuklarınız yüklenemedi"
 
@@ -812,9 +843,9 @@ msgstr "Yoklama kaydedilemedi"
 msgid "Could not save for: {names}"
 msgstr "Şunlar için kaydedilemedi: {names}"
 
-#: lib/screens/admin_settings_screen.dart:120
-#: lib/screens/admin_settings_screen.dart:130
-#: lib/screens/admin_settings_screen.dart:152
+#: lib/screens/admin_settings_screen.dart:102
+#: lib/screens/admin_settings_screen.dart:112
+#: lib/screens/admin_settings_screen.dart:134
 msgid "Could not save setting"
 msgstr "Ayar kaydedilemedi"
 
@@ -912,7 +943,7 @@ msgstr "Bağlantılı öğrenci kaydı oluştur"
 msgid "Current year"
 msgstr "Geçerli yıl"
 
-#: lib/screens/dashboard_screen.dart:463
+#: lib/screens/dashboard_screen.dart:509
 #: lib/widgets/dashboard_home_action.dart:19
 msgid "Dashboard"
 msgstr "Ana Panel"
@@ -1015,7 +1046,7 @@ msgstr "Kayıt bulunamadı"
 msgid "Enter your school's Gibbon URL to get started"
 msgstr "Başlamak için okulunuzun Gibbon adresini girin"
 
-#: lib/screens/admin_settings_screen.dart:235
+#: lib/screens/admin_settings_screen.dart:420
 msgid ""
 "Everyone who can manage modules in Gibbon gets a notification when a new "
 "School Connect module is released."
@@ -1107,6 +1138,11 @@ msgstr "Ödeme Sağlayıcısı"
 msgid "Gender *"
 msgstr "Cinsiyet *"
 
+#: lib/screens/phone_alerts_screen.dart:84
+msgid ""
+"Get an alert on this phone when something new arrives from your school."
+msgstr "Okulunuzdan yeni bir şey geldiğinde bu telefonda uyarı alın."
+
 #: lib/screens/about_screen.dart:357
 msgid ""
 "Gibbon™ is a trademark of Gibbon Education Ltd. (Hong Kong), used with "
@@ -1137,13 +1173,13 @@ msgstr "Bu cihazda Google ile giriş başarısız oldu ({error})"
 msgid "Grade is not on the scale"
 msgstr "Not ölçekte yok"
 
-#: lib/screens/dashboard_screen.dart:930
+#: lib/screens/dashboard_screen.dart:968
 #: lib/screens/student_grades_screen.dart:105
 #: lib/screens/student_profile_screen.dart:291
 msgid "Grades"
 msgstr "Notlar"
 
-#: lib/screens/dashboard_screen.dart:1318
+#: lib/screens/dashboard_screen.dart:1356
 msgid "Grades, effort and comments for your classes"
 msgstr "Sınıflarınız için notlar, çaba ve yorumlar"
 
@@ -1213,7 +1249,11 @@ msgstr ""
 "Kullanıcı olarak giriş için okul sunucusunda School Connect modülü 1.16.09 "
 "veya üstü gerekir."
 
-#: lib/screens/dashboard_screen.dart:816 lib/screens/insights_screen.dart:138
+#: lib/screens/admin_settings_screen.dart:326
+msgid "Include late"
+msgstr "Geç kalmaları da dahil et"
+
+#: lib/screens/dashboard_screen.dart:854 lib/screens/insights_screen.dart:138
 msgid "Insights"
 msgstr "İstatistikler"
 
@@ -1238,7 +1278,7 @@ msgstr ""
 "2 saat sonra sona erer. Daha önce dönmek için ekranın üstündeki Hesabıma dön"
 " düğmesini kullanın."
 
-#: lib/screens/admin_settings_screen.dart:199
+#: lib/screens/admin_settings_screen.dart:384
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -1246,11 +1286,11 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "Sanal Derse Katıl"
 
-#: lib/screens/admin_settings_screen.dart:203
+#: lib/screens/admin_settings_screen.dart:388
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr "Sanal Derse Katıl düğmesi normalde göründüğü her yerde gizlenir"
 
-#: lib/screens/admin_settings_screen.dart:202
+#: lib/screens/admin_settings_screen.dart:387
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr "Sanal Derse Katıl düğmesi ders programında ve planlayıcıda görünür"
 
@@ -1274,7 +1314,7 @@ msgstr "Son 20 okul günü"
 msgid "Last absent"
 msgstr "Son devamsızlık"
 
-#: lib/screens/dashboard_screen.dart:1117
+#: lib/screens/dashboard_screen.dart:1155
 msgid "Last class of the day"
 msgstr "Günün son dersi"
 
@@ -1344,7 +1384,7 @@ msgstr "{date} tarihinden itibaren görünür"
 msgid "Live since {date}"
 msgstr "{date} tarihinden beri görünür"
 
-#: lib/screens/dashboard_screen.dart:802
+#: lib/screens/dashboard_screen.dart:840
 #: lib/screens/log_behaviour_screen.dart:239
 msgid "Log Behaviour"
 msgstr "Davranış Kaydet"
@@ -1365,11 +1405,11 @@ msgstr "Bu hesabın giriş yapmasına izin verilmiyor"
 msgid "Login not permitted for your role"
 msgstr "Rolünüzün giriş yapmasına izin verilmiyor"
 
-#: lib/screens/dashboard_screen.dart:889
+#: lib/screens/dashboard_screen.dart:927
 msgid "Manage users and school settings"
 msgstr "Kullanıcıları ve okul ayarlarını yönetin"
 
-#: lib/screens/notifications_screen.dart:119
+#: lib/screens/notifications_screen.dart:150
 msgid "Mark all read"
 msgstr "Tümünü okundu işaretle"
 
@@ -1385,7 +1425,7 @@ msgstr "Bugünün yoklamasını alın"
 msgid "Mark must be a number"
 msgstr "Not bir sayı olmalıdır"
 
-#: lib/screens/notifications_screen.dart:267
+#: lib/screens/notifications_screen.dart:298
 msgid "Mark read"
 msgstr "Okundu işaretle"
 
@@ -1394,7 +1434,7 @@ msgstr "Okundu işaretle"
 msgid "Marked {date}"
 msgstr "{date} tarihinde not girildi"
 
-#: lib/screens/dashboard_screen.dart:826
+#: lib/screens/dashboard_screen.dart:864
 #: lib/screens/master_timetable_screen.dart:117
 msgid "Master Timetable"
 msgstr "Genel Ders Programı"
@@ -1423,8 +1463,8 @@ msgstr ""
 msgid "Must be unique if set"
 msgstr "Girilirse benzersiz olmalıdır"
 
-#: lib/screens/dashboard_screen.dart:1159
-#: lib/screens/dashboard_screen.dart:919
+#: lib/screens/dashboard_screen.dart:1197
+#: lib/screens/dashboard_screen.dart:957
 #: lib/screens/form_groups_screen.dart:55
 msgid "My Form Groups"
 msgstr "Şubelerim"
@@ -1442,13 +1482,33 @@ msgstr "Ad ve kısa ad zorunludur"
 msgid "Never signed in"
 msgstr "Hiç giriş yapmadı"
 
+#: (module api/push_lib.php)
+msgid "New message from your school."
+msgstr "Okulunuzdan yeni mesaj."
+
+#: lib/screens/phone_alerts_screen.dart:120
+msgid "New messages for you on the Message Wall"
+msgstr "Mesaj Duvarında size yeni mesajlar"
+
+#: lib/screens/admin_settings_screen.dart:320
+msgid "New messages on the Message Wall, for the people each message is for"
+msgstr "Mesaj Duvarında, her mesajın gönderildiği kişiler için yeni mesajlar"
+
+#: lib/screens/phone_alerts_screen.dart:110
+msgid "New notifications from Gibbon"
+msgstr "Gibbon’dan yeni bildirimler"
+
+#: lib/screens/admin_settings_screen.dart:317
+msgid "New notifications in Gibbon, for everyone who gets them"
+msgstr "Gibbon’da, bildirimleri alan herkes için yeni bildirimler"
+
 #: lib/screens/insights_screen.dart:2180 lib/screens/insights_screen.dart:2181
 msgid "New this year"
 msgstr "Bu yıl yeni"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:152
-#: lib/screens/dashboard_screen.dart:786
+#: lib/screens/dashboard_screen.dart:824
 msgid "Next class: {class}"
 msgstr "Sonraki ders: {class}"
 
@@ -1480,7 +1540,7 @@ msgstr "Etkin eğitim öğretim yılı yok"
 msgid "No active school year found"
 msgstr "Etkin eğitim öğretim yılı bulunamadı"
 
-#: lib/screens/parent_dashboard_screen.dart:498
+#: lib/screens/parent_dashboard_screen.dart:594
 msgid "No activities on record"
 msgstr "Kayıtlı etkinlik yok"
 
@@ -1495,6 +1555,10 @@ msgid ""
 msgstr ""
 "Reklam, analiz, izleme, çökme raporlama ve anlık bildirim hizmeti yok. "
 "Uygulama verilerinizi asla satmaz veya paylaşmaz."
+
+#: lib/screens/admin_settings_screen.dart:310
+msgid "No alerts are sent to phones."
+msgstr "Telefonlara uyarı gönderilmiyor."
 
 #: lib/screens/insights_screen.dart:2519
 msgid "No applications for this school year yet."
@@ -1516,7 +1580,7 @@ msgstr "Çocuk bulunamadı"
 msgid "No children linked"
 msgstr "Bağlı çocuk yok"
 
-#: lib/screens/parent_dashboard_screen.dart:272
+#: lib/screens/parent_dashboard_screen.dart:368
 msgid "No children linked to this account"
 msgstr "Bu hesaba bağlı çocuk yok"
 
@@ -1546,7 +1610,7 @@ msgstr "Bu filtreye uyan sınıf yok."
 msgid "No classes scheduled"
 msgstr "Planlanmış ders yok"
 
-#: lib/screens/dashboard_screen.dart:1087
+#: lib/screens/dashboard_screen.dart:1125
 msgid "No classes scheduled today"
 msgstr "Bugün planlanmış ders yok"
 
@@ -1641,11 +1705,11 @@ msgstr "Bu Google e-posta adresiyle eşleşen hesap bulunamadı"
 msgid "No negative records in this period."
 msgstr "Bu dönemde olumsuz kayıt yok."
 
-#: lib/screens/notifications_screen.dart:137
+#: lib/screens/notifications_screen.dart:168
 msgid "No notifications"
 msgstr "Bildirim yok"
 
-#: lib/screens/admin_settings_screen.dart:236
+#: lib/screens/admin_settings_screen.dart:421
 msgid "No notifications about new School Connect module versions."
 msgstr "Yeni School Connect modülü sürümleri hakkında bildirim yok."
 
@@ -1722,7 +1786,7 @@ msgstr "Ders programı verisi bulunamadı"
 msgid "No timetable for this day"
 msgstr "Bu gün için ders programı yok"
 
-#: lib/screens/dashboard_screen.dart:1081
+#: lib/screens/dashboard_screen.dart:1119
 msgid "No timetable for today"
 msgstr "Bugün için ders programı yok"
 
@@ -1857,12 +1921,20 @@ msgstr "Henüz not girilmedi"
 msgid "Nothing scheduled"
 msgstr "Planlanmış bir şey yok"
 
-#: lib/screens/admin_settings_screen.dart:232
+#: lib/screens/phone_alerts_screen.dart:83
+msgid ""
+"Notifications for School Connect are turned off in your phone's settings. "
+"Turn them on there to get alerts."
+msgstr ""
+"School Connect bildirimleri telefonunuzun ayarlarında kapalı. Uyarı almak "
+"için oradan açın."
+
+#: lib/screens/admin_settings_screen.dart:417
 msgid "Notify administrators about module updates"
 msgstr "Modül güncellemelerini yöneticilere bildir"
 
 #: lib/screens/attendance_menu_screen.dart:164
-#: lib/screens/dashboard_screen.dart:1243
+#: lib/screens/dashboard_screen.dart:1281
 #: lib/screens/facility_timetable_screen.dart:394
 msgid "Now"
 msgstr "Şimdi"
@@ -1870,6 +1942,10 @@ msgstr "Şimdi"
 #: lib/screens/user_edit_screen.dart:502
 msgid "Official Name *"
 msgstr "Resmî Ad *"
+
+#: lib/screens/admin_settings_screen.dart:323
+msgid "Once a day, to parents whose child's latest mark today is absent"
+msgstr "Günde bir kez, çocuğunun bugünkü son kaydı devamsız olan velilere"
 
 #: lib/screens/about_screen.dart:295
 msgid ""
@@ -1880,7 +1956,7 @@ msgstr ""
 "Point'e yalnızca kendi web adresini bildirir. Hiçbir kişisel bilgi "
 "gönderilmez."
 
-#: lib/screens/admin_settings_screen.dart:218
+#: lib/screens/admin_settings_screen.dart:403
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1929,7 +2005,7 @@ msgstr "Açılış"
 msgid "Other Registers"
 msgstr "Diğer yoklamalar"
 
-#: lib/screens/admin_settings_screen.dart:215
+#: lib/screens/admin_settings_screen.dart:400
 msgid "Other Registers for Administrators only"
 msgstr "Diğer yoklamalar yalnızca yöneticiler için"
 
@@ -1989,6 +2065,14 @@ msgstr "Şifreler eşleşmiyor"
 msgid "Passwords must be filled in and match"
 msgstr "Şifreler doldurulmalı ve eşleşmelidir"
 
+#: lib/screens/admin_settings_screen.dart:309
+msgid ""
+"People who use the app get an alert on their phone. Alerts say only that "
+"something new has arrived; the details open in the app."
+msgstr ""
+"Uygulamayı kullananlar telefonlarına uyarı alır. Uyarılar yalnızca yeni bir "
+"şey geldiğini söyler; ayrıntılar uygulamada açılır."
+
 #: lib/screens/user_list_screen.dart:203
 msgid "Permanently delete"
 msgstr "Kalıcı olarak sil"
@@ -2009,6 +2093,16 @@ msgstr "Kişi *"
 #: lib/server_messages.dart:14
 msgid "Person not found"
 msgstr "Kişi bulunamadı"
+
+#: lib/screens/admin_settings_screen.dart:305
+#: lib/screens/admin_settings_screen.dart:307
+#: lib/screens/notifications_screen.dart:142
+msgid "Phone alerts"
+msgstr "Telefon uyarıları"
+
+#: lib/screens/phone_alerts_screen.dart:73
+msgid "Phone alerts aren't available for your school yet."
+msgstr "Telefon uyarıları okulunuz için henüz kullanılamıyor."
 
 #: lib/screens/user_edit_screen.dart:390
 msgid "Please enter a Staff Type"
@@ -2075,7 +2169,7 @@ msgstr "Öncelik 1 kişileri her zaman tüm iletişim türlerini alır."
 msgid "Qualified"
 msgstr "Yeterli"
 
-#: lib/screens/dashboard_screen.dart:846
+#: lib/screens/dashboard_screen.dart:884
 msgid "Quick Access"
 msgstr "Hızlı Erişim"
 
@@ -2270,11 +2364,15 @@ msgstr ""
 msgid "School URL"
 msgstr "Okul adresi"
 
+#: lib/push_alerts.dart:152
+msgid "School alerts"
+msgstr "Okul uyarıları"
+
 #: lib/server_messages.dart:14
 msgid "School year not found"
 msgstr "Eğitim öğretim yılı bulunamadı"
 
-#: lib/screens/dashboard_screen.dart:899
+#: lib/screens/dashboard_screen.dart:937
 msgid "Search and view student profiles"
 msgstr "Öğrenci profillerini arayın ve görüntüleyin"
 
@@ -2326,6 +2424,10 @@ msgstr "Öğrenci ara…"
 #: lib/screens/student_search_screen.dart:235
 msgid "Select Student"
 msgstr "Öğrenci Seç"
+
+#: lib/screens/admin_settings_screen.dart:331
+msgid "Send at"
+msgstr "Gönderim saati"
 
 #: lib/server_messages.dart:14
 msgid "Session expired, please log in again"
@@ -2462,13 +2564,13 @@ msgstr "Gönderildi"
 msgid "Surname *"
 msgstr "Soyadı *"
 
-#: lib/screens/dashboard_screen.dart:507
-#: lib/screens/parent_dashboard_screen.dart:237
+#: lib/screens/dashboard_screen.dart:553
+#: lib/screens/parent_dashboard_screen.dart:333
 msgid "Switch Role"
 msgstr "Rol Değiştir"
 
-#: lib/screens/dashboard_screen.dart:513
-#: lib/screens/parent_dashboard_screen.dart:242
+#: lib/screens/dashboard_screen.dart:559
+#: lib/screens/parent_dashboard_screen.dart:338
 #: lib/screens/school_year_picker_screen.dart:88
 msgid "Switch School Year"
 msgstr "Eğitim Öğretim Yılını Değiştir"
@@ -2484,7 +2586,7 @@ msgid "Taken"
 msgstr "Alındı"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1180
+#: lib/screens/dashboard_screen.dart:1218
 msgid "Taken at {time}"
 msgstr "{time} saatinde alındı"
 
@@ -2543,6 +2645,20 @@ msgstr "Bu kullanıcı bulunamadı."
 msgid "That username is already taken"
 msgstr "Bu kullanıcı adı zaten alınmış"
 
+#: lib/screens/admin_settings_screen.dart:276
+msgid "The alerts task is running on your server."
+msgstr "Uyarı görevi sunucunuzda çalışıyor."
+
+#: lib/screens/admin_settings_screen.dart:277
+msgid ""
+"The alerts task isn't running on your server, so alerts only go out while "
+"people are using the app. School Connect's page in Gibbon shows how to set "
+"it up."
+msgstr ""
+"Uyarı görevi sunucunuzda çalışmıyor; bu yüzden uyarılar yalnızca biri "
+"uygulamayı kullanırken gönderilir. Gibbon’daki School Connect sayfası nasıl "
+"kurulacağını gösterir."
+
 #. Keep {placeholders} exactly as they are.
 #: lib/server_messages.dart:14
 msgid "The attendance code \"{code}\" isn't available to your role."
@@ -2559,6 +2675,11 @@ msgid ""
 msgstr ""
 "Başka kullanıcı olarak giriş 2 saat sonra sona erdi. Kendi hesabınıza "
 "döndünüz."
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/admin_settings_screen.dart:286
+msgid "The last alerts could not all be sent: {error}"
+msgstr "Son uyarıların hepsi gönderilemedi: {error}"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/markbook_entry_screen.dart:712
@@ -2744,7 +2865,7 @@ msgstr[0] ""
 msgstr[1] ""
 "{count} açık başvuruda işaretli (beklemede veya bekleme listesinde)"
 
-#: lib/screens/dashboard_screen.dart:835
+#: lib/screens/dashboard_screen.dart:873
 #: lib/screens/facility_list_screen.dart:119
 msgid "Timetable by Facility"
 msgstr "Mekâna Göre Ders Programı"
@@ -2753,7 +2874,7 @@ msgstr "Mekâna Göre Ders Programı"
 msgid "Timetable not found"
 msgstr "Ders programı bulunamadı"
 
-#: lib/screens/dashboard_screen.dart:1040
+#: lib/screens/dashboard_screen.dart:1078
 msgid "Today's Timetable"
 msgstr "Bugünün Ders Programı"
 
@@ -2770,12 +2891,12 @@ msgstr ""
 msgid "Trends"
 msgstr "Eğilimler"
 
-#: lib/screens/dashboard_screen.dart:615
+#: lib/screens/dashboard_screen.dart:653
 msgid "Trial access"
 msgstr "Deneme erişimi"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:614
+#: lib/screens/dashboard_screen.dart:652
 msgid "Trial — {count} day left"
 msgid_plural "Trial — {count} days left"
 msgstr[0] "Deneme süresi — {count} gün kaldı"
@@ -2788,6 +2909,10 @@ msgstr "Uygulamayı başka bir kullanıcı gibi görerek sorun giderin"
 #: lib/screens/insights_screen.dart:201
 msgid "Try Again"
 msgstr "Tekrar dene"
+
+#: lib/screens/phone_alerts_screen.dart:88
+msgid "Turn on alerts"
+msgstr "Uyarıları aç"
 
 #: lib/screens/student_personal_screen.dart:120
 #: lib/screens/student_profile_screen.dart:181
@@ -2851,7 +2976,7 @@ msgid "Update the School Connect module to {version} for all features."
 msgstr ""
 "Tüm özellikler için School Connect modülünü {version} sürümüne güncelleyin."
 
-#: lib/screens/admin_settings_screen.dart:228
+#: lib/screens/admin_settings_screen.dart:413
 msgid "Updates"
 msgstr "Güncellemeler"
 
@@ -2903,16 +3028,16 @@ msgstr ""
 "Görüntülü dersler: sanal dersler okulunuzun seçtiği görüntülü görüşme "
 "hizmetini kullanır (varsayılan olarak herkese açık Jitsi Meet hizmeti)"
 
-#: lib/screens/parent_dashboard_screen.dart:623
+#: lib/screens/parent_dashboard_screen.dart:719
 msgid "View Attendance"
 msgstr "Yoklamayı Görüntüle"
 
-#: lib/screens/dashboard_screen.dart:1059
-#: lib/screens/parent_dashboard_screen.dart:594
+#: lib/screens/dashboard_screen.dart:1097
+#: lib/screens/parent_dashboard_screen.dart:690
 msgid "View Full Timetable"
 msgstr "Tüm Ders Programını Görüntüle"
 
-#: lib/screens/parent_dashboard_screen.dart:644
+#: lib/screens/parent_dashboard_screen.dart:740
 msgid "View Grades"
 msgstr "Notları Görüntüle"
 
@@ -2924,7 +3049,7 @@ msgstr "Ödev Takvimini Görüntüle"
 msgid "View Timetable"
 msgstr "Ders Programını Görüntüle"
 
-#: lib/screens/dashboard_screen.dart:921
+#: lib/screens/dashboard_screen.dart:959
 msgid "View and manage Form Groups"
 msgstr "Şubeleri görüntüleyin ve yönetin"
 
@@ -2952,11 +3077,11 @@ msgstr "Kayıtları görüntüle"
 msgid "View students in this class"
 msgstr "Bu sınıftaki öğrencileri görüntüleyin"
 
-#: lib/screens/dashboard_screen.dart:932
+#: lib/screens/dashboard_screen.dart:970
 msgid "View your grades"
 msgstr "Notlarınızı görüntüleyin"
 
-#: lib/screens/dashboard_screen.dart:950
+#: lib/screens/dashboard_screen.dart:988
 msgid "View your report cards"
 msgstr "Karnelerinizi görüntüleyin"
 
@@ -2965,7 +3090,7 @@ msgstr "Karnelerinizi görüntüleyin"
 msgid "Viewing as {name}"
 msgstr "{name} olarak görüntüleniyor"
 
-#: lib/screens/admin_settings_screen.dart:193
+#: lib/screens/admin_settings_screen.dart:378
 msgid "Virtual Classroom"
 msgstr "Sanal Sınıf"
 
@@ -2982,7 +3107,7 @@ msgstr ""
 "içinde mevcut olanlar. Okulun kapalı olduğu günler sayılmaz."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:562
+#: lib/screens/dashboard_screen.dart:600
 msgid "Welcome, {name}!"
 msgstr "Hoş geldiniz, {name}!"
 
@@ -2993,6 +3118,10 @@ msgstr "Uygulamanın yapmadıkları"
 #: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "Uygulamanın bu cihazda sakladıkları"
+
+#: lib/screens/phone_alerts_screen.dart:130
+msgid "When your child is marked absent"
+msgstr "Çocuğunuz devamsız olarak işaretlendiğinde"
 
 #: lib/screens/insights_screen.dart:935 lib/screens/insights_screen.dart:946
 msgid "Whole School"
@@ -3098,6 +3227,13 @@ msgstr ""
 "Bir yöneticinin incelemesini bekleyen bir talep zaten gönderdiniz. Aşağıda "
 "yine de değişiklik yapabilirsiniz."
 
+#. Keep {placeholders} exactly as they are.
+#: (module api/push_lib.php)
+msgid "You have {count} new notification."
+msgid_plural "You have {count} new notifications."
+msgstr[0] "{count} yeni bildiriminiz var."
+msgstr[1] "{count} yeni bildiriminiz var."
+
 #: lib/screens/login_screen.dart:144
 msgid ""
 "You're signed in, but this device couldn't save your sign-in. Please try "
@@ -3132,6 +3268,10 @@ msgstr ""
 #: lib/screens/about_screen.dart:310
 msgid "Your rights and questions"
 msgstr "Haklarınız ve sorularınız"
+
+#: lib/screens/phone_alerts_screen.dart:76
+msgid "Your school hasn't turned on phone alerts."
+msgstr "Okulunuz telefon uyarılarını henüz açmadı."
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:315
@@ -3233,7 +3373,7 @@ msgstr[0] "{count} devamsızlık"
 msgstr[1] "{count} devamsızlık"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1181 lib/screens/insights_screen.dart:724
+#: lib/screens/dashboard_screen.dart:1219 lib/screens/insights_screen.dart:724
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} devamsız"
@@ -3270,14 +3410,14 @@ msgstr[0] "{count} sınıf"
 msgstr[1] "{count} sınıf"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1119
+#: lib/screens/dashboard_screen.dart:1157
 msgid "{count} class remaining · {done} done"
 msgid_plural "{count} classes remaining · {done} done"
 msgstr[0] "{count} ders kaldı · {done} bitti"
 msgstr[1] "{count} ders kaldı · {done} bitti"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1121
+#: lib/screens/dashboard_screen.dart:1159
 msgid "{count} class today"
 msgid_plural "{count} classes today"
 msgstr[0] "Bugün {count} ders"
@@ -3357,7 +3497,7 @@ msgstr[0] "{count} öğe"
 msgstr[1] "{count} öğe"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1182
+#: lib/screens/dashboard_screen.dart:1220
 msgid "{count} late"
 msgid_plural "{count} late"
 msgstr[0] "{count} geç"
@@ -3379,7 +3519,7 @@ msgstr[0] "{count} eksik not"
 msgstr[1] "{count} eksik not"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1115
+#: lib/screens/dashboard_screen.dart:1153
 msgid "{count} more class after this · {total} today"
 msgid_plural "{count} more classes after this · {total} today"
 msgstr[0] "Bundan sonra {count} ders daha · bugün {total}"
@@ -3529,7 +3669,7 @@ msgstr[1] ""
 "sayılmıyor."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:254
+#: lib/screens/notifications_screen.dart:285
 msgid "{count} time"
 msgid_plural "{count} times"
 msgstr[0] "{count} kez"
@@ -3550,17 +3690,17 @@ msgstr[0] "{count} ödevli"
 msgstr[1] "{count} ödevli"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:101
+#: lib/screens/notifications_screen.dart:123
 msgid "{count}d ago"
 msgstr "{count} gün önce"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:100
+#: lib/screens/notifications_screen.dart:122
 msgid "{count}h ago"
 msgstr "{count} sa önce"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:99
+#: lib/screens/notifications_screen.dart:121
 msgid "{count}m ago"
 msgstr "{count} dk önce"
 

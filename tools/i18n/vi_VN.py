@@ -1368,7 +1368,39 @@ T = {'A punctuation mark or space': 'Một dấu câu hoặc khoảng trắng',
                                                                                                                                                'liên hệ tieku@highpointedu.com để tiếp tục.',
  "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect hiện chưa hoạt động cho trường này. Vui '
                                                                                                                                              'lòng nhờ quản trị viên Gibbon của trường liên hệ '
-                                                                                                                                             'tieku@highpointedu.com.'}
+                                                                                                                                             'tieku@highpointedu.com.',
+ 'Absence alert to parents': 'Thông báo vắng mặt cho phụ huynh',
+ 'After registers are usually taken': 'Sau khi thường đã điểm danh xong',
+ 'Alert text': 'Nội dung thông báo',
+ 'Alerts say only that something new has arrived. The details open in the app.': 'Thông báo chỉ cho biết có điều mới. Chi tiết mở trong ứng dụng.',
+ 'Also when the latest mark is late': 'Cả khi lần ghi gần nhất là đi muộn',
+ 'Get an alert on this phone when something new arrives from your school.': 'Nhận thông báo trên điện thoại này khi có điều mới từ trường.',
+ 'Include late': 'Gồm cả đi muộn',
+ 'New message from your school.': 'Tin nhắn mới từ trường.',
+ 'New messages for you on the Message Wall': 'Tin nhắn mới cho bạn trên Bảng tin',
+ 'New messages on the Message Wall, for the people each message is for': 'Tin nhắn mới trên Bảng tin, cho những người mà mỗi tin nhắn gửi tới',
+ 'New notifications from Gibbon': 'Thông báo mới từ Gibbon',
+ 'New notifications in Gibbon, for everyone who gets them': 'Thông báo mới trong Gibbon, cho mọi người nhận được',
+ 'No alerts are sent to phones.': 'Không gửi thông báo đến điện thoại.',
+ "Notifications for School Connect are turned off in your phone's settings. Turn them on there to get alerts.": 'Thông báo của School Connect đang tắt trong cài đặt điện thoại. Hãy bật ở đó để nhận '
+                                                                                                                'thông báo.',
+ "Once a day, to parents whose child's latest mark today is absent": 'Mỗi ngày một lần, cho phụ huynh có con mà lần ghi gần nhất hôm nay là vắng mặt',
+ 'People who use the app get an alert on their phone. Alerts say only that something new has arrived; the details open in the app.': 'Người dùng ứng dụng nhận thông báo trên điện thoại. Thông báo '
+                                                                                                                                     'chỉ cho biết có điều mới; chi tiết mở trong ứng dụng.',
+ 'Phone alerts': 'Thông báo trên điện thoại',
+ "Phone alerts aren't available for your school yet.": 'Trường của bạn chưa dùng được thông báo trên điện thoại.',
+ 'School alerts': 'Thông báo của trường',
+ 'Send at': 'Gửi lúc',
+ 'The alerts task is running on your server.': 'Tác vụ thông báo đang chạy trên máy chủ của bạn.',
+ "The alerts task isn't running on your server, so alerts only go out while people are using the app. School Connect's page in Gibbon shows how to set it up.": 'Tác vụ thông báo không chạy trên máy '
+                                                                                                                                                                'chủ của bạn, nên thông báo chỉ được '
+                                                                                                                                                                'gửi khi có người đang dùng ứng dụng. '
+                                                                                                                                                                'Trang School Connect trong Gibbon '
+                                                                                                                                                                'hướng dẫn cách thiết lập.',
+ 'The last alerts could not all be sent: {error}': 'Không gửi được hết các thông báo gần nhất: {error}',
+ 'Turn on alerts': 'Bật thông báo',
+ 'When your child is marked absent': 'Khi con bạn bị ghi vắng mặt',
+ "Your school hasn't turned on phone alerts.": 'Trường của bạn chưa bật thông báo trên điện thoại.'}
 
 P = {'All {count} class done for today': ('Đã xong cả {count} tiết học hôm nay',),
  'At least {count} character': ('Ít nhất {count} ký tự',),
@@ -1427,7 +1459,9 @@ P = {'All {count} class done for today': ('Đã xong cả {count} tiết học h
  '{count} family uses the app': ('{count} gia đình dùng ứng dụng',),
  '{count} parent': ('{count} phụ huynh',),
  '{count} student this year is not in a family, so their parents are not counted.': ('{count} học sinh năm nay không thuộc gia đình nào, nên phụ huynh của các em không được tính.',),
- 'at least {count} character': ('ít nhất {count} ký tự',)}
+ 'at least {count} character': ('ít nhất {count} ký tự',),
+ 'You have {count} new notification.': ('Bạn có {count} thông báo mới.',),
+ 'Attendance update for your child.': ('Cập nhật điểm danh của con bạn.',)}
 
 EXTRA = {'Present - Late': 'Có mặt - Đi muộn', 'Present - Offsite': 'Có mặt - Ngoài trường',
          'Formative': 'Thường xuyên', 'Summative': 'Định kỳ', 'Not Classified': 'Chưa phân loại'}
