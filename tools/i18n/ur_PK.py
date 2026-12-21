@@ -1357,7 +1357,40 @@ T = {'A punctuation mark or space': 'کوئی رموزِ اوقاف کا نشا�
                                                                                                                                                'سے کہیں کہ tieku@highpointedu.com سے رابطہ کریں۔',
  "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'اس اسکول کے لیے School Connect فی الحال فعال نہیں۔ براہ '
                                                                                                                                              'کرم اپنے اسکول کے Gibbon ایڈمنسٹریٹر سے کہیں کہ '
-                                                                                                                                             'tieku@highpointedu.com سے رابطہ کریں۔'}
+                                                                                                                                             'tieku@highpointedu.com سے رابطہ کریں۔',
+ 'Absence alert to parents': 'والدین کو غیر حاضری کی اطلاع',
+ 'After registers are usually taken': 'عام طور پر حاضری لگ جانے کے بعد',
+ 'Alert text': 'اطلاع کا متن',
+ 'Alerts say only that something new has arrived. The details open in the app.': 'اطلاعات میں صرف یہ بتایا جاتا ہے کہ کچھ نیا آیا ہے۔ تفصیلات ایپ میں کھلتی ہیں۔',
+ 'Also when the latest mark is late': 'اور جب آخری اندراج تاخیر ہو',
+ 'Get an alert on this phone when something new arrives from your school.': 'جب آپ کے اسکول سے کچھ نیا آئے تو اس فون پر اطلاع پائیں۔',
+ 'Include late': 'تاخیر بھی شامل کریں',
+ 'New message from your school.': 'آپ کے اسکول سے نیا پیغام۔',
+ 'New messages for you on the Message Wall': 'پیغامات کی دیوار پر آپ کے لیے نئے پیغامات',
+ 'New messages on the Message Wall, for the people each message is for': 'پیغامات کی دیوار پر نئے پیغامات، ان لوگوں کے لیے جن کے لیے ہر پیغام ہے',
+ 'New notifications from Gibbon': 'Gibbon سے نئی اطلاعات',
+ 'New notifications in Gibbon, for everyone who gets them': 'Gibbon میں نئی اطلاعات، ہر اس شخص کے لیے جسے یہ ملتی ہیں',
+ 'No alerts are sent to phones.': 'فونز پر کوئی اطلاع نہیں بھیجی جاتی۔',
+ "Notifications for School Connect are turned off in your phone's settings. Turn them on there to get alerts.": 'آپ کے فون کی ترتیبات میں School Connect کی اطلاعات بند ہیں۔ اطلاعات پانے کے لیے انہیں '
+                                                                                                                'وہاں آن کریں۔',
+ "Once a day, to parents whose child's latest mark today is absent": 'دن میں ایک بار، ان والدین کو جن کے بچے کا آج کا آخری اندراج غیر حاضر ہے',
+ 'People who use the app get an alert on their phone. Alerts say only that something new has arrived; the details open in the app.': 'ایپ استعمال کرنے والوں کو ان کے فون پر اطلاع ملتی ہے۔ اطلاعات '
+                                                                                                                                     'میں صرف یہ بتایا جاتا ہے کہ کچھ نیا آیا ہے؛ تفصیلات ایپ میں '
+                                                                                                                                     'کھلتی ہیں۔',
+ 'Phone alerts': 'فون اطلاعات',
+ "Phone alerts aren't available for your school yet.": 'فون اطلاعات ابھی آپ کے اسکول کے لیے دستیاب نہیں۔',
+ 'School alerts': 'اسکول کی اطلاعات',
+ 'Send at': 'بھیجنے کا وقت',
+ 'The alerts task is running on your server.': 'اطلاعات کا کام آپ کے سرور پر چل رہا ہے۔',
+ "The alerts task isn't running on your server, so alerts only go out while people are using the app. School Connect's page in Gibbon shows how to set it up.": 'اطلاعات کا کام آپ کے سرور پر نہیں چل '
+                                                                                                                                                                'رہا، اس لیے اطلاعات صرف اسی وقت جاتی '
+                                                                                                                                                                'ہیں جب لوگ ایپ استعمال کر رہے ہوں۔ '
+                                                                                                                                                                'Gibbon میں School Connect کا صفحہ '
+                                                                                                                                                                'بتاتا ہے کہ اسے کیسے سیٹ کریں۔',
+ 'The last alerts could not all be sent: {error}': 'آخری تمام اطلاعات نہیں بھیجی جا سکیں: {error}',
+ 'Turn on alerts': 'اطلاعات آن کریں',
+ 'When your child is marked absent': 'جب آپ کے بچے کو غیر حاضر لگایا جائے',
+ "Your school hasn't turned on phone alerts.": 'آپ کے اسکول نے ابھی فون اطلاعات آن نہیں کیں۔'}
 
 P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل ہو گیا', 'آج کے تمام {count} پیریڈ مکمل ہو گئے'),
  'At least {count} character': ('کم از کم {count} حرف', 'کم از کم {count} حروف'),
@@ -1418,7 +1451,9 @@ P = {'All {count} class done for today': ('آج کا {count} پیریڈ مکمل
  '{count} parent': ('{count} والد/والدہ', '{count} والدین'),
  '{count} student this year is not in a family, so their parents are not counted.': ('اس سال کا {count} طالب علم کسی خاندان میں نہیں، اس لیے اس کے والدین شمار نہیں کیے گئے۔',
                                                                                      'اس سال کے {count} طلبہ کسی خاندان میں نہیں، اس لیے ان کے والدین شمار نہیں کیے گئے۔'),
- 'at least {count} character': ('کم از کم {count} حرف', 'کم از کم {count} حروف')}
+ 'at least {count} character': ('کم از کم {count} حرف', 'کم از کم {count} حروف'),
+ 'You have {count} new notification.': ('آپ کے لیے {count} نئی اطلاع ہے۔', 'آپ کے لیے {count} نئی اطلاعات ہیں۔'),
+ 'Attendance update for your child.': ('آپ کے بچے کی حاضری کی تازہ کاری۔', 'آپ کے بچوں کی حاضری کی تازہ کاری۔')}
 
 EXTRA = {'Present - Late': 'حاضر - دیر سے', 'Present - Offsite': 'حاضر - اسکول سے باہر',
          'Formative': 'تشکیلی', 'Summative': 'مجموعی', 'Not Classified': 'غیر درجہ بند'}

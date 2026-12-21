@@ -1247,7 +1247,40 @@ T = {'A punctuation mark or space': 'Un semn de punctuație sau un spațiu',
                                                                                                                                                'contacteze tieku@highpointedu.com pentru a continua.',
  "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect nu este activ în prezent pentru această '
                                                                                                                                              'școală. Rugați administratorul Gibbon al școlii să '
-                                                                                                                                             'contacteze tieku@highpointedu.com.'}
+                                                                                                                                             'contacteze tieku@highpointedu.com.',
+ 'Absence alert to parents': 'Alertă de absență pentru părinți',
+ 'After registers are usually taken': 'După ce prezența este de obicei consemnată',
+ 'Alert text': 'Textul alertei',
+ 'Alerts say only that something new has arrived. The details open in the app.': 'Alertele spun doar că a sosit ceva nou. Detaliile se deschid în aplicație.',
+ 'Also when the latest mark is late': 'Și când ultima consemnare este întârziere',
+ 'Get an alert on this phone when something new arrives from your school.': 'Primește o alertă pe acest telefon când sosește ceva nou de la școală.',
+ 'Include late': 'Include întârzierile',
+ 'New message from your school.': 'Mesaj nou de la școală.',
+ 'New messages for you on the Message Wall': 'Mesaje noi pentru tine pe Avizier',
+ 'New messages on the Message Wall, for the people each message is for': 'Mesaje noi pe Avizier, pentru persoanele cărora le este adresat fiecare mesaj',
+ 'New notifications from Gibbon': 'Notificări noi din Gibbon',
+ 'New notifications in Gibbon, for everyone who gets them': 'Notificări noi în Gibbon, pentru toți cei care le primesc',
+ 'No alerts are sent to phones.': 'Nu se trimit alerte pe telefoane.',
+ "Notifications for School Connect are turned off in your phone's settings. Turn them on there to get alerts.": 'Notificările School Connect sunt dezactivate în setările telefonului. Activează-le '
+                                                                                                                'acolo pentru a primi alerte.',
+ "Once a day, to parents whose child's latest mark today is absent": 'O dată pe zi, părinților al căror copil are azi ca ultimă consemnare absența',
+ 'People who use the app get an alert on their phone. Alerts say only that something new has arrived; the details open in the app.': 'Cei care folosesc aplicația primesc o alertă pe telefon. '
+                                                                                                                                     'Alertele spun doar că a sosit ceva nou; detaliile se deschid în '
+                                                                                                                                     'aplicație.',
+ 'Phone alerts': 'Alerte pe telefon',
+ "Phone alerts aren't available for your school yet.": 'Alertele pe telefon nu sunt încă disponibile pentru școala ta.',
+ 'School alerts': 'Alerte de la școală',
+ 'Send at': 'Trimite la',
+ 'The alerts task is running on your server.': 'Sarcina de alerte rulează pe serverul vostru.',
+ "The alerts task isn't running on your server, so alerts only go out while people are using the app. School Connect's page in Gibbon shows how to set it up.": 'Sarcina de alerte nu rulează pe '
+                                                                                                                                                                'serverul vostru, așa că alertele '
+                                                                                                                                                                'pleacă doar cât timp cineva folosește '
+                                                                                                                                                                'aplicația. Pagina School Connect din '
+                                                                                                                                                                'Gibbon arată cum se configurează.',
+ 'The last alerts could not all be sent: {error}': 'Nu s-au putut trimite toate ultimele alerte: {error}',
+ 'Turn on alerts': 'Activează alertele',
+ 'When your child is marked absent': 'Când copilul tău este consemnat absent',
+ "Your school hasn't turned on phone alerts.": 'Școala ta nu a activat încă alertele pe telefon.'}
 
 P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cele {count} ore de azi s-au încheiat', 'Toate cele {count} de ore de azi s-au încheiat'),
  'At least {count} character': ('Cel puțin {count} caracter', 'Cel puțin {count} caractere', 'Cel puțin {count} de caractere'),
@@ -1316,7 +1349,9 @@ P = {'All {count} class done for today': ('Ora de azi s-a încheiat', 'Toate cel
  '{count} student this year is not in a family, so their parents are not counted.': ('Elevi din acest an fără familie: {count}, deci părinții lor nu sunt numărați.',
                                                                                      'Elevi din acest an fără familie: {count}, deci părinții lor nu sunt numărați.',
                                                                                      'Elevi din acest an fără familie: {count}, deci părinții lor nu sunt numărați.'),
- 'at least {count} character': ('cel puțin {count} caracter', 'cel puțin {count} caractere', 'cel puțin {count} de caractere')}
+ 'at least {count} character': ('cel puțin {count} caracter', 'cel puțin {count} caractere', 'cel puțin {count} de caractere'),
+ 'You have {count} new notification.': ('Ai {count} notificare nouă.', 'Ai {count} notificări noi.', 'Ai {count} de notificări noi.'),
+ 'Attendance update for your child.': ('Noutate privind prezența copilului tău.', 'Noutate privind prezența copiilor tăi.', 'Noutate privind prezența copiilor tăi.')}
 
 EXTRA = {'Present - Late': 'Prezent - Întârziat', 'Present - Offsite': 'Prezent - În afara școlii',
          'Formative': 'Formativă', 'Summative': 'Sumativă', 'Not Classified': 'Neclasificat'}

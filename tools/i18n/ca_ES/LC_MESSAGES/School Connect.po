@@ -74,10 +74,14 @@ msgstr ""
 msgid "A special day already exists on this date"
 msgstr "Ja hi ha un dia especial en aquesta data"
 
-#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:964
-#: lib/screens/parent_dashboard_screen.dart:250
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:1002
+#: lib/screens/parent_dashboard_screen.dart:346
 msgid "About & Privacy"
 msgstr "Informació i privadesa"
+
+#: lib/screens/admin_settings_screen.dart:322
+msgid "Absence alert to parents"
+msgstr "Avís d'absència a les famílies"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/insights_screen.dart:1442
@@ -123,6 +127,22 @@ msgstr "Defineix l'ordre de les matèries als butlletins."
 msgid "Adult settings updated"
 msgstr "S'ha actualitzat la configuració de l'adult"
 
+#: lib/screens/admin_settings_screen.dart:332
+msgid "After registers are usually taken"
+msgstr "Després que normalment es passi llista"
+
+#: lib/screens/admin_settings_screen.dart:238
+#: lib/screens/admin_settings_screen.dart:339
+msgid "Alert text"
+msgstr "Text de l'avís"
+
+#: lib/screens/phone_alerts_screen.dart:101
+msgid ""
+"Alerts say only that something new has arrived. The details open in the app."
+msgstr ""
+"Els avisos només diuen que ha arribat alguna cosa nova. Els detalls s'obren "
+"a l'aplicació."
+
 #: lib/screens/enter_marks_screen.dart:220
 msgid "All I can mark"
 msgstr "Tots els que puc qualificar"
@@ -143,11 +163,15 @@ msgid "All marks are entered in the marked columns."
 msgstr "Totes les notes estan introduïdes a les columnes completades."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1123
+#: lib/screens/dashboard_screen.dart:1161
 msgid "All {count} class done for today"
 msgid_plural "All {count} classes done for today"
 msgstr[0] "S'ha acabat la classe d'avui"
 msgstr[1] "S'han acabat les {count} classes d'avui"
+
+#: lib/screens/admin_settings_screen.dart:327
+msgid "Also when the latest mark is late"
+msgstr "També quan l'última marca és un retard"
 
 #: lib/screens/user_edit_screen.dart:141
 #: lib/screens/user_password_screen.dart:102
@@ -167,7 +191,7 @@ msgstr "Versió de l'aplicació"
 msgid "App version {version} ({build})"
 msgstr "Versió de l'app {version} ({build})"
 
-#: lib/screens/dashboard_screen.dart:966
+#: lib/screens/dashboard_screen.dart:1004
 msgid "App version, connected school and your data"
 msgstr "Versió de l'aplicació, centre connectat i les vostres dades"
 
@@ -205,7 +229,7 @@ msgstr "Assistència aquest curs"
 msgid "Attendance not taken"
 msgstr "No s'ha passat llista"
 
-#: lib/screens/dashboard_screen.dart:1184
+#: lib/screens/dashboard_screen.dart:1222
 msgid "Attendance not taken yet today"
 msgstr "Avui encara no s'ha passat llista"
 
@@ -225,6 +249,13 @@ msgstr "Assistència desada!"
 #: lib/screens/insights_screen.dart:392
 msgid "Attendance taken"
 msgstr "S'ha passat llista"
+
+#: (module api/push_lib.php) lib/screens/admin_settings_screen.dart:243
+#: lib/screens/admin_settings_screen.dart:341
+msgid "Attendance update for your child."
+msgid_plural "Attendance update for your children."
+msgstr[0] "Actualització d'assistència del teu fill o filla."
+msgstr[1] "Actualització d'assistència dels teus fills."
 
 #: lib/screens/insights_screen.dart:1229
 msgid "Average"
@@ -257,7 +288,7 @@ msgstr ""
 "Registres de comportament que heu creat per als alumnes actuals, com al "
 "mòdul Comportament de Gibbon."
 
-#: lib/screens/dashboard_screen.dart:910
+#: lib/screens/dashboard_screen.dart:948
 msgid "Browse staff profiles"
 msgstr "Consulteu els perfils del personal"
 
@@ -266,7 +297,7 @@ msgstr "Consulteu els perfils del personal"
 msgid "By Class"
 msgstr "Per classe"
 
-#: lib/screens/admin_settings_screen.dart:219
+#: lib/screens/admin_settings_screen.dart:404
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -278,11 +309,11 @@ msgstr ""
 msgid "By Date"
 msgstr "Per data"
 
-#: lib/screens/dashboard_screen.dart:1326
+#: lib/screens/dashboard_screen.dart:1364
 msgid "By class"
 msgstr "Per classe"
 
-#: lib/screens/dashboard_screen.dart:1335
+#: lib/screens/dashboard_screen.dart:1373
 msgid "By student"
 msgstr "Per alumne"
 
@@ -503,7 +534,7 @@ msgstr "No s'han pogut carregar els grups classe"
 msgid "Could not load Insights"
 msgstr "No s'han pogut carregar les estadístiques"
 
-#: lib/screens/parent_dashboard_screen.dart:389
+#: lib/screens/parent_dashboard_screen.dart:485
 msgid "Could not load activities"
 msgstr "No s'han pogut carregar les activitats"
 
@@ -668,7 +699,7 @@ msgstr "No s'han pogut carregar els missatges"
 msgid "Could not load messages."
 msgstr "No s'han pogut carregar els missatges."
 
-#: lib/screens/notifications_screen.dart:57
+#: lib/screens/notifications_screen.dart:59
 msgid "Could not load notifications"
 msgstr "No s'han pogut carregar les notificacions"
 
@@ -728,7 +759,7 @@ msgstr "No s'ha pogut carregar la llista de la classe"
 msgid "Could not load school years"
 msgstr "No s'han pogut carregar els cursos escolars"
 
-#: lib/screens/admin_settings_screen.dart:61
+#: lib/screens/admin_settings_screen.dart:75
 msgid "Could not load settings"
 msgstr "No s'ha pogut carregar la configuració"
 
@@ -776,7 +807,7 @@ msgstr "No s'ha pogut carregar l'usuari"
 msgid "Could not load users"
 msgstr "No s'han pogut carregar els usuaris"
 
-#: lib/screens/parent_dashboard_screen.dart:101
+#: lib/screens/parent_dashboard_screen.dart:187
 msgid "Could not load your children"
 msgstr "No s'han pogut carregar els vostres fills"
 
@@ -813,9 +844,9 @@ msgstr "No s'ha pogut desar l'assistència"
 msgid "Could not save for: {names}"
 msgstr "No s'ha pogut desar per a: {names}"
 
-#: lib/screens/admin_settings_screen.dart:120
-#: lib/screens/admin_settings_screen.dart:130
-#: lib/screens/admin_settings_screen.dart:152
+#: lib/screens/admin_settings_screen.dart:102
+#: lib/screens/admin_settings_screen.dart:112
+#: lib/screens/admin_settings_screen.dart:134
 msgid "Could not save setting"
 msgstr "No s'ha pogut desar la configuració"
 
@@ -914,7 +945,7 @@ msgstr "Crea la matrícula d'alumne vinculada"
 msgid "Current year"
 msgstr "Curs actual"
 
-#: lib/screens/dashboard_screen.dart:463
+#: lib/screens/dashboard_screen.dart:509
 #: lib/widgets/dashboard_home_action.dart:19
 msgid "Dashboard"
 msgstr "Inici"
@@ -1018,7 +1049,7 @@ msgstr "No s'ha trobat la matrícula"
 msgid "Enter your school's Gibbon URL to get started"
 msgstr "Escriviu l'adreça del Gibbon de la vostra escola per començar"
 
-#: lib/screens/admin_settings_screen.dart:235
+#: lib/screens/admin_settings_screen.dart:420
 msgid ""
 "Everyone who can manage modules in Gibbon gets a notification when a new "
 "School Connect module is released."
@@ -1112,6 +1143,12 @@ msgstr "Passarel·la de pagament"
 msgid "Gender *"
 msgstr "Gènere *"
 
+#: lib/screens/phone_alerts_screen.dart:84
+msgid ""
+"Get an alert on this phone when something new arrives from your school."
+msgstr ""
+"Rep un avís en aquest telèfon quan arribi alguna cosa nova de l'escola."
+
 #: lib/screens/about_screen.dart:357
 msgid ""
 "Gibbon™ is a trademark of Gibbon Education Ltd. (Hong Kong), used with "
@@ -1144,13 +1181,13 @@ msgstr ""
 msgid "Grade is not on the scale"
 msgstr "La qualificació no és a l'escala"
 
-#: lib/screens/dashboard_screen.dart:930
+#: lib/screens/dashboard_screen.dart:968
 #: lib/screens/student_grades_screen.dart:105
 #: lib/screens/student_profile_screen.dart:291
 msgid "Grades"
 msgstr "Notes"
 
-#: lib/screens/dashboard_screen.dart:1318
+#: lib/screens/dashboard_screen.dart:1356
 msgid "Grades, effort and comments for your classes"
 msgstr "Notes, esforç i comentaris de les vostres classes"
 
@@ -1222,7 +1259,11 @@ msgstr ""
 "«Entra com a usuari» necessita el mòdul School Connect 1.16.09 o posterior "
 "al servidor del centre."
 
-#: lib/screens/dashboard_screen.dart:816 lib/screens/insights_screen.dart:138
+#: lib/screens/admin_settings_screen.dart:326
+msgid "Include late"
+msgstr "Inclou els retards"
+
+#: lib/screens/dashboard_screen.dart:854 lib/screens/insights_screen.dart:138
 msgid "Insights"
 msgstr "Estadístiques"
 
@@ -1247,7 +1288,7 @@ msgstr ""
 "S'acaba al cap de 2 hores. Per tornar abans, feu servir «Torna al meu "
 "compte» a la part de dalt de la pantalla."
 
-#: lib/screens/admin_settings_screen.dart:199
+#: lib/screens/admin_settings_screen.dart:384
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -1255,11 +1296,11 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "Entra a la classe virtual"
 
-#: lib/screens/admin_settings_screen.dart:203
+#: lib/screens/admin_settings_screen.dart:388
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr "El botó «Entra a la classe virtual» s'amaga a tot arreu"
 
-#: lib/screens/admin_settings_screen.dart:202
+#: lib/screens/admin_settings_screen.dart:387
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr ""
 "El botó «Entra a la classe virtual» apareix a l'horari i al planificador"
@@ -1284,7 +1325,7 @@ msgstr "Últims 20 dies lectius"
 msgid "Last absent"
 msgstr "Última absència"
 
-#: lib/screens/dashboard_screen.dart:1117
+#: lib/screens/dashboard_screen.dart:1155
 msgid "Last class of the day"
 msgstr "Última classe del dia"
 
@@ -1354,7 +1395,7 @@ msgstr "Visible a partir del {date}"
 msgid "Live since {date}"
 msgstr "Visible des del {date}"
 
-#: lib/screens/dashboard_screen.dart:802
+#: lib/screens/dashboard_screen.dart:840
 #: lib/screens/log_behaviour_screen.dart:239
 msgid "Log Behaviour"
 msgstr "Registra comportament"
@@ -1375,11 +1416,11 @@ msgstr "Aquest compte no té permís per iniciar la sessió"
 msgid "Login not permitted for your role"
 msgstr "El vostre rol no té permís per iniciar la sessió"
 
-#: lib/screens/dashboard_screen.dart:889
+#: lib/screens/dashboard_screen.dart:927
 msgid "Manage users and school settings"
 msgstr "Gestioneu usuaris i la configuració del centre"
 
-#: lib/screens/notifications_screen.dart:119
+#: lib/screens/notifications_screen.dart:150
 msgid "Mark all read"
 msgstr "Marca-ho tot com a llegit"
 
@@ -1395,7 +1436,7 @@ msgstr "Passeu llista avui"
 msgid "Mark must be a number"
 msgstr "La nota ha de ser un nombre"
 
-#: lib/screens/notifications_screen.dart:267
+#: lib/screens/notifications_screen.dart:298
 msgid "Mark read"
 msgstr "Marca com a llegit"
 
@@ -1404,7 +1445,7 @@ msgstr "Marca com a llegit"
 msgid "Marked {date}"
 msgstr "Qualificat el {date}"
 
-#: lib/screens/dashboard_screen.dart:826
+#: lib/screens/dashboard_screen.dart:864
 #: lib/screens/master_timetable_screen.dart:117
 msgid "Master Timetable"
 msgstr "Horari general"
@@ -1433,8 +1474,8 @@ msgstr ""
 msgid "Must be unique if set"
 msgstr "Si s'indica, ha de ser únic"
 
-#: lib/screens/dashboard_screen.dart:1159
-#: lib/screens/dashboard_screen.dart:919
+#: lib/screens/dashboard_screen.dart:1197
+#: lib/screens/dashboard_screen.dart:957
 #: lib/screens/form_groups_screen.dart:55
 msgid "My Form Groups"
 msgstr "Els meus grups classe"
@@ -1452,13 +1493,35 @@ msgstr "Cal indicar el nom i el nom curt"
 msgid "Never signed in"
 msgstr "Mai no ha iniciat la sessió"
 
+#: (module api/push_lib.php)
+msgid "New message from your school."
+msgstr "Missatge nou de l'escola."
+
+#: lib/screens/phone_alerts_screen.dart:120
+msgid "New messages for you on the Message Wall"
+msgstr "Missatges nous per a tu al Tauler de missatges"
+
+#: lib/screens/admin_settings_screen.dart:320
+msgid "New messages on the Message Wall, for the people each message is for"
+msgstr ""
+"Missatges nous al Tauler de missatges, per a les persones a qui va dirigit "
+"cada missatge"
+
+#: lib/screens/phone_alerts_screen.dart:110
+msgid "New notifications from Gibbon"
+msgstr "Notificacions noves de Gibbon"
+
+#: lib/screens/admin_settings_screen.dart:317
+msgid "New notifications in Gibbon, for everyone who gets them"
+msgstr "Notificacions noves a Gibbon, per a tothom qui les rep"
+
 #: lib/screens/insights_screen.dart:2180 lib/screens/insights_screen.dart:2181
 msgid "New this year"
 msgstr "Nous aquest curs"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:152
-#: lib/screens/dashboard_screen.dart:786
+#: lib/screens/dashboard_screen.dart:824
 msgid "Next class: {class}"
 msgstr "Classe següent: {class}"
 
@@ -1490,7 +1553,7 @@ msgstr "No hi ha cap curs escolar actiu"
 msgid "No active school year found"
 msgstr "No s'ha trobat cap curs escolar actiu"
 
-#: lib/screens/parent_dashboard_screen.dart:498
+#: lib/screens/parent_dashboard_screen.dart:594
 msgid "No activities on record"
 msgstr "No hi ha activitats"
 
@@ -1505,6 +1568,10 @@ msgid ""
 msgstr ""
 "Sense publicitat, analítiques, seguiment, informes d'errors ni serveis de "
 "notificacions push. L'aplicació mai no ven ni comparteix les vostres dades."
+
+#: lib/screens/admin_settings_screen.dart:310
+msgid "No alerts are sent to phones."
+msgstr "No s'envien avisos als telèfons."
 
 #: lib/screens/insights_screen.dart:2519
 msgid "No applications for this school year yet."
@@ -1526,7 +1593,7 @@ msgstr "No s'ha trobat cap fill"
 msgid "No children linked"
 msgstr "No hi ha fills vinculats"
 
-#: lib/screens/parent_dashboard_screen.dart:272
+#: lib/screens/parent_dashboard_screen.dart:368
 msgid "No children linked to this account"
 msgstr "No hi ha fills vinculats a aquest compte"
 
@@ -1556,7 +1623,7 @@ msgstr "Cap classe coincideix amb aquest filtre."
 msgid "No classes scheduled"
 msgstr "No hi ha classes programades"
 
-#: lib/screens/dashboard_screen.dart:1087
+#: lib/screens/dashboard_screen.dart:1125
 msgid "No classes scheduled today"
 msgstr "Avui no hi ha classes programades"
 
@@ -1651,11 +1718,11 @@ msgstr "No s'ha trobat cap compte amb aquest correu de Google"
 msgid "No negative records in this period."
 msgstr "Cap registre negatiu en aquest període."
 
-#: lib/screens/notifications_screen.dart:137
+#: lib/screens/notifications_screen.dart:168
 msgid "No notifications"
 msgstr "No hi ha notificacions"
 
-#: lib/screens/admin_settings_screen.dart:236
+#: lib/screens/admin_settings_screen.dart:421
 msgid "No notifications about new School Connect module versions."
 msgstr "Sense notificacions sobre noves versions del mòdul de School Connect."
 
@@ -1732,7 +1799,7 @@ msgstr "No s'han trobat dades d'horari"
 msgid "No timetable for this day"
 msgstr "No hi ha horari per a aquest dia"
 
-#: lib/screens/dashboard_screen.dart:1081
+#: lib/screens/dashboard_screen.dart:1119
 msgid "No timetable for today"
 msgstr "Avui no hi ha horari"
 
@@ -1867,12 +1934,20 @@ msgstr "Encara res qualificat"
 msgid "Nothing scheduled"
 msgstr "No hi ha res programat"
 
-#: lib/screens/admin_settings_screen.dart:232
+#: lib/screens/phone_alerts_screen.dart:83
+msgid ""
+"Notifications for School Connect are turned off in your phone's settings. "
+"Turn them on there to get alerts."
+msgstr ""
+"Les notificacions de School Connect estan desactivades a la configuració del"
+" telèfon. Activa-les allà per rebre avisos."
+
+#: lib/screens/admin_settings_screen.dart:417
 msgid "Notify administrators about module updates"
 msgstr "Avisa els administradors de les actualitzacions del mòdul"
 
 #: lib/screens/attendance_menu_screen.dart:164
-#: lib/screens/dashboard_screen.dart:1243
+#: lib/screens/dashboard_screen.dart:1281
 #: lib/screens/facility_timetable_screen.dart:394
 msgid "Now"
 msgstr "Ara"
@@ -1880,6 +1955,12 @@ msgstr "Ara"
 #: lib/screens/user_edit_screen.dart:502
 msgid "Official Name *"
 msgstr "Nom oficial complet *"
+
+#: lib/screens/admin_settings_screen.dart:323
+msgid "Once a day, to parents whose child's latest mark today is absent"
+msgstr ""
+"Un cop al dia, a les famílies amb un fill o filla l'última marca d'avui del "
+"qual és absent"
 
 #: lib/screens/about_screen.dart:295
 msgid ""
@@ -1889,7 +1970,7 @@ msgstr ""
 "Un cop al dia, el servidor del vostre centre comunica a High Point només la "
 "seva adreça web per confirmar la subscripció. No s'envia cap dada personal."
 
-#: lib/screens/admin_settings_screen.dart:218
+#: lib/screens/admin_settings_screen.dart:403
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1944,7 +2025,7 @@ msgstr "S'obre a les"
 msgid "Other Registers"
 msgstr "Altres llistes"
 
-#: lib/screens/admin_settings_screen.dart:215
+#: lib/screens/admin_settings_screen.dart:400
 msgid "Other Registers for Administrators only"
 msgstr "Altres llistes només per a administradors"
 
@@ -2005,6 +2086,15 @@ msgstr "Les contrasenyes no coincideixen"
 msgid "Passwords must be filled in and match"
 msgstr "Cal omplir les contrasenyes i que coincideixin"
 
+#: lib/screens/admin_settings_screen.dart:309
+msgid ""
+"People who use the app get an alert on their phone. Alerts say only that "
+"something new has arrived; the details open in the app."
+msgstr ""
+"Les persones que fan servir l'aplicació reben un avís al telèfon. Els avisos"
+" només diuen que ha arribat alguna cosa nova; els detalls s'obren a "
+"l'aplicació."
+
 #: lib/screens/user_list_screen.dart:203
 msgid "Permanently delete"
 msgstr "Suprimeix definitivament"
@@ -2025,6 +2115,17 @@ msgstr "Persona *"
 #: lib/server_messages.dart:14
 msgid "Person not found"
 msgstr "No s'ha trobat la persona"
+
+#: lib/screens/admin_settings_screen.dart:305
+#: lib/screens/admin_settings_screen.dart:307
+#: lib/screens/notifications_screen.dart:142
+msgid "Phone alerts"
+msgstr "Avisos al telèfon"
+
+#: lib/screens/phone_alerts_screen.dart:73
+msgid "Phone alerts aren't available for your school yet."
+msgstr ""
+"Els avisos al telèfon encara no estan disponibles per a la teva escola."
 
 #: lib/screens/user_edit_screen.dart:390
 msgid "Please enter a Staff Type"
@@ -2091,7 +2192,7 @@ msgstr "Els contactes amb prioritat 1 sempre reben totes les comunicacions."
 msgid "Qualified"
 msgstr "Titulat"
 
-#: lib/screens/dashboard_screen.dart:846
+#: lib/screens/dashboard_screen.dart:884
 msgid "Quick Access"
 msgstr "Accés ràpid"
 
@@ -2287,11 +2388,15 @@ msgstr ""
 msgid "School URL"
 msgstr "Adreça de l'escola"
 
+#: lib/push_alerts.dart:152
+msgid "School alerts"
+msgstr "Avisos de l'escola"
+
 #: lib/server_messages.dart:14
 msgid "School year not found"
 msgstr "No s'ha trobat el curs escolar"
 
-#: lib/screens/dashboard_screen.dart:899
+#: lib/screens/dashboard_screen.dart:937
 msgid "Search and view student profiles"
 msgstr "Cerqueu i consulteu perfils dels alumnes"
 
@@ -2343,6 +2448,10 @@ msgstr "Cerca alumnes..."
 #: lib/screens/student_search_screen.dart:235
 msgid "Select Student"
 msgstr "Selecciona un alumne"
+
+#: lib/screens/admin_settings_screen.dart:331
+msgid "Send at"
+msgstr "Envia a les"
 
 #: lib/server_messages.dart:14
 msgid "Session expired, please log in again"
@@ -2483,13 +2592,13 @@ msgstr "Enviat"
 msgid "Surname *"
 msgstr "Cognoms *"
 
-#: lib/screens/dashboard_screen.dart:507
-#: lib/screens/parent_dashboard_screen.dart:237
+#: lib/screens/dashboard_screen.dart:553
+#: lib/screens/parent_dashboard_screen.dart:333
 msgid "Switch Role"
 msgstr "Canvia de rol"
 
-#: lib/screens/dashboard_screen.dart:513
-#: lib/screens/parent_dashboard_screen.dart:242
+#: lib/screens/dashboard_screen.dart:559
+#: lib/screens/parent_dashboard_screen.dart:338
 #: lib/screens/school_year_picker_screen.dart:88
 msgid "Switch School Year"
 msgstr "Canvia de curs escolar"
@@ -2505,7 +2614,7 @@ msgid "Taken"
 msgstr "Passada"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1180
+#: lib/screens/dashboard_screen.dart:1218
 msgid "Taken at {time}"
 msgstr "Passada a les {time}"
 
@@ -2563,6 +2672,20 @@ msgstr "No s'ha trobat aquest usuari."
 msgid "That username is already taken"
 msgstr "Aquest nom d'usuari ja està en ús"
 
+#: lib/screens/admin_settings_screen.dart:276
+msgid "The alerts task is running on your server."
+msgstr "La tasca d'avisos s'està executant al servidor."
+
+#: lib/screens/admin_settings_screen.dart:277
+msgid ""
+"The alerts task isn't running on your server, so alerts only go out while "
+"people are using the app. School Connect's page in Gibbon shows how to set "
+"it up."
+msgstr ""
+"La tasca d'avisos no s'està executant al servidor, de manera que els avisos "
+"només surten mentre la gent fa servir l'aplicació. La pàgina de School "
+"Connect a Gibbon explica com configurar-la."
+
 #. Keep {placeholders} exactly as they are.
 #: lib/server_messages.dart:14
 msgid "The attendance code \"{code}\" isn't available to your role."
@@ -2579,6 +2702,11 @@ msgid ""
 msgstr ""
 "La sessió com a un altre usuari ha acabat al cap de 2 hores. Torneu a ser al"
 " vostre compte."
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/admin_settings_screen.dart:286
+msgid "The last alerts could not all be sent: {error}"
+msgstr "No s'han pogut enviar tots els últims avisos: {error}"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/markbook_entry_screen.dart:712
@@ -2767,7 +2895,7 @@ msgstr[0] ""
 msgstr[1] ""
 "Marcada en {count} sol·licituds obertes (pendents o en llista d'espera)"
 
-#: lib/screens/dashboard_screen.dart:835
+#: lib/screens/dashboard_screen.dart:873
 #: lib/screens/facility_list_screen.dart:119
 msgid "Timetable by Facility"
 msgstr "Horari per aula"
@@ -2776,7 +2904,7 @@ msgstr "Horari per aula"
 msgid "Timetable not found"
 msgstr "No s'ha trobat l'horari"
 
-#: lib/screens/dashboard_screen.dart:1040
+#: lib/screens/dashboard_screen.dart:1078
 msgid "Today's Timetable"
 msgstr "Horari d'avui"
 
@@ -2793,12 +2921,12 @@ msgstr ""
 msgid "Trends"
 msgstr "Tendències"
 
-#: lib/screens/dashboard_screen.dart:615
+#: lib/screens/dashboard_screen.dart:653
 msgid "Trial access"
 msgstr "Accés de prova"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:614
+#: lib/screens/dashboard_screen.dart:652
 msgid "Trial — {count} day left"
 msgid_plural "Trial — {count} days left"
 msgstr[0] "Període de prova — queda {count} dia"
@@ -2811,6 +2939,10 @@ msgstr "Resoleu problemes veient l'aplicació com un altre usuari"
 #: lib/screens/insights_screen.dart:201
 msgid "Try Again"
 msgstr "Torneu-ho a provar"
+
+#: lib/screens/phone_alerts_screen.dart:88
+msgid "Turn on alerts"
+msgstr "Activa els avisos"
 
 #: lib/screens/student_personal_screen.dart:120
 #: lib/screens/student_profile_screen.dart:181
@@ -2879,7 +3011,7 @@ msgstr ""
 "Actualitzeu el mòdul School Connect a la versió {version} per tenir totes "
 "les funcions."
 
-#: lib/screens/admin_settings_screen.dart:228
+#: lib/screens/admin_settings_screen.dart:413
 msgid "Updates"
 msgstr "Actualitzacions"
 
@@ -2931,16 +3063,16 @@ msgstr ""
 "Classes en vídeo: les classes virtuals fan servir el servei de vídeo triat "
 "pel vostre centre (per defecte, el servei públic Jitsi Meet)"
 
-#: lib/screens/parent_dashboard_screen.dart:623
+#: lib/screens/parent_dashboard_screen.dart:719
 msgid "View Attendance"
 msgstr "Mostra l'assistència"
 
-#: lib/screens/dashboard_screen.dart:1059
-#: lib/screens/parent_dashboard_screen.dart:594
+#: lib/screens/dashboard_screen.dart:1097
+#: lib/screens/parent_dashboard_screen.dart:690
 msgid "View Full Timetable"
 msgstr "Mostra l'horari complet"
 
-#: lib/screens/parent_dashboard_screen.dart:644
+#: lib/screens/parent_dashboard_screen.dart:740
 msgid "View Grades"
 msgstr "Mostra les notes"
 
@@ -2952,7 +3084,7 @@ msgstr "Mostra el calendari de deures"
 msgid "View Timetable"
 msgstr "Mostra l'horari"
 
-#: lib/screens/dashboard_screen.dart:921
+#: lib/screens/dashboard_screen.dart:959
 msgid "View and manage Form Groups"
 msgstr "Consulteu i gestioneu els grups classe"
 
@@ -2980,11 +3112,11 @@ msgstr "Mostra els registres"
 msgid "View students in this class"
 msgstr "Mostra els alumnes d'aquesta classe"
 
-#: lib/screens/dashboard_screen.dart:932
+#: lib/screens/dashboard_screen.dart:970
 msgid "View your grades"
 msgstr "Consulteu les vostres notes"
 
-#: lib/screens/dashboard_screen.dart:950
+#: lib/screens/dashboard_screen.dart:988
 msgid "View your report cards"
 msgstr "Consulteu els vostres butlletins"
 
@@ -2993,7 +3125,7 @@ msgstr "Consulteu els vostres butlletins"
 msgid "Viewing as {name}"
 msgstr "Veient com a {name}"
 
-#: lib/screens/admin_settings_screen.dart:193
+#: lib/screens/admin_settings_screen.dart:378
 msgid "Virtual Classroom"
 msgstr "Aula virtual"
 
@@ -3010,7 +3142,7 @@ msgstr ""
 "presents o absents. No es compten els dies que l'escola és tancada."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:562
+#: lib/screens/dashboard_screen.dart:600
 msgid "Welcome, {name}!"
 msgstr "Benvingut/da, {name}!"
 
@@ -3021,6 +3153,10 @@ msgstr "Què no fa l'aplicació"
 #: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "Què desa l'aplicació en aquest dispositiu"
+
+#: lib/screens/phone_alerts_screen.dart:130
+msgid "When your child is marked absent"
+msgstr "Quan el teu fill o filla consta com a absent"
 
 #: lib/screens/insights_screen.dart:935 lib/screens/insights_screen.dart:946
 msgid "Whole School"
@@ -3126,6 +3262,13 @@ msgstr ""
 "Ja heu enviat una sol·licitud, que està pendent de revisió per part d'un "
 "administrador. Encara podeu fer canvis a continuació."
 
+#. Keep {placeholders} exactly as they are.
+#: (module api/push_lib.php)
+msgid "You have {count} new notification."
+msgid_plural "You have {count} new notifications."
+msgstr[0] "Tens {count} notificació nova."
+msgstr[1] "Tens {count} notificacions noves."
+
 #: lib/screens/login_screen.dart:144
 msgid ""
 "You're signed in, but this device couldn't save your sign-in. Please try "
@@ -3161,6 +3304,10 @@ msgstr ""
 #: lib/screens/about_screen.dart:310
 msgid "Your rights and questions"
 msgstr "Els vostres drets i preguntes"
+
+#: lib/screens/phone_alerts_screen.dart:76
+msgid "Your school hasn't turned on phone alerts."
+msgstr "La teva escola encara no ha activat els avisos al telèfon."
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:315
@@ -3263,7 +3410,7 @@ msgstr[0] "{count} absència"
 msgstr[1] "{count} absències"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1181 lib/screens/insights_screen.dart:724
+#: lib/screens/dashboard_screen.dart:1219 lib/screens/insights_screen.dart:724
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} absent"
@@ -3300,14 +3447,14 @@ msgstr[0] "{count} classe"
 msgstr[1] "{count} classes"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1119
+#: lib/screens/dashboard_screen.dart:1157
 msgid "{count} class remaining · {done} done"
 msgid_plural "{count} classes remaining · {done} done"
 msgstr[0] "Queda {count} classe · fetes: {done}"
 msgstr[1] "Queden {count} classes · fetes: {done}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1121
+#: lib/screens/dashboard_screen.dart:1159
 msgid "{count} class today"
 msgid_plural "{count} classes today"
 msgstr[0] "{count} classe avui"
@@ -3387,7 +3534,7 @@ msgstr[0] "{count} element"
 msgstr[1] "{count} elements"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1182
+#: lib/screens/dashboard_screen.dart:1220
 msgid "{count} late"
 msgid_plural "{count} late"
 msgstr[0] "{count} retard"
@@ -3409,7 +3556,7 @@ msgstr[0] "{count} nota que falta"
 msgstr[1] "{count} notes que falten"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1115
+#: lib/screens/dashboard_screen.dart:1153
 msgid "{count} more class after this · {total} today"
 msgid_plural "{count} more classes after this · {total} today"
 msgstr[0] "{count} classe més després · {total} avui"
@@ -3559,7 +3706,7 @@ msgstr[1] ""
 "compten els responsables."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:254
+#: lib/screens/notifications_screen.dart:285
 msgid "{count} time"
 msgid_plural "{count} times"
 msgstr[0] "{count} vegada"
@@ -3580,17 +3727,17 @@ msgstr[0] "{count} amb deures"
 msgstr[1] "{count} amb deures"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:101
+#: lib/screens/notifications_screen.dart:123
 msgid "{count}d ago"
 msgstr "fa {count} d"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:100
+#: lib/screens/notifications_screen.dart:122
 msgid "{count}h ago"
 msgstr "fa {count} h"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:99
+#: lib/screens/notifications_screen.dart:121
 msgid "{count}m ago"
 msgstr "fa {count} min"
 

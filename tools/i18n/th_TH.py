@@ -825,7 +825,38 @@ T = {'A punctuation mark or space': 'เครื่องหมายวรร�
                                                                                                                                                'tieku@highpointedu.com เพื่อใช้งานต่อ',
  "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'ขณะนี้ School Connect ไม่ได้เปิดใช้งานสำหรับโรงเรียนนี้ '
                                                                                                                                              'โปรดขอให้ผู้ดูแลระบบ Gibbon ของโรงเรียนติดต่อ '
-                                                                                                                                             'tieku@highpointedu.com'}
+                                                                                                                                             'tieku@highpointedu.com',
+ 'Absence alert to parents': 'การแจ้งเตือนการขาดเรียนถึงผู้ปกครอง',
+ 'After registers are usually taken': 'หลังจากปกติเช็กชื่อเสร็จแล้ว',
+ 'Alert text': 'ข้อความแจ้งเตือน',
+ 'Alerts say only that something new has arrived. The details open in the app.': 'การแจ้งเตือนจะบอกเพียงว่ามีสิ่งใหม่เข้ามา รายละเอียดจะเปิดในแอป',
+ 'Also when the latest mark is late': 'รวมถึงเมื่อบันทึกล่าสุดเป็นมาสาย',
+ 'Get an alert on this phone when something new arrives from your school.': 'รับการแจ้งเตือนบนโทรศัพท์เครื่องนี้เมื่อมีสิ่งใหม่จากโรงเรียน',
+ 'Include late': 'รวมการมาสาย',
+ 'New message from your school.': 'มีข้อความใหม่จากโรงเรียน',
+ 'New messages for you on the Message Wall': 'ข้อความใหม่สำหรับคุณบนกระดานข้อความ',
+ 'New messages on the Message Wall, for the people each message is for': 'ข้อความใหม่บนกระดานข้อความ สำหรับผู้รับของแต่ละข้อความ',
+ 'New notifications from Gibbon': 'การแจ้งเตือนใหม่จาก Gibbon',
+ 'New notifications in Gibbon, for everyone who gets them': 'การแจ้งเตือนใหม่ใน Gibbon สำหรับทุกคนที่ได้รับ',
+ 'No alerts are sent to phones.': 'ไม่มีการส่งการแจ้งเตือนไปยังโทรศัพท์',
+ "Notifications for School Connect are turned off in your phone's settings. Turn them on there to get alerts.": 'การแจ้งเตือนของ School Connect ถูกปิดอยู่ในการตั้งค่าโทรศัพท์ '
+                                                                                                                'โปรดเปิดในนั้นเพื่อรับการแจ้งเตือน',
+ "Once a day, to parents whose child's latest mark today is absent": 'วันละครั้ง ถึงผู้ปกครองที่บันทึกล่าสุดของบุตรหลานวันนี้เป็นขาดเรียน',
+ 'People who use the app get an alert on their phone. Alerts say only that something new has arrived; the details open in the app.': 'ผู้ใช้แอปจะได้รับการแจ้งเตือนบนโทรศัพท์ '
+                                                                                                                                     'การแจ้งเตือนจะบอกเพียงว่ามีสิ่งใหม่เข้ามา รายละเอียดจะเปิดในแอป',
+ 'Phone alerts': 'การแจ้งเตือนบนโทรศัพท์',
+ "Phone alerts aren't available for your school yet.": 'โรงเรียนของคุณยังใช้การแจ้งเตือนบนโทรศัพท์ไม่ได้',
+ 'School alerts': 'การแจ้งเตือนจากโรงเรียน',
+ 'Send at': 'ส่งเวลา',
+ 'The alerts task is running on your server.': 'งานแจ้งเตือนกำลังทำงานบนเซิร์ฟเวอร์ของคุณ',
+ "The alerts task isn't running on your server, so alerts only go out while people are using the app. School Connect's page in Gibbon shows how to set it up.": 'งานแจ้งเตือนไม่ได้ทำงานบนเซิร์ฟเวอร์ของคุณ '
+                                                                                                                                                                'การแจ้งเตือนจึงส่งออกเฉพาะตอนที่มีคนใช้แอปอยู่ '
+                                                                                                                                                                'หน้า School Connect ใน Gibbon '
+                                                                                                                                                                'แสดงวิธีตั้งค่า',
+ 'The last alerts could not all be sent: {error}': 'ส่งการแจ้งเตือนล่าสุดได้ไม่ครบ: {error}',
+ 'Turn on alerts': 'เปิดการแจ้งเตือน',
+ 'When your child is marked absent': 'เมื่อบุตรหลานของคุณถูกบันทึกว่าขาดเรียน',
+ "Your school hasn't turned on phone alerts.": 'โรงเรียนของคุณยังไม่ได้เปิดการแจ้งเตือนบนโทรศัพท์'}
 
 P = {'All {count} class done for today': ('วันนี้เรียนครบทั้ง {count} คาบแล้ว',),
  'At least {count} character': ('อย่างน้อย {count} ตัวอักษร',),
@@ -884,7 +915,9 @@ P = {'All {count} class done for today': ('วันนี้เรียนค�
  '{count} family uses the app': ('ครอบครัวที่ใช้แอป {count} ครอบครัว',),
  '{count} parent': ('ผู้ปกครอง {count} คน',),
  '{count} student this year is not in a family, so their parents are not counted.': ('นักเรียนปีนี้ {count} คนไม่ได้อยู่ในครอบครัวใด จึงไม่นับผู้ปกครองของนักเรียนเหล่านี้',),
- 'at least {count} character': ('อย่างน้อย {count} ตัวอักษร',)}
+ 'at least {count} character': ('อย่างน้อย {count} ตัวอักษร',),
+ 'You have {count} new notification.': ('คุณมีการแจ้งเตือนใหม่ {count} รายการ',),
+ 'Attendance update for your child.': ('มีข้อมูลการมาเรียนของบุตรหลานของคุณ',)}
 
 EXTRA = {'Present - Late': 'มาสาย', 'Present - Offsite': 'มาเรียน - นอกสถานที่',
          'Formative': 'ระหว่างเรียน', 'Summative': 'ปลายภาค', 'Not Classified': 'ไม่ได้จัดประเภท'}

@@ -1148,7 +1148,38 @@ T = {'A punctuation mark or space': 'علامة ترقيم أو مسافة',
                                                                                                                                                'التواصل مع tieku@highpointedu.com للمتابعة.',
  "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect غير مفعّل حاليًا لهذه المدرسة. يُرجى أن '
                                                                                                                                              'تطلب من مسؤول Gibbon في مدرستك التواصل مع '
-                                                                                                                                             'tieku@highpointedu.com.'}
+                                                                                                                                             'tieku@highpointedu.com.',
+ 'Absence alert to parents': 'تنبيه الغياب لأولياء الأمور',
+ 'After registers are usually taken': 'بعد أخذ الحضور عادةً',
+ 'Alert text': 'نص التنبيه',
+ 'Alerts say only that something new has arrived. The details open in the app.': 'تقول التنبيهات فقط إن شيئًا جديدًا قد وصل. تُفتح التفاصيل في التطبيق.',
+ 'Also when the latest mark is late': 'وأيضًا عندما تكون آخر علامة تأخيرًا',
+ 'Get an alert on this phone when something new arrives from your school.': 'احصل على تنبيه على هذا الهاتف عند وصول شيء جديد من مدرستك.',
+ 'Include late': 'تضمين التأخير',
+ 'New message from your school.': 'رسالة جديدة من مدرستك.',
+ 'New messages for you on the Message Wall': 'رسائل جديدة لك على حائط الرسائل',
+ 'New messages on the Message Wall, for the people each message is for': 'رسائل جديدة على حائط الرسائل، للأشخاص الموجهة إليهم كل رسالة',
+ 'New notifications from Gibbon': 'إشعارات جديدة من Gibbon',
+ 'New notifications in Gibbon, for everyone who gets them': 'إشعارات جديدة في Gibbon، لكل من يتلقاها',
+ 'No alerts are sent to phones.': 'لا تُرسل أي تنبيهات إلى الهواتف.',
+ "Notifications for School Connect are turned off in your phone's settings. Turn them on there to get alerts.": 'الإشعارات من School Connect متوقفة في إعدادات هاتفك. شغّلها هناك لتصلك التنبيهات.',
+ "Once a day, to parents whose child's latest mark today is absent": 'مرة واحدة يوميًا، لأولياء الأمور الذين آخر علامة لطفلهم اليوم هي الغياب',
+ 'People who use the app get an alert on their phone. Alerts say only that something new has arrived; the details open in the app.': 'يتلقى مستخدمو التطبيق تنبيهًا على هواتفهم. تقول التنبيهات فقط إن '
+                                                                                                                                     'شيئًا جديدًا قد وصل؛ وتُفتح التفاصيل في التطبيق.',
+ 'Phone alerts': 'تنبيهات الهاتف',
+ "Phone alerts aren't available for your school yet.": 'تنبيهات الهاتف غير متاحة لمدرستك بعد.',
+ 'School alerts': 'تنبيهات المدرسة',
+ 'Send at': 'الإرسال في',
+ 'The alerts task is running on your server.': 'مهمة التنبيهات تعمل على الخادم الخاص بكم.',
+ "The alerts task isn't running on your server, so alerts only go out while people are using the app. School Connect's page in Gibbon shows how to set it up.": 'مهمة التنبيهات لا تعمل على الخادم '
+                                                                                                                                                                'الخاص بكم، لذا لا تُرسل التنبيهات إلا '
+                                                                                                                                                                'أثناء استخدام الأشخاص للتطبيق. تشرح '
+                                                                                                                                                                'صفحة School Connect في Gibbon كيفية '
+                                                                                                                                                                'إعدادها.',
+ 'The last alerts could not all be sent: {error}': 'تعذّر إرسال كل التنبيهات الأخيرة: {error}',
+ 'Turn on alerts': 'تشغيل التنبيهات',
+ 'When your child is marked absent': 'عند تسجيل طفلك غائبًا',
+ "Your school hasn't turned on phone alerts.": 'لم تشغّل مدرستك تنبيهات الهاتف بعد.'}
 
 P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف واحد على الأقل', 'حرفان على الأقل', '{count} أحرف على الأقل', '{count} حرفًا على الأقل', '{count} حرف على الأقل'),
  'Behaviour records saved for {count} student!': ('تم حفظ سجلات السلوك لـ {count} طالب!',
@@ -1322,7 +1353,14 @@ P = {'At least {count} character': ('{count} حرف على الأقل', 'حرف 
                                                                                      'طلاب هذا العام غير المرتبطين بعائلة: {count}، لذا لا يُحتسب والداهم.',
                                                                                      'طلاب هذا العام غير المرتبطين بعائلة: {count}، لذا لا يُحتسب والداهم.',
                                                                                      'طلاب هذا العام غير المرتبطين بعائلة: {count}، لذا لا يُحتسب والداهم.'),
- 'at least {count} character': ('{count} حرف على الأقل', 'حرف واحد على الأقل', 'حرفان على الأقل', '{count} أحرف على الأقل', '{count} حرفًا على الأقل', '{count} حرف على الأقل')}
+ 'at least {count} character': ('{count} حرف على الأقل', 'حرف واحد على الأقل', 'حرفان على الأقل', '{count} أحرف على الأقل', '{count} حرفًا على الأقل', '{count} حرف على الأقل'),
+ 'You have {count} new notification.': ('لديك {count} إشعار جديد.',
+                                        'لديك إشعار جديد واحد.',
+                                        'لديك إشعاران جديدان.',
+                                        'لديك {count} إشعارات جديدة.',
+                                        'لديك {count} إشعارًا جديدًا.',
+                                        'لديك {count} إشعار جديد.'),
+ 'Attendance update for your child.': ('تحديث الحضور لأطفالك.', 'تحديث الحضور لطفلك.', 'تحديث الحضور لطفليك.', 'تحديث الحضور لأطفالك.', 'تحديث الحضور لأطفالك.', 'تحديث الحضور لأطفالك.')}
 
 GAPS = {'Auto-Enrol Courses?': 'التسجيل التلقائي في المناهج؟',
  'Data Updates': 'تحديثات البيانات',

@@ -1126,7 +1126,40 @@ T = {'A punctuation mark or space': 'Skyrybos ženklas arba tarpas',
                                                                                                                                                'tieku@highpointedu.com, kad galėtumėte tęsti.',
  "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect šiuo metu šiai mokyklai neaktyvus. '
                                                                                                                                              'Paprašykite savo mokyklos Gibbon administratoriaus '
-                                                                                                                                             'susisiekti su tieku@highpointedu.com.'}
+                                                                                                                                             'susisiekti su tieku@highpointedu.com.',
+ 'Absence alert to parents': 'Pranešimas tėvams apie nebuvimą',
+ 'After registers are usually taken': 'Kai lankomumas paprastai jau pažymėtas',
+ 'Alert text': 'Pranešimo tekstas',
+ 'Alerts say only that something new has arrived. The details open in the app.': 'Pranešimuose tik sakoma, kad gauta kažkas nauja. Išsami informacija atsidaro programėlėje.',
+ 'Also when the latest mark is late': 'Taip pat kai paskutinė žyma – pavėlavo',
+ 'Get an alert on this phone when something new arrives from your school.': 'Gaukite pranešimą šiame telefone, kai iš mokyklos ateina kas nors nauja.',
+ 'Include late': 'Įtraukti pavėlavimus',
+ 'New message from your school.': 'Nauja žinutė iš jūsų mokyklos.',
+ 'New messages for you on the Message Wall': 'Naujos žinutės jums Žinučių lentoje',
+ 'New messages on the Message Wall, for the people each message is for': 'Naujos žinutės Žinučių lentoje – žmonėms, kuriems skirta kiekviena žinutė',
+ 'New notifications from Gibbon': 'Nauji pranešimai iš Gibbon',
+ 'New notifications in Gibbon, for everyone who gets them': 'Nauji pranešimai Gibbon – visiems, kurie juos gauna',
+ 'No alerts are sent to phones.': 'Į telefonus pranešimai nesiunčiami.',
+ "Notifications for School Connect are turned off in your phone's settings. Turn them on there to get alerts.": 'School Connect pranešimai išjungti jūsų telefono nustatymuose. Įjunkite juos ten, kad '
+                                                                                                                'gautumėte pranešimus.',
+ "Once a day, to parents whose child's latest mark today is absent": 'Kartą per dieną – tėvams, kurių vaiko paskutinė šiandienos žyma yra „neatvyko“',
+ 'People who use the app get an alert on their phone. Alerts say only that something new has arrived; the details open in the app.': 'Programėlės naudotojai gauna pranešimą į telefoną. Pranešimuose '
+                                                                                                                                     'tik sakoma, kad gauta kažkas nauja; išsami informacija atsidaro '
+                                                                                                                                     'programėlėje.',
+ 'Phone alerts': 'Pranešimai telefone',
+ "Phone alerts aren't available for your school yet.": 'Pranešimai telefone jūsų mokyklai dar neprieinami.',
+ 'School alerts': 'Mokyklos pranešimai',
+ 'Send at': 'Siųsti',
+ 'The alerts task is running on your server.': 'Pranešimų užduotis veikia jūsų serveryje.',
+ "The alerts task isn't running on your server, so alerts only go out while people are using the app. School Connect's page in Gibbon shows how to set it up.": 'Pranešimų užduotis jūsų serveryje '
+                                                                                                                                                                'neveikia, todėl pranešimai siunčiami '
+                                                                                                                                                                'tik tada, kai kas nors naudoja '
+                                                                                                                                                                'programėlę. School Connect puslapyje '
+                                                                                                                                                                'Gibbon parodyta, kaip ją nustatyti.',
+ 'The last alerts could not all be sent: {error}': 'Nepavyko išsiųsti visų paskutinių pranešimų: {error}',
+ 'Turn on alerts': 'Įjungti pranešimus',
+ 'When your child is marked absent': 'Kai jūsų vaikas pažymimas kaip neatvykęs',
+ "Your school hasn't turned on phone alerts.": 'Jūsų mokykla dar neįjungė pranešimų telefone.'}
 
 P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})', 'Visos šiandienos pamokos baigtos ({count})'),
  'At least {count} character': ('Bent {count} simbolis', 'Bent {count} simboliai', 'Bent {count} simbolių'),
@@ -1193,7 +1226,9 @@ P = {'All {count} class done for today': ('Visos šiandienos pamokos baigtos ({c
  '{count} student this year is not in a family, so their parents are not counted.': ('Šių metų mokiniai be šeimos: {count}, todėl jų tėvai neskaičiuojami.',
                                                                                      'Šių metų mokiniai be šeimos: {count}, todėl jų tėvai neskaičiuojami.',
                                                                                      'Šių metų mokiniai be šeimos: {count}, todėl jų tėvai neskaičiuojami.'),
- 'at least {count} character': ('bent {count} simbolį', 'bent {count} simbolius', 'bent {count} simbolių')}
+ 'at least {count} character': ('bent {count} simbolį', 'bent {count} simbolius', 'bent {count} simbolių'),
+ 'You have {count} new notification.': ('Turite {count} naują pranešimą.', 'Turite {count} naujus pranešimus.', 'Turite {count} naujų pranešimų.'),
+ 'Attendance update for your child.': ('Jūsų vaiko lankomumo naujiena.', 'Jūsų vaikų lankomumo naujiena.', 'Jūsų vaikų lankomumo naujiena.')}
 
 EXTRA = {'Present - Late': 'Atvyko - pavėlavo', 'Present - Offsite': 'Atvyko - ne mokykloje',
          'Formative': 'Formuojamasis', 'Summative': 'Apibendrinamasis', 'Not Classified': 'Neklasifikuota'}

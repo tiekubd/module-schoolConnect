@@ -57,9 +57,12 @@ try {
             'success'       => true,
             'notifications' => $notifications,
             'unreadCount'   => $unreadCount,
-            // Gibbon stores timestamps in the school's time zone; the app
-            // measures notification ages against this, not the phone clock.
-            'serverNow'     => gibbonConnectNow(),
+            // Gibbon writes notification timestamps with the database's
+            // NOW() (NotificationGateway), so "now" comes from the same
+            // clock; the app measures ages against this. (Module 1.16.38:
+            // was the school's time zone, which made ages wrong wherever
+            // the database runs on another zone, e.g. UTC.)
+            'serverNow'     => (string) $pdo->query('SELECT NOW()')->fetchColumn(),
         ]);
         exit;
     }

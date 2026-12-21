@@ -106,6 +106,49 @@ if (isActionAccessible($guid, $connection2, '/modules/School Connect/index.php')
         echo '<div class="message">' . __("The licence couldn't be checked just now. The app still works.") . '</div>';
     }
 
+    // Phone alerts (module 1.16.38): on or off, and whether the sender runs.
+    // See api/push_lib.php.
+    echo '<h3>' . __('Phone alerts') . '</h3>';
+    try {
+        require_once __DIR__ . '/api/push_lib.php';
+        $pushOn = gibbonConnectPushGet($connection2, 'pushEnabled', 'N') === 'Y';
+        $lastCron = (int) gibbonConnectPushGet($connection2, 'pushLastCron', '0');
+        $lastResult = json_decode(gibbonConnectPushGet($connection2, 'pushLastResult'), true);
+        $cronLine = '*/5 * * * * cd "' . __DIR__ . '/cli" && php pushAlerts.php';
+
+        if (!$pushOn) {
+            echo '<div class="message">' . __('Phone alerts are off. An administrator can turn them on in the School Connect app, under Settings › Phone alerts.') . '</div>';
+        } else {
+            gibbonConnectPushEnsureTables($connection2);
+            $devices = (int) $connection2->query("SELECT COUNT(*) FROM gibbonConnectPushDevice")->fetchColumn();
+            echo '<div class="success"><b>✓ ' . __('Phone alerts are on.') . '</b> '
+                . sprintf(__('%1$s devices are signed up for alerts.'), $devices) . '</div>';
+            $lastSend = json_decode(gibbonConnectPushGet($connection2, 'pushLastSend'), true);
+            if (is_array($lastSend)) {
+                echo '<p>' . sprintf(__('Last alerts sent: %1$s at %2$s (%3$s failed).'),
+                    (int) ($lastSend['sent'] ?? 0), htmlspecialchars((string) ($lastSend['time'] ?? '')), (int) ($lastSend['failed'] ?? 0));
+                if (!empty($lastSend['error'])) echo ' ' . htmlspecialchars((string) $lastSend['error']);
+                echo '</p>';
+            } else {
+                echo '<p>' . __('No alerts have been sent yet.') . '</p>';
+            }
+            if (is_array($lastResult) && !empty($lastResult['error'])) {
+                echo '<div class="warning">' . sprintf(__('The last alerts could not all be sent (%1$s, %2$s). The next run tries again.'),
+                    htmlspecialchars((string) ($lastResult['time'] ?? '')), htmlspecialchars((string) $lastResult['error'])) . '</div>';
+            }
+        }
+        if (time() - $lastCron < 900) {
+            echo '<p>' . sprintf(__('The alerts task last ran at %1$s.'), date('H:i', $lastCron)) . '</p>';
+        } else {
+            echo '<div class="' . ($pushOn ? 'warning' : 'message') . '">'
+                . __('For alerts to go out on time, ask whoever manages this server to run the alerts task every 5 minutes (cron):')
+                . '<br><code>' . htmlspecialchars($cronLine) . '</code><br>'
+                . __("Without it, alerts only go out when someone is using the app, so they can be late.") . '</div>';
+        }
+    } catch (Throwable $e) {
+        echo '<div class="message">' . __("The phone alerts status couldn't be read just now.") . '</div>';
+    }
+
     echo '<h3>' . __('API File Status') . '</h3>';
     echo '<table class="fullWidth colorOdd" cellspacing="0">';
     echo '<tr class="head"><td>' . __('File') . '</td><td>' . __('Status') . '</td></tr>';

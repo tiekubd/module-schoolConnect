@@ -15,7 +15,7 @@ $description = "Mobile app API for School Connect, an app for Gibbon — provide
 $entryURL    = "index.php";
 $type        = "Additional";
 $category    = "Other";
-$version     = "1.16.37"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
+$version     = "1.16.38"; // Tracks the Flutter app's marketing version (pubspec.yaml) —
                           // bump this whenever a change on the PHP side ships, matching
                           // whichever app version it was released alongside. Not every
                           // Flutter build number needs a bump here, just PHP module
@@ -394,6 +394,15 @@ $version     = "1.16.37"; // Tracks the Flutter app's marketing version (pubspec
                           // module's version (from version.php), so High Point
                           // can see which schools need an update. Nothing else
                           // is added. No schema change.
+                          //
+                          // 1.16.38: Phone alerts (api/push_lib.php): new
+                          // Gibbon notifications, new Message Wall posts and an
+                          // optional daily absence alert to parents, sent to
+                          // the app through High Point's relay. Off until a
+                          // school turns them on. Sender: cli/pushAlerts.php
+                          // (cron every 5 minutes), plus catch-up runs after
+                          // app requests. New table gibbonConnectPushDevice
+                          // (CHANGEDB.php; also created on first use).
 $author      = "Tieku Bortei-Doku / High Point Education";
 $url         = "https://highpointedu.com";
 

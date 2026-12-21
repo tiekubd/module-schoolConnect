@@ -1118,7 +1118,37 @@ T = {'A punctuation mark or space': 'סימן פיסוק או רווח',
                                                                                                                                                'בקשו ממנהל ה-Gibbon של בית הספר לפנות אל '
                                                                                                                                                'tieku@highpointedu.com כדי להמשיך.',
  "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect אינו פעיל כרגע בבית הספר הזה. בקשו ממנהל '
-                                                                                                                                             'ה-Gibbon של בית הספר לפנות אל tieku@highpointedu.com.'}
+                                                                                                                                             'ה-Gibbon של בית הספר לפנות אל tieku@highpointedu.com.',
+ 'Absence alert to parents': 'התראת היעדרות להורים',
+ 'After registers are usually taken': 'אחרי שבדרך כלל נלקחת נוכחות',
+ 'Alert text': 'נוסח ההתראה',
+ 'Alerts say only that something new has arrived. The details open in the app.': 'ההתראות אומרות רק שהגיע משהו חדש. הפרטים נפתחים באפליקציה.',
+ 'Also when the latest mark is late': 'גם כשהסימון האחרון הוא איחור',
+ 'Get an alert on this phone when something new arrives from your school.': 'קבלו התראה בטלפון הזה כשמגיע משהו חדש מבית הספר.',
+ 'Include late': 'כולל איחורים',
+ 'New message from your school.': 'הודעה חדשה מבית הספר.',
+ 'New messages for you on the Message Wall': 'הודעות חדשות עבורך בלוח ההודעות',
+ 'New messages on the Message Wall, for the people each message is for': 'הודעות חדשות בלוח ההודעות, לאנשים שכל הודעה מיועדת להם',
+ 'New notifications from Gibbon': 'התראות חדשות מ-Gibbon',
+ 'New notifications in Gibbon, for everyone who gets them': 'התראות חדשות ב-Gibbon, לכל מי שמקבל אותן',
+ 'No alerts are sent to phones.': 'לא נשלחות התראות לטלפונים.',
+ "Notifications for School Connect are turned off in your phone's settings. Turn them on there to get alerts.": 'ההתראות של School Connect כבויות בהגדרות הטלפון. הפעילו אותן שם כדי לקבל התראות.',
+ "Once a day, to parents whose child's latest mark today is absent": 'פעם ביום, להורים שהסימון האחרון של ילדם היום הוא היעדרות',
+ 'People who use the app get an alert on their phone. Alerts say only that something new has arrived; the details open in the app.': 'מי שמשתמש באפליקציה מקבל התראה בטלפון. ההתראות אומרות רק שהגיע '
+                                                                                                                                     'משהו חדש; הפרטים נפתחים באפליקציה.',
+ 'Phone alerts': 'התראות לטלפון',
+ "Phone alerts aren't available for your school yet.": 'התראות לטלפון עדיין לא זמינות לבית הספר שלך.',
+ 'School alerts': 'התראות בית הספר',
+ 'Send at': 'שליחה בשעה',
+ 'The alerts task is running on your server.': 'משימת ההתראות פועלת בשרת שלכם.',
+ "The alerts task isn't running on your server, so alerts only go out while people are using the app. School Connect's page in Gibbon shows how to set it up.": 'משימת ההתראות לא פועלת בשרת שלכם, '
+                                                                                                                                                                'ולכן התראות נשלחות רק בזמן שמשתמשים '
+                                                                                                                                                                'באפליקציה. הדף של School Connect '
+                                                                                                                                                                'ב-Gibbon מסביר איך להגדיר אותה.',
+ 'The last alerts could not all be sent: {error}': 'לא ניתן היה לשלוח את כל ההתראות האחרונות: {error}',
+ 'Turn on alerts': 'הפעלת התראות',
+ 'When your child is marked absent': 'כשילדך מסומן כנעדר',
+ "Your school hasn't turned on phone alerts.": 'בית הספר שלך עדיין לא הפעיל התראות לטלפון.'}
 
 P = {'All {count} class done for today': ('השיעור של היום הסתיים', 'כל {count} השיעורים של היום הסתיימו'),
  'At least {count} character': ('לפחות תו אחד', 'לפחות {count} תווים'),
@@ -1178,7 +1208,9 @@ P = {'All {count} class done for today': ('השיעור של היום הסתיי
  '{count} parent': ('הורים: {count}', 'הורים: {count}'),
  '{count} student this year is not in a family, so their parents are not counted.': ('תלמידי השנה שאינם במשפחה: {count}, ולכן הוריהם אינם נספרים.',
                                                                                      'תלמידי השנה שאינם במשפחה: {count}, ולכן הוריהם אינם נספרים.'),
- 'at least {count} character': ('לפחות תו אחד', 'לפחות {count} תווים')}
+ 'at least {count} character': ('לפחות תו אחד', 'לפחות {count} תווים'),
+ 'You have {count} new notification.': ('יש לך התראה חדשה אחת.', 'יש לך {count} התראות חדשות.'),
+ 'Attendance update for your child.': ('עדכון נוכחות עבור ילדך.', 'עדכון נוכחות עבור ילדיך.')}
 
 EXTRA = {'Present - Late': 'נוכחות - איחור', 'Present - Offsite': 'נוכחות - מחוץ לבית הספר',
          'Formative': 'מעצבת', 'Summative': 'מסכמת', 'Not Classified': 'לא מסווג'}

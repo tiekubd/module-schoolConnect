@@ -1108,7 +1108,40 @@ T = {'A punctuation mark or space': 'Bir noktalama işareti veya boşluk',
                                                                                                                                                'geçmesini isteyin.',
  "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect şu anda bu okul için etkin değil. Lütfen '
                                                                                                                                              'okulunuzun Gibbon yöneticisinden tieku@highpointedu.com '
-                                                                                                                                             'ile iletişime geçmesini isteyin.'}
+                                                                                                                                             'ile iletişime geçmesini isteyin.',
+ 'Absence alert to parents': 'Velilere devamsızlık uyarısı',
+ 'After registers are usually taken': 'Yoklamanın genellikle alındığı saatten sonra',
+ 'Alert text': 'Uyarı metni',
+ 'Alerts say only that something new has arrived. The details open in the app.': 'Uyarılar yalnızca yeni bir şey geldiğini söyler. Ayrıntılar uygulamada açılır.',
+ 'Also when the latest mark is late': 'Son kayıt geç olduğunda da',
+ 'Get an alert on this phone when something new arrives from your school.': 'Okulunuzdan yeni bir şey geldiğinde bu telefonda uyarı alın.',
+ 'Include late': 'Geç kalmaları da dahil et',
+ 'New message from your school.': 'Okulunuzdan yeni mesaj.',
+ 'New messages for you on the Message Wall': 'Mesaj Duvarında size yeni mesajlar',
+ 'New messages on the Message Wall, for the people each message is for': 'Mesaj Duvarında, her mesajın gönderildiği kişiler için yeni mesajlar',
+ 'New notifications from Gibbon': 'Gibbon’dan yeni bildirimler',
+ 'New notifications in Gibbon, for everyone who gets them': 'Gibbon’da, bildirimleri alan herkes için yeni bildirimler',
+ 'No alerts are sent to phones.': 'Telefonlara uyarı gönderilmiyor.',
+ "Notifications for School Connect are turned off in your phone's settings. Turn them on there to get alerts.": 'School Connect bildirimleri telefonunuzun ayarlarında kapalı. Uyarı almak için oradan '
+                                                                                                                'açın.',
+ "Once a day, to parents whose child's latest mark today is absent": 'Günde bir kez, çocuğunun bugünkü son kaydı devamsız olan velilere',
+ 'People who use the app get an alert on their phone. Alerts say only that something new has arrived; the details open in the app.': 'Uygulamayı kullananlar telefonlarına uyarı alır. Uyarılar '
+                                                                                                                                     'yalnızca yeni bir şey geldiğini söyler; ayrıntılar uygulamada '
+                                                                                                                                     'açılır.',
+ 'Phone alerts': 'Telefon uyarıları',
+ "Phone alerts aren't available for your school yet.": 'Telefon uyarıları okulunuz için henüz kullanılamıyor.',
+ 'School alerts': 'Okul uyarıları',
+ 'Send at': 'Gönderim saati',
+ 'The alerts task is running on your server.': 'Uyarı görevi sunucunuzda çalışıyor.',
+ "The alerts task isn't running on your server, so alerts only go out while people are using the app. School Connect's page in Gibbon shows how to set it up.": 'Uyarı görevi sunucunuzda çalışmıyor; '
+                                                                                                                                                                'bu yüzden uyarılar yalnızca biri '
+                                                                                                                                                                'uygulamayı kullanırken gönderilir. '
+                                                                                                                                                                'Gibbon’daki School Connect sayfası '
+                                                                                                                                                                'nasıl kurulacağını gösterir.',
+ 'The last alerts could not all be sent: {error}': 'Son uyarıların hepsi gönderilemedi: {error}',
+ 'Turn on alerts': 'Uyarıları aç',
+ 'When your child is marked absent': 'Çocuğunuz devamsız olarak işaretlendiğinde',
+ "Your school hasn't turned on phone alerts.": 'Okulunuz telefon uyarılarını henüz açmadı.'}
 
 P = {'At least {count} character': ('En az {count} karakter', 'En az {count} karakter'),
  'Behaviour records saved for {count} student!': ('{count} öğrenci için davranış kaydı kaydedildi!', '{count} öğrenci için davranış kayıtları kaydedildi!'),
@@ -1169,7 +1202,9 @@ P = {'At least {count} character': ('En az {count} karakter', 'En az {count} kar
  '{count} parent': ('{count} veli', '{count} veli'),
  '{count} student this year is not in a family, so their parents are not counted.': ('Bu yılın {count} öğrencisi hiçbir ailede değil, bu yüzden velileri sayılmıyor.',
                                                                                      'Bu yılın {count} öğrencisi hiçbir ailede değil, bu yüzden velileri sayılmıyor.'),
- 'at least {count} character': ('en az {count} karakter', 'en az {count} karakter')}
+ 'at least {count} character': ('en az {count} karakter', 'en az {count} karakter'),
+ 'You have {count} new notification.': ('{count} yeni bildiriminiz var.', '{count} yeni bildiriminiz var.'),
+ 'Attendance update for your child.': ('Çocuğunuz için yoklama güncellemesi.', 'Çocuklarınız için yoklama güncellemesi.')}
 
 EXTRA = {'Present - Late': 'Mevcut - Geç', 'Present - Offsite': 'Mevcut - Okul Dışında',
          'Formative': 'Biçimlendirici', 'Summative': 'Düzey Belirleyici', 'Not Classified': 'Sınıflandırılmamış'}

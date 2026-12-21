@@ -1243,7 +1243,39 @@ T = {'A punctuation mark or space': 'Um sinal de pontuação ou um espaço',
                                                                                                                                                'contato com tieku@highpointedu.com para continuar.',
  "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'O School Connect não está ativo para esta escola no '
                                                                                                                                              'momento. Peça ao administrador do Gibbon da sua escola '
-                                                                                                                                             'que entre em contato com tieku@highpointedu.com.'}
+                                                                                                                                             'que entre em contato com tieku@highpointedu.com.',
+ 'Absence alert to parents': 'Alerta de falta aos responsáveis',
+ 'After registers are usually taken': 'Depois que a chamada costuma ser feita',
+ 'Alert text': 'Texto do alerta',
+ 'Alerts say only that something new has arrived. The details open in the app.': 'Os alertas dizem apenas que chegou algo novo. Os detalhes abrem no app.',
+ 'Also when the latest mark is late': 'Também quando o último registro é atraso',
+ 'Get an alert on this phone when something new arrives from your school.': 'Receba um alerta neste celular quando chegar algo novo da sua escola.',
+ 'Include late': 'Incluir atrasos',
+ 'New message from your school.': 'Nova mensagem da sua escola.',
+ 'New messages for you on the Message Wall': 'Novas mensagens para você no Mural de Mensagens',
+ 'New messages on the Message Wall, for the people each message is for': 'Novas mensagens no Mural de Mensagens, para as pessoas a quem cada mensagem se destina',
+ 'New notifications from Gibbon': 'Novas notificações do Gibbon',
+ 'New notifications in Gibbon, for everyone who gets them': 'Novas notificações no Gibbon, para todos que as recebem',
+ 'No alerts are sent to phones.': 'Nenhum alerta é enviado aos celulares.',
+ "Notifications for School Connect are turned off in your phone's settings. Turn them on there to get alerts.": 'As notificações do School Connect estão desativadas nas configurações do seu celular. '
+                                                                                                                'Ative-as lá para receber alertas.',
+ "Once a day, to parents whose child's latest mark today is absent": 'Uma vez por dia, aos responsáveis cujo filho tem hoje falta como último registro',
+ 'People who use the app get an alert on their phone. Alerts say only that something new has arrived; the details open in the app.': 'Quem usa o app recebe um alerta no celular. Os alertas dizem '
+                                                                                                                                     'apenas que chegou algo novo; os detalhes abrem no app.',
+ 'Phone alerts': 'Alertas no celular',
+ "Phone alerts aren't available for your school yet.": 'Os alertas no celular ainda não estão disponíveis para a sua escola.',
+ 'School alerts': 'Alertas da escola',
+ 'Send at': 'Enviar às',
+ 'The alerts task is running on your server.': 'A tarefa de alertas está em execução no seu servidor.',
+ "The alerts task isn't running on your server, so alerts only go out while people are using the app. School Connect's page in Gibbon shows how to set it up.": 'A tarefa de alertas não está em '
+                                                                                                                                                                'execução no seu servidor, então os '
+                                                                                                                                                                'alertas só saem enquanto alguém usa o '
+                                                                                                                                                                'app. A página do School Connect no '
+                                                                                                                                                                'Gibbon mostra como configurá-la.',
+ 'The last alerts could not all be sent: {error}': 'Não foi possível enviar todos os últimos alertas: {error}',
+ 'Turn on alerts': 'Ativar alertas',
+ 'When your child is marked absent': 'Quando seu filho recebe falta',
+ "Your school hasn't turned on phone alerts.": 'Sua escola ainda não ativou os alertas no celular.'}
 
 P = {'At least {count} character': ('Pelo menos {count} caractere', 'Pelo menos {count} caracteres'),
  'Behaviour records saved for {count} student!': ('Registro de comportamento salvo para {count} aluno!', 'Registros de comportamento salvos para {count} alunos!'),
@@ -1304,7 +1336,9 @@ P = {'At least {count} character': ('Pelo menos {count} caractere', 'Pelo menos 
  '{count} parent': ('{count} responsável', '{count} responsáveis'),
  '{count} student this year is not in a family, so their parents are not counted.': ('{count} aluno deste ano não está em nenhuma família, então seus responsáveis não são contados.',
                                                                                      '{count} alunos deste ano não estão em nenhuma família, então seus responsáveis não são contados.'),
- 'at least {count} character': ('pelo menos {count} caractere', 'pelo menos {count} caracteres')}
+ 'at least {count} character': ('pelo menos {count} caractere', 'pelo menos {count} caracteres'),
+ 'You have {count} new notification.': ('Você tem {count} nova notificação.', 'Você tem {count} novas notificações.'),
+ 'Attendance update for your child.': ('Atualização de frequência do seu filho.', 'Atualização de frequência dos seus filhos.')}
 
 GAPS = {'Exclude from coverage?': 'Excluir da substituição?',
  'Impersonate User': 'Acessar como usuário',

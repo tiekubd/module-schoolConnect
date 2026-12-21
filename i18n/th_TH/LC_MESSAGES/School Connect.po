@@ -73,10 +73,14 @@ msgstr ""
 msgid "A special day already exists on this date"
 msgstr "วันนี้มีวันพิเศษอยู่แล้ว"
 
-#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:964
-#: lib/screens/parent_dashboard_screen.dart:250
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:1002
+#: lib/screens/parent_dashboard_screen.dart:346
 msgid "About & Privacy"
 msgstr "เกี่ยวกับแอปและความเป็นส่วนตัว"
+
+#: lib/screens/admin_settings_screen.dart:322
+msgid "Absence alert to parents"
+msgstr "การแจ้งเตือนการขาดเรียนถึงผู้ปกครอง"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/insights_screen.dart:1442
@@ -121,6 +125,20 @@ msgstr "กำหนดลำดับรายวิชาในรายงา
 msgid "Adult settings updated"
 msgstr "อัปเดตการตั้งค่าของผู้ใหญ่แล้ว"
 
+#: lib/screens/admin_settings_screen.dart:332
+msgid "After registers are usually taken"
+msgstr "หลังจากปกติเช็กชื่อเสร็จแล้ว"
+
+#: lib/screens/admin_settings_screen.dart:238
+#: lib/screens/admin_settings_screen.dart:339
+msgid "Alert text"
+msgstr "ข้อความแจ้งเตือน"
+
+#: lib/screens/phone_alerts_screen.dart:101
+msgid ""
+"Alerts say only that something new has arrived. The details open in the app."
+msgstr "การแจ้งเตือนจะบอกเพียงว่ามีสิ่งใหม่เข้ามา รายละเอียดจะเปิดในแอป"
+
 #: lib/screens/enter_marks_screen.dart:220
 msgid "All I can mark"
 msgstr "ทุกคนที่ฉันให้คะแนนได้"
@@ -141,10 +159,14 @@ msgid "All marks are entered in the marked columns."
 msgstr "ใส่คะแนนครบในคอลัมน์ที่เสร็จแล้ว"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1123
+#: lib/screens/dashboard_screen.dart:1161
 msgid "All {count} class done for today"
 msgid_plural "All {count} classes done for today"
 msgstr[0] "วันนี้เรียนครบทั้ง {count} คาบแล้ว"
+
+#: lib/screens/admin_settings_screen.dart:327
+msgid "Also when the latest mark is late"
+msgstr "รวมถึงเมื่อบันทึกล่าสุดเป็นมาสาย"
 
 #: lib/screens/user_edit_screen.dart:141
 #: lib/screens/user_password_screen.dart:102
@@ -164,7 +186,7 @@ msgstr "เวอร์ชันแอป"
 msgid "App version {version} ({build})"
 msgstr "แอปเวอร์ชัน {version} ({build})"
 
-#: lib/screens/dashboard_screen.dart:966
+#: lib/screens/dashboard_screen.dart:1004
 msgid "App version, connected school and your data"
 msgstr "เวอร์ชันแอป โรงเรียนที่เชื่อมต่อ และข้อมูลของคุณ"
 
@@ -201,7 +223,7 @@ msgstr "การมาเรียนปีนี้"
 msgid "Attendance not taken"
 msgstr "ยังไม่ได้เช็คชื่อ"
 
-#: lib/screens/dashboard_screen.dart:1184
+#: lib/screens/dashboard_screen.dart:1222
 msgid "Attendance not taken yet today"
 msgstr "วันนี้ยังไม่ได้เช็คชื่อ"
 
@@ -221,6 +243,12 @@ msgstr "บันทึกการมาเรียนแล้ว!"
 #: lib/screens/insights_screen.dart:392
 msgid "Attendance taken"
 msgstr "เช็คชื่อแล้ว"
+
+#: (module api/push_lib.php) lib/screens/admin_settings_screen.dart:243
+#: lib/screens/admin_settings_screen.dart:341
+msgid "Attendance update for your child."
+msgid_plural "Attendance update for your children."
+msgstr[0] "มีข้อมูลการมาเรียนของบุตรหลานของคุณ"
 
 #: lib/screens/insights_screen.dart:1229
 msgid "Average"
@@ -249,7 +277,7 @@ msgid ""
 msgstr ""
 "บันทึกพฤติกรรมที่คุณสร้างให้นักเรียนปัจจุบัน ตามโมดูลพฤติกรรมใน Gibbon"
 
-#: lib/screens/dashboard_screen.dart:910
+#: lib/screens/dashboard_screen.dart:948
 msgid "Browse staff profiles"
 msgstr "ดูโปรไฟล์บุคลากร"
 
@@ -258,7 +286,7 @@ msgstr "ดูโปรไฟล์บุคลากร"
 msgid "By Class"
 msgstr "ตามกลุ่มเรียน"
 
-#: lib/screens/admin_settings_screen.dart:219
+#: lib/screens/admin_settings_screen.dart:404
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -270,11 +298,11 @@ msgstr ""
 msgid "By Date"
 msgstr "ตามวันที่"
 
-#: lib/screens/dashboard_screen.dart:1326
+#: lib/screens/dashboard_screen.dart:1364
 msgid "By class"
 msgstr "ตามกลุ่มเรียน"
 
-#: lib/screens/dashboard_screen.dart:1335
+#: lib/screens/dashboard_screen.dart:1373
 msgid "By student"
 msgstr "ตามนักเรียน"
 
@@ -495,7 +523,7 @@ msgstr "โหลดห้องประจำชั้นไม่สำเร
 msgid "Could not load Insights"
 msgstr "โหลดสรุปข้อมูลไม่สำเร็จ"
 
-#: lib/screens/parent_dashboard_screen.dart:389
+#: lib/screens/parent_dashboard_screen.dart:485
 msgid "Could not load activities"
 msgstr "โหลดกิจกรรมไม่สำเร็จ"
 
@@ -660,7 +688,7 @@ msgstr "โหลดข้อความไม่สำเร็จ"
 msgid "Could not load messages."
 msgstr "โหลดข้อความไม่ได้"
 
-#: lib/screens/notifications_screen.dart:57
+#: lib/screens/notifications_screen.dart:59
 msgid "Could not load notifications"
 msgstr "โหลดการแจ้งเตือนไม่สำเร็จ"
 
@@ -720,7 +748,7 @@ msgstr "โหลดรายชื่อนักเรียนไม่สำ
 msgid "Could not load school years"
 msgstr "โหลดปีการศึกษาไม่สำเร็จ"
 
-#: lib/screens/admin_settings_screen.dart:61
+#: lib/screens/admin_settings_screen.dart:75
 msgid "Could not load settings"
 msgstr "โหลดการตั้งค่าไม่สำเร็จ"
 
@@ -768,7 +796,7 @@ msgstr "โหลดผู้ใช้ไม่สำเร็จ"
 msgid "Could not load users"
 msgstr "โหลดผู้ใช้ไม่สำเร็จ"
 
-#: lib/screens/parent_dashboard_screen.dart:101
+#: lib/screens/parent_dashboard_screen.dart:187
 msgid "Could not load your children"
 msgstr "โหลดข้อมูลบุตรของคุณไม่สำเร็จ"
 
@@ -805,9 +833,9 @@ msgstr "บันทึกการเช็คชื่อไม่สำเร
 msgid "Could not save for: {names}"
 msgstr "บันทึกไม่สำเร็จสำหรับ: {names}"
 
-#: lib/screens/admin_settings_screen.dart:120
-#: lib/screens/admin_settings_screen.dart:130
-#: lib/screens/admin_settings_screen.dart:152
+#: lib/screens/admin_settings_screen.dart:102
+#: lib/screens/admin_settings_screen.dart:112
+#: lib/screens/admin_settings_screen.dart:134
 msgid "Could not save setting"
 msgstr "บันทึกการตั้งค่าไม่สำเร็จ"
 
@@ -905,7 +933,7 @@ msgstr "สร้างการลงทะเบียนนักเรีย
 msgid "Current year"
 msgstr "ปีปัจจุบัน"
 
-#: lib/screens/dashboard_screen.dart:463
+#: lib/screens/dashboard_screen.dart:509
 #: lib/widgets/dashboard_home_action.dart:19
 msgid "Dashboard"
 msgstr "หน้าหลัก"
@@ -1005,7 +1033,7 @@ msgstr "ไม่พบการลงทะเบียน"
 msgid "Enter your school's Gibbon URL to get started"
 msgstr "ป้อนที่อยู่ Gibbon ของโรงเรียนเพื่อเริ่มต้น"
 
-#: lib/screens/admin_settings_screen.dart:235
+#: lib/screens/admin_settings_screen.dart:420
 msgid ""
 "Everyone who can manage modules in Gibbon gets a notification when a new "
 "School Connect module is released."
@@ -1097,6 +1125,11 @@ msgstr "ผู้ให้บริการชำระเงิน"
 msgid "Gender *"
 msgstr "เพศ *"
 
+#: lib/screens/phone_alerts_screen.dart:84
+msgid ""
+"Get an alert on this phone when something new arrives from your school."
+msgstr "รับการแจ้งเตือนบนโทรศัพท์เครื่องนี้เมื่อมีสิ่งใหม่จากโรงเรียน"
+
 #: lib/screens/about_screen.dart:357
 msgid ""
 "Gibbon™ is a trademark of Gibbon Education Ltd. (Hong Kong), used with "
@@ -1126,13 +1159,13 @@ msgstr "เข้าสู่ระบบด้วย Google บนอุปก�
 msgid "Grade is not on the scale"
 msgstr "เกรดไม่อยู่ในเกณฑ์"
 
-#: lib/screens/dashboard_screen.dart:930
+#: lib/screens/dashboard_screen.dart:968
 #: lib/screens/student_grades_screen.dart:105
 #: lib/screens/student_profile_screen.dart:291
 msgid "Grades"
 msgstr "คะแนน"
 
-#: lib/screens/dashboard_screen.dart:1318
+#: lib/screens/dashboard_screen.dart:1356
 msgid "Grades, effort and comments for your classes"
 msgstr "คะแนน ความพยายาม และความคิดเห็นของกลุ่มเรียนของคุณ"
 
@@ -1200,7 +1233,11 @@ msgstr ""
 "การเข้าสู่ระบบในฐานะผู้ใช้อื่นต้องใช้โมดูล School Connect เวอร์ชัน 1.16.09 "
 "ขึ้นไปบนเซิร์ฟเวอร์ของโรงเรียน"
 
-#: lib/screens/dashboard_screen.dart:816 lib/screens/insights_screen.dart:138
+#: lib/screens/admin_settings_screen.dart:326
+msgid "Include late"
+msgstr "รวมการมาสาย"
+
+#: lib/screens/dashboard_screen.dart:854 lib/screens/insights_screen.dart:138
 msgid "Insights"
 msgstr "สรุปข้อมูล"
 
@@ -1225,7 +1262,7 @@ msgstr ""
 "จะสิ้นสุดหลังจาก 2 ชั่วโมง หากต้องการกลับเร็วกว่านั้น ให้กด "
 "\"กลับไปที่บัญชีของฉัน\" ที่ด้านบนของหน้าจอ"
 
-#: lib/screens/admin_settings_screen.dart:199
+#: lib/screens/admin_settings_screen.dart:384
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -1233,11 +1270,11 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "เข้าร่วมห้องเรียนออนไลน์"
 
-#: lib/screens/admin_settings_screen.dart:203
+#: lib/screens/admin_settings_screen.dart:388
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr "ซ่อนปุ่ม \"เข้าร่วมห้องเรียนออนไลน์\" ในทุกที่"
 
-#: lib/screens/admin_settings_screen.dart:202
+#: lib/screens/admin_settings_screen.dart:387
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr "แสดงปุ่ม \"เข้าร่วมห้องเรียนออนไลน์\" ในตารางเรียนและแผนการสอน"
 
@@ -1261,7 +1298,7 @@ msgstr "20 วันเรียนล่าสุด"
 msgid "Last absent"
 msgstr "ขาดเรียนล่าสุด"
 
-#: lib/screens/dashboard_screen.dart:1117
+#: lib/screens/dashboard_screen.dart:1155
 msgid "Last class of the day"
 msgstr "คาบสุดท้ายของวัน"
 
@@ -1330,7 +1367,7 @@ msgstr "แสดงตั้งแต่ {date}"
 msgid "Live since {date}"
 msgstr "แสดงตั้งแต่ {date}"
 
-#: lib/screens/dashboard_screen.dart:802
+#: lib/screens/dashboard_screen.dart:840
 #: lib/screens/log_behaviour_screen.dart:239
 msgid "Log Behaviour"
 msgstr "บันทึกพฤติกรรม"
@@ -1351,11 +1388,11 @@ msgstr "บัญชีนี้ไม่ได้รับอนุญาตใ
 msgid "Login not permitted for your role"
 msgstr "บทบาทของคุณไม่ได้รับอนุญาตให้เข้าสู่ระบบ"
 
-#: lib/screens/dashboard_screen.dart:889
+#: lib/screens/dashboard_screen.dart:927
 msgid "Manage users and school settings"
 msgstr "จัดการผู้ใช้และการตั้งค่าโรงเรียน"
 
-#: lib/screens/notifications_screen.dart:119
+#: lib/screens/notifications_screen.dart:150
 msgid "Mark all read"
 msgstr "ทำเครื่องหมายว่าอ่านทั้งหมดแล้ว"
 
@@ -1371,7 +1408,7 @@ msgstr "เช็คชื่อสำหรับวันนี้"
 msgid "Mark must be a number"
 msgstr "คะแนนต้องเป็นตัวเลข"
 
-#: lib/screens/notifications_screen.dart:267
+#: lib/screens/notifications_screen.dart:298
 msgid "Mark read"
 msgstr "ทำเครื่องหมายว่าอ่านแล้ว"
 
@@ -1380,7 +1417,7 @@ msgstr "ทำเครื่องหมายว่าอ่านแล้ว
 msgid "Marked {date}"
 msgstr "ให้คะแนนเมื่อ {date}"
 
-#: lib/screens/dashboard_screen.dart:826
+#: lib/screens/dashboard_screen.dart:864
 #: lib/screens/master_timetable_screen.dart:117
 msgid "Master Timetable"
 msgstr "ตารางเรียนรวม"
@@ -1407,8 +1444,8 @@ msgstr "มีหลายบัญชีที่ใช้อีเมล Googl
 msgid "Must be unique if set"
 msgstr "หากระบุ ต้องไม่ซ้ำกับผู้อื่น"
 
-#: lib/screens/dashboard_screen.dart:1159
-#: lib/screens/dashboard_screen.dart:919
+#: lib/screens/dashboard_screen.dart:1197
+#: lib/screens/dashboard_screen.dart:957
 #: lib/screens/form_groups_screen.dart:55
 msgid "My Form Groups"
 msgstr "ห้องประจำชั้นที่ดูแล"
@@ -1426,13 +1463,33 @@ msgstr "ต้องระบุชื่อและชื่อย่อ"
 msgid "Never signed in"
 msgstr "ไม่เคยเข้าสู่ระบบ"
 
+#: (module api/push_lib.php)
+msgid "New message from your school."
+msgstr "มีข้อความใหม่จากโรงเรียน"
+
+#: lib/screens/phone_alerts_screen.dart:120
+msgid "New messages for you on the Message Wall"
+msgstr "ข้อความใหม่สำหรับคุณบนกระดานข้อความ"
+
+#: lib/screens/admin_settings_screen.dart:320
+msgid "New messages on the Message Wall, for the people each message is for"
+msgstr "ข้อความใหม่บนกระดานข้อความ สำหรับผู้รับของแต่ละข้อความ"
+
+#: lib/screens/phone_alerts_screen.dart:110
+msgid "New notifications from Gibbon"
+msgstr "การแจ้งเตือนใหม่จาก Gibbon"
+
+#: lib/screens/admin_settings_screen.dart:317
+msgid "New notifications in Gibbon, for everyone who gets them"
+msgstr "การแจ้งเตือนใหม่ใน Gibbon สำหรับทุกคนที่ได้รับ"
+
 #: lib/screens/insights_screen.dart:2180 lib/screens/insights_screen.dart:2181
 msgid "New this year"
 msgstr "ใหม่ในปีนี้"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:152
-#: lib/screens/dashboard_screen.dart:786
+#: lib/screens/dashboard_screen.dart:824
 msgid "Next class: {class}"
 msgstr "คาบถัดไป: {class}"
 
@@ -1464,7 +1521,7 @@ msgstr "ไม่มีปีการศึกษาปัจจุบัน"
 msgid "No active school year found"
 msgstr "ไม่พบปีการศึกษาปัจจุบัน"
 
-#: lib/screens/parent_dashboard_screen.dart:498
+#: lib/screens/parent_dashboard_screen.dart:594
 msgid "No activities on record"
 msgstr "ไม่มีกิจกรรม"
 
@@ -1479,6 +1536,10 @@ msgid ""
 msgstr ""
 "ไม่มีโฆษณา ไม่มีการวิเคราะห์ข้อมูล ไม่มีการติดตาม ไม่มีการรายงานข้อขัดข้อง "
 "และไม่มีบริการแจ้งเตือนแบบพุช แอปไม่ขายหรือแบ่งปันข้อมูลของคุณ"
+
+#: lib/screens/admin_settings_screen.dart:310
+msgid "No alerts are sent to phones."
+msgstr "ไม่มีการส่งการแจ้งเตือนไปยังโทรศัพท์"
 
 #: lib/screens/insights_screen.dart:2519
 msgid "No applications for this school year yet."
@@ -1500,7 +1561,7 @@ msgstr "ไม่พบบุตร"
 msgid "No children linked"
 msgstr "ไม่มีบุตรที่เชื่อมโยง"
 
-#: lib/screens/parent_dashboard_screen.dart:272
+#: lib/screens/parent_dashboard_screen.dart:368
 msgid "No children linked to this account"
 msgstr "ไม่มีบุตรที่เชื่อมโยงกับบัญชีนี้"
 
@@ -1530,7 +1591,7 @@ msgstr "ไม่มีชั้นเรียนที่ตรงกับต
 msgid "No classes scheduled"
 msgstr "ไม่มีคาบเรียนตามตาราง"
 
-#: lib/screens/dashboard_screen.dart:1087
+#: lib/screens/dashboard_screen.dart:1125
 msgid "No classes scheduled today"
 msgstr "วันนี้ไม่มีคาบเรียนตามตาราง"
 
@@ -1625,11 +1686,11 @@ msgstr "ไม่พบบัญชีที่ตรงกับอีเมล
 msgid "No negative records in this period."
 msgstr "ไม่มีบันทึกเชิงลบในช่วงนี้"
 
-#: lib/screens/notifications_screen.dart:137
+#: lib/screens/notifications_screen.dart:168
 msgid "No notifications"
 msgstr "ไม่มีการแจ้งเตือน"
 
-#: lib/screens/admin_settings_screen.dart:236
+#: lib/screens/admin_settings_screen.dart:421
 msgid "No notifications about new School Connect module versions."
 msgstr "ไม่แจ้งเตือนเกี่ยวกับโมดูล School Connect เวอร์ชันใหม่"
 
@@ -1706,7 +1767,7 @@ msgstr "ไม่พบข้อมูลตารางเรียน"
 msgid "No timetable for this day"
 msgstr "ไม่มีตารางเรียนในวันนี้"
 
-#: lib/screens/dashboard_screen.dart:1081
+#: lib/screens/dashboard_screen.dart:1119
 msgid "No timetable for today"
 msgstr "วันนี้ไม่มีตารางเรียน"
 
@@ -1839,12 +1900,20 @@ msgstr "ยังไม่ได้ให้คะแนนเลย"
 msgid "Nothing scheduled"
 msgstr "ไม่มีกำหนดการ"
 
-#: lib/screens/admin_settings_screen.dart:232
+#: lib/screens/phone_alerts_screen.dart:83
+msgid ""
+"Notifications for School Connect are turned off in your phone's settings. "
+"Turn them on there to get alerts."
+msgstr ""
+"การแจ้งเตือนของ School Connect ถูกปิดอยู่ในการตั้งค่าโทรศัพท์ "
+"โปรดเปิดในนั้นเพื่อรับการแจ้งเตือน"
+
+#: lib/screens/admin_settings_screen.dart:417
 msgid "Notify administrators about module updates"
 msgstr "แจ้งผู้ดูแลระบบเมื่อมีการอัปเดตโมดูล"
 
 #: lib/screens/attendance_menu_screen.dart:164
-#: lib/screens/dashboard_screen.dart:1243
+#: lib/screens/dashboard_screen.dart:1281
 #: lib/screens/facility_timetable_screen.dart:394
 msgid "Now"
 msgstr "ขณะนี้"
@@ -1852,6 +1921,10 @@ msgstr "ขณะนี้"
 #: lib/screens/user_edit_screen.dart:502
 msgid "Official Name *"
 msgstr "ชื่อ-นามสกุลอย่างเป็นทางการ *"
+
+#: lib/screens/admin_settings_screen.dart:323
+msgid "Once a day, to parents whose child's latest mark today is absent"
+msgstr "วันละครั้ง ถึงผู้ปกครองที่บันทึกล่าสุดของบุตรหลานวันนี้เป็นขาดเรียน"
 
 #: lib/screens/about_screen.dart:295
 msgid ""
@@ -1862,7 +1935,7 @@ msgstr ""
 "เพียงที่อยู่เว็บไซต์ของตนเพื่อยืนยันการสมัครใช้งานของโรงเรียน "
 "ไม่มีการส่งข้อมูลส่วนบุคคลใดๆ"
 
-#: lib/screens/admin_settings_screen.dart:218
+#: lib/screens/admin_settings_screen.dart:403
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1910,7 +1983,7 @@ msgstr "เปิดเวลา"
 msgid "Other Registers"
 msgstr "การเช็คชื่ออื่นๆ"
 
-#: lib/screens/admin_settings_screen.dart:215
+#: lib/screens/admin_settings_screen.dart:400
 msgid "Other Registers for Administrators only"
 msgstr "การเช็คชื่ออื่นๆ เฉพาะผู้ดูแลระบบ"
 
@@ -1967,6 +2040,14 @@ msgstr "รหัสผ่านไม่ตรงกัน"
 msgid "Passwords must be filled in and match"
 msgstr "ต้องกรอกรหัสผ่านและต้องตรงกัน"
 
+#: lib/screens/admin_settings_screen.dart:309
+msgid ""
+"People who use the app get an alert on their phone. Alerts say only that "
+"something new has arrived; the details open in the app."
+msgstr ""
+"ผู้ใช้แอปจะได้รับการแจ้งเตือนบนโทรศัพท์ "
+"การแจ้งเตือนจะบอกเพียงว่ามีสิ่งใหม่เข้ามา รายละเอียดจะเปิดในแอป"
+
 #: lib/screens/user_list_screen.dart:203
 msgid "Permanently delete"
 msgstr "ลบถาวร"
@@ -1987,6 +2068,16 @@ msgstr "บุคคล *"
 #: lib/server_messages.dart:14
 msgid "Person not found"
 msgstr "ไม่พบบุคคล"
+
+#: lib/screens/admin_settings_screen.dart:305
+#: lib/screens/admin_settings_screen.dart:307
+#: lib/screens/notifications_screen.dart:142
+msgid "Phone alerts"
+msgstr "การแจ้งเตือนบนโทรศัพท์"
+
+#: lib/screens/phone_alerts_screen.dart:73
+msgid "Phone alerts aren't available for your school yet."
+msgstr "โรงเรียนของคุณยังใช้การแจ้งเตือนบนโทรศัพท์ไม่ได้"
 
 #: lib/screens/user_edit_screen.dart:390
 msgid "Please enter a Staff Type"
@@ -2053,7 +2144,7 @@ msgstr "ผู้ติดต่อลำดับที่ 1 จะได้ร
 msgid "Qualified"
 msgstr "ผ่านการรับรอง"
 
-#: lib/screens/dashboard_screen.dart:846
+#: lib/screens/dashboard_screen.dart:884
 msgid "Quick Access"
 msgstr "เข้าถึงด่วน"
 
@@ -2247,11 +2338,15 @@ msgstr ""
 msgid "School URL"
 msgstr "ที่อยู่ของโรงเรียน"
 
+#: lib/push_alerts.dart:152
+msgid "School alerts"
+msgstr "การแจ้งเตือนจากโรงเรียน"
+
 #: lib/server_messages.dart:14
 msgid "School year not found"
 msgstr "ไม่พบปีการศึกษา"
 
-#: lib/screens/dashboard_screen.dart:899
+#: lib/screens/dashboard_screen.dart:937
 msgid "Search and view student profiles"
 msgstr "ค้นหาและดูโปรไฟล์นักเรียน"
 
@@ -2303,6 +2398,10 @@ msgstr "ค้นหานักเรียน..."
 #: lib/screens/student_search_screen.dart:235
 msgid "Select Student"
 msgstr "เลือกนักเรียน"
+
+#: lib/screens/admin_settings_screen.dart:331
+msgid "Send at"
+msgstr "ส่งเวลา"
 
 #: lib/server_messages.dart:14
 msgid "Session expired, please log in again"
@@ -2436,13 +2535,13 @@ msgstr "ส่งแล้ว"
 msgid "Surname *"
 msgstr "นามสกุล *"
 
-#: lib/screens/dashboard_screen.dart:507
-#: lib/screens/parent_dashboard_screen.dart:237
+#: lib/screens/dashboard_screen.dart:553
+#: lib/screens/parent_dashboard_screen.dart:333
 msgid "Switch Role"
 msgstr "สลับบทบาท"
 
-#: lib/screens/dashboard_screen.dart:513
-#: lib/screens/parent_dashboard_screen.dart:242
+#: lib/screens/dashboard_screen.dart:559
+#: lib/screens/parent_dashboard_screen.dart:338
 #: lib/screens/school_year_picker_screen.dart:88
 msgid "Switch School Year"
 msgstr "สลับปีการศึกษา"
@@ -2458,7 +2557,7 @@ msgid "Taken"
 msgstr "เช็คชื่อแล้ว"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1180
+#: lib/screens/dashboard_screen.dart:1218
 msgid "Taken at {time}"
 msgstr "เช็คชื่อเมื่อ {time}"
 
@@ -2516,6 +2615,20 @@ msgstr "ไม่พบผู้ใช้นั้น"
 msgid "That username is already taken"
 msgstr "ชื่อผู้ใช้นี้มีผู้ใช้แล้ว"
 
+#: lib/screens/admin_settings_screen.dart:276
+msgid "The alerts task is running on your server."
+msgstr "งานแจ้งเตือนกำลังทำงานบนเซิร์ฟเวอร์ของคุณ"
+
+#: lib/screens/admin_settings_screen.dart:277
+msgid ""
+"The alerts task isn't running on your server, so alerts only go out while "
+"people are using the app. School Connect's page in Gibbon shows how to set "
+"it up."
+msgstr ""
+"งานแจ้งเตือนไม่ได้ทำงานบนเซิร์ฟเวอร์ของคุณ "
+"การแจ้งเตือนจึงส่งออกเฉพาะตอนที่มีคนใช้แอปอยู่ หน้า School Connect ใน Gibbon"
+" แสดงวิธีตั้งค่า"
+
 #. Keep {placeholders} exactly as they are.
 #: lib/server_messages.dart:14
 msgid "The attendance code \"{code}\" isn't available to your role."
@@ -2532,6 +2645,11 @@ msgid ""
 msgstr ""
 "การเข้าสู่ระบบในฐานะผู้ใช้อื่นสิ้นสุดหลังจาก 2 ชั่วโมง "
 "คุณกลับมาที่บัญชีของคุณแล้ว"
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/admin_settings_screen.dart:286
+msgid "The last alerts could not all be sent: {error}"
+msgstr "ส่งการแจ้งเตือนล่าสุดได้ไม่ครบ: {error}"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/markbook_entry_screen.dart:712
@@ -2706,7 +2824,7 @@ msgid "Ticked on {count} open application (Pending or Waiting List)"
 msgid_plural "Ticked on {count} open applications (Pending or Waiting List)"
 msgstr[0] "จากใบสมัครที่ยังเปิดอยู่ {count} ฉบับ (รอดำเนินการหรือรายการรอ)"
 
-#: lib/screens/dashboard_screen.dart:835
+#: lib/screens/dashboard_screen.dart:873
 #: lib/screens/facility_list_screen.dart:119
 msgid "Timetable by Facility"
 msgstr "ตารางการใช้ห้อง"
@@ -2715,7 +2833,7 @@ msgstr "ตารางการใช้ห้อง"
 msgid "Timetable not found"
 msgstr "ไม่พบตารางเรียน"
 
-#: lib/screens/dashboard_screen.dart:1040
+#: lib/screens/dashboard_screen.dart:1078
 msgid "Today's Timetable"
 msgstr "ตารางเรียนวันนี้"
 
@@ -2731,12 +2849,12 @@ msgstr ""
 msgid "Trends"
 msgstr "แนวโน้ม"
 
-#: lib/screens/dashboard_screen.dart:615
+#: lib/screens/dashboard_screen.dart:653
 msgid "Trial access"
 msgstr "สิทธิ์ทดลองใช้"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:614
+#: lib/screens/dashboard_screen.dart:652
 msgid "Trial — {count} day left"
 msgid_plural "Trial — {count} days left"
 msgstr[0] "ทดลองใช้ — เหลืออีก {count} วัน"
@@ -2748,6 +2866,10 @@ msgstr "แก้ไขปัญหาโดยดูแอปในมุมม
 #: lib/screens/insights_screen.dart:201
 msgid "Try Again"
 msgstr "ลองอีกครั้ง"
+
+#: lib/screens/phone_alerts_screen.dart:88
+msgid "Turn on alerts"
+msgstr "เปิดการแจ้งเตือน"
 
 #: lib/screens/student_personal_screen.dart:120
 #: lib/screens/student_profile_screen.dart:181
@@ -2808,7 +2930,7 @@ msgstr "อัปเดต School Connect จาก App Store หรือ Googl
 msgid "Update the School Connect module to {version} for all features."
 msgstr "อัปเดตโมดูล School Connect เป็นเวอร์ชัน {version} เพื่อใช้ทุกฟีเจอร์"
 
-#: lib/screens/admin_settings_screen.dart:228
+#: lib/screens/admin_settings_screen.dart:413
 msgid "Updates"
 msgstr "การอัปเดต"
 
@@ -2860,16 +2982,16 @@ msgstr ""
 "บทเรียนวิดีโอ: ห้องเรียนออนไลน์ใช้บริการวิดีโอที่โรงเรียนเลือก "
 "(ค่าเริ่มต้นคือบริการ Jitsi Meet สาธารณะ)"
 
-#: lib/screens/parent_dashboard_screen.dart:623
+#: lib/screens/parent_dashboard_screen.dart:719
 msgid "View Attendance"
 msgstr "ดูการมาเรียน"
 
-#: lib/screens/dashboard_screen.dart:1059
-#: lib/screens/parent_dashboard_screen.dart:594
+#: lib/screens/dashboard_screen.dart:1097
+#: lib/screens/parent_dashboard_screen.dart:690
 msgid "View Full Timetable"
 msgstr "ดูตารางเรียนทั้งหมด"
 
-#: lib/screens/parent_dashboard_screen.dart:644
+#: lib/screens/parent_dashboard_screen.dart:740
 msgid "View Grades"
 msgstr "ดูคะแนน"
 
@@ -2881,7 +3003,7 @@ msgstr "ดูปฏิทินการบ้าน"
 msgid "View Timetable"
 msgstr "ดูตารางเรียน"
 
-#: lib/screens/dashboard_screen.dart:921
+#: lib/screens/dashboard_screen.dart:959
 msgid "View and manage Form Groups"
 msgstr "ดูและจัดการห้องประจำชั้น"
 
@@ -2909,11 +3031,11 @@ msgstr "ดูบันทึก"
 msgid "View students in this class"
 msgstr "ดูนักเรียนในกลุ่มเรียนนี้"
 
-#: lib/screens/dashboard_screen.dart:932
+#: lib/screens/dashboard_screen.dart:970
 msgid "View your grades"
 msgstr "ดูคะแนนของคุณ"
 
-#: lib/screens/dashboard_screen.dart:950
+#: lib/screens/dashboard_screen.dart:988
 msgid "View your report cards"
 msgstr "ดูรายงานผลการเรียนของคุณ"
 
@@ -2922,7 +3044,7 @@ msgstr "ดูรายงานผลการเรียนของคุณ
 msgid "Viewing as {name}"
 msgstr "กำลังดูในฐานะ {name}"
 
-#: lib/screens/admin_settings_screen.dart:193
+#: lib/screens/admin_settings_screen.dart:378
 msgid "Virtual Classroom"
 msgstr "ห้องเรียนออนไลน์"
 
@@ -2940,7 +3062,7 @@ msgstr ""
 "ไม่นับวันที่โรงเรียนปิด"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:562
+#: lib/screens/dashboard_screen.dart:600
 msgid "Welcome, {name}!"
 msgstr "ยินดีต้อนรับ {name}!"
 
@@ -2951,6 +3073,10 @@ msgstr "สิ่งที่แอปไม่ทำ"
 #: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "สิ่งที่แอปเก็บไว้ในอุปกรณ์นี้"
+
+#: lib/screens/phone_alerts_screen.dart:130
+msgid "When your child is marked absent"
+msgstr "เมื่อบุตรหลานของคุณถูกบันทึกว่าขาดเรียน"
 
 #: lib/screens/insights_screen.dart:935 lib/screens/insights_screen.dart:946
 msgid "Whole School"
@@ -3053,6 +3179,12 @@ msgid ""
 "administrator. You can still make changes below."
 msgstr "คุณส่งคำขอแล้ว และกำลังรอผู้ดูแลระบบตรวจสอบ คุณยังแก้ไขด้านล่างได้"
 
+#. Keep {placeholders} exactly as they are.
+#: (module api/push_lib.php)
+msgid "You have {count} new notification."
+msgid_plural "You have {count} new notifications."
+msgstr[0] "คุณมีการแจ้งเตือนใหม่ {count} รายการ"
+
 #: lib/screens/login_screen.dart:144
 msgid ""
 "You're signed in, but this device couldn't save your sign-in. Please try "
@@ -3087,6 +3219,10 @@ msgstr ""
 #: lib/screens/about_screen.dart:310
 msgid "Your rights and questions"
 msgstr "สิทธิ์ของคุณและข้อสงสัย"
+
+#: lib/screens/phone_alerts_screen.dart:76
+msgid "Your school hasn't turned on phone alerts."
+msgstr "โรงเรียนของคุณยังไม่ได้เปิดการแจ้งเตือนบนโทรศัพท์"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:315
@@ -3185,7 +3321,7 @@ msgid_plural "{count} absences"
 msgstr[0] "ขาดเรียน {count} ครั้ง"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1181 lib/screens/insights_screen.dart:724
+#: lib/screens/dashboard_screen.dart:1219 lib/screens/insights_screen.dart:724
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "ขาด {count} คน"
@@ -3217,13 +3353,13 @@ msgid_plural "{count} classes"
 msgstr[0] "{count} กลุ่มเรียน"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1119
+#: lib/screens/dashboard_screen.dart:1157
 msgid "{count} class remaining · {done} done"
 msgid_plural "{count} classes remaining · {done} done"
 msgstr[0] "เหลืออีก {count} คาบ · เรียนแล้ว {done}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1121
+#: lib/screens/dashboard_screen.dart:1159
 msgid "{count} class today"
 msgid_plural "{count} classes today"
 msgstr[0] "วันนี้มี {count} คาบ"
@@ -3292,7 +3428,7 @@ msgid_plural "{count} items"
 msgstr[0] "{count} รายการ"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1182
+#: lib/screens/dashboard_screen.dart:1220
 msgid "{count} late"
 msgid_plural "{count} late"
 msgstr[0] "มาสาย {count} คน"
@@ -3311,7 +3447,7 @@ msgid_plural "{count} missing marks"
 msgstr[0] "คะแนนที่ขาด {count} รายการ"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1115
+#: lib/screens/dashboard_screen.dart:1153
 msgid "{count} more class after this · {total} today"
 msgid_plural "{count} more classes after this · {total} today"
 msgstr[0] "หลังจากนี้อีก {count} คาบ · วันนี้ทั้งหมด {total}"
@@ -3441,7 +3577,7 @@ msgstr[0] ""
 "จึงไม่นับผู้ปกครองของนักเรียนเหล่านี้"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:254
+#: lib/screens/notifications_screen.dart:285
 msgid "{count} time"
 msgid_plural "{count} times"
 msgstr[0] "{count} ครั้ง"
@@ -3459,17 +3595,17 @@ msgid_plural "{count} with homework"
 msgstr[0] "มีการบ้าน {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:101
+#: lib/screens/notifications_screen.dart:123
 msgid "{count}d ago"
 msgstr "{count} วันที่แล้ว"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:100
+#: lib/screens/notifications_screen.dart:122
 msgid "{count}h ago"
 msgstr "{count} ชม. ที่แล้ว"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:99
+#: lib/screens/notifications_screen.dart:121
 msgid "{count}m ago"
 msgstr "{count} นาทีที่แล้ว"
 

@@ -1209,7 +1209,40 @@ T = {'A punctuation mark or space': 'Interpunkcijski znak ili razmak',
                                                                                                                                                'nastavili.',
  "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect trenutačno nije aktivan za ovu školu. '
                                                                                                                                              'Zamolite Gibbon administratora svoje škole da se obrati '
-                                                                                                                                             'na tieku@highpointedu.com.'}
+                                                                                                                                             'na tieku@highpointedu.com.',
+ 'Absence alert to parents': 'Obavijest o izostanku roditeljima',
+ 'After registers are usually taken': 'Nakon što se prisutnost obično evidentira',
+ 'Alert text': 'Tekst obavijesti',
+ 'Alerts say only that something new has arrived. The details open in the app.': 'Obavijesti samo javljaju da je stiglo nešto novo. Pojedinosti se otvaraju u aplikaciji.',
+ 'Also when the latest mark is late': 'I kad je zadnja oznaka kašnjenje',
+ 'Get an alert on this phone when something new arrives from your school.': 'Primite obavijest na ovaj telefon kad iz škole stigne nešto novo.',
+ 'Include late': 'Uključi kašnjenja',
+ 'New message from your school.': 'Nova poruka iz vaše škole.',
+ 'New messages for you on the Message Wall': 'Nove poruke za vas na Oglasnoj ploči',
+ 'New messages on the Message Wall, for the people each message is for': 'Nove poruke na Oglasnoj ploči, za osobe kojima je pojedina poruka namijenjena',
+ 'New notifications from Gibbon': 'Nove obavijesti iz Gibbona',
+ 'New notifications in Gibbon, for everyone who gets them': 'Nove obavijesti u Gibbonu, za sve koji ih primaju',
+ 'No alerts are sent to phones.': 'Na telefone se ne šalju obavijesti.',
+ "Notifications for School Connect are turned off in your phone's settings. Turn them on there to get alerts.": 'Obavijesti za School Connect isključene su u postavkama vašeg telefona. Uključite ih '
+                                                                                                                'ondje da biste primali obavijesti.',
+ "Once a day, to parents whose child's latest mark today is absent": 'Jednom dnevno, roditeljima čije je dijete danas zadnje označeno kao odsutno',
+ 'People who use the app get an alert on their phone. Alerts say only that something new has arrived; the details open in the app.': 'Korisnici aplikacije primaju obavijest na telefon. Obavijesti '
+                                                                                                                                     'samo javljaju da je stiglo nešto novo; pojedinosti se otvaraju u '
+                                                                                                                                     'aplikaciji.',
+ 'Phone alerts': 'Obavijesti na telefonu',
+ "Phone alerts aren't available for your school yet.": 'Obavijesti na telefonu još nisu dostupne za vašu školu.',
+ 'School alerts': 'Školske obavijesti',
+ 'Send at': 'Pošalji u',
+ 'The alerts task is running on your server.': 'Zadatak obavijesti radi na vašem poslužitelju.',
+ "The alerts task isn't running on your server, so alerts only go out while people are using the app. School Connect's page in Gibbon shows how to set it up.": 'Zadatak obavijesti ne radi na vašem '
+                                                                                                                                                                'poslužitelju, pa obavijesti odlaze '
+                                                                                                                                                                'samo dok netko koristi aplikaciju. '
+                                                                                                                                                                'Stranica School Connecta u Gibbonu '
+                                                                                                                                                                'pokazuje kako ga postaviti.',
+ 'The last alerts could not all be sent: {error}': 'Nisu se mogle poslati sve zadnje obavijesti: {error}',
+ 'Turn on alerts': 'Uključi obavijesti',
+ 'When your child is marked absent': 'Kad je vaše dijete označeno kao odsutno',
+ "Your school hasn't turned on phone alerts.": 'Vaša škola još nije uključila obavijesti na telefonu.'}
 
 P = {'All {count} class done for today': ('Današnja nastava je završena ({count} sat)', 'Današnja nastava je završena ({count} sata)', 'Današnja nastava je završena ({count} sati)'),
  'At least {count} character': ('Barem {count} znak', 'Barem {count} znaka', 'Barem {count} znakova'),
@@ -1280,7 +1313,9 @@ P = {'All {count} class done for today': ('Današnja nastava je završena ({coun
  '{count} student this year is not in a family, so their parents are not counted.': ('Ovogodišnji učenici bez obitelji: {count}, pa se njihovi roditelji ne broje.',
                                                                                      'Ovogodišnji učenici bez obitelji: {count}, pa se njihovi roditelji ne broje.',
                                                                                      'Ovogodišnji učenici bez obitelji: {count}, pa se njihovi roditelji ne broje.'),
- 'at least {count} character': ('najmanje {count} znak', 'najmanje {count} znaka', 'najmanje {count} znakova')}
+ 'at least {count} character': ('najmanje {count} znak', 'najmanje {count} znaka', 'najmanje {count} znakova'),
+ 'You have {count} new notification.': ('Imate {count} novu obavijest.', 'Imate {count} nove obavijesti.', 'Imate {count} novih obavijesti.'),
+ 'Attendance update for your child.': ('Novost o prisutnosti vašeg djeteta.', 'Novost o prisutnosti vaše djece.', 'Novost o prisutnosti vaše djece.')}
 
 EXTRA = {'Present - Late': 'Prisutan - kasni', 'Present - Offsite': 'Prisutan - izvan škole',
          'Formative': 'Formativno', 'Summative': 'Sumativno', 'Not Classified': 'Nerazvrstano'}

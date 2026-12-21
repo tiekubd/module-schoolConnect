@@ -74,10 +74,14 @@ msgstr ""
 msgid "A special day already exists on this date"
 msgstr "Există deja o zi specială la această dată"
 
-#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:964
-#: lib/screens/parent_dashboard_screen.dart:250
+#: lib/screens/about_screen.dart:162 lib/screens/dashboard_screen.dart:1002
+#: lib/screens/parent_dashboard_screen.dart:346
 msgid "About & Privacy"
 msgstr "Despre aplicație și confidențialitate"
+
+#: lib/screens/admin_settings_screen.dart:322
+msgid "Absence alert to parents"
+msgstr "Alertă de absență pentru părinți"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/insights_screen.dart:1442
@@ -124,6 +128,21 @@ msgstr "Stabilește ordinea materiilor în situațiile școlare."
 msgid "Adult settings updated"
 msgstr "Setările adultului au fost actualizate"
 
+#: lib/screens/admin_settings_screen.dart:332
+msgid "After registers are usually taken"
+msgstr "După ce prezența este de obicei consemnată"
+
+#: lib/screens/admin_settings_screen.dart:238
+#: lib/screens/admin_settings_screen.dart:339
+msgid "Alert text"
+msgstr "Textul alertei"
+
+#: lib/screens/phone_alerts_screen.dart:101
+msgid ""
+"Alerts say only that something new has arrived. The details open in the app."
+msgstr ""
+"Alertele spun doar că a sosit ceva nou. Detaliile se deschid în aplicație."
+
 #: lib/screens/enter_marks_screen.dart:220
 msgid "All I can mark"
 msgstr "Toți cei pe care îi pot nota"
@@ -144,12 +163,16 @@ msgid "All marks are entered in the marked columns."
 msgstr "Toate notele sunt introduse în coloanele finalizate."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1123
+#: lib/screens/dashboard_screen.dart:1161
 msgid "All {count} class done for today"
 msgid_plural "All {count} classes done for today"
 msgstr[0] "Ora de azi s-a încheiat"
 msgstr[1] "Toate cele {count} ore de azi s-au încheiat"
 msgstr[2] "Toate cele {count} de ore de azi s-au încheiat"
+
+#: lib/screens/admin_settings_screen.dart:327
+msgid "Also when the latest mark is late"
+msgstr "Și când ultima consemnare este întârziere"
 
 #: lib/screens/user_edit_screen.dart:141
 #: lib/screens/user_password_screen.dart:102
@@ -169,7 +192,7 @@ msgstr "Versiunea aplicației"
 msgid "App version {version} ({build})"
 msgstr "Versiunea aplicației {version} ({build})"
 
-#: lib/screens/dashboard_screen.dart:966
+#: lib/screens/dashboard_screen.dart:1004
 msgid "App version, connected school and your data"
 msgstr "Versiunea aplicației, școala conectată și datele dvs."
 
@@ -212,7 +235,7 @@ msgstr "Prezența în acest an"
 msgid "Attendance not taken"
 msgstr "Prezență neluată"
 
-#: lib/screens/dashboard_screen.dart:1184
+#: lib/screens/dashboard_screen.dart:1222
 msgid "Attendance not taken yet today"
 msgstr "Prezența nu a fost încă luată astăzi"
 
@@ -232,6 +255,14 @@ msgstr "Prezența a fost salvată!"
 #: lib/screens/insights_screen.dart:392
 msgid "Attendance taken"
 msgstr "Prezență luată"
+
+#: (module api/push_lib.php) lib/screens/admin_settings_screen.dart:243
+#: lib/screens/admin_settings_screen.dart:341
+msgid "Attendance update for your child."
+msgid_plural "Attendance update for your children."
+msgstr[0] "Noutate privind prezența copilului tău."
+msgstr[1] "Noutate privind prezența copiilor tăi."
+msgstr[2] "Noutate privind prezența copiilor tăi."
 
 #: lib/screens/insights_screen.dart:1229
 msgid "Average"
@@ -265,7 +296,7 @@ msgstr ""
 "Înregistrări de comportament create de dvs. pentru elevii actuali, ca în "
 "modulul Comportament din Gibbon."
 
-#: lib/screens/dashboard_screen.dart:910
+#: lib/screens/dashboard_screen.dart:948
 msgid "Browse staff profiles"
 msgstr "Răsfoiți profilurile personalului"
 
@@ -274,7 +305,7 @@ msgstr "Răsfoiți profilurile personalului"
 msgid "By Class"
 msgstr "După grupă"
 
-#: lib/screens/admin_settings_screen.dart:219
+#: lib/screens/admin_settings_screen.dart:404
 msgid ""
 "By Class and By Form Group in View Daily Attendance follow each role's "
 "Attendance permissions, as on the website."
@@ -286,11 +317,11 @@ msgstr ""
 msgid "By Date"
 msgstr "După dată"
 
-#: lib/screens/dashboard_screen.dart:1326
+#: lib/screens/dashboard_screen.dart:1364
 msgid "By class"
 msgstr "După grupă"
 
-#: lib/screens/dashboard_screen.dart:1335
+#: lib/screens/dashboard_screen.dart:1373
 msgid "By student"
 msgstr "După elev"
 
@@ -516,7 +547,7 @@ msgstr "Nu s-au putut încărca clasele"
 msgid "Could not load Insights"
 msgstr "Nu s-au putut încărca statisticile"
 
-#: lib/screens/parent_dashboard_screen.dart:389
+#: lib/screens/parent_dashboard_screen.dart:485
 msgid "Could not load activities"
 msgstr "Nu s-au putut încărca activitățile"
 
@@ -681,7 +712,7 @@ msgstr "Nu s-au putut încărca mesajele"
 msgid "Could not load messages."
 msgstr "Nu s-au putut încărca mesajele."
 
-#: lib/screens/notifications_screen.dart:57
+#: lib/screens/notifications_screen.dart:59
 msgid "Could not load notifications"
 msgstr "Nu s-au putut încărca notificările"
 
@@ -741,7 +772,7 @@ msgstr "Nu s-a putut încărca lista"
 msgid "Could not load school years"
 msgstr "Nu s-au putut încărca anii școlari"
 
-#: lib/screens/admin_settings_screen.dart:61
+#: lib/screens/admin_settings_screen.dart:75
 msgid "Could not load settings"
 msgstr "Nu s-au putut încărca setările"
 
@@ -789,7 +820,7 @@ msgstr "Nu s-a putut încărca utilizatorul"
 msgid "Could not load users"
 msgstr "Nu s-au putut încărca utilizatorii"
 
-#: lib/screens/parent_dashboard_screen.dart:101
+#: lib/screens/parent_dashboard_screen.dart:187
 msgid "Could not load your children"
 msgstr "Nu s-au putut încărca copiii dvs."
 
@@ -826,9 +857,9 @@ msgstr "Salvarea prezenței nu a reușit"
 msgid "Could not save for: {names}"
 msgstr "Salvarea nu a reușit pentru: {names}"
 
-#: lib/screens/admin_settings_screen.dart:120
-#: lib/screens/admin_settings_screen.dart:130
-#: lib/screens/admin_settings_screen.dart:152
+#: lib/screens/admin_settings_screen.dart:102
+#: lib/screens/admin_settings_screen.dart:112
+#: lib/screens/admin_settings_screen.dart:134
 msgid "Could not save setting"
 msgstr "Salvarea setării nu a reușit"
 
@@ -927,7 +958,7 @@ msgstr "Creează înscrierea de elev asociată"
 msgid "Current year"
 msgstr "Anul curent"
 
-#: lib/screens/dashboard_screen.dart:463
+#: lib/screens/dashboard_screen.dart:509
 #: lib/widgets/dashboard_home_action.dart:19
 msgid "Dashboard"
 msgstr "Acasă"
@@ -1031,7 +1062,7 @@ msgstr "Înscrierea nu a fost găsită"
 msgid "Enter your school's Gibbon URL to get started"
 msgstr "Introduceți adresa Gibbon a școlii pentru a începe"
 
-#: lib/screens/admin_settings_screen.dart:235
+#: lib/screens/admin_settings_screen.dart:420
 msgid ""
 "Everyone who can manage modules in Gibbon gets a notification when a new "
 "School Connect module is released."
@@ -1127,6 +1158,12 @@ msgstr "Serviciu de plată"
 msgid "Gender *"
 msgstr "Sex *"
 
+#: lib/screens/phone_alerts_screen.dart:84
+msgid ""
+"Get an alert on this phone when something new arrives from your school."
+msgstr ""
+"Primește o alertă pe acest telefon când sosește ceva nou de la școală."
+
 #: lib/screens/about_screen.dart:357
 msgid ""
 "Gibbon™ is a trademark of Gibbon Education Ltd. (Hong Kong), used with "
@@ -1156,13 +1193,13 @@ msgstr "Conectarea cu Google a eșuat pe acest dispozitiv ({error})"
 msgid "Grade is not on the scale"
 msgstr "Nota nu este pe scală"
 
-#: lib/screens/dashboard_screen.dart:930
+#: lib/screens/dashboard_screen.dart:968
 #: lib/screens/student_grades_screen.dart:105
 #: lib/screens/student_profile_screen.dart:291
 msgid "Grades"
 msgstr "Note"
 
-#: lib/screens/dashboard_screen.dart:1318
+#: lib/screens/dashboard_screen.dart:1356
 msgid "Grades, effort and comments for your classes"
 msgstr "Note, efort și comentarii pentru grupele dvs."
 
@@ -1235,7 +1272,11 @@ msgstr ""
 msgid "In"
 msgstr "Prezenți"
 
-#: lib/screens/dashboard_screen.dart:816 lib/screens/insights_screen.dart:138
+#: lib/screens/admin_settings_screen.dart:326
+msgid "Include late"
+msgstr "Include întârzierile"
+
+#: lib/screens/dashboard_screen.dart:854 lib/screens/insights_screen.dart:138
 msgid "Insights"
 msgstr "Statistici"
 
@@ -1260,7 +1301,7 @@ msgstr ""
 "Se încheie după 2 ore. Pentru a reveni mai devreme, folosiți \"Înapoi la "
 "contul meu\" din partea de sus a ecranului."
 
-#: lib/screens/admin_settings_screen.dart:199
+#: lib/screens/admin_settings_screen.dart:384
 msgid "Jitsi"
 msgstr "Jitsi"
 
@@ -1268,12 +1309,12 @@ msgstr "Jitsi"
 msgid "Join Virtual Class"
 msgstr "Intră la ora online"
 
-#: lib/screens/admin_settings_screen.dart:203
+#: lib/screens/admin_settings_screen.dart:388
 msgid "Join Virtual Class is hidden everywhere it would normally appear"
 msgstr ""
 "\"Intră la ora online\" este ascuns peste tot unde ar apărea în mod normal"
 
-#: lib/screens/admin_settings_screen.dart:202
+#: lib/screens/admin_settings_screen.dart:387
 msgid "Join Virtual Class shows on the timetable and planner"
 msgstr "\"Intră la ora online\" apare în orar și în planificare"
 
@@ -1297,7 +1338,7 @@ msgstr "Ultimele 20 de zile de școală"
 msgid "Last absent"
 msgstr "Ultima absență"
 
-#: lib/screens/dashboard_screen.dart:1117
+#: lib/screens/dashboard_screen.dart:1155
 msgid "Last class of the day"
 msgstr "Ultima oră a zilei"
 
@@ -1368,7 +1409,7 @@ msgstr "Vizibil de la {date}"
 msgid "Live since {date}"
 msgstr "Vizibil din {date}"
 
-#: lib/screens/dashboard_screen.dart:802
+#: lib/screens/dashboard_screen.dart:840
 #: lib/screens/log_behaviour_screen.dart:239
 msgid "Log Behaviour"
 msgstr "Notează comportamentul"
@@ -1389,11 +1430,11 @@ msgstr "Conectarea nu este permisă pentru acest cont"
 msgid "Login not permitted for your role"
 msgstr "Conectarea nu este permisă pentru rolul dvs."
 
-#: lib/screens/dashboard_screen.dart:889
+#: lib/screens/dashboard_screen.dart:927
 msgid "Manage users and school settings"
 msgstr "Gestionați utilizatorii și setările școlii"
 
-#: lib/screens/notifications_screen.dart:119
+#: lib/screens/notifications_screen.dart:150
 msgid "Mark all read"
 msgstr "Marchează toate ca citite"
 
@@ -1409,7 +1450,7 @@ msgstr "Luați prezența pentru astăzi"
 msgid "Mark must be a number"
 msgstr "Nota trebuie să fie un număr"
 
-#: lib/screens/notifications_screen.dart:267
+#: lib/screens/notifications_screen.dart:298
 msgid "Mark read"
 msgstr "Marchează ca citit"
 
@@ -1418,7 +1459,7 @@ msgstr "Marchează ca citit"
 msgid "Marked {date}"
 msgstr "Notat pe {date}"
 
-#: lib/screens/dashboard_screen.dart:826
+#: lib/screens/dashboard_screen.dart:864
 #: lib/screens/master_timetable_screen.dart:117
 msgid "Master Timetable"
 msgstr "Orar general"
@@ -1447,8 +1488,8 @@ msgstr ""
 msgid "Must be unique if set"
 msgstr "Trebuie să fie unic, dacă este completat"
 
-#: lib/screens/dashboard_screen.dart:1159
-#: lib/screens/dashboard_screen.dart:919
+#: lib/screens/dashboard_screen.dart:1197
+#: lib/screens/dashboard_screen.dart:957
 #: lib/screens/form_groups_screen.dart:55
 msgid "My Form Groups"
 msgstr "Clasele mele"
@@ -1466,13 +1507,35 @@ msgstr "Numele și numele scurt sunt obligatorii"
 msgid "Never signed in"
 msgstr "Nu s-a conectat niciodată"
 
+#: (module api/push_lib.php)
+msgid "New message from your school."
+msgstr "Mesaj nou de la școală."
+
+#: lib/screens/phone_alerts_screen.dart:120
+msgid "New messages for you on the Message Wall"
+msgstr "Mesaje noi pentru tine pe Avizier"
+
+#: lib/screens/admin_settings_screen.dart:320
+msgid "New messages on the Message Wall, for the people each message is for"
+msgstr ""
+"Mesaje noi pe Avizier, pentru persoanele cărora le este adresat fiecare "
+"mesaj"
+
+#: lib/screens/phone_alerts_screen.dart:110
+msgid "New notifications from Gibbon"
+msgstr "Notificări noi din Gibbon"
+
+#: lib/screens/admin_settings_screen.dart:317
+msgid "New notifications in Gibbon, for everyone who gets them"
+msgstr "Notificări noi în Gibbon, pentru toți cei care le primesc"
+
 #: lib/screens/insights_screen.dart:2180 lib/screens/insights_screen.dart:2181
 msgid "New this year"
 msgstr "Noi anul acesta"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/attendance_menu_screen.dart:152
-#: lib/screens/dashboard_screen.dart:786
+#: lib/screens/dashboard_screen.dart:824
 msgid "Next class: {class}"
 msgstr "Ora următoare: {class}"
 
@@ -1504,7 +1567,7 @@ msgstr "Nu există un an școlar activ"
 msgid "No active school year found"
 msgstr "Nu s-a găsit un an școlar activ"
 
-#: lib/screens/parent_dashboard_screen.dart:498
+#: lib/screens/parent_dashboard_screen.dart:594
 msgid "No activities on record"
 msgstr "Nu există activități înregistrate"
 
@@ -1520,6 +1583,10 @@ msgstr ""
 "Fără reclame, fără analize, fără urmărire, fără rapoarte de erori și fără "
 "servicii de notificări push. Aplicația nu vinde și nu partajează niciodată "
 "datele dvs."
+
+#: lib/screens/admin_settings_screen.dart:310
+msgid "No alerts are sent to phones."
+msgstr "Nu se trimit alerte pe telefoane."
 
 #: lib/screens/insights_screen.dart:2519
 msgid "No applications for this school year yet."
@@ -1541,7 +1608,7 @@ msgstr "Nu s-au găsit copii"
 msgid "No children linked"
 msgstr "Niciun copil asociat"
 
-#: lib/screens/parent_dashboard_screen.dart:272
+#: lib/screens/parent_dashboard_screen.dart:368
 msgid "No children linked to this account"
 msgstr "Niciun copil asociat cu acest cont"
 
@@ -1571,7 +1638,7 @@ msgstr "Nicio clasă nu corespunde acestui filtru."
 msgid "No classes scheduled"
 msgstr "Nicio oră programată"
 
-#: lib/screens/dashboard_screen.dart:1087
+#: lib/screens/dashboard_screen.dart:1125
 msgid "No classes scheduled today"
 msgstr "Astăzi nu sunt ore programate"
 
@@ -1666,11 +1733,11 @@ msgstr "Nu s-a găsit niciun cont cu această adresă de e-mail Google"
 msgid "No negative records in this period."
 msgstr "Nicio înregistrare negativă în această perioadă."
 
-#: lib/screens/notifications_screen.dart:137
+#: lib/screens/notifications_screen.dart:168
 msgid "No notifications"
 msgstr "Nicio notificare"
 
-#: lib/screens/admin_settings_screen.dart:236
+#: lib/screens/admin_settings_screen.dart:421
 msgid "No notifications about new School Connect module versions."
 msgstr "Fără notificări despre versiunile noi ale modulului School Connect."
 
@@ -1747,7 +1814,7 @@ msgstr "Nu s-au găsit date de orar"
 msgid "No timetable for this day"
 msgstr "Nu există orar pentru această zi"
 
-#: lib/screens/dashboard_screen.dart:1081
+#: lib/screens/dashboard_screen.dart:1119
 msgid "No timetable for today"
 msgstr "Nu există orar pentru astăzi"
 
@@ -1882,12 +1949,20 @@ msgstr "Încă nimic notat"
 msgid "Nothing scheduled"
 msgstr "Nimic programat"
 
-#: lib/screens/admin_settings_screen.dart:232
+#: lib/screens/phone_alerts_screen.dart:83
+msgid ""
+"Notifications for School Connect are turned off in your phone's settings. "
+"Turn them on there to get alerts."
+msgstr ""
+"Notificările School Connect sunt dezactivate în setările telefonului. "
+"Activează-le acolo pentru a primi alerte."
+
+#: lib/screens/admin_settings_screen.dart:417
 msgid "Notify administrators about module updates"
 msgstr "Anunțați administratorii despre actualizările modulului"
 
 #: lib/screens/attendance_menu_screen.dart:164
-#: lib/screens/dashboard_screen.dart:1243
+#: lib/screens/dashboard_screen.dart:1281
 #: lib/screens/facility_timetable_screen.dart:394
 msgid "Now"
 msgstr "Acum"
@@ -1895,6 +1970,11 @@ msgstr "Acum"
 #: lib/screens/user_edit_screen.dart:502
 msgid "Official Name *"
 msgstr "Nume oficial *"
+
+#: lib/screens/admin_settings_screen.dart:323
+msgid "Once a day, to parents whose child's latest mark today is absent"
+msgstr ""
+"O dată pe zi, părinților al căror copil are azi ca ultimă consemnare absența"
 
 #: lib/screens/about_screen.dart:295
 msgid ""
@@ -1904,7 +1984,7 @@ msgstr ""
 "O dată pe zi, serverul școlii comunică firmei High Point doar propria adresă"
 " web, pentru a confirma abonamentul școlii. Nu se trimit date personale."
 
-#: lib/screens/admin_settings_screen.dart:218
+#: lib/screens/admin_settings_screen.dart:403
 msgid ""
 "Only Administrators see By Class and By Form Group in View Daily Attendance."
 " Permissions on the website are not changed."
@@ -1953,7 +2033,7 @@ msgstr "Se deschide la"
 msgid "Other Registers"
 msgstr "Alte cataloage"
 
-#: lib/screens/admin_settings_screen.dart:215
+#: lib/screens/admin_settings_screen.dart:400
 msgid "Other Registers for Administrators only"
 msgstr "Alte cataloage doar pentru administratori"
 
@@ -2015,6 +2095,14 @@ msgstr "Parolele nu coincid"
 msgid "Passwords must be filled in and match"
 msgstr "Parolele trebuie completate și trebuie să coincidă"
 
+#: lib/screens/admin_settings_screen.dart:309
+msgid ""
+"People who use the app get an alert on their phone. Alerts say only that "
+"something new has arrived; the details open in the app."
+msgstr ""
+"Cei care folosesc aplicația primesc o alertă pe telefon. Alertele spun doar "
+"că a sosit ceva nou; detaliile se deschid în aplicație."
+
 #: lib/screens/user_list_screen.dart:203
 msgid "Permanently delete"
 msgstr "Șterge definitiv"
@@ -2035,6 +2123,16 @@ msgstr "Persoană *"
 #: lib/server_messages.dart:14
 msgid "Person not found"
 msgstr "Persoana nu a fost găsită"
+
+#: lib/screens/admin_settings_screen.dart:305
+#: lib/screens/admin_settings_screen.dart:307
+#: lib/screens/notifications_screen.dart:142
+msgid "Phone alerts"
+msgstr "Alerte pe telefon"
+
+#: lib/screens/phone_alerts_screen.dart:73
+msgid "Phone alerts aren't available for your school yet."
+msgstr "Alertele pe telefon nu sunt încă disponibile pentru școala ta."
 
 #: lib/screens/user_edit_screen.dart:390
 msgid "Please enter a Staff Type"
@@ -2103,7 +2201,7 @@ msgstr ""
 msgid "Qualified"
 msgstr "Calificat"
 
-#: lib/screens/dashboard_screen.dart:846
+#: lib/screens/dashboard_screen.dart:884
 msgid "Quick Access"
 msgstr "Acces rapid"
 
@@ -2305,11 +2403,15 @@ msgstr ""
 msgid "School URL"
 msgstr "Adresa școlii"
 
+#: lib/push_alerts.dart:152
+msgid "School alerts"
+msgstr "Alerte de la școală"
+
 #: lib/server_messages.dart:14
 msgid "School year not found"
 msgstr "Anul școlar nu a fost găsit"
 
-#: lib/screens/dashboard_screen.dart:899
+#: lib/screens/dashboard_screen.dart:937
 msgid "Search and view student profiles"
 msgstr "Căutați și vizualizați profilurile elevilor"
 
@@ -2361,6 +2463,10 @@ msgstr "Caută elevi..."
 #: lib/screens/student_search_screen.dart:235
 msgid "Select Student"
 msgstr "Selectează elevul"
+
+#: lib/screens/admin_settings_screen.dart:331
+msgid "Send at"
+msgstr "Trimite la"
 
 #: lib/server_messages.dart:14
 msgid "Session expired, please log in again"
@@ -2494,13 +2600,13 @@ msgstr "Trimis"
 msgid "Surname *"
 msgstr "Nume de familie *"
 
-#: lib/screens/dashboard_screen.dart:507
-#: lib/screens/parent_dashboard_screen.dart:237
+#: lib/screens/dashboard_screen.dart:553
+#: lib/screens/parent_dashboard_screen.dart:333
 msgid "Switch Role"
 msgstr "Schimbă rolul"
 
-#: lib/screens/dashboard_screen.dart:513
-#: lib/screens/parent_dashboard_screen.dart:242
+#: lib/screens/dashboard_screen.dart:559
+#: lib/screens/parent_dashboard_screen.dart:338
 #: lib/screens/school_year_picker_screen.dart:88
 msgid "Switch School Year"
 msgstr "Schimbă anul școlar"
@@ -2516,7 +2622,7 @@ msgid "Taken"
 msgstr "Luată"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1180
+#: lib/screens/dashboard_screen.dart:1218
 msgid "Taken at {time}"
 msgstr "Luată la {time}"
 
@@ -2574,6 +2680,20 @@ msgstr "Utilizatorul nu a fost găsit."
 msgid "That username is already taken"
 msgstr "Acest nume de utilizator este deja folosit"
 
+#: lib/screens/admin_settings_screen.dart:276
+msgid "The alerts task is running on your server."
+msgstr "Sarcina de alerte rulează pe serverul vostru."
+
+#: lib/screens/admin_settings_screen.dart:277
+msgid ""
+"The alerts task isn't running on your server, so alerts only go out while "
+"people are using the app. School Connect's page in Gibbon shows how to set "
+"it up."
+msgstr ""
+"Sarcina de alerte nu rulează pe serverul vostru, așa că alertele pleacă doar"
+" cât timp cineva folosește aplicația. Pagina School Connect din Gibbon arată"
+" cum se configurează."
+
 #. Keep {placeholders} exactly as they are.
 #: lib/server_messages.dart:14
 msgid "The attendance code \"{code}\" isn't available to your role."
@@ -2590,6 +2710,11 @@ msgid ""
 msgstr ""
 "Vizualizarea ca alt utilizator s-a încheiat după 2 ore. Sunteți din nou în "
 "contul dvs."
+
+#. Keep {placeholders} exactly as they are.
+#: lib/screens/admin_settings_screen.dart:286
+msgid "The last alerts could not all be sent: {error}"
+msgstr "Nu s-au putut trimite toate ultimele alerte: {error}"
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/markbook_entry_screen.dart:712
@@ -2793,7 +2918,7 @@ msgstr[1] ""
 msgstr[2] ""
 "Bifate în cererile deschise (în așteptare sau listă de așteptare): {count}"
 
-#: lib/screens/dashboard_screen.dart:835
+#: lib/screens/dashboard_screen.dart:873
 #: lib/screens/facility_list_screen.dart:119
 msgid "Timetable by Facility"
 msgstr "Orar pe săli"
@@ -2802,7 +2927,7 @@ msgstr "Orar pe săli"
 msgid "Timetable not found"
 msgstr "Orarul nu a fost găsit"
 
-#: lib/screens/dashboard_screen.dart:1040
+#: lib/screens/dashboard_screen.dart:1078
 msgid "Today's Timetable"
 msgstr "Orarul de azi"
 
@@ -2818,12 +2943,12 @@ msgstr ""
 msgid "Trends"
 msgstr "Tendințe"
 
-#: lib/screens/dashboard_screen.dart:615
+#: lib/screens/dashboard_screen.dart:653
 msgid "Trial access"
 msgstr "Acces de probă"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:614
+#: lib/screens/dashboard_screen.dart:652
 msgid "Trial — {count} day left"
 msgid_plural "Trial — {count} days left"
 msgstr[0] "Perioadă de probă — a mai rămas {count} zi"
@@ -2837,6 +2962,10 @@ msgstr "Depanați văzând aplicația ca alt utilizator"
 #: lib/screens/insights_screen.dart:201
 msgid "Try Again"
 msgstr "Încercați din nou"
+
+#: lib/screens/phone_alerts_screen.dart:88
+msgid "Turn on alerts"
+msgstr "Activează alertele"
 
 #: lib/screens/student_personal_screen.dart:120
 #: lib/screens/student_profile_screen.dart:181
@@ -2899,7 +3028,7 @@ msgstr ""
 "Actualizați modulul School Connect la versiunea {version} pentru toate "
 "funcțiile."
 
-#: lib/screens/admin_settings_screen.dart:228
+#: lib/screens/admin_settings_screen.dart:413
 msgid "Updates"
 msgstr "Actualizări"
 
@@ -2951,7 +3080,7 @@ msgstr ""
 "Lecții video: orele online folosesc serviciul video ales de școală (implicit"
 " serviciul public Jitsi Meet)"
 
-#: lib/screens/parent_dashboard_screen.dart:623
+#: lib/screens/parent_dashboard_screen.dart:719
 msgid "View Attendance"
 msgstr "Vezi prezența"
 
@@ -2959,12 +3088,12 @@ msgstr "Vezi prezența"
 msgid "View Daily Attendance"
 msgstr "Vizualizare prezență zilnică"
 
-#: lib/screens/dashboard_screen.dart:1059
-#: lib/screens/parent_dashboard_screen.dart:594
+#: lib/screens/dashboard_screen.dart:1097
+#: lib/screens/parent_dashboard_screen.dart:690
 msgid "View Full Timetable"
 msgstr "Vezi orarul complet"
 
-#: lib/screens/parent_dashboard_screen.dart:644
+#: lib/screens/parent_dashboard_screen.dart:740
 msgid "View Grades"
 msgstr "Vezi notele"
 
@@ -2976,7 +3105,7 @@ msgstr "Vezi calendarul temelor"
 msgid "View Timetable"
 msgstr "Vezi orarul"
 
-#: lib/screens/dashboard_screen.dart:921
+#: lib/screens/dashboard_screen.dart:959
 msgid "View and manage Form Groups"
 msgstr "Vizualizați și gestionați clasele"
 
@@ -3004,11 +3133,11 @@ msgstr "Vezi înregistrările"
 msgid "View students in this class"
 msgstr "Vizualizați elevii din această grupă"
 
-#: lib/screens/dashboard_screen.dart:932
+#: lib/screens/dashboard_screen.dart:970
 msgid "View your grades"
 msgstr "Vizualizați-vă notele"
 
-#: lib/screens/dashboard_screen.dart:950
+#: lib/screens/dashboard_screen.dart:988
 msgid "View your report cards"
 msgstr "Vizualizați-vă situațiile școlare"
 
@@ -3017,7 +3146,7 @@ msgstr "Vizualizați-vă situațiile școlare"
 msgid "Viewing as {name}"
 msgstr "Vizualizare ca {name}"
 
-#: lib/screens/admin_settings_screen.dart:193
+#: lib/screens/admin_settings_screen.dart:378
 msgid "Virtual Classroom"
 msgstr "Clasă virtuală"
 
@@ -3034,7 +3163,7 @@ msgstr ""
 "absenți. Zilele în care școala este închisă nu se iau în calcul."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:562
+#: lib/screens/dashboard_screen.dart:600
 msgid "Welcome, {name}!"
 msgstr "Bun venit, {name}!"
 
@@ -3045,6 +3174,10 @@ msgstr "Ce nu face aplicația"
 #: lib/screens/about_screen.dart:257
 msgid "What the app keeps on this device"
 msgstr "Ce păstrează aplicația pe acest dispozitiv"
+
+#: lib/screens/phone_alerts_screen.dart:130
+msgid "When your child is marked absent"
+msgstr "Când copilul tău este consemnat absent"
 
 #: lib/screens/insights_screen.dart:935 lib/screens/insights_screen.dart:946
 msgid "Whole School"
@@ -3150,6 +3283,14 @@ msgstr ""
 "Ați trimis deja o cerere, care așteaptă verificarea unui administrator. "
 "Puteți face în continuare modificări mai jos."
 
+#. Keep {placeholders} exactly as they are.
+#: (module api/push_lib.php)
+msgid "You have {count} new notification."
+msgid_plural "You have {count} new notifications."
+msgstr[0] "Ai {count} notificare nouă."
+msgstr[1] "Ai {count} notificări noi."
+msgstr[2] "Ai {count} de notificări noi."
+
 #: lib/screens/login_screen.dart:144
 msgid ""
 "You're signed in, but this device couldn't save your sign-in. Please try "
@@ -3195,6 +3336,10 @@ msgstr ""
 #: lib/screens/about_screen.dart:310
 msgid "Your rights and questions"
 msgstr "Drepturile și întrebările dvs."
+
+#: lib/screens/phone_alerts_screen.dart:76
+msgid "Your school hasn't turned on phone alerts."
+msgstr "Școala ta nu a activat încă alertele pe telefon."
 
 #. Keep {placeholders} exactly as they are.
 #: lib/screens/about_screen.dart:315
@@ -3299,7 +3444,7 @@ msgstr[1] "Absențe: {count}"
 msgstr[2] "Absențe: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1181 lib/screens/insights_screen.dart:724
+#: lib/screens/dashboard_screen.dart:1219 lib/screens/insights_screen.dart:724
 msgid "{count} absent"
 msgid_plural "{count} absent"
 msgstr[0] "{count} absent"
@@ -3341,7 +3486,7 @@ msgstr[1] "{count} grupe"
 msgstr[2] "{count} de grupe"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1119
+#: lib/screens/dashboard_screen.dart:1157
 msgid "{count} class remaining · {done} done"
 msgid_plural "{count} classes remaining · {done} done"
 msgstr[0] "A mai rămas {count} oră · {done} încheiate"
@@ -3349,7 +3494,7 @@ msgstr[1] "Au mai rămas {count} ore · {done} încheiate"
 msgstr[2] "Au mai rămas {count} de ore · {done} încheiate"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1121
+#: lib/screens/dashboard_screen.dart:1159
 msgid "{count} class today"
 msgid_plural "{count} classes today"
 msgstr[0] "{count} oră azi"
@@ -3440,7 +3585,7 @@ msgstr[1] "{count} elemente"
 msgstr[2] "{count} de elemente"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1182
+#: lib/screens/dashboard_screen.dart:1220
 msgid "{count} late"
 msgid_plural "{count} late"
 msgstr[0] "{count} întârziat"
@@ -3465,7 +3610,7 @@ msgstr[1] "Note lipsă: {count}"
 msgstr[2] "Note lipsă: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/dashboard_screen.dart:1115
+#: lib/screens/dashboard_screen.dart:1153
 msgid "{count} more class after this · {total} today"
 msgid_plural "{count} more classes after this · {total} today"
 msgstr[0] "Încă {count} oră după aceasta · {total} azi"
@@ -3635,7 +3780,7 @@ msgstr[2] ""
 "numărați."
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:254
+#: lib/screens/notifications_screen.dart:285
 msgid "{count} time"
 msgid_plural "{count} times"
 msgstr[0] "{count} dată"
@@ -3659,17 +3804,17 @@ msgstr[1] "Cu temă: {count}"
 msgstr[2] "Cu temă: {count}"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:101
+#: lib/screens/notifications_screen.dart:123
 msgid "{count}d ago"
 msgstr "acum {count} z"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:100
+#: lib/screens/notifications_screen.dart:122
 msgid "{count}h ago"
 msgstr "acum {count} h"
 
 #. Keep {placeholders} exactly as they are.
-#: lib/screens/notifications_screen.dart:99
+#: lib/screens/notifications_screen.dart:121
 msgid "{count}m ago"
 msgstr "acum {count} min"
 

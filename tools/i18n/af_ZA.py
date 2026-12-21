@@ -1226,7 +1226,40 @@ T = {'A punctuation mark or space': "'n Leesteken of spasie",
                                                                                                                                                'kontak om voort te gaan.',
  "School Connect is not currently active for this school. Please ask your school's Gibbon administrator to contact tieku@highpointedu.com.": 'School Connect is tans nie vir hierdie skool aktief nie. '
                                                                                                                                              'Vra asseblief jou skool se Gibbon-administrateur om '
-                                                                                                                                             'tieku@highpointedu.com te kontak.'}
+                                                                                                                                             'tieku@highpointedu.com te kontak.',
+ 'Absence alert to parents': 'Afwesigheidswaarskuwing aan ouers',
+ 'After registers are usually taken': 'Nadat registers gewoonlik geneem is',
+ 'Alert text': 'Waarskuwingsteks',
+ 'Alerts say only that something new has arrived. The details open in the app.': 'Waarskuwings sê net dat iets nuuts aangekom het. Die besonderhede maak in die app oop.',
+ 'Also when the latest mark is late': 'Ook wanneer die jongste merk laat is',
+ 'Get an alert on this phone when something new arrives from your school.': 'Kry ’n waarskuwing op hierdie foon wanneer iets nuuts van jou skool af aankom.',
+ 'Include late': 'Sluit laat in',
+ 'New message from your school.': 'Nuwe boodskap van jou skool.',
+ 'New messages for you on the Message Wall': 'Nuwe boodskappe vir jou op die Boodskapbord',
+ 'New messages on the Message Wall, for the people each message is for': 'Nuwe boodskappe op die Boodskapbord, vir die mense vir wie elke boodskap bedoel is',
+ 'New notifications from Gibbon': 'Nuwe kennisgewings van Gibbon',
+ 'New notifications in Gibbon, for everyone who gets them': 'Nuwe kennisgewings in Gibbon, vir almal wat dit kry',
+ 'No alerts are sent to phones.': 'Geen waarskuwings word na fone gestuur nie.',
+ "Notifications for School Connect are turned off in your phone's settings. Turn them on there to get alerts.": 'Kennisgewings vir School Connect is in jou foon se instellings afgeskakel. Skakel dit '
+                                                                                                                'daar aan om waarskuwings te kry.',
+ "Once a day, to parents whose child's latest mark today is absent": 'Een keer per dag, aan ouers wie se kind se jongste merk vandag afwesig is',
+ 'People who use the app get an alert on their phone. Alerts say only that something new has arrived; the details open in the app.': 'Mense wat die app gebruik, kry ’n waarskuwing op hul foon. '
+                                                                                                                                     'Waarskuwings sê net dat iets nuuts aangekom het; die '
+                                                                                                                                     'besonderhede maak in die app oop.',
+ 'Phone alerts': 'Foonwaarskuwings',
+ "Phone alerts aren't available for your school yet.": 'Foonwaarskuwings is nog nie vir jou skool beskikbaar nie.',
+ 'School alerts': 'Skoolwaarskuwings',
+ 'Send at': 'Stuur om',
+ 'The alerts task is running on your server.': 'Die waarskuwingstaak loop op jou bediener.',
+ "The alerts task isn't running on your server, so alerts only go out while people are using the app. School Connect's page in Gibbon shows how to set it up.": 'Die waarskuwingstaak loop nie op jou '
+                                                                                                                                                                'bediener nie, so waarskuwings gaan '
+                                                                                                                                                                'net uit terwyl mense die app gebruik. '
+                                                                                                                                                                'School Connect se bladsy in Gibbon '
+                                                                                                                                                                'wys hoe om dit op te stel.',
+ 'The last alerts could not all be sent: {error}': 'Die jongste waarskuwings kon nie almal gestuur word nie: {error}',
+ 'Turn on alerts': 'Skakel waarskuwings aan',
+ 'When your child is marked absent': 'Wanneer jou kind as afwesig gemerk word',
+ "Your school hasn't turned on phone alerts.": 'Jou skool het nog nie foonwaarskuwings aangeskakel nie.'}
 
 P = {'All {count} class done for today': ('Vandag se klas is klaar', 'Al {count} klasse vir vandag is klaar'),
  'At least {count} character': ('Minstens {count} karakter', 'Minstens {count} karakters'),
@@ -1286,7 +1319,9 @@ P = {'All {count} class done for today': ('Vandag se klas is klaar', 'Al {count}
  '{count} parent': ('{count} ouer', '{count} ouers'),
  '{count} student this year is not in a family, so their parents are not counted.': ("{count} leerder hierdie jaar is nie in 'n gesin nie, dus word hul ouers nie getel nie.",
                                                                                      "{count} leerders hierdie jaar is nie in 'n gesin nie, dus word hul ouers nie getel nie."),
- 'at least {count} character': ('minstens {count} karakter', 'minstens {count} karakters')}
+ 'at least {count} character': ('minstens {count} karakter', 'minstens {count} karakters'),
+ 'You have {count} new notification.': ('Jy het {count} nuwe kennisgewing.', 'Jy het {count} nuwe kennisgewings.'),
+ 'Attendance update for your child.': ('Bywoningsopdatering vir jou kind.', 'Bywoningsopdatering vir jou kinders.')}
 
 EXTRA = {'Present - Late': 'Aanwesig - Laat', 'Present - Offsite': 'Aanwesig - Buite die skool',
          'Formative': 'Formatief', 'Summative': 'Summatief', 'Not Classified': 'Ongeklassifiseer'}
